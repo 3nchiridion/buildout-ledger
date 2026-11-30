@@ -1,0 +1,270 @@
+{
+ "date": "2026-11-30",
+ "finished_at": "2026-11-30T10:30:18+00:00",
+ "reads": [
+  {
+   "id": "usdt-ethereum",
+   "token": "usdt",
+   "chain": "ethereum",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:17+00:00",
+   "value_usd": 80284169409.65,
+   "error": null,
+   "supply_text": "80284169409.652753",
+   "at": null
+  },
+  {
+   "id": "usdc-ethereum",
+   "token": "usdc",
+   "chain": "ethereum",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:18+00:00",
+   "value_usd": 45072426426.1,
+   "error": null,
+   "supply_text": "45072426426.101097",
+   "at": null
+  },
+  {
+   "id": "pyusd-ethereum",
+   "token": "pyusd",
+   "chain": "ethereum",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:19+00:00",
+   "value_usd": 1279348566.73,
+   "error": null,
+   "supply_text": "1279348566.732187",
+   "at": null
+  },
+  {
+   "id": "buidl-ethereum",
+   "token": "buidl",
+   "chain": "ethereum",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:19+00:00",
+   "value_usd": 167008572.77,
+   "error": null,
+   "supply_text": "167008572.767549",
+   "at": null
+  },
+  {
+   "id": "mony-ethereum",
+   "token": "mony",
+   "chain": "ethereum",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:20+00:00",
+   "value_usd": null,
+   "error": null,
+   "supply_text": "53385755.0000",
+   "at": null
+  },
+  {
+   "id": "rlusd-ethereum",
+   "token": "rlusd",
+   "chain": "ethereum",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:21+00:00",
+   "value_usd": 2062665820.07,
+   "error": null,
+   "supply_text": "2062665820.072889529286669761",
+   "at": null
+  },
+  {
+   "id": "usde-ethereum",
+   "token": "usde",
+   "chain": "ethereum",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:21+00:00",
+   "value_usd": 4947003124.37,
+   "error": null,
+   "supply_text": "4947003124.371794915823503861",
+   "at": null
+  },
+  {
+   "id": "usds-ethereum",
+   "token": "usds",
+   "chain": "ethereum",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:22+00:00",
+   "value_usd": 3101809962.03,
+   "error": null,
+   "supply_text": "3101809962.034408165930973957",
+   "at": null
+  },
+  {
+   "id": "ustb-ethereum",
+   "token": "ustb",
+   "chain": "ethereum",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:22+00:00",
+   "value_usd": null,
+   "error": null,
+   "supply_text": "40397464.410751",
+   "at": null
+  },
+  {
+   "id": "usdt-tron",
+   "token": "usdt",
+   "chain": "tron",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:23+00:00",
+   "value_usd": 94207320125.3,
+   "error": null,
+   "supply_text": "94207320125.300667",
+   "at": null
+  },
+  {
+   "id": "rlusd-xrpl",
+   "token": "rlusd",
+   "chain": "xrpl",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:23+00:00",
+   "value_usd": 734134396.3,
+   "error": null,
+   "supply_text": "734134396.3015219",
+   "at": null
+  },
+  {
+   "id": "buidl-ethereum-rpc",
+   "token": "buidl",
+   "chain": "ethereum",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:25+00:00",
+   "value_usd": 167008572.77,
+   "error": null,
+   "supply_text": "167008572.767549",
+   "at": {
+    "block": 26527484
+   }
+  },
+  {
+   "id": "buidl-arbitrum",
+   "token": "buidl",
+   "chain": "arbitrum",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:25+00:00",
+   "value_usd": 12650904.12,
+   "error": null,
+   "supply_text": "12650904.120000",
+   "at": {
+    "block": 528818480
+   }
+  },
+  {
+   "id": "buidl-optimism",
+   "token": "buidl",
+   "chain": "optimism",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:26+00:00",
+   "value_usd": 26618497.64,
+   "error": null,
+   "supply_text": "26618497.640000",
+   "at": {
+    "block": 160217804
+   }
+  },
+  {
+   "id": "buidl-polygon",
+   "token": "buidl",
+   "chain": "polygon",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:27+00:00",
+   "value_usd": 8995599.04,
+   "error": null,
+   "supply_text": "8995599.040000",
+   "at": {
+    "block": 98219270
+   }
+  },
+  {
+   "id": "buidl-avalanche",
+   "token": "buidl",
+   "chain": "avalanche",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:28+00:00",
+   "value_usd": 356990261.05,
+   "error": null,
+   "supply_text": "356990261.050000",
+   "at": {
+    "block": 101796005
+   }
+  },
+  {
+   "id": "buidl-aptos",
+   "token": "buidl",
+   "chain": "aptos",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:29+00:00",
+   "value_usd": 59544196.45,
+   "error": null,
+   "supply_text": "59544196.450000",
+   "at": {
+    "ledger_version": "8286641055"
+   }
+  },
+  {
+   "id": "buidl-solana",
+   "token": "buidl",
+   "chain": "solana",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:30+00:00",
+   "value_usd": 380921023.41,
+   "error": null,
+   "supply_text": "380921023.410000",
+   "at": {
+    "slot": 475727839
+   }
+  },
+  {
+   "id": "mony-solana",
+   "token": "mony",
+   "chain": "solana",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:30+00:00",
+   "value_usd": null,
+   "error": null,
+   "supply_text": "6.0000",
+   "at": {
+    "slot": 475727842
+   }
+  },
+  {
+   "id": "jltxx-solana",
+   "token": "jltxx",
+   "chain": "solana",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:31+00:00",
+   "value_usd": null,
+   "error": null,
+   "supply_text": "678016971.12",
+   "at": {
+    "slot": 475727845
+   }
+  },
+  {
+   "id": "jltxx-ethereum",
+   "token": "jltxx",
+   "chain": "ethereum",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:32+00:00",
+   "value_usd": null,
+   "error": null,
+   "supply_text": "29534794.15",
+   "at": {
+    "block": 26527484
+   }
+  },
+  {
+   "id": "hoodst-robinhoodchain",
+   "token": "hoodst",
+   "chain": "robinhoodchain",
+   "ok": true,
+   "fetched_at": "2026-11-30T10:26:32+00:00",
+   "value_usd": null,
+   "error": null,
+   "supply_text": "0 of 205 tokens priced, $0.00",
+   "at": {
+    "block": 126449330
+   }
+  }
+ ]
+}
