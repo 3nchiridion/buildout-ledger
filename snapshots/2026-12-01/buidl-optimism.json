@@ -1,0 +1,103 @@
+{
+ "id": "buidl-optimism",
+ "token": "buidl",
+ "chain": "optimism",
+ "kind": "evm_rpc",
+ "address": "0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
+ "fetched_at": "2026-12-01T17:59:01+00:00",
+ "explorer_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
+ "address_source": {
+  "title": "Securitize release, BlackRock Launches New BUIDL Share Classes Across Multiple Blockchains, 13 Nov 2024 (PR Newswire)",
+  "url": "https://prnewswire.com/news-releases/blackrock-launches-new-buidl-share-classes-across-multiple-blockchains-to-expand-access-and-potential-of-buidl-ecosystem-302304035.html"
+ },
+ "value_rule": {
+  "type": "usd_per_token",
+  "usd": 1
+ },
+ "calls": [
+  {
+   "request": {
+    "url": "https://mainnet.optimism.io",
+    "method": "POST",
+    "body": {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "method": "eth_blockNumber",
+     "params": []
+    }
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "Date": "Tue, 01 Dec 2026 17:59:01 GMT",
+     "Content-Type": "application/json"
+    },
+    "text": "{\"jsonrpc\":\"2.0\",\"result\":\"0x98d9896\",\"id\":1}\n"
+   }
+  },
+  {
+   "request": {
+    "url": "https://mainnet.optimism.io",
+    "method": "POST",
+    "body": {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "method": "eth_call",
+     "params": [
+      {
+       "to": "0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
+       "data": "0x18160ddd"
+      },
+      "0x98d9896"
+     ]
+    }
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "Date": "Tue, 01 Dec 2026 17:59:01 GMT",
+     "Content-Type": "application/json"
+    },
+    "text": "{\"jsonrpc\":\"2.0\",\"result\":\"0x0000000000000000000000000000000000000000000000000000183805bede30\",\"id\":1}\n"
+   }
+  },
+  {
+   "request": {
+    "url": "https://mainnet.optimism.io",
+    "method": "POST",
+    "body": {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "method": "eth_call",
+     "params": [
+      {
+       "to": "0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
+       "data": "0x313ce567"
+      },
+      "0x98d9896"
+     ]
+    }
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "Date": "Tue, 01 Dec 2026 17:59:02 GMT",
+     "Content-Type": "application/json"
+    },
+    "text": "{\"jsonrpc\":\"2.0\",\"result\":\"0x0000000000000000000000000000000000000000000000000000000000000006\",\"id\":1}\n"
+   }
+  }
+ ],
+ "parsed": {
+  "rpc_used": "https://mainnet.optimism.io",
+  "raw_supply": "26628893630000",
+  "decimals": 6,
+  "at": {
+   "block": 160274582
+  },
+  "supply_text": "26628893.630000",
+  "supply": 26628893.63
+ },
+ "ok": true,
+ "value_usd": 26628893.63
+}
