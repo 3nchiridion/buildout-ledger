@@ -1,0 +1,43 @@
+{
+ "id": "usds-ethereum",
+ "token": "usds",
+ "chain": "ethereum",
+ "kind": "blockscout_v2",
+ "address": "0xdC035D45d973E3EC169d2276DDab16f1e407384F",
+ "fetched_at": "2026-12-10T15:53:29+00:00",
+ "explorer_url": "https://eth.blockscout.com/token/0xdC035D45d973E3EC169d2276DDab16f1e407384F",
+ "address_source": {
+  "title": "Address already on the ledger (on-chain reading since 14 Nov 2026); checked by the verifier",
+  "url": "https://buildoutledger.com/tokenization/"
+ },
+ "value_rule": {
+  "type": "usd_per_token",
+  "usd": 1
+ },
+ "calls": [
+  {
+   "request": {
+    "url": "https://eth.blockscout.com/api/v2/tokens/0xdC035D45d973E3EC169d2276DDab16f1e407384F",
+    "method": "GET",
+    "body": null
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "Date": "Thu, 10 Dec 2026 15:53:29 GMT",
+     "Content-Type": "application/json; charset=utf-8"
+    },
+    "text": "{\"address_hash\":\"0xdC035D45d973E3EC169d2276DDab16f1e407384F\",\"circulating_market_cap\":\"7056557997\",\"circulating_supply\":\"7056488434.445033\",\"decimals\":\"18\",\"exchange_rate\":\"1.0\",\"holders_count\":\"17939\",\"icon_url\":\"https://assets.coingecko.com/coins/images/39926/small/usds.webp?1726666683\",\"name\":\"USDS\",\"new_ui_multiplier\":null,\"reputation\":\"ok\",\"symbol\":\"USDS\",\"total_supply\":\"4051967670648338289957342960\",\"type\":\"ERC-20\",\"ui_multiplier\":null,\"ui_multiplier_effective_at\":null,\"volume_24h\":\"334942080\"}"
+   }
+  }
+ ],
+ "parsed": {
+  "raw_supply": "4051967670648338289957342960",
+  "decimals": "18",
+  "holders": "17939",
+  "supply_text": "4051967670.648338289957342960",
+  "supply": 4051967670.6483383
+ },
+ "ok": true,
+ "value_usd": 4051967670.65
+}

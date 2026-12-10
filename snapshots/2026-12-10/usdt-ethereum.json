@@ -1,0 +1,43 @@
+{
+ "id": "usdt-ethereum",
+ "token": "usdt",
+ "chain": "ethereum",
+ "kind": "blockscout_v2",
+ "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+ "fetched_at": "2026-12-10T15:53:25+00:00",
+ "explorer_url": "https://eth.blockscout.com/token/0xdAC17F958D2ee523a2206206994597C13D831ec7",
+ "address_source": {
+  "title": "Address already on the ledger (on-chain reading since 14 Nov 2026); checked by the verifier",
+  "url": "https://buildoutledger.com/tokenization/"
+ },
+ "value_rule": {
+  "type": "usd_per_token",
+  "usd": 1
+ },
+ "calls": [
+  {
+   "request": {
+    "url": "https://eth.blockscout.com/api/v2/tokens/0xdAC17F958D2ee523a2206206994597C13D831ec7",
+    "method": "GET",
+    "body": null
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "Date": "Thu, 10 Dec 2026 15:53:25 GMT",
+     "Content-Type": "application/json; charset=utf-8"
+    },
+    "text": "{\"address_hash\":\"0xdAC17F958D2ee523a2206206994597C13D831ec7\",\"circulating_market_cap\":\"171831736727\",\"circulating_supply\":\"171893315991.7403\",\"decimals\":\"6\",\"exchange_rate\":\"0.999642\",\"holders_count\":\"16965211\",\"icon_url\":\"https://assets.coingecko.com/coins/images/325/small/Tether.png?1696501661\",\"name\":\"Tether\",\"new_ui_multiplier\":null,\"reputation\":\"ok\",\"symbol\":\"USDT\",\"total_supply\":\"80281603379930019\",\"type\":\"ERC-20\",\"ui_multiplier\":null,\"ui_multiplier_effective_at\":null,\"volume_24h\":\"53095544234\"}"
+   }
+  }
+ ],
+ "parsed": {
+  "raw_supply": "80281603379930019",
+  "decimals": "6",
+  "holders": "16965211",
+  "supply_text": "80281603379.930019",
+  "supply": 80281603379.93002
+ },
+ "ok": true,
+ "value_usd": 80281603379.93
+}
