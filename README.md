@@ -25,7 +25,7 @@ Every line on the map is a sourced row in `ledger.json`. Each row carries its so
 
 ### How it updates
 
-A scheduled agent run collects new filings and announcements each day, rebuilds the ledger with `harness.py`, publishes it to its Claude artifact and, since 15 Nov 2026, to `ai/` on this site through a pull request. A separate agent that hasn't seen the work checks every new or changed row against its source (`verification.json`). A gate holds any update that moves the headline more than 5%, or any single row by $50B or more, for review before it goes live. History is append-only: revisions and corrections are logged on the row they change.
+A keyless collector in GitHub Actions reads SEC filings and XBRL facts, company newsroom feeds, the Federal Register and federal awards for every entity on the map, and keeps the raw text on the `ai-collect` branch. On days it finds something new, an agent run turns it into rows, rebuilds the ledger with `harness.py` and opens a pull request ([`ai/RUNBOOK.md`](ai/RUNBOOK.md)). Sourced events on entities already on the map merge on their own; new entities, new flows, layer moves, map-level events, press-only claims and anything visual wait for review (`ai/tools/classify_change.py`). A weekly pass proposes map-level shifts. A separate agent that hasn't seen the work checks every new or changed row against its source (`verification.json`). A gate holds any update that moves the headline more than 5%, or any single row by $50B or more, for review before it goes live. History is append-only: revisions and corrections are logged on the row they change.
 
 ### Files
 
@@ -37,6 +37,9 @@ A scheduled agent run collects new filings and announcements each day, rebuilds 
 | `ai/raw/xbrl_facts.csv` | SEC XBRL facts behind the filed figures |
 | `ai/verification.json` | Results of the independent source check |
 | `ai/harness.py.txt` | The build, validation and gate code |
+| `ai/RUNBOOK.md` | The daily and weekly runs, and what merges on its own |
+| `ai/collect/` | The collector, its source list and the runs already read |
+| `ai/tools/` | The merge rule (`classify_change.py`) and the publish step (`publish_run.sh`) |
 | `edition/2026-11-14/` | The frozen edition cited in the launch article; never updated |
 | `og.png`, `og-home.png` | Share cards for the AI map and the home page |
 

@@ -1,0 +1,38 @@
+# Shows, on every pull request, whether a change to the AI ledger may merge on its own or waits for Derek
+# (ai/tools/classify_change.py), and runs the harness validation and gate. It fails only on a broken ledger, or on a
+# daily-ai/* run branch that holds something for Derek. Spends nothing: no model, no schedule.
+name: AI ledger gate
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Merge rule, validation and gate
+        env:
+          BASE: origin/${{ github.base_ref }}
+          HEAD_REF: ${{ github.head_ref }}
+        run: |
+          H=tokenization/harness.py.txt
+          if ! git diff --name-only "$BASE"...HEAD | grep -q '^ai/'; then
+            echo "Not an AI ledger change." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
+          fi
+          python3 "$H" validate ai/ledger.json
+          set +e
+          python3 ai/tools/classify_change.py --base "$BASE" --head HEAD > c.txt; C=$?
+          git show "$BASE":ai/ledger.json > live.json
+          python3 "$H" gate --live live.json --new ai/ledger.json > g.txt; G=$?
+          set -e
+          { echo '```'; cat c.txt; echo; echo "Harness gate:"; cat g.txt; echo '```'; } | tee -a "$GITHUB_STEP_SUMMARY"
+          [ $C -eq 1 ] && { echo "Broken change."; exit 1; }
+          case "$HEAD_REF" in daily-ai/*) [ $C -ne 0 ] || [ $G -ne 0 ] && { echo "A daily run holds something for Derek: do not merge it as a daily run."; exit 1; } ;; esac
+          exit 0
