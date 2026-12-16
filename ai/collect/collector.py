@@ -7,13 +7,17 @@ and the snapshots from git and decides what becomes an event.
 Reads:
   SEC EDGAR submissions   every entity with a CIK in ai/raw/declared.json, plus registry sec.sec_tickers
                           (new 8-K/6-K/10-Q/10-K/20-F/S-1 filings; the 8-K and 6-K press-release text is kept)
-  SEC XBRL companyconcept every concept in declared.json "concepts" (facts not yet in ai/raw/xbrl_facts.csv)
+  SEC XBRL companyconcept every concept in declared.json "concepts" (facts not yet in ai/raw/xbrl_facts.csv), and the
+                          registry's sec.xbrl_watch concepts (not on the map yet: kind xbrl_watch, for the weekly pass)
   rss                     a company's own newsroom feed (item text is kept)
+  huggingface             new open-weight model repositories by lab (Hugging Face's public model API)
   federal_register        Federal Register documents by term and agency
   usaspending             federal awards to tracked recipients
 
 <run> is the UTC time of the run, YYYY-MM-DDTHHMMZ.
 Usage: python3 collector.py REGISTRY.json DECLARED.json XBRL.csv STATE.json OUT_DIR [--lookback DAYS]
+A read that has never run before (a new registry entry, or the first run of all) looks back to the registry's
+backfill_since date instead, so adding a source also fills its history since the last published run.
 Writes OUT_DIR/<run>/<kind>/<id>.json per item, OUT_DIR/<run>/digest.json (new items only),
 OUT_DIR/<run>/summary.json (each read: ok, count, error) and updates STATE.json (what has been seen).
 SEC asks automated clients to name a contact in the User-Agent: set SEC_USER_AGENT (repository variable) to
@@ -156,12 +160,16 @@ def sec_xbrl(declared, xbrl_csv, reg, seen, write, log):
     cik = {e["id"]: e["cik"].zfill(10) for e in declared["entities"] if e.get("cik")}
     window = TODAY - dt.timedelta(days=reg["sec"]["xbrl_window_days"])
     items, errs = [], []
-    for key in sorted(declared.get("concepts", {})):
+    on_map = set(declared.get("concepts", {}))
+    watch = {f"{ent}|{c}" for ent, cs in (reg["sec"].get("xbrl_watch") or {}).items() for c in cs} - on_map
+    for key in sorted(on_map | watch):
         ent, concept = key.split("|", 1)
         if ent not in cik:
             continue
         url = f"https://data.sec.gov/api/xbrl/companyconcept/CIK{cik[ent]}/us-gaap/{concept}.json"
         r = http(url, sec=True)
+        if r["status"] == 404 and key in watch:
+            log.append(f"xbrl_watch: {ent} does not report {concept}"); continue
         if r["status"] != 200:
             errs.append(f"{key}: HTTP {r['status']}"); continue
         rows = []
@@ -177,8 +185,10 @@ def sec_xbrl(declared, xbrl_csv, reg, seen, write, log):
                 rows.append({"entity": ent, "concept": concept, "start": x.get("start", ""), "end": x["end"], "val": x["val"],
                              "accn": x["accn"], "form": x["form"], "filed": x["filed"]})
         if rows:
-            it = {"id": f"xbrl:{key}:{max(r['filed'] for r in rows)}", "kind": "xbrl_facts", "entities": [ent], "grade": "filed",
-                  "concept": concept, "rows": len(rows), "url": url, "title": f"{len(rows)} new XBRL fact(s): {ent} {concept}"}
+            kind = "xbrl_watch" if key in watch else "xbrl_facts"
+            it = {"id": f"xbrl:{key}:{max(r['filed'] for r in rows)}", "kind": kind, "entities": [ent], "grade": "filed",
+                  "concept": concept, "rows": len(rows), "url": url,
+                  "title": f"{len(rows)} new XBRL fact(s): {ent} {concept}" + (" (concept not on the map: weekly pass)" if kind == "xbrl_watch" else "")}
             it["snapshot"] = write("xbrl", f"{ent}-{concept}", {"item": it, "fetched_at": now(), "request": url, "csv_rows": rows})
             items.append(it)
             for x in rows:
@@ -292,6 +302,38 @@ def usaspending(e, since, seen, write):
     return items
 
 
+QUANT = re.compile(r"(gguf|awq|gptq|fp8|fp4|nvfp4|bf16|int4|int8|mlx|-exl2|-quant)", re.I)
+
+
+def huggingface(e, since, seen, write):
+    """New open-weight model repositories per lab. The repository page is the lab's own release (grade announced);
+    quantized copies and non-language pipelines are skipped."""
+    items = []
+    keep = set(e.get("pipelines") or [])
+    for org, ent in e["orgs"].items():
+        url = "https://huggingface.co/api/models?" + urllib.parse.urlencode(
+            {"author": org, "sort": "createdAt", "direction": "-1", "limit": "30", "full": "false"})
+        r = http(url)
+        if r["status"] != 200:
+            raise RuntimeError(f"{org}: HTTP {r['status']}")
+        for m in json.loads(r["text"]):
+            mid, made = m.get("id") or m.get("modelId"), (m.get("createdAt") or "")[:10]
+            if not mid or not made or dt.date.fromisoformat(made) < since:
+                continue
+            key = f"hf:{mid}"
+            if key in seen:
+                continue
+            seen[key] = str(TODAY)
+            if QUANT.search(mid.split("/")[-1]) or (keep and m.get("pipeline_tag") not in keep):
+                continue
+            it = {"id": key, "kind": "model_repo", "entities": [ent] if ent else [], "lab_on_map": bool(ent), "org": org,
+                  "grade": e["grade"], "title": f"{mid} ({m.get('pipeline_tag') or 'no pipeline tag'})", "date": made,
+                  "url": f"https://huggingface.co/{mid}", "request": url}
+            it["snapshot"] = write("hf", mid.replace("/", "-"), {"item": it, "fetched_at": now(), "request": url, "model": m})
+            items.append(it)
+    return items
+
+
 def now():
     return dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 
@@ -305,6 +347,11 @@ def main(argv):
     since = since_date(lookback or reg.get("lookback_days", 3))
     state = json.load(open(state_p)) if os.path.exists(state_p) else {"seen": {}}
     seen = state["seen"]
+    started = state.setdefault("reads_started", {})
+    backfill = dt.date.fromisoformat(reg["backfill_since"]) if reg.get("backfill_since") else since
+
+    def since_for(rid):
+        return min(since, backfill) if rid not in started else since
     day = os.path.join(out, STAMP); os.makedirs(day, exist_ok=True)
 
     def write(kind, name, obj):
@@ -317,27 +364,30 @@ def main(argv):
     digest, summary, log = [], [], []
 
     def run(rid, fn):
+        first = rid not in started
         try:
-            got = fn(); digest.extend(got); summary.append({"id": rid, "ok": True, "new": len(got)})
+            got = fn(since_for(rid)); digest.extend(got)
+            summary.append({"id": rid, "ok": True, "new": len(got), "since": str(since_for(rid)), "first_run": first})
+            started[rid] = str(TODAY)   # only a read that worked counts as started, so a failed first run backfills later
         except Exception as e:
-            summary.append({"id": rid, "ok": False, "error": f"{type(e).__name__}: {e}"[:400]})
+            summary.append({"id": rid, "ok": False, "error": f"{type(e).__name__}: {e}"[:400], "since": str(since_for(rid))})
 
     for ent, cik, name in sec_targets(declared, reg, log):
-        run(f"sec:{ent}", lambda ent=ent, cik=cik, name=name: sec_filings(ent, cik, name, reg, since, seen, write, log))
+        run(f"sec:{ent}", lambda s, ent=ent, cik=cik, name=name: sec_filings(ent, cik, name, reg, s, seen, write, log))
     try:
         got, errs = sec_xbrl(declared, xbrl_p, reg, seen, write, log)
         digest.extend(got); summary.append({"id": "xbrl", "ok": not errs, "new": len(got), "errors": errs})
     except Exception as e:
         summary.append({"id": "xbrl", "ok": False, "error": f"{type(e).__name__}: {e}"[:400]})
     for e in reg["reads"]:
-        fn = {"rss": rss, "federal_register": federal_register, "usaspending": usaspending}[e["kind"]]
-        run(e["id"], lambda e=e, fn=fn: fn(e, since, seen, write))
+        fn = {"rss": rss, "federal_register": federal_register, "usaspending": usaspending, "huggingface": huggingface}[e["kind"]]
+        run(e["id"], lambda s, e=e, fn=fn: fn(e, s, seen, write))
 
     # forget what is far older than any lookback, so the state file stays small
     cut = str(TODAY - dt.timedelta(days=400))
     state["seen"] = {k: v for k, v in seen.items() if v >= cut}
     state["last_run"] = now()
-    meta = {"run": STAMP, "date": str(TODAY), "run_at": now(), "since": str(since), "sec_user_agent_set": bool(os.environ.get("SEC_USER_AGENT")),
+    meta = {"run": STAMP, "date": str(TODAY), "run_at": now(), "since": str(since), "first_runs_since": str(min(since, backfill)), "sec_user_agent_set": bool(os.environ.get("SEC_USER_AGENT")),
             "new_items": len(digest), "failed_reads": [s["id"] for s in summary if not s["ok"]], "log": log}
     json.dump({**meta, "items": digest}, open(os.path.join(day, "digest.json"), "w"), indent=1)
     json.dump({**meta, "reads": summary}, open(os.path.join(day, "summary.json"), "w"), indent=1)

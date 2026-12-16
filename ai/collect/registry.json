@@ -1,57 +1,379 @@
 {
- "about": "What the AI collector reads. Public, keyless endpoints only. SEC filings and XBRL facts are filed (grade filed); a company's own newsroom feed is company-stated (grade announced); Federal Register and USAspending are government records (grade filed). Press is never collected here: a press-only claim waits for Derek. Entities with a CIK in ai/raw/declared.json are read automatically; sec_tickers adds tracked public companies whose declared row has no CIK (resolved at run time from SEC's own ticker file). A new feed or search needs its address_source.",
- "lookback_days": 3,
- "sec": {
-  "forms": ["8-K", "8-K/A", "6-K", "10-Q", "10-K", "20-F", "40-F", "S-1", "S-1/A", "F-1", "F-1/A"],
-  "text_forms": ["8-K", "8-K/A", "6-K"],
-  "max_docs_per_filing": 2,
-  "max_chars_per_doc": 40000,
-  "xbrl_window_days": 120,
-  "sec_tickers": {
-   "amd": "AMD", "tsmc": "TSM", "apple": "AAPL", "alibaba": "BABA", "nebius": "NBIS", "iren": "IREN",
-   "vistra": "VST", "oklo": "OKLO", "micron": "MU", "nextera": "NEE", "brookfield": "BN", "entergy": "ETR",
-   "bloom": "BE", "dte": "DTE", "aep": "AEP", "constellation": "CEG", "asml": "ASML", "intel": "INTC",
-   "marvell": "MRVL", "terawulf": "WULF", "cipher": "CIFR", "palantir": "PLTR", "tesla": "TSLA",
-   "blackrock": "BLK", "blackstone": "BX", "apollo": "APO", "blueowl": "OWL"
+  "about": "What the AI collector reads. Public, keyless endpoints only. SEC filings and XBRL facts are filed (grade filed); a company's own newsroom feed is company-stated (grade announced); Federal Register and USAspending are government records (grade filed). Press is never collected here: a press-only claim waits for Derek. Entities with a CIK in ai/raw/declared.json are read automatically; sec_tickers adds tracked public companies whose declared row has no CIK (resolved at run time from SEC's own ticker file). A new feed or search needs its address_source.",
+  "lookback_days": 3,
+  "sec": {
+    "forms": [
+      "8-K",
+      "8-K/A",
+      "6-K",
+      "10-Q",
+      "10-K",
+      "20-F",
+      "40-F",
+      "S-1",
+      "S-1/A",
+      "F-1",
+      "F-1/A",
+      "424B2",
+      "424B5",
+      "FWP"
+    ],
+    "text_forms": [
+      "8-K",
+      "8-K/A",
+      "6-K",
+      "424B2",
+      "FWP"
+    ],
+    "max_docs_per_filing": 2,
+    "max_chars_per_doc": 40000,
+    "xbrl_window_days": 120,
+    "sec_tickers": {
+      "amd": "AMD",
+      "tsmc": "TSM",
+      "apple": "AAPL",
+      "alibaba": "BABA",
+      "nebius": "NBIS",
+      "iren": "IREN",
+      "vistra": "VST",
+      "oklo": "OKLO",
+      "micron": "MU",
+      "nextera": "NEE",
+      "brookfield": "BN",
+      "entergy": "ETR",
+      "bloom": "BE",
+      "dte": "DTE",
+      "aep": "AEP",
+      "constellation": "CEG",
+      "asml": "ASML",
+      "intel": "INTC",
+      "marvell": "MRVL",
+      "terawulf": "WULF",
+      "cipher": "CIFR",
+      "palantir": "PLTR",
+      "tesla": "TSLA",
+      "blackrock": "BLK",
+      "blackstone": "BX",
+      "apollo": "APO",
+      "blueowl": "OWL"
+    },
+    "sec_tickers_source": "Tickers as listed by each exchange; the collector maps each to its CIK through https://www.sec.gov/files/company_tickers.json and logs the SEC's own name for it, so a wrong ticker shows up in the snapshot. Not added to declared.json (a change there waits for Derek).",
+    "debt_forms_note": "424B2, 424B5 and FWP are bond and note prospectuses and pricing term sheets: debt raised between quarterly filings (an open gap on the map).",
+    "xbrl_watch": {
+      "microsoft": [
+        "ProceedsFromIssuanceOfLongTermDebt",
+        "ProceedsFromIssuanceOfSeniorLongTermDebt",
+        "LongTermDebt",
+        "PaymentsForRepurchaseOfCommonStock",
+        "NetCashProvidedByUsedInOperatingActivities",
+        "FinanceLeaseLiability",
+        "OperatingLeaseLiability",
+        "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount"
+      ],
+      "amazon": [
+        "ProceedsFromIssuanceOfLongTermDebt",
+        "ProceedsFromIssuanceOfSeniorLongTermDebt",
+        "LongTermDebt",
+        "PaymentsForRepurchaseOfCommonStock",
+        "NetCashProvidedByUsedInOperatingActivities",
+        "FinanceLeaseLiability",
+        "OperatingLeaseLiability",
+        "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount"
+      ],
+      "google": [
+        "ProceedsFromIssuanceOfLongTermDebt",
+        "ProceedsFromIssuanceOfSeniorLongTermDebt",
+        "LongTermDebt",
+        "PaymentsForRepurchaseOfCommonStock",
+        "NetCashProvidedByUsedInOperatingActivities",
+        "FinanceLeaseLiability",
+        "OperatingLeaseLiability",
+        "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount"
+      ],
+      "meta": [
+        "ProceedsFromIssuanceOfLongTermDebt",
+        "ProceedsFromIssuanceOfSeniorLongTermDebt",
+        "LongTermDebt",
+        "PaymentsForRepurchaseOfCommonStock",
+        "NetCashProvidedByUsedInOperatingActivities",
+        "FinanceLeaseLiability",
+        "OperatingLeaseLiability",
+        "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount"
+      ],
+      "oracle": [
+        "ProceedsFromIssuanceOfLongTermDebt",
+        "ProceedsFromIssuanceOfSeniorLongTermDebt",
+        "LongTermDebt",
+        "PaymentsForRepurchaseOfCommonStock",
+        "NetCashProvidedByUsedInOperatingActivities",
+        "FinanceLeaseLiability",
+        "OperatingLeaseLiability",
+        "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount"
+      ],
+      "coreweave": [
+        "ProceedsFromIssuanceOfLongTermDebt",
+        "ProceedsFromIssuanceOfSeniorLongTermDebt",
+        "LongTermDebt",
+        "PaymentsForRepurchaseOfCommonStock",
+        "NetCashProvidedByUsedInOperatingActivities",
+        "FinanceLeaseLiability",
+        "OperatingLeaseLiability",
+        "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount"
+      ],
+      "nvidia": [
+        "ProceedsFromIssuanceOfLongTermDebt",
+        "ProceedsFromIssuanceOfSeniorLongTermDebt",
+        "LongTermDebt",
+        "PaymentsForRepurchaseOfCommonStock",
+        "NetCashProvidedByUsedInOperatingActivities",
+        "FinanceLeaseLiability",
+        "OperatingLeaseLiability",
+        "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+        "PaymentsToAcquireBusinessesNetOfCashAcquired",
+        "PaymentsToAcquireEquitySecuritiesFvNi",
+        "PaymentsToAcquireOtherInvestments"
+      ],
+      "broadcom": [
+        "ProceedsFromIssuanceOfLongTermDebt",
+        "ProceedsFromIssuanceOfSeniorLongTermDebt",
+        "LongTermDebt",
+        "PaymentsForRepurchaseOfCommonStock",
+        "NetCashProvidedByUsedInOperatingActivities",
+        "FinanceLeaseLiability",
+        "OperatingLeaseLiability",
+        "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount"
+      ]
+    },
+    "xbrl_watch_note": "Concepts not on the map yet: debt raised, debt outstanding, buybacks, operating cash flow (free cash flow = this minus capex), lease liabilities, unrecorded purchase commitments, and Nvidia's acquisitions and equity investments. New facts arrive as kind xbrl_watch; adding one to the map is a new concept, which waits for Derek. A company that does not use a concept is logged once per run, not an error."
   },
-  "sec_tickers_source": "Tickers as listed by each exchange; the collector maps each to its CIK through https://www.sec.gov/files/company_tickers.json and logs the SEC's own name for it, so a wrong ticker shows up in the snapshot. Not added to declared.json (a change there waits for Derek)."
- },
- "reads": [
-  {
-   "id": "rss-openai", "kind": "rss", "entities": ["openai", "chatgpt"], "grade": "announced",
-   "url": "https://openai.com/news/rss.xml",
-   "keywords": ["compute", "data center", "datacenter", "stargate", "gigawatt", " GW", "partnership", "agreement", "invest", "funding", "acquire", "acquisition", "chips", "capacity", "revenue", "GPT", "model", "API", "pricing", "release", "launch"],
-   "address_source": {"title": "OpenAI News feed, checked 15 Dec 2026", "url": "https://openai.com/news/"}
-  },
-  {
-   "id": "rss-nvidia", "kind": "rss", "entities": ["nvidia"], "grade": "announced",
-   "url": "https://nvidianews.nvidia.com/releases.xml",
-   "address_source": {"title": "NVIDIA Newsroom, News Releases feed, checked 15 Dec 2026", "url": "https://nvidianews.nvidia.com/"}
-  },
-  {
-   "id": "rss-google", "kind": "rss", "entities": ["google", "gemini", "tpu"], "grade": "announced",
-   "url": "https://blog.google/rss/",
-   "keywords": ["data center", "investment", "invest", "billion", "capacity", "TPU", "Gemini", "gigawatt", "power", "energy", "nuclear", "geothermal", "agreement", "partnership", "acquire", "cloud"],
-   "address_source": {"title": "News from Google feed, checked 15 Dec 2026", "url": "https://blog.google/"}
-  },
-  {
-   "id": "rss-microsoft", "kind": "rss", "entities": ["microsoft", "copilot"], "grade": "announced",
-   "url": "https://blogs.microsoft.com/feed/",
-   "keywords": ["data center", "datacenter", "investment", "invest", "billion", "capacity", "Azure", "Copilot", "OpenAI", "Anthropic", "gigawatt", "power", "energy", "nuclear", "agreement", "partnership", "acquire"],
-   "address_source": {"title": "The Official Microsoft Blog feed, checked 15 Dec 2026", "url": "https://blogs.microsoft.com/"}
-  },
-  {
-   "id": "fr-ai-infra", "kind": "federal_register", "grade": "filed",
-   "terms": ["data center", "artificial intelligence infrastructure", "large load interconnection", "CHIPS incentives", "Loan Programs Office", "export controls advanced computing"],
-   "agencies": ["federal-energy-regulatory-commission", "energy-department", "commerce-department", "industry-and-security-bureau", "nuclear-regulatory-commission"],
-   "address_source": {"title": "Federal Register API (public, keyless)", "url": "https://www.federalregister.gov/developers/documentation/api/v1"}
-  },
-  {
-   "id": "usa-awards-tracked", "kind": "usaspending", "grade": "filed",
-   "recipients": ["OpenAI", "Anthropic", "X.AI", "Palantir", "Anduril", "Scale AI", "NVIDIA", "CoreWeave", "Oracle America", "Microsoft", "Amazon Web Services", "Google Public Sector", "Intel", "Micron", "TSMC Arizona", "Samsung Austin", "SK hynix", "Commonwealth Fusion", "TerraPower", "X-energy", "Kairos Power", "Oklo"],
-   "award_groups": {"contracts": ["A", "B", "C", "D"], "grants": ["02", "03", "04", "05"], "loans": ["07", "08"]},
-   "min_amount_usd": 10000000,
-   "address_source": {"title": "USAspending API v2 (public, keyless)", "url": "https://api.usaspending.gov/docs/endpoints"}
-  }
- ]
+  "reads": [
+    {
+      "id": "rss-openai",
+      "kind": "rss",
+      "entities": [
+        "openai",
+        "chatgpt"
+      ],
+      "grade": "announced",
+      "url": "https://openai.com/news/rss.xml",
+      "keywords": [
+        "compute",
+        "data center",
+        "datacenter",
+        "stargate",
+        "gigawatt",
+        " GW",
+        "partnership",
+        "agreement",
+        "invest",
+        "funding",
+        "acquire",
+        "acquisition",
+        "chips",
+        "capacity",
+        "revenue",
+        "GPT",
+        "model",
+        "API",
+        "pricing",
+        "release",
+        "launch"
+      ],
+      "address_source": {
+        "title": "OpenAI News feed, checked 15 Dec 2026",
+        "url": "https://openai.com/news/"
+      }
+    },
+    {
+      "id": "rss-nvidia",
+      "kind": "rss",
+      "entities": [
+        "nvidia"
+      ],
+      "grade": "announced",
+      "url": "https://nvidianews.nvidia.com/releases.xml",
+      "address_source": {
+        "title": "NVIDIA Newsroom, News Releases feed, checked 15 Dec 2026",
+        "url": "https://nvidianews.nvidia.com/"
+      }
+    },
+    {
+      "id": "rss-google",
+      "kind": "rss",
+      "entities": [
+        "google",
+        "gemini",
+        "tpu"
+      ],
+      "grade": "announced",
+      "url": "https://blog.google/rss/",
+      "keywords": [
+        "data center",
+        "investment",
+        "invest",
+        "billion",
+        "capacity",
+        "TPU",
+        "Gemini",
+        "gigawatt",
+        "power",
+        "energy",
+        "nuclear",
+        "geothermal",
+        "agreement",
+        "partnership",
+        "acquire",
+        "cloud"
+      ],
+      "address_source": {
+        "title": "News from Google feed, checked 15 Dec 2026",
+        "url": "https://blog.google/"
+      }
+    },
+    {
+      "id": "rss-microsoft",
+      "kind": "rss",
+      "entities": [
+        "microsoft",
+        "copilot"
+      ],
+      "grade": "announced",
+      "url": "https://blogs.microsoft.com/feed/",
+      "keywords": [
+        "data center",
+        "datacenter",
+        "investment",
+        "invest",
+        "billion",
+        "capacity",
+        "Azure",
+        "Copilot",
+        "OpenAI",
+        "Anthropic",
+        "gigawatt",
+        "power",
+        "energy",
+        "nuclear",
+        "agreement",
+        "partnership",
+        "acquire"
+      ],
+      "address_source": {
+        "title": "The Official Microsoft Blog feed, checked 15 Dec 2026",
+        "url": "https://blogs.microsoft.com/"
+      }
+    },
+    {
+      "id": "fr-ai-infra",
+      "kind": "federal_register",
+      "grade": "filed",
+      "terms": [
+        "data center",
+        "artificial intelligence infrastructure",
+        "large load interconnection",
+        "CHIPS incentives",
+        "Loan Programs Office",
+        "export controls advanced computing",
+        "co-location",
+        "interconnection queue",
+        "large loads"
+      ],
+      "agencies": [
+        "federal-energy-regulatory-commission",
+        "energy-department",
+        "commerce-department",
+        "industry-and-security-bureau",
+        "nuclear-regulatory-commission"
+      ],
+      "address_source": {
+        "title": "Federal Register API (public, keyless)",
+        "url": "https://www.federalregister.gov/developers/documentation/api/v1"
+      }
+    },
+    {
+      "id": "usa-awards-tracked",
+      "kind": "usaspending",
+      "grade": "filed",
+      "recipients": [
+        "OpenAI",
+        "Anthropic",
+        "X.AI",
+        "Palantir",
+        "Anduril",
+        "Scale AI",
+        "NVIDIA",
+        "CoreWeave",
+        "Oracle America",
+        "Microsoft",
+        "Amazon Web Services",
+        "Google Public Sector",
+        "Intel",
+        "Micron",
+        "TSMC Arizona",
+        "Samsung Austin",
+        "SK hynix",
+        "Commonwealth Fusion",
+        "TerraPower",
+        "X-energy",
+        "Kairos Power",
+        "Oklo"
+      ],
+      "award_groups": {
+        "contracts": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "grants": [
+          "02",
+          "03",
+          "04",
+          "05"
+        ],
+        "loans": [
+          "07",
+          "08"
+        ]
+      },
+      "min_amount_usd": 10000000,
+      "address_source": {
+        "title": "USAspending API v2 (public, keyless)",
+        "url": "https://api.usaspending.gov/docs/endpoints"
+      }
+    },
+    {
+      "id": "hf-open-weights",
+      "kind": "huggingface",
+      "grade": "announced",
+      "pipelines": [
+        "text-generation",
+        "image-text-to-text",
+        "any-to-any",
+        "text2text-generation"
+      ],
+      "orgs": {
+        "deepseek-ai": "deepseek",
+        "Qwen": "alibaba",
+        "mistralai": "mistral",
+        "meta-llama": "meta",
+        "openai": "openai",
+        "nvidia": "nemotron",
+        "zai-org": null,
+        "moonshotai": null,
+        "MiniMaxAI": null,
+        "XiaomiMiMo": null,
+        "stepfun-ai": null,
+        "inclusionAI": null,
+        "tencent": null
+      },
+      "orgs_note": "null = the lab is not on the map; its releases go to the weekly pass as candidates (a new entity waits for Derek).",
+      "address_source": {
+        "title": "Hugging Face public model API, list sorted by creation date; deepseek-ai, zai-org, moonshotai, MiniMaxAI, XiaomiMiMo, Qwen and stepfun-ai answered with their newest repositories when checked on 16 Dec 2026; the other organizations were not checked here",
+        "url": "https://huggingface.co/docs/hub/api"
+      }
+    }
+  ],
+  "backfill_since": "2026-11-14",
+  "backfill_since_note": "Date of the last published AI map run. A read that has never run looks back to here, so the first run (and every source added later) fills the hole since then."
 }
