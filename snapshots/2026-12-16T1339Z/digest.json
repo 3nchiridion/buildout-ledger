@@ -1,0 +1,1813 @@
+{
+ "run": "2026-12-16T1339Z",
+ "date": "2026-12-16",
+ "run_at": "2026-12-16T13:57:34+00:00",
+ "since": "2026-12-13",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 119,
+ "failed_reads": [
+  "sec:amazon",
+  "sec:broadcom",
+  "sec:coreweave",
+  "sec:google",
+  "sec:meta",
+  "sec:microsoft",
+  "sec:nvidia",
+  "sec:oracle",
+  "xbrl"
+ ],
+ "log": [
+  "sec_tickers: ticker file unreadable (None): Expecting value: line 1 column 1 (char 0)"
+ ],
+ "items": [
+  {
+   "id": "rss:rss-openai:https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "date": "2026-12-16",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-openai-how-deutsche-telekom-turns-conversation-into-connection.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/index/dynamic-weird-machine-programming",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "Dynamic Weird Machine Programming",
+   "date": "2026-12-15",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-openai-dynamic-weird-machine-programming.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "date": "2026-12-15",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-openai-how-meesho-lets-ai-clear-low-risk-pull-requests.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/index/meet-skydive",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "Meet Skydive",
+   "date": "2026-12-14",
+   "url": "https://openai.com/index/meet-skydive",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-openai-meet-skydive.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "date": "2026-12-14",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-openai-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-c.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/index/introducing-gpt-6-3-astra",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "Introducing GPT\u20116.3 Astra",
+   "date": "2026-12-11",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-openai-introducing-gpt-6-3-astra.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "date": "2026-12-11",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-openai-how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/index/investing-in-san-francisco-housing",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "Investing in San Francisco",
+   "date": "2026-12-10",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-openai-investing-in-san-francisco.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/policies/au-privacy-information",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "Additional privacy information for Australian users",
+   "date": "2026-12-10",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-openai-additional-privacy-information-for-australian-users.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "Reconstructing molecular structures with AI",
+   "date": "2026-12-10",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-openai-reconstructing-molecular-structures-with-ai.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/index/violence-interventions-in-chatgpt",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "date": "2026-12-09",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-openai-openai-and-moonshot-partner-to-introduce-earlier-interventio.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "How much water and electricity does AI use?",
+   "date": "2026-12-09",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-openai-how-much-water-and-electricity-does-ai-use.json"
+  },
+  {
+   "id": "rss:rss-nvidia:https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "kind": "newsroom",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "announced",
+   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "date": "2026-12-14",
+   "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "feed": "https://nvidianews.nvidia.com/releases.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-nvidia-what-should-companies-invest-in-when-ai-models-keep-getting.json"
+  },
+  {
+   "id": "rss:rss-nvidia:https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "kind": "newsroom",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "announced",
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "date": "2026-12-08",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "feed": "https://nvidianews.nvidia.com/releases.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-nvidia-perplexity-computer-runs-on-nvidia-accelerated-computing-spe.json"
+  },
+  {
+   "id": "rss:rss-nvidia:https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "kind": "newsroom",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "announced",
+   "title": "American Manufacturing Needs You, NVIDIA\u2019s Suppliers Say",
+   "date": "2026-12-07",
+   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "feed": "https://nvidianews.nvidia.com/releases.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-nvidia-american-manufacturing-needs-you-nvidia-s-suppliers-say.json"
+  },
+  {
+   "id": "rss:rss-nvidia:https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "kind": "newsroom",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "announced",
+   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "date": "2026-12-07",
+   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "feed": "https://nvidianews.nvidia.com/releases.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-nvidia-nvidia-open-models-invite-researchers-to-break-ground-across.json"
+  },
+  {
+   "id": "rss:rss-nvidia:https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "kind": "newsroom",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "announced",
+   "title": "NVIDIA\u2019s Gilad Shainer: The Network Connects Racks of Servers Into \u2018One Computer\u2019",
+   "date": "2026-12-03",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "feed": "https://nvidianews.nvidia.com/releases.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-nvidia-nvidia-s-gilad-shainer-the-network-connects-racks-of-servers.json"
+  },
+  {
+   "id": "rss:rss-nvidia:https://blogs.nvidia.com/blog/grid-data-centers/",
+   "kind": "newsroom",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "announced",
+   "title": "Light Switch to Dimmer: NVIDIA\u2019s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "date": "2026-12-03",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "feed": "https://nvidianews.nvidia.com/releases.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-nvidia-light-switch-to-dimmer-nvidia-s-vladimir-troy-and-warren-bar.json"
+  },
+  {
+   "id": "rss:rss-nvidia:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "kind": "newsroom",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "announced",
+   "title": "NVIDIA\u2019s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "date": "2026-12-03",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "feed": "https://nvidianews.nvidia.com/releases.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-nvidia-nvidia-s-sam-stanwyck-super-intelligence-simulation-and-erro.json"
+  },
+  {
+   "id": "rss:rss-nvidia:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "kind": "newsroom",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "announced",
+   "title": "NVIDIA\u2019s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "date": "2026-12-03",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "feed": "https://nvidianews.nvidia.com/releases.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-nvidia-nvidia-s-rory-kelleher-in-healthcare-ai-agents-head-to-the-b.json"
+  },
+  {
+   "id": "rss:rss-nvidia:https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "kind": "newsroom",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "announced",
+   "title": "\u2018What Matters Is Doing It\u2019: US Department of Energy\u2019s Dar\u00edo Gil and NVIDIA\u2019s Ian Buck on Genesis Mission\u2019s First Year",
+   "date": "2026-12-02",
+   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "feed": "https://nvidianews.nvidia.com/releases.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-nvidia-what-matters-is-doing-it-us-department-of-energy-s-dar-o-gi.json"
+  },
+  {
+   "id": "rss:rss-nvidia:https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+   "kind": "newsroom",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "announced",
+   "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+   "date": "2026-12-02",
+   "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+   "feed": "https://nvidianews.nvidia.com/releases.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-nvidia-jensen-huang-joins-agent-safety-panel-at-gtc-washington-dc.json"
+  },
+  {
+   "id": "rss:rss-nvidia:https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "kind": "newsroom",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "announced",
+   "title": "NVIDIA\u2019s Rev Lebaredian: America\u2019s Factory Comeback Pairs Humans With Machines",
+   "date": "2026-12-02",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "feed": "https://nvidianews.nvidia.com/releases.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-nvidia-nvidia-s-rev-lebaredian-america-s-factory-comeback-pairs-hum.json"
+  },
+  {
+   "id": "rss:rss-nvidia:https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+   "kind": "newsroom",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "announced",
+   "title": "NVIDIA\u2019s Kari Briski: Open Models Are Driving a \u2018Fundamental Shift in Developing and Building Software\u2019",
+   "date": "2026-12-01",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+   "feed": "https://nvidianews.nvidia.com/releases.xml",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-nvidia-nvidia-s-kari-briski-open-models-are-driving-a-fundamental-s.json"
+  },
+  {
+   "id": "rss:rss-google:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "date": "2026-12-15",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-google-gemini-decision-2-a-frontier-decision-model.json"
+  },
+  {
+   "id": "rss:rss-google:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "date": "2026-12-15",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-google-how-gemini-4-is-helping-scientists-accelerate-their-research.json"
+  },
+  {
+   "id": "rss:rss-google:https://blog.google/company-news/outreach-and-initiatives/google-org/georgia-forestry-foundation-mass-timber/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "We\u2019re supporting Georgia\u2019s working forests and building with local timber.",
+   "date": "2026-12-15",
+   "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/georgia-forestry-foundation-mass-timber/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-google-we-re-supporting-georgia-s-working-forests-and-building-with.json"
+  },
+  {
+   "id": "rss:rss-google:https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "Meet the new Gemini agent, built to stay steps ahead",
+   "date": "2026-12-14",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-google-meet-the-new-gemini-agent-built-to-stay-steps-ahead.json"
+  },
+  {
+   "id": "rss:rss-google:https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "The biggest upgrade to Gemini Live yet",
+   "date": "2026-12-14",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-google-the-biggest-upgrade-to-gemini-live-yet.json"
+  },
+  {
+   "id": "rss:rss-google:https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "Get more done in Chrome with 3 updates to skills",
+   "date": "2026-12-10",
+   "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-google-get-more-done-in-chrome-with-3-updates-to-skills.json"
+  },
+  {
+   "id": "rss:rss-google:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "Accurate, robust transcription for real-world audio",
+   "date": "2026-12-10",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-16T1339Z/rss/rss-google-accurate-robust-transcription-for-real-world-audio.json"
+  },
+  {
+   "id": "fr:2026-25441",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Magnuson-Stevens Fishery Conservation and Management Act Provisions; Fisheries of the Northeastern United States; Framework Adjustment 20 to the Summer Flounder, Scup, and Black Sea Bass Fishery Management Plan",
+   "date": "2026-12-15",
+   "doc_type": "Proposed Rule",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25441/magnuson-stevens-fishery-conservation-and-management-act-provisions-fisheries-of-the-northeastern",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25441.json"
+  },
+  {
+   "id": "fr:2026-25356",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Columbia Gas Transmission, LLC; Notice of Application and Establishing Intervention Deadline",
+   "date": "2026-12-14",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25356/columbia-gas-transmission-llc-notice-of-application-and-establishing-intervention-deadline",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25356.json"
+  },
+  {
+   "id": "fr:2026-25249",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products",
+   "date": "2026-12-14",
+   "doc_type": "Rule",
+   "agencies": [
+    "Energy Department"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25249/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25249.json"
+  },
+  {
+   "id": "fr:2026-25196",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to a Marine Geophysical Survey in the Nauru Basin of Greater Micronesia in the Northwest Pacific Ocean",
+   "date": "2026-12-11",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25196/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-a",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25196.json"
+  },
+  {
+   "id": "fr:2026-25195",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Schedules for Atlantic Shark Identification Workshops and Protected Species Safe Handling, Release, and Identification Workshops",
+   "date": "2026-12-11",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25195/schedules-for-atlantic-shark-identification-workshops-and-protected-species-safe-handling-release",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25195.json"
+  },
+  {
+   "id": "fr:2026-25151",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Pacific Fishery Management Council; Public Meeting",
+   "date": "2026-12-11",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25151/pacific-fishery-management-council-public-meeting",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25151.json"
+  },
+  {
+   "id": "fr:2026-25145",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Pacific Fishery Management Council; Public Meeting",
+   "date": "2026-12-11",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25145/pacific-fishery-management-council-public-meeting",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25145.json"
+  },
+  {
+   "id": "fr:2026-25144",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Pacific Fishery Management Council; Public Meeting",
+   "date": "2026-12-11",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25144/pacific-fishery-management-council-public-meeting",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25144.json"
+  },
+  {
+   "id": "fr:2026-25085",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Natural Gas Pipeline Company of America, LLC; Notice of Schedule for the Preparation of an Environmental Assessment for the Proposed Amarillo Expansion Project",
+   "date": "2026-12-10",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25085/natural-gas-pipeline-company-of-america-llc-notice-of-schedule-for-the-preparation-of-an",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25085.json"
+  },
+  {
+   "id": "fr:2026-24893",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the U.S. Coast Guards Jacksonville Annex Repairs Project on the St. Johns River in Atlantic Beach, Florida",
+   "date": "2026-12-09",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24893/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24893.json"
+  },
+  {
+   "id": "fr:2026-24820",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Atlantic Highly Migratory Species; Exempted Fishing, Scientific Research, Display, and Shark Research Fishery Permits; Letters of Acknowledgement",
+   "date": "2026-12-08",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24820/atlantic-highly-migratory-species-exempted-fishing-scientific-research-display-and-shark-research",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24820.json"
+  },
+  {
+   "id": "fr:2026-24762",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; West Coast Groundfish Trawl Economic Data Collection",
+   "date": "2026-12-07",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24762/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24762.json"
+  },
+  {
+   "id": "fr:2026-24625",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Marine Mammal Health Monitoring and Analysis Platform (Health MAP) Data Forms",
+   "date": "2026-12-04",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24625/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24625.json"
+  },
+  {
+   "id": "fr:2026-24556",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Endangered Species Act; Taking of Endangered and Threatened Species; Permit Modification; Permit No. 23861",
+   "date": "2026-12-03",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24556/endangered-species-act-taking-of-endangered-and-threatened-species-permit-modification-permit-no",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24556.json"
+  },
+  {
+   "id": "fr:2026-24532",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Pacific Island Fisheries; Western Pacific Stock Assessment Review; Public Meeting",
+   "date": "2026-12-03",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24532/pacific-island-fisheries-western-pacific-stock-assessment-review-public-meeting",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24532.json"
+  },
+  {
+   "id": "fr:2026-24504",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Agency Information Collection Extension",
+   "date": "2026-12-03",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Energy Information Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24504/agency-information-collection-extension",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24504.json"
+  },
+  {
+   "id": "fr:2026-24453",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Initiation of Antidumping and Countervailing Duty Administrative Reviews",
+   "date": "2026-12-03",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "International Trade Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24453/initiation-of-antidumping-and-countervailing-duty-administrative-reviews",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24453.json"
+  },
+  {
+   "id": "fr:2026-24403",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Fisheries of the Northeastern United States; Mid-Atlantic Blueline Tilefish Fisheries; 2027-2029 Specifications",
+   "date": "2026-12-02",
+   "doc_type": "Proposed Rule",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24403/fisheries-of-the-northeastern-united-states-mid-atlantic-blueline-tilefish-fisheries-2027-2029",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24403.json"
+  },
+  {
+   "id": "fr:2026-24399",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands; 2027 and 2028 Harvest Specifications for Groundfish",
+   "date": "2026-12-02",
+   "doc_type": "Proposed Rule",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24399/fisheries-of-the-exclusive-economic-zone-off-alaska-bering-sea-and-aleutian-islands-2027-and-2028",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24399.json"
+  },
+  {
+   "id": "fr:2026-24398",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Marine Mammal Protection Act List of Fisheries for 2026",
+   "date": "2026-12-02",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24398/marine-mammal-protection-act-list-of-fisheries-for-2026",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24398.json"
+  },
+  {
+   "id": "fr:2026-24367",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
+   "date": "2026-12-01",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "Industry and Security Bureau"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24367.json"
+  },
+  {
+   "id": "fr:2026-24262",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Magnuson-Stevens Act Provisions; Fisheries Off West Coast States; Pacific Coast Groundfish Fishery; Pacific Coast Groundfish Fishery Management Plan; Amendment 38; 2027-28 Biennial Specifications and Management Measures",
+   "date": "2026-11-30",
+   "doc_type": "Rule",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24262/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24262.json"
+  },
+  {
+   "id": "fr:2026-24248",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Gulf of Alaska; 2027 and 2028 Harvest Specifications for Groundfish",
+   "date": "2026-11-30",
+   "doc_type": "Proposed Rule",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24248/fisheries-of-the-exclusive-economic-zone-off-alaska-gulf-of-alaska-2027-and-2028-harvest",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24248.json"
+  },
+  {
+   "id": "fr:2026-24151",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Fisheries of the Caribbean; Southeast Data, Assessment, and Review; Public Meeting",
+   "date": "2026-11-27",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24151/fisheries-of-the-caribbean-southeast-data-assessment-and-review-public-meeting",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24151.json"
+  },
+  {
+   "id": "fr:2026-24150",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Fisheries of the South Atlantic; Southeast Data, Assessment, and Review; Public Meeting",
+   "date": "2026-11-27",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24150/fisheries-of-the-south-atlantic-southeast-data-assessment-and-review-public-meeting",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24150.json"
+  },
+  {
+   "id": "fr:2026-24077",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Agency Information Collection Proposed New Survey",
+   "date": "2026-11-27",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Energy Information Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24077/agency-information-collection-proposed-new-survey",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24077.json"
+  },
+  {
+   "id": "fr:2026-23717",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Annual Integrated Economic Survey",
+   "date": "2026-11-20",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "Census Bureau"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23717/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23717.json"
+  },
+  {
+   "id": "fr:2026-23557",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; National Survey of Children's Health",
+   "date": "2026-11-19",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "Census Bureau"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23557/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23557.json"
+  },
+  {
+   "id": "fr:2026-23529",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Addressing Remote Access to Advanced Semiconductors",
+   "date": "2026-11-19",
+   "doc_type": "Rule",
+   "agencies": [
+    "Commerce Department",
+    "Industry and Security Bureau"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23529.json"
+  },
+  {
+   "id": "fr:2026-23450",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Military Readiness Activities in the Mariana Islands Training and Testing Study Area",
+   "date": "2026-11-18",
+   "doc_type": "Proposed Rule",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23450/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23450.json"
+  },
+  {
+   "id": "fr:2026-23291",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Certain Railway Tank Cars and Subassemblies Thereof From Mexico: Initiation of Countervailing Duty Investigation",
+   "date": "2026-11-16",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "International Trade Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23291/certain-railway-tank-cars-and-subassemblies-thereof-from-mexico-initiation-of-countervailing-duty",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23291.json"
+  },
+  {
+   "id": "fr:2026-23290",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Certain Railway Tank Cars and Subassemblies Thereof From Mexico: Initiation of Less-Than-Fair-Value Investigation",
+   "date": "2026-11-16",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "International Trade Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23290/certain-railway-tank-cars-and-subassemblies-thereof-from-mexico-initiation-of-less-than-fair-value",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23290.json"
+  },
+  {
+   "id": "fr:2026-23251",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Fisheries of the Exclusive Economic Zone off Alaska; Pelagic Trawl Gear Definition",
+   "date": "2026-11-16",
+   "doc_type": "Proposed Rule",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23251/fisheries-of-the-exclusive-economic-zone-off-alaska-pelagic-trawl-gear-definition",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23251.json"
+  },
+  {
+   "id": "fr:2026-23247",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Western Pacific Fishery Management Council; Public Meetings",
+   "date": "2026-11-16",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23247/western-pacific-fishery-management-council-public-meetings",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23247.json"
+  },
+  {
+   "id": "fr:2026-25385",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact",
+   "date": "2026-12-14",
+   "doc_type": "Notice",
+   "agencies": [
+    "Nuclear Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of",
+   "term": "artificial intelligence infrastructure",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25385.json"
+  },
+  {
+   "id": "fr:2026-24107",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "American SI Exports Program; On-Demand Consortia for Specific Foreign Opportunities",
+   "date": "2026-11-27",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "International Trade Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24107/american-si-exports-program-on-demand-consortia-for-specific-foreign-opportunities",
+   "term": "artificial intelligence infrastructure",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24107.json"
+  },
+  {
+   "id": "fr:2026-25455",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Sunshine Act Meeting Notice",
+   "date": "2026-12-15",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25455/sunshine-act-meeting-notice",
+   "term": "large load interconnection",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25455.json"
+  },
+  {
+   "id": "fr:2026-24951",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice Of Filings #1",
+   "date": "2026-12-09",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24951/combined-notice-of-filings-1",
+   "term": "large load interconnection",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24951.json"
+  },
+  {
+   "id": "fr:2026-23765",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-11-23",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23765/combined-notice-of-filings-1",
+   "term": "large load interconnection",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23765.json"
+  },
+  {
+   "id": "fr:2026-23607",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-11-19",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23607/combined-notice-of-filings-1",
+   "term": "large load interconnection",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23607.json"
+  },
+  {
+   "id": "fr:2026-23436",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #2",
+   "date": "2026-11-18",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23436/combined-notice-of-filings-2",
+   "term": "large load interconnection",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23436.json"
+  },
+  {
+   "id": "fr:2026-23282",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-11-16",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23282/combined-notice-of-filings-1",
+   "term": "large load interconnection",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23282.json"
+  },
+  {
+   "id": "fr:2026-23720",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Streamlined Supply Chain Information Collection Request",
+   "date": "2026-11-20",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Institute of Standards and Technology"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23720/information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for-review",
+   "term": "CHIPS incentives",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23720.json"
+  },
+  {
+   "id": "fr:2026-25622",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Passenger Vehicle and Light Truck Tires From the Socialist Republic of Vietnam: Final Results of the Countervailing Duty Administrative Review; 2024",
+   "date": "2026-12-16",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "International Trade Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25622/passenger-vehicle-and-light-truck-tires-from-the-socialist-republic-of-vietnam-final-results-of-the",
+   "term": "Loan Programs Office",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25622.json"
+  },
+  {
+   "id": "fr:2026-24875",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Fresh Mushrooms From Canada: Final Affirmative Countervailing Duty Determination",
+   "date": "2026-12-08",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "International Trade Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24875/fresh-mushrooms-from-canada-final-affirmative-countervailing-duty-determination",
+   "term": "Loan Programs Office",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24875.json"
+  },
+  {
+   "id": "fr:2026-24655",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Fishing Capacity Reduction Program for the Pacific Coast Groundfish Fishery",
+   "date": "2026-12-04",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24655/fishing-capacity-reduction-program-for-the-pacific-coast-groundfish-fishery",
+   "term": "Loan Programs Office",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24655.json"
+  },
+  {
+   "id": "fr:2026-24348",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
+   "date": "2026-12-01",
+   "doc_type": "Proposed Rule",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24348/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management",
+   "term": "Loan Programs Office",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24348.json"
+  },
+  {
+   "id": "fr:2026-24212",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Evaluation of the Pennsylvania Coastal Zone Management Program; Notice of Public Meeting; Request for Comments",
+   "date": "2026-11-30",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24212/evaluation-of-the-pennsylvania-coastal-zone-management-program-notice-of-public-meeting-request-for",
+   "term": "Loan Programs Office",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24212.json"
+  },
+  {
+   "id": "fr:2026-24211",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Evaluation of the Washington Coastal Zone Management Program; Notice of Public Meeting; Request for Comments",
+   "date": "2026-11-30",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24211/evaluation-of-the-washington-coastal-zone-management-program-notice-of-public-meeting-request-for",
+   "term": "Loan Programs Office",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24211.json"
+  },
+  {
+   "id": "fr:2026-25447",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+   "date": "2026-12-15",
+   "doc_type": "Rule",
+   "agencies": [
+    "Commerce Department",
+    "Industry and Security Bureau"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+   "term": "export controls advanced computing",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25447.json"
+  },
+  {
+   "id": "fr:2026-25027",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+   "date": "2026-12-10",
+   "doc_type": "Rule",
+   "agencies": [
+    "Commerce Department",
+    "Industry and Security Bureau"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+   "term": "export controls advanced computing",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25027.json"
+  },
+  {
+   "id": "fr:2026-23999",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Additions to the Entity List",
+   "date": "2026-11-25",
+   "doc_type": "Rule",
+   "agencies": [
+    "Commerce Department",
+    "Industry and Security Bureau"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+   "term": "export controls advanced computing",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23999.json"
+  },
+  {
+   "id": "fr:2026-25603",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-12-16",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25603/combined-notice-of-filings-1",
+   "term": "interconnection queue",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25603.json"
+  },
+  {
+   "id": "fr:2026-25463",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-12-15",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25463/combined-notice-of-filings-1",
+   "term": "interconnection queue",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25463.json"
+  },
+  {
+   "id": "fr:2026-25209",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-12-11",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25209/combined-notice-of-filings-1",
+   "term": "interconnection queue",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25209.json"
+  },
+  {
+   "id": "fr:2026-25077",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-12-10",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25077/combined-notice-of-filings-1",
+   "term": "interconnection queue",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25077.json"
+  },
+  {
+   "id": "fr:2026-24362",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-12-01",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24362/combined-notice-of-filings-1",
+   "term": "interconnection queue",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24362.json"
+  },
+  {
+   "id": "fr:2026-24229",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-11-30",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24229/combined-notice-of-filings-1",
+   "term": "interconnection queue",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24229.json"
+  },
+  {
+   "id": "fr:2026-24083",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-11-27",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24083/combined-notice-of-filings-1",
+   "term": "interconnection queue",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24083.json"
+  },
+  {
+   "id": "fr:2026-23964",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-11-25",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23964/combined-notice-of-filings-1",
+   "term": "interconnection queue",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23964.json"
+  },
+  {
+   "id": "fr:2026-23439",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-11-18",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23439/combined-notice-of-filings-1",
+   "term": "interconnection queue",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23439.json"
+  },
+  {
+   "id": "fr:2026-25215",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+   "date": "2026-12-11",
+   "doc_type": "Proposed Rule",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25215/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the",
+   "term": "large loads",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25215.json"
+  },
+  {
+   "id": "fr:2026-25207",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Notice of Staff Attendance at North American Electric Reliability Corporation Virtual Technical Conference",
+   "date": "2026-12-11",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25207/notice-of-staff-attendance-at-north-american-electric-reliability-corporation-virtual-technical",
+   "term": "large loads",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-25207.json"
+  },
+  {
+   "id": "fr:2026-24650",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Pacific Island Fisheries; Experimental Fishing Permit",
+   "date": "2026-12-04",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24650/pacific-island-fisheries-experimental-fishing-permit",
+   "term": "large loads",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-24650.json"
+  },
+  {
+   "id": "fr:2026-23982",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Preventing Outages and Enhancing the Resilience of the Electric Grid Formula Grants to States and Indian Tribes",
+   "date": "2026-11-25",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23982/preventing-outages-and-enhancing-the-resilience-of-the-electric-grid-formula-grants-to-states-and",
+   "term": "large loads",
+   "snapshot": "snapshots/2026-12-16T1339Z/fr/2026-23982.json"
+  },
+  {
+   "id": "usa:CONT_AWD_12314424F0350_1205_12314424G0011_1205",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "MICROSOFT CORPORATION",
+   "amount_usd": 120708916.22,
+   "award_group": "contracts",
+   "agency": "Department of Agriculture",
+   "date": "2024-07-17",
+   "title": "Department of Agriculture contract to MICROSOFT CORPORATION: $120,708,916",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205",
+   "snapshot": "snapshots/2026-12-16T1339Z/usa/CONT_AWD_12314424F0350_1205_12314424G0011_1205.json"
+  },
+  {
+   "id": "usa:CONT_AWD_12314426F0126_1205_12314426A0009_1205",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "PALANTIR TECHNOLOGIES INC.",
+   "amount_usd": 94687811.42,
+   "award_group": "contracts",
+   "agency": "Department of Agriculture",
+   "date": "2026-04-18",
+   "title": "Department of Agriculture contract to PALANTIR TECHNOLOGIES INC.: $94,687,811",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_12314426F0126_1205_12314426A0009_1205",
+   "snapshot": "snapshots/2026-12-16T1339Z/usa/CONT_AWD_12314426F0126_1205_12314426A0009_1205.json"
+  },
+  {
+   "id": "usa:CONT_AWD_36C10B25F0313_3600_GS35F0086U_4730",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "PALANTIR TECHNOLOGIES INC.",
+   "amount_usd": 75412466.95,
+   "award_group": "contracts",
+   "agency": "Department of Veterans Affairs",
+   "date": "2025-09-30",
+   "title": "Department of Veterans Affairs contract to PALANTIR TECHNOLOGIES INC.: $75,412,467",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B25F0313_3600_GS35F0086U_4730",
+   "snapshot": "snapshots/2026-12-16T1339Z/usa/CONT_AWD_36C10B25F0313_3600_GS35F0086U_4730.json"
+  },
+  {
+   "id": "usa:CONT_AWD_15A00023FAQA00214_1560_15JPSS23D00000067_1501",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "FIVE STONES INTELLIGENCE, INC.",
+   "amount_usd": 38077319.4,
+   "award_group": "contracts",
+   "agency": "Department of Justice",
+   "date": "2023-07-01",
+   "title": "Department of Justice contract to FIVE STONES INTELLIGENCE, INC.: $38,077,319",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_15A00023FAQA00214_1560_15JPSS23D00000067_1501",
+   "snapshot": "snapshots/2026-12-16T1339Z/usa/CONT_AWD_15A00023FAQA00214_1560_15JPSS23D00000067_1501.json"
+  },
+  {
+   "id": "usa:CONT_AWD_693KA726C00064_6920_-NONE-_-NONE-",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "AIR SPACE INTELLIGENCE, INC",
+   "amount_usd": 37268750.0,
+   "award_group": "contracts",
+   "agency": "Department of Transportation",
+   "date": "2026-06-23",
+   "title": "Department of Transportation contract to AIR SPACE INTELLIGENCE, INC: $37,268,750",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_693KA726C00064_6920_-NONE-_-NONE-",
+   "snapshot": "snapshots/2026-12-16T1339Z/usa/CONT_AWD_693KA726C00064_6920_-NONE-_-NONE-.json"
+  },
+  {
+   "id": "usa:CONT_AWD_2031JW24F00022_2046_GS35F144AA_4732",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "INTELLECT SOLUTIONS, LLC",
+   "amount_usd": 25467809.33,
+   "award_group": "contracts",
+   "agency": "Department of the Treasury",
+   "date": "2023-12-04",
+   "title": "Department of the Treasury contract to INTELLECT SOLUTIONS, LLC: $25,467,809",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_2031JW24F00022_2046_GS35F144AA_4732",
+   "snapshot": "snapshots/2026-12-16T1339Z/usa/CONT_AWD_2031JW24F00022_2046_GS35F144AA_4732.json"
+  },
+  {
+   "id": "usa:CONT_AWD_70RTAC26FR0000045_7001_70RTAC26D00000004_7001",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "AMAZON WEB SERVICES, INC.",
+   "amount_usd": 24172996.57,
+   "award_group": "contracts",
+   "agency": "Department of Homeland Security",
+   "date": "2026-09-01",
+   "title": "Department of Homeland Security contract to AMAZON WEB SERVICES, INC.: $24,172,997",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70RTAC26FR0000045_7001_70RTAC26D00000004_7001",
+   "snapshot": "snapshots/2026-12-16T1339Z/usa/CONT_AWD_70RTAC26FR0000045_7001_70RTAC26D00000004_7001.json"
+  },
+  {
+   "id": "usa:CONT_AWD_19AQMM25F7362_1900_19AQMM25A1228_1900",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "PALANTIR USG INC",
+   "amount_usd": 23632090.2,
+   "award_group": "contracts",
+   "agency": "Department of State",
+   "date": "2025-09-30",
+   "title": "Department of State contract to PALANTIR USG INC: $23,632,090",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM25F7362_1900_19AQMM25A1228_1900",
+   "snapshot": "snapshots/2026-12-16T1339Z/usa/CONT_AWD_19AQMM25F7362_1900_19AQMM25A1228_1900.json"
+  },
+  {
+   "id": "usa:CONT_AWD_19AQMM25F7270_1900_19AQMM25A1228_1900",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "PALANTIR USG INC",
+   "amount_usd": 22524670.83,
+   "award_group": "contracts",
+   "agency": "Department of State",
+   "date": "2025-09-30",
+   "title": "Department of State contract to PALANTIR USG INC: $22,524,671",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM25F7270_1900_19AQMM25A1228_1900",
+   "snapshot": "snapshots/2026-12-16T1339Z/usa/CONT_AWD_19AQMM25F7270_1900_19AQMM25A1228_1900.json"
+  },
+  {
+   "id": "usa:CONT_AWD_70SBUR25F00000068_7003_GS35F051AA_4732",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "INTELLIBRIDGE, LLC",
+   "amount_usd": 19719466.52,
+   "award_group": "contracts",
+   "agency": "Department of Homeland Security",
+   "date": "2025-09-01",
+   "title": "Department of Homeland Security contract to INTELLIBRIDGE, LLC: $19,719,467",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70SBUR25F00000068_7003_GS35F051AA_4732",
+   "snapshot": "snapshots/2026-12-16T1339Z/usa/CONT_AWD_70SBUR25F00000068_7003_GS35F051AA_4732.json"
+  },
+  {
+   "id": "usa:CONT_AWD_19AQMM25F7364_1900_19AQMM25A1228_1900",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "PALANTIR USG INC",
+   "amount_usd": 17200434.03,
+   "award_group": "contracts",
+   "agency": "Department of State",
+   "date": "2025-09-30",
+   "title": "Department of State contract to PALANTIR USG INC: $17,200,434",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM25F7364_1900_19AQMM25A1228_1900",
+   "snapshot": "snapshots/2026-12-16T1339Z/usa/CONT_AWD_19AQMM25F7364_1900_19AQMM25A1228_1900.json"
+  },
+  {
+   "id": "usa:CONT_AWD_47QFSA24C0008_4732_-NONE-_-NONE-",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "SYSTEMS INTELLIGENCE, LLC",
+   "amount_usd": 13587300.71,
+   "award_group": "contracts",
+   "agency": "General Services Administration",
+   "date": "2024-09-15",
+   "title": "General Services Administration contract to SYSTEMS INTELLIGENCE, LLC: $13,587,301",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_47QFSA24C0008_4732_-NONE-_-NONE-",
+   "snapshot": "snapshots/2026-12-16T1339Z/usa/CONT_AWD_47QFSA24C0008_4732_-NONE-_-NONE-.json"
+  },
+  {
+   "id": "usa:CONT_AWD_70RTAC26FR0000043_7001_70RTAC26D00000005_7001",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "ORACLE AMERICA, INC",
+   "amount_usd": 12281976.61,
+   "award_group": "contracts",
+   "agency": "Department of Homeland Security",
+   "date": "2026-08-28",
+   "title": "Department of Homeland Security contract to ORACLE AMERICA, INC: $12,281,977",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70RTAC26FR0000043_7001_70RTAC26D00000005_7001",
+   "snapshot": "snapshots/2026-12-16T1339Z/usa/CONT_AWD_70RTAC26FR0000043_7001_70RTAC26D00000005_7001.json"
+  },
+  {
+   "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "kind": "model_repo",
+   "entities": [
+    "deepseek"
+   ],
+   "lab_on_map": true,
+   "org": "deepseek-ai",
+   "grade": "announced",
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
+   "date": "2026-12-12",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "request": "https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-16T1339Z/hf/deepseek-ai-DeepSeek-V4.1-Flash-1214.json"
+  },
+  {
+   "id": "hf:Qwen/Qwen4-35B-A3B",
+   "kind": "model_repo",
+   "entities": [
+    "alibaba"
+   ],
+   "lab_on_map": true,
+   "org": "Qwen",
+   "grade": "announced",
+   "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+   "date": "2026-12-03",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "request": "https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-16T1339Z/hf/Qwen-Qwen4-35B-A3B.json"
+  },
+  {
+   "id": "hf:nvidia/asenavln-4b",
+   "kind": "model_repo",
+   "entities": [
+    "nemotron"
+   ],
+   "lab_on_map": true,
+   "org": "nvidia",
+   "grade": "announced",
+   "title": "nvidia/asenavln-4b (image-text-to-text)",
+   "date": "2026-12-02",
+   "url": "https://huggingface.co/nvidia/asenavln-4b",
+   "request": "https://huggingface.co/api/models?author=nvidia&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-16T1339Z/hf/nvidia-asenavln-4b.json"
+  },
+  {
+   "id": "hf:nvidia/Halos-Safety-Reasoner",
+   "kind": "model_repo",
+   "entities": [
+    "nemotron"
+   ],
+   "lab_on_map": true,
+   "org": "nvidia",
+   "grade": "announced",
+   "title": "nvidia/Halos-Safety-Reasoner (image-text-to-text)",
+   "date": "2026-11-23",
+   "url": "https://huggingface.co/nvidia/Halos-Safety-Reasoner",
+   "request": "https://huggingface.co/api/models?author=nvidia&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-16T1339Z/hf/nvidia-Halos-Safety-Reasoner.json"
+  },
+  {
+   "id": "hf:nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "kind": "model_repo",
+   "entities": [
+    "nemotron"
+   ],
+   "lab_on_map": true,
+   "org": "nvidia",
+   "grade": "announced",
+   "title": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB (text-generation)",
+   "date": "2026-11-18",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "request": "https://huggingface.co/api/models?author=nvidia&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-16T1339Z/hf/nvidia-NVIDIA-Nemotron-3.5-Bolt-E2B-2GB.json"
+  },
+  {
+   "id": "hf:inclusionAI/Qwen3.8-27B-UBTree",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Qwen3.8-27B-UBTree (text-generation)",
+   "date": "2026-12-01",
+   "url": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-16T1339Z/hf/inclusionAI-Qwen3.8-27B-UBTree.json"
+  },
+  {
+   "id": "hf:inclusionAI/SingVL_S1_27B",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/SingVL_S1_27B (image-text-to-text)",
+   "date": "2026-12-01",
+   "url": "https://huggingface.co/inclusionAI/SingVL_S1_27B",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-16T1339Z/hf/inclusionAI-SingVL_S1_27B.json"
+  },
+  {
+   "id": "hf:inclusionAI/ZwZ2-27B-Qwen3.8",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/ZwZ2-27B-Qwen3.8 (image-text-to-text)",
+   "date": "2026-11-30",
+   "url": "https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-16T1339Z/hf/inclusionAI-ZwZ2-27B-Qwen3.8.json"
+  },
+  {
+   "id": "hf:inclusionAI/LingSante-3.1-air-VL",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/LingSante-3.1-air-VL (image-text-to-text)",
+   "date": "2026-11-19",
+   "url": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-16T1339Z/hf/inclusionAI-LingSante-3.1-air-VL.json"
+  },
+  {
+   "id": "hf:inclusionAI/LingSante-3.1-flash",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/LingSante-3.1-flash (text-generation)",
+   "date": "2026-11-19",
+   "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-16T1339Z/hf/inclusionAI-LingSante-3.1-flash.json"
+  }
+ ]
+}

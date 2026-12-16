@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-24398",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Marine Mammal Protection Act List of Fisheries for 2026",
+  "date": "2026-12-02",
+  "doc_type": "Notice",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24398/marine-mammal-protection-act-list-of-fisheries-for-2026",
+  "term": "data center"
+ },
+ "fetched_at": "2026-12-16T13:57:14+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=data+center&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "NMFS is publishing its final changes to the List of Fisheries (LOF) for 2026, as required by the Marine Mammal Protection Act (MMPA). The changes to the LOF for 2026 reflect new information on interactions between commercial fisheries and marine mammals. Under the MMPA, NMFS must classify each commercial fishery on the LOF into one of three categories based on the level of mortality and serious injury (M/SI) of marine mammals that occurs incidental to each fishery. The classification of a fishery on the LOF determines whether participants in that fishery are subject to certain provisions of the MMPA, such as those regarding registration, observer coverage, and take reduction plan (TRP) requirements."
+}

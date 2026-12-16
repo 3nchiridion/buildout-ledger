@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-24399",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands; 2027 and 2028 Harvest Specifications for Groundfish",
+  "date": "2026-12-02",
+  "doc_type": "Proposed Rule",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24399/fisheries-of-the-exclusive-economic-zone-off-alaska-bering-sea-and-aleutian-islands-2027-and-2028",
+  "term": "data center"
+ },
+ "fetched_at": "2026-12-16T13:57:14+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=data+center&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "NMFS proposes 2027 and 2028 harvest specifications, apportionments, and prohibited species catch limits for the groundfish fisheries of the Bering Sea and Aleutian Islands (BSAI). This action is necessary to establish harvest limits for groundfish during the 2027 and 2028 fishing years and to accomplish the goals and objectives of the Fishery Management Plan for Groundfish of the Bering Sea and Aleutian Islands Management Area (FMP). The 2027 harvest specifications supersede those previously set in the final 2026 and 2027 harvest specifications, and the 2028 harvest specifications will be superseded in early 2028 when the final 2028 and 2029 harvest specifications are published. The intended effect of this action is to conserve and manage the groundfish resources in the BSAI in accordance with the Magnuson- Stevens Fishery Conservation and Management Act (Magnuson-Stevens Act)."
+}

@@ -1,0 +1,113 @@
+{
+ "item": {
+  "id": "hf:nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+  "kind": "model_repo",
+  "entities": [
+   "nemotron"
+  ],
+  "lab_on_map": true,
+  "org": "nvidia",
+  "grade": "announced",
+  "title": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB (text-generation)",
+  "date": "2026-11-18",
+  "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+  "request": "https://huggingface.co/api/models?author=nvidia&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-16T13:57:33+00:00",
+ "request": "https://huggingface.co/api/models?author=nvidia&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6afe0e1e30008dc9e5cc2746",
+  "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+  "author": "nvidia",
+  "gated": false,
+  "lastModified": "2026-12-04T21:38:43.000Z",
+  "likes": 120,
+  "private": false,
+  "sha": "2d9e14bfc11f514814d65fd3c1f7126ded6cc524",
+  "downloads": 56960,
+  "tags": [
+   "transformers",
+   "gguf",
+   "nvidia",
+   "pytorch",
+   "nemotron-3.5",
+   "text-generation",
+   "en",
+   "ar",
+   "bg",
+   "cs",
+   "da",
+   "de",
+   "el",
+   "es",
+   "et",
+   "fi",
+   "fr",
+   "hi",
+   "hr",
+   "hu",
+   "id",
+   "it",
+   "ja",
+   "ko",
+   "lt",
+   "lv",
+   "nl",
+   "no",
+   "pl",
+   "pt",
+   "ro",
+   "ru",
+   "sk",
+   "sl",
+   "sv",
+   "th",
+   "tr",
+   "uk",
+   "vi",
+   "zh",
+   "dataset:nvidia/nemotron-post-training-datasets",
+   "dataset:nvidia/nemotron-pre-training-datasets",
+   "base_model:nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+   "base_model:quantized:nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+   "license:other",
+   "endpoints_compatible",
+   "region:us",
+   "imatrix",
+   "conversational"
+  ],
+  "pipeline_tag": "text-generation",
+  "library_name": "transformers",
+  "createdAt": "2026-11-18T20:44:14.000Z",
+  "modelId": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "bias.md"
+   },
+   {
+    "rfilename": "bolt-smart-and-fast-e2b.png"
+   },
+   {
+    "rfilename": "explainability.md"
+   },
+   {
+    "rfilename": "privacy.md"
+   },
+   {
+    "rfilename": "reachy-bolt.gif"
+   },
+   {
+    "rfilename": "safety.md"
+   }
+  ]
+ }
+}

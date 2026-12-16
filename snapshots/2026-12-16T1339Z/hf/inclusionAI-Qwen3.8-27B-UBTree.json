@@ -1,0 +1,69 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/Qwen3.8-27B-UBTree",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/Qwen3.8-27B-UBTree (text-generation)",
+  "date": "2026-12-01",
+  "url": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-16T13:57:34+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b0eb11d770e58a601f39a05",
+  "id": "inclusionAI/Qwen3.8-27B-UBTree",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2026-12-12T08:32:58.000Z",
+  "likes": 88,
+  "private": false,
+  "sha": "be5c5eceb31d627d4d91933adf5e3e10e575fc6a",
+  "downloads": 3224,
+  "tags": [
+   "sglang",
+   "safetensors",
+   "qwen3",
+   "speculative-decoding",
+   "tree-speculative-decoding",
+   "ubtree",
+   "dflash",
+   "qwen3.8",
+   "arxiv:2609.39972",
+   "text-generation",
+   "zh",
+   "en",
+   "base_model:Qwen/Qwen3.8-27B",
+   "base_model:adapter:Qwen/Qwen3.8-27B",
+   "license:mit",
+   "region:us"
+  ],
+  "pipeline_tag": "text-generation",
+  "library_name": "sglang",
+  "createdAt": "2026-12-01T11:35:57.000Z",
+  "modelId": "inclusionAI/Qwen3.8-27B-UBTree",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "LICENSE"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "assets/ubtree_pipeline.png"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "model.safetensors"
+   }
+  ]
+ }
+}

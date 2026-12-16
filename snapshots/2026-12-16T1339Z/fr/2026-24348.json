@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-24348",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
+  "date": "2026-12-01",
+  "doc_type": "Proposed Rule",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24348/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management",
+  "term": "Loan Programs Office"
+ },
+ "fetched_at": "2026-12-16T13:57:15+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Loan+Programs+Office&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "NOAA proposes to amend its regulations governing its review of state coastal zone management programs and National Estuarine Research Reserves and its regulations governing the Federal consistency requirement of the Coastal Zone Management Act. Regarding review, the proposed amendments would remove certain regulatory language to streamline the procedural requirements imposed by regulation and replace certain inaccurate and outdated references. Regarding Federal consistency, the proposed amendments would reflect and restore a proper understanding of the statutory language of \"consistent to the maximum extent practicable\" and thereby provide federal agencies greater flexibility to consider financial constraints when making consistency determinations. These proposed amendments are intended to promote administrative flexibility and efficiency and to ensure fidelity to the text of the Coastal Zone Management Act."
+}

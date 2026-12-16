@@ -1,0 +1,128 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/ZwZ2-27B-Qwen3.8",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/ZwZ2-27B-Qwen3.8 (image-text-to-text)",
+  "date": "2026-11-30",
+  "url": "https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-16T13:57:34+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b0d3546da28faaa08ef6756",
+  "id": "inclusionAI/ZwZ2-27B-Qwen3.8",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2026-12-08T11:22:26.000Z",
+  "likes": 8,
+  "private": false,
+  "sha": "a423671148742e4b277a591ebf07ec600cd98d67",
+  "downloads": 1470,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "qwen3_5",
+   "image-text-to-text",
+   "arxiv:2610.37037",
+   "zwz2",
+   "vision-language",
+   "visual-reasoning",
+   "reinforcement-learning",
+   "grpo",
+   "conversational",
+   "en",
+   "dataset:inclusionAI/ZwZ2-RL-VQA",
+   "arxiv:2602.11858",
+   "base_model:Qwen/Qwen3.8-27B",
+   "base_model:finetune:Qwen/Qwen3.8-27B",
+   "endpoints_compatible",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "createdAt": "2026-11-30T08:35:18.000Z",
+  "modelId": "inclusionAI/ZwZ2-27B-Qwen3.8",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "assets/zwz2_performance_highlights.png"
+   },
+   {
+    "rfilename": "assets/zwz2_performance_highlights.svg"
+   },
+   {
+    "rfilename": "assets/zwz2_qwen38_27b_results.png"
+   },
+   {
+    "rfilename": "assets/zwz2_qwen38_27b_results.svg"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "generation_config.json"
+   },
+   {
+    "rfilename": "model-00001-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00002-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00003-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00004-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00005-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00006-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00007-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00008-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00009-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00010-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00011-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00012-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model.safetensors.index.json"
+   },
+   {
+    "rfilename": "processor_config.json"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   }
+  ]
+ }
+}

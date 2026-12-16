@@ -1,0 +1,339 @@
+{
+ "item": {
+  "id": "hf:nvidia/Halos-Safety-Reasoner",
+  "kind": "model_repo",
+  "entities": [
+   "nemotron"
+  ],
+  "lab_on_map": true,
+  "org": "nvidia",
+  "grade": "announced",
+  "title": "nvidia/Halos-Safety-Reasoner (image-text-to-text)",
+  "date": "2026-11-23",
+  "url": "https://huggingface.co/nvidia/Halos-Safety-Reasoner",
+  "request": "https://huggingface.co/api/models?author=nvidia&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-16T13:57:33+00:00",
+ "request": "https://huggingface.co/api/models?author=nvidia&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b04d2d7e9d3897cbc595558",
+  "id": "nvidia/Halos-Safety-Reasoner",
+  "author": "nvidia",
+  "gated": false,
+  "lastModified": "2026-12-12T18:26:32.000Z",
+  "likes": 3,
+  "private": false,
+  "sha": "1b886dd181da2ee71a91edc1180ae695a620247a",
+  "downloads": 2864,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "qwen3_5",
+   "image-text-to-text",
+   "autonomous-driving",
+   "simulation",
+   "safety-evaluation",
+   "conversational",
+   "en",
+   "base_model:Qwen/Qwen3.5-9B",
+   "base_model:finetune:Qwen/Qwen3.5-9B",
+   "license:openmdw-1.1",
+   "endpoints_compatible",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "createdAt": "2026-11-23T23:57:11.000Z",
+  "modelId": "nvidia/Halos-Safety-Reasoner",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "LICENSE"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "example/00680/F00.jpg"
+   },
+   {
+    "rfilename": "example/00680/F01.jpg"
+   },
+   {
+    "rfilename": "example/00680/F02.jpg"
+   },
+   {
+    "rfilename": "example/00680/F03.jpg"
+   },
+   {
+    "rfilename": "example/00680/F04.jpg"
+   },
+   {
+    "rfilename": "example/00680/F05.jpg"
+   },
+   {
+    "rfilename": "example/00680/F06.jpg"
+   },
+   {
+    "rfilename": "example/00680/F07.jpg"
+   },
+   {
+    "rfilename": "example/00680/F08.jpg"
+   },
+   {
+    "rfilename": "example/00680/F09.jpg"
+   },
+   {
+    "rfilename": "example/00680/F10.jpg"
+   },
+   {
+    "rfilename": "example/00680/F11.jpg"
+   },
+   {
+    "rfilename": "example/00680/F12.jpg"
+   },
+   {
+    "rfilename": "example/00680/F13.jpg"
+   },
+   {
+    "rfilename": "example/00680/F14.jpg"
+   },
+   {
+    "rfilename": "example/00680/F15.jpg"
+   },
+   {
+    "rfilename": "example/00680/F16.jpg"
+   },
+   {
+    "rfilename": "example/00680/F17.jpg"
+   },
+   {
+    "rfilename": "example/00680/F18.jpg"
+   },
+   {
+    "rfilename": "example/00680/G00.png"
+   },
+   {
+    "rfilename": "example/00680/G01.png"
+   },
+   {
+    "rfilename": "example/00680/G02.png"
+   },
+   {
+    "rfilename": "example/00680/G03.png"
+   },
+   {
+    "rfilename": "example/00680/G04.png"
+   },
+   {
+    "rfilename": "example/00680/G05.png"
+   },
+   {
+    "rfilename": "example/00680/G06.png"
+   },
+   {
+    "rfilename": "example/00680/G07.png"
+   },
+   {
+    "rfilename": "example/00680/G08.png"
+   },
+   {
+    "rfilename": "example/00680/G09.png"
+   },
+   {
+    "rfilename": "example/00680/G10.png"
+   },
+   {
+    "rfilename": "example/00680/G11.png"
+   },
+   {
+    "rfilename": "example/00680/G12.png"
+   },
+   {
+    "rfilename": "example/00680/G13.png"
+   },
+   {
+    "rfilename": "example/00680/G14.png"
+   },
+   {
+    "rfilename": "example/00680/G15.png"
+   },
+   {
+    "rfilename": "example/00680/G16.png"
+   },
+   {
+    "rfilename": "example/00680/G17.png"
+   },
+   {
+    "rfilename": "example/00680/G18.png"
+   },
+   {
+    "rfilename": "example/00680/context.json"
+   },
+   {
+    "rfilename": "example/LICENSE.txt"
+   },
+   {
+    "rfilename": "example/cyclist-merge/F00.jpg"
+   },
+   {
+    "rfilename": "example/cyclist-merge/F01.jpg"
+   },
+   {
+    "rfilename": "example/cyclist-merge/F02.jpg"
+   },
+   {
+    "rfilename": "example/cyclist-merge/F03.jpg"
+   },
+   {
+    "rfilename": "example/cyclist-merge/F04.jpg"
+   },
+   {
+    "rfilename": "example/cyclist-merge/F05.jpg"
+   },
+   {
+    "rfilename": "example/cyclist-merge/F06.jpg"
+   },
+   {
+    "rfilename": "example/cyclist-merge/F07.jpg"
+   },
+   {
+    "rfilename": "example/cyclist-merge/F08.jpg"
+   },
+   {
+    "rfilename": "example/cyclist-merge/F09.jpg"
+   },
+   {
+    "rfilename": "example/cyclist-merge/F10.jpg"
+   },
+   {
+    "rfilename": "example/cyclist-merge/F11.jpg"
+   },
+   {
+    "rfilename": "example/cyclist-merge/G00.png"
+   },
+   {
+    "rfilename": "example/cyclist-merge/G01.png"
+   },
+   {
+    "rfilename": "example/cyclist-merge/G02.png"
+   },
+   {
+    "rfilename": "example/cyclist-merge/G03.png"
+   },
+   {
+    "rfilename": "example/cyclist-merge/G04.png"
+   },
+   {
+    "rfilename": "example/cyclist-merge/G05.png"
+   },
+   {
+    "rfilename": "example/cyclist-merge/G06.png"
+   },
+   {
+    "rfilename": "example/cyclist-merge/G07.png"
+   },
+   {
+    "rfilename": "example/cyclist-merge/G08.png"
+   },
+   {
+    "rfilename": "example/cyclist-merge/G09.png"
+   },
+   {
+    "rfilename": "example/cyclist-merge/G10.png"
+   },
+   {
+    "rfilename": "example/cyclist-merge/G11.png"
+   },
+   {
+    "rfilename": "example/cyclist-merge/context.json"
+   },
+   {
+    "rfilename": "example/cyclist-merge/front-camera.webp"
+   },
+   {
+    "rfilename": "example/expected_report.json"
+   },
+   {
+    "rfilename": "example/prompts/prompt.txt"
+   },
+   {
+    "rfilename": "example/prompts/response_schema.json"
+   },
+   {
+    "rfilename": "example/prompts/system_prompt.txt"
+   },
+   {
+    "rfilename": "example/qwen35_fused_norm.py"
+   },
+   {
+    "rfilename": "example/requirements.txt"
+   },
+   {
+    "rfilename": "example/run.py"
+   },
+   {
+    "rfilename": "generation_config.json"
+   },
+   {
+    "rfilename": "licenses/Qwen-Apache-2.0.txt"
+   },
+   {
+    "rfilename": "merges.txt"
+   },
+   {
+    "rfilename": "model-00001-of-00009.safetensors"
+   },
+   {
+    "rfilename": "model-00002-of-00009.safetensors"
+   },
+   {
+    "rfilename": "model-00003-of-00009.safetensors"
+   },
+   {
+    "rfilename": "model-00004-of-00009.safetensors"
+   },
+   {
+    "rfilename": "model-00005-of-00009.safetensors"
+   },
+   {
+    "rfilename": "model-00006-of-00009.safetensors"
+   },
+   {
+    "rfilename": "model-00007-of-00009.safetensors"
+   },
+   {
+    "rfilename": "model-00008-of-00009.safetensors"
+   },
+   {
+    "rfilename": "model-00009-of-00009.safetensors"
+   },
+   {
+    "rfilename": "model.safetensors.index.json"
+   },
+   {
+    "rfilename": "preprocessor_config.json"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   },
+   {
+    "rfilename": "video_preprocessor_config.json"
+   },
+   {
+    "rfilename": "vocab.json"
+   }
+  ]
+ }
+}

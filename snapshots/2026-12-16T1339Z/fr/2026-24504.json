@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-24504",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Agency Information Collection Extension",
+  "date": "2026-12-03",
+  "doc_type": "Notice",
+  "agencies": [
+   "Energy Department",
+   "Energy Information Administration"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24504/agency-information-collection-extension",
+  "term": "data center"
+ },
+ "fetched_at": "2026-12-16T13:57:14+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=data+center&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "DOE requests a three-year extension, with changes, to Form DOE-417 Electric Emergency Incident and Disturbance Report, OMB Control Number 1901-0288, as required under the Paperwork Reduction Act of 1995. Form DOE-417 collects information for DOE to monitor electric emergency incidents and disturbances in the United States (including all 50 States, the District of Columbia, Puerto Rico, U.S. Virgin Islands, and the U.S. Territories). The information collected allows DOE to conduct post-incident reviews examining significant interruptions of electric power or threats to the national electric system."
+}

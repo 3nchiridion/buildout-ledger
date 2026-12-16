@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-23251",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Fisheries of the Exclusive Economic Zone off Alaska; Pelagic Trawl Gear Definition",
+  "date": "2026-11-16",
+  "doc_type": "Proposed Rule",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23251/fisheries-of-the-exclusive-economic-zone-off-alaska-pelagic-trawl-gear-definition",
+  "term": "data center"
+ },
+ "fetched_at": "2026-12-16T13:57:14+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=data+center&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "NMFS proposes regulations to revise the regulatory definition of authorized fishing gear, including the definition of pelagic trawl gear, and the gear limitations for pelagic trawl gear, applicable to vessels in the exclusive economic zone (EEZ) off Alaska. This action is necessary to clearly allow the use of certain common components in codends and bycatch reduction devices, and to remove an outdated limitation on the use of parallel line trawls. This action is expected to provide additional flexibility and promote innovations in pelagic trawl gear design, which may reduce environmental impacts while maintaining efficient fishing operations. This action is intended to promote the goals and objectives of the Magnuson-Stevens Fishery Conservation and Management Act (Magnuson-Stevens Act), the Fishery Management Plan (FMP) for Groundfish of the Gulf of Alaska Management Area (GOA FMP) and the FMP for Groundfish of the Bering Sea and Aleutian Islands Management Area (BSAI FMP), and other applicable laws."
+}

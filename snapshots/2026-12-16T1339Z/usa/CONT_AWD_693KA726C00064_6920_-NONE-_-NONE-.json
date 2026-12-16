@@ -1,0 +1,85 @@
+{
+ "item": {
+  "id": "usa:CONT_AWD_693KA726C00064_6920_-NONE-_-NONE-",
+  "kind": "federal_award",
+  "entities": [],
+  "grade": "filed",
+  "recipient": "AIR SPACE INTELLIGENCE, INC",
+  "amount_usd": 37268750.0,
+  "award_group": "contracts",
+  "agency": "Department of Transportation",
+  "date": "2026-06-23",
+  "title": "Department of Transportation contract to AIR SPACE INTELLIGENCE, INC: $37,268,750",
+  "url": "https://www.usaspending.gov/award/CONT_AWD_693KA726C00064_6920_-NONE-_-NONE-"
+ },
+ "fetched_at": "2026-12-16T13:57:22+00:00",
+ "request": {
+  "url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+  "body": {
+   "filters": {
+    "recipient_search_text": [
+     "OpenAI",
+     "Anthropic",
+     "X.AI",
+     "Palantir",
+     "Anduril",
+     "Scale AI",
+     "NVIDIA",
+     "CoreWeave",
+     "Oracle America",
+     "Microsoft",
+     "Amazon Web Services",
+     "Google Public Sector",
+     "Intel",
+     "Micron",
+     "TSMC Arizona",
+     "Samsung Austin",
+     "SK hynix",
+     "Commonwealth Fusion",
+     "TerraPower",
+     "X-energy",
+     "Kairos Power",
+     "Oklo"
+    ],
+    "award_type_codes": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "time_period": [
+     {
+      "start_date": "2026-11-14",
+      "end_date": "2026-12-16"
+     }
+    ]
+   },
+   "fields": [
+    "Award ID",
+    "Recipient Name",
+    "Award Amount",
+    "Description",
+    "Start Date",
+    "Awarding Agency",
+    "Awarding Sub Agency"
+   ],
+   "limit": 100,
+   "page": 1,
+   "sort": "Award Amount",
+   "order": "desc"
+  }
+ },
+ "award": {
+  "internal_id": 124559482,
+  "Award ID": "693KA726C00064",
+  "Recipient Name": "AIR SPACE INTELLIGENCE, INC",
+  "Award Amount": 37268750.0,
+  "Description": "THE FEDERAL AVIATION ADMINISTRATION (FAA) WILL BE PROVIDED WITH FLOW MANAGEMENT DATA AND SERVICES (FMDS), A NEW SYSTEM TO PROVIDE TRAFFIC FLOW MANAGEMENT (TFM) SERVICES TO THE NATIONAL AIRSPACE SYSTEM (NAS). THIS NEW SYSTEM WILL REPLACE THE FAA'",
+  "Start Date": "2026-06-23",
+  "Awarding Agency": "Department of Transportation",
+  "Awarding Sub Agency": "Federal Aviation Administration",
+  "awarding_agency_id": 731,
+  "agency_slug": "department-of-transportation",
+  "generated_internal_id": "CONT_AWD_693KA726C00064_6920_-NONE-_-NONE-"
+ }
+}

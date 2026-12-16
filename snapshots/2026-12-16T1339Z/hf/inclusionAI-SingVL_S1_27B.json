@@ -1,0 +1,160 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/SingVL_S1_27B",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/SingVL_S1_27B (image-text-to-text)",
+  "date": "2026-12-01",
+  "url": "https://huggingface.co/inclusionAI/SingVL_S1_27B",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-16T13:57:34+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b0e328cd4aca4338ff853e7",
+  "id": "inclusionAI/SingVL_S1_27B",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2026-12-15T18:33:07.000Z",
+  "likes": 6,
+  "private": false,
+  "sha": "0987fe2146768fc0532450a447825fb4b087bd3a",
+  "downloads": 2070,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "qwen3_5",
+   "image-text-to-text",
+   "decision-model",
+   "typed-decisions",
+   "multimodal",
+   "conversational",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "createdAt": "2026-12-01T02:35:56.000Z",
+  "modelId": "inclusionAI/SingVL_S1_27B",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "SHA256SUMS"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "generation_config.json"
+   },
+   {
+    "rfilename": "inference/DECISION_INDEX.md"
+   },
+   {
+    "rfilename": "inference/__init__.py"
+   },
+   {
+    "rfilename": "inference/engine.py"
+   },
+   {
+    "rfilename": "inference/examples/blue.png"
+   },
+   {
+    "rfilename": "inference/examples/red.png"
+   },
+   {
+    "rfilename": "inference/examples/text.json"
+   },
+   {
+    "rfilename": "inference/examples/vision.json"
+   },
+   {
+    "rfilename": "inference/infer.py"
+   },
+   {
+    "rfilename": "inference/model.py"
+   },
+   {
+    "rfilename": "inference/requirements-di.txt"
+   },
+   {
+    "rfilename": "inference/requirements.txt"
+   },
+   {
+    "rfilename": "inference/run_decision_index.py"
+   },
+   {
+    "rfilename": "inference/serve.py"
+   },
+   {
+    "rfilename": "merges.txt"
+   },
+   {
+    "rfilename": "model-00001-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00002-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00003-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00004-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00005-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00006-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00007-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00008-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00009-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00010-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00011-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model-00012-of-00012.safetensors"
+   },
+   {
+    "rfilename": "model.safetensors.index.json"
+   },
+   {
+    "rfilename": "preprocessor_config.json"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   },
+   {
+    "rfilename": "video_preprocessor_config.json"
+   },
+   {
+    "rfilename": "vocab.json"
+   }
+  ]
+ }
+}

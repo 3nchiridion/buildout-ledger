@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "rss:rss-openai:https://openai.com/policies/au-privacy-information",
+  "kind": "newsroom",
+  "entities": [
+   "openai",
+   "chatgpt"
+  ],
+  "grade": "announced",
+  "title": "Additional privacy information for Australian users",
+  "date": "2026-12-10",
+  "url": "https://openai.com/policies/au-privacy-information",
+  "feed": "https://openai.com/news/rss.xml"
+ },
+ "fetched_at": "2026-12-16T13:57:10+00:00",
+ "request": "https://openai.com/news/rss.xml",
+ "summary": "Learn what personal information OpenAI\u2019s computer programs may use to manage accounts and personalise services for Australian users.",
+ "page_text": "Skip to main content\n\nLog inTry ChatGPT(opens in a new window)\n\nResearch\n\nProducts\n\nBusiness\n\nDevelopers\n\nCompany\n\nFoundation(opens in a new window)\n\nTry ChatGPT(opens in a new window)Login\n\nOpenAI\n\nSelect language\n\nEnglish (United States)\u0627\u0644\u0639\u0631\u0628\u064a\u0629\u12a0\u121b\u122d\u129b\u0570\u0561\u0575\u0565\u0580\u0565\u0576\u09ac\u09be\u0982\u09b2\u09bebosanski\u0431\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438\u1019\u103c\u1014\u103a\u1019\u102ccatal\u00e0hrvatski\u010de\u0161tinadanskNederlandseesti\u0641\u0627\u0631\u0633\u06ccsuomifran\u00e7ais (Canada)fran\u00e7ais (France)\u10e5\u10d0\u10e0\u10d7\u10e3\u10da\u10d8Deutsch\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac\u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0\u0939\u093f\u0928\u094d\u0926\u0940magyar\u00edslenskaIndonesiaGaeilgeitaliano\u65e5\u672c\u8a9e\u0c95\u0ca8\u0ccd\u0ca8\u0ca1\u049b\u0430\u0437\u0430\u049b \u0442\u0456\u043b\u0456\ud55c\uad6d\uc5b4latvie\u0161ulietuvi\u0173\u043c\u0430\u043a\u0435\u0434\u043e\u043d\u0441\u043a\u0438\u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02Malti\u092e\u0930\u093e\u0920\u0940\u043c\u043e\u043d\u0433\u043e\u043bnorsk bokm\u00e5lpolskiportugu\u00eas (Brasil)portugu\u00eas (Portugal)rom\u00e2n\u0103\u0440\u0443\u0441\u0441\u043a\u0438\u0439sloven\u010dinasloven\u0161\u010dina\u0441\u0440\u043f\u0441\u043a\u0438Soomaaliespa\u00f1ol (Latinoam\u00e9rica)espa\u00f1ol (Espa\u00f1a)KiswahilisvenskaFilipino\u0ba4\u0bae\u0bbf\u0bb4\u0bcd\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41\u0e44\u0e17\u0e22T\u00fcrk\u00e7e\u0443\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430\u0627\u0631\u062f\u0648Ti\u1ebfng Vi\u1ec7t\u4e2d\u6587 (\u4e2d\u56fd)\u4e2d\u6587 (\u53f0\u7063)\u4e2d\u6587 (\u4e2d\u570b\u9999\u6e2f\u7279\u5225\u884c\u653f\u5340)\n\nEffective date: December 10, 2026\n\nAdditional information for Australian users\n\nWe have provided the following information to give our Australian users transparency about our management of their personal information in accordance with Australian privacy law.\n\nYour personal information may be used by our computer programs to support us in managing our relationship with you, including helping us determine: \n\nWhether to take an enforcement action on your account, including where we detect fraud, misuse or breaches of our Terms of Use or Usage Policies;\n\nWhether to flag potentially harmful activity for review and possible referral to law enforcement or other relevant authorities;\n\nWhether we apply age-appropriate protections; and\n\nYour access to models and features, your usage limits, and any refund entitlements in accordance with your plan.\n\nYour personal information may also be used by our computer programs to personalise our services for you, including providing tailored responses and advertising.\n\nThe kinds of personal information we may use include:\n\nYour account details and settings, including your inferred age; \n\nYour usage data such as login activity and location, device and IP address information; \n\nAny identity or verification information you provide; \n\nYour prompts, uploaded files, conversation history, saved memories and custom instructions (which may include sensitive information); and \n\nYour payment and transaction information.",
+ "page_status": 200
+}

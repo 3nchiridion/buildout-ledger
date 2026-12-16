@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-25195",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Schedules for Atlantic Shark Identification Workshops and Protected Species Safe Handling, Release, and Identification Workshops",
+  "date": "2026-12-11",
+  "doc_type": "Notice",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25195/schedules-for-atlantic-shark-identification-workshops-and-protected-species-safe-handling-release",
+  "term": "data center"
+ },
+ "fetched_at": "2026-12-16T13:57:14+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=data+center&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "Atlantic Shark Identification Workshops and Safe Handling, Release, and Identification Workshops will be held in January, February, and March of 2027. Certain fishermen and shark dealers are required to attend a workshop to meet regulatory requirements and to maintain valid permits. Specifically, the Atlantic Shark Identification Workshop is mandatory for all federally permitted Atlantic shark dealers. The Safe Handling, Release, and Identification Workshop is mandatory for vessel owners and operators who use bottom longline, pelagic longline, or gillnet gear, and who have also been issued shark or swordfish limited access permits. Additional free workshops will be conducted in 2027 and will be announced in a future notice. In addition, NMFS has implemented online recertification workshops for persons who have already taken an in-person training."
+}

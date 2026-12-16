@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-24820",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Atlantic Highly Migratory Species; Exempted Fishing, Scientific Research, Display, and Shark Research Fishery Permits; Letters of Acknowledgement",
+  "date": "2026-12-08",
+  "doc_type": "Notice",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24820/atlantic-highly-migratory-species-exempted-fishing-scientific-research-display-and-shark-research",
+  "term": "data center"
+ },
+ "fetched_at": "2026-12-16T13:57:14+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=data+center&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "NMFS announces its intent to issue exempted fishing permits (EFPs), scientific research permits (SRPs), display permits, shark research fishery permits, and letters of acknowledgement (LOAs) for Atlantic highly migratory species (HMS) in 2027. NMFS also requests applications for the 2027 shark research fishery. EFPs, SRPs, display permits, and shark research fishery permits exempt permit holders from specific regulations for the purposes of scientific research, data collection, and public display, among other things. The shark research fishery provides fishery-dependent and biological data collection to support shark stock assessments and other NMFS research and management objectives. LOAs acknowledge that researchers are conducting scientific research activities on board a scientific research vessel. Generally, exempted fishing and related permits are valid from the date of issuance through the end of the calendar year for which they are issued, unless otherwise specified in the permit, subject to the terms and conditions of individual permits."
+}

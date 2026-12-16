@@ -1,0 +1,21 @@
+{
+ "item": {
+  "id": "rss:rss-google:https://blog.google/company-news/outreach-and-initiatives/google-org/georgia-forestry-foundation-mass-timber/",
+  "kind": "newsroom",
+  "entities": [
+   "google",
+   "gemini",
+   "tpu"
+  ],
+  "grade": "announced",
+  "title": "We\u2019re supporting Georgia\u2019s working forests and building with local timber.",
+  "date": "2026-12-15",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/georgia-forestry-foundation-mass-timber/",
+  "feed": "https://blog.google/rss/"
+ },
+ "fetched_at": "2026-12-16T13:57:13+00:00",
+ "request": "https://blog.google/rss/",
+ "summary": "Google is supporting Georgia forests and building data center offices with local mass timber. Find out how this aids local landowners.",
+ "page_text": "We\u2019re supporting Georgia\u2019s working forests and building with local timber.\n\nDec 15, 2026\n\nToday the Georgia Forestry Foundation (GFF) announced Google.org\u2019s funding support of $1.5 million to help expand Georgia\u2019s 22 million acres of working forests over the next two years.\n\nGoogle is also planning to use Georgia-grown mass timber \u2014 engineered wood offering a lower-carbon alternative to steel and concrete \u2014 in future data center campus offices statewide. Starting at our Columbia County campus, new offices will use locally sourced and milled wood, including timber salvaged after Hurricane Helene, helping landowners restore storm-damaged land while supporting rural forestry jobs.\n\nWith Google.org\u2019s funding support, GFF will expand its Forest Landowner Technical Assistance Program to reach more than 5,000 Georgia landowners with workshops, field days, and hands-on conservation support. GFF will also award up to $100,000 each to four industrial mass timber projects, and will work with Georgia Tech to test an open source AI tool evaluating mass timber\u2019s cost, schedule, and carbon impact.\n\nTogether, these initiatives will help keep Georgia\u2019s forests healthy while translating renewable local materials into lasting economic opportunity. Explore GFF\u2019s work and our data center communities.\n\n Posted in:\n\n Related stories\n\n Google.org\n\n Helping AI understand people in their own languages and cultures\n\n By\n\n Helen King\n\n Google.org\n\n How we\u2019re supporting a quantum-ready workforce in Illinois.\n\n Google.org\n\n Scaling AI solutions in accessibility, food security, health, and wildfires\n\n By\n\n Joseph Hassine\n\n Google.org\n\n 15 years of investing in Colombia\u2019s talent and future\n\n By\n\n Edgardo Frias",
+ "page_status": 200
+}

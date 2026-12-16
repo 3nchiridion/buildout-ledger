@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-24077",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Agency Information Collection Proposed New Survey",
+  "date": "2026-11-27",
+  "doc_type": "Notice",
+  "agencies": [
+   "Energy Department",
+   "Energy Information Administration"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24077/agency-information-collection-proposed-new-survey",
+  "term": "data center"
+ },
+ "fetched_at": "2026-12-16T13:57:14+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=data+center&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "EIA invites public comment on the proposed collection of information, Data Center Energy Consumption Survey (DCECS), as required under the Paperwork Reduction Act of 1995. Form EIA-872 will collect facility-level data on energy consumption and energy-related physical and operational characteristics from all U.S. data centers with a design capacity of at least 1 megawatt (MW). DCECS will be used to produce national statistics on data center energy consumption and electricity demand."
+}

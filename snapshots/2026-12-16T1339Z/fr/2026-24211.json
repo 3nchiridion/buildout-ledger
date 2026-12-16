@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-24211",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Evaluation of the Washington Coastal Zone Management Program; Notice of Public Meeting; Request for Comments",
+  "date": "2026-11-30",
+  "doc_type": "Notice",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24211/evaluation-of-the-washington-coastal-zone-management-program-notice-of-public-meeting-request-for",
+  "term": "Loan Programs Office"
+ },
+ "fetched_at": "2026-12-16T13:57:15+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Loan+Programs+Office&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "The National Oceanic and Atmospheric Administration's (NOAA) Office for Coastal Management will hold a virtual public meeting to solicit input for a performance evaluation of the Washington Coastal Zone Management Program. NOAA also invites the public to submit written comments. This public meeting will add to the input obtained from the previous public meeting held in March 2026."
+}

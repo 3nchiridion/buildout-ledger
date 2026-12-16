@@ -1,0 +1,39 @@
+{
+"checked": {
+"event:e-amd-taiwan": "2026-12-16",
+"event:e-amzn-guide": "2026-12-16",
+"event:e-anth-goog-avgo": "2026-12-16",
+"event:e-anth-onepwr": "2026-12-16",
+"event:e-anth-placement": "2026-12-16",
+"event:e-anth-s1": "2026-12-16",
+"event:e-anth-s1a2": "2026-12-16",
+"event:e-anth-series-g": "2026-12-16",
+"event:e-anth-series-h": "2026-12-16",
+"event:e-anth-spacex-colossus": "2026-12-16",
+"event:e-meta-hyperion-jv": "2026-12-16",
+"event:e-msft-guide": "2026-12-16",
+"event:e-msft-oai-stake": "2026-12-16",
+"event:e-nvda-compute-finance": "2026-12-16",
+"event:e-nvda-groq-20b": "2026-12-16",
+"event:e-nvda-hf-terms": "2026-12-16",
+"event:e-nvda-tsmc-az": "2026-12-16",
+"event:e-oai-orcl-45gw": "2026-12-16",
+"event:e-oai-round-11": "2026-12-16",
+"event:e-oai-round-122": "2026-12-16",
+"event:e-spacex-cursor-option": "2026-12-16",
+"event:e-spacex-terafab": "2026-12-16",
+"event:e-stargate-uae": "2026-12-16",
+"event:e-xai-spacex": "2026-12-16",
+"flow:f-aep-bloom": "2026-12-16",
+"flow:f-aip-aligned": "2026-12-16",
+"flow:f-amd-anth-equity": "2026-12-16",
+"flow:f-amd-meta-warrant": "2026-12-16",
+"flow:f-amd-oai-warrant": "2026-12-16",
+"flow:f-amd-tsmc": "2026-12-16"
+},
+"dead": {
+"https://www.businesswire.com/news/home/20260720395324/en/": 1,
+"https://www.constellationr.com/node/41173": 1,
+"https://www.eweek.com/news/anthropic-965b-valuation-claude-ai-startup/": 1
+}
+}

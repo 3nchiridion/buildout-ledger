@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-24262",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Magnuson-Stevens Act Provisions; Fisheries Off West Coast States; Pacific Coast Groundfish Fishery; Pacific Coast Groundfish Fishery Management Plan; Amendment 38; 2027-28 Biennial Specifications and Management Measures",
+  "date": "2026-11-30",
+  "doc_type": "Rule",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24262/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery",
+  "term": "data center"
+ },
+ "fetched_at": "2026-12-16T13:57:14+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=data+center&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "This rule implements 2027-28 harvest specifications and management measures for groundfish caught in the U.S. exclusive economic zone (EEZ) seaward of Washington, Oregon, and California, consistent with the Magnuson-Stevens Fishery Conservation and Management Act (MSA) and the Pacific Coast Groundfish Fishery Management Plan (Groundfish FMP). This rule also includes regulations to implement amendment 38 to the Groundfish FMP, which removes rebuilding plan requirements for yelloweye rockfish and California quillback rockfish. Lastly, this rule includes regulations that modify select fishery closures that apply to both groundfish and Pacific halibut."
+}

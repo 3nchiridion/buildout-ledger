@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-23999",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Additions to the Entity List",
+  "date": "2026-11-25",
+  "doc_type": "Rule",
+  "agencies": [
+   "Commerce Department",
+   "Industry and Security Bureau"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+  "term": "export controls advanced computing"
+ },
+ "fetched_at": "2026-12-16T13:57:15+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=export+controls+advanced+computing&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 7 entities to the Entity List, under the destinations of Malaysia, Singapore, and Thailand. These entities have been determined by the U.S. Government to be acting contrary to the national security or foreign policy interests of the United States."
+}

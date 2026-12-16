@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-24655",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Fishing Capacity Reduction Program for the Pacific Coast Groundfish Fishery",
+  "date": "2026-12-04",
+  "doc_type": "Notice",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24655/fishing-capacity-reduction-program-for-the-pacific-coast-groundfish-fishery",
+  "term": "Loan Programs Office"
+ },
+ "fetched_at": "2026-12-16T13:57:15+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Loan+Programs+Office&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "NMFS issues this notice to decrease the fee rate to 1.5 percent for the Pacific Coast Groundfish fee-share fishery to repay the $28,428,718.88 Groundfish sub-loan of the $35,662,471 reduction loan that financed the Pacific Coast Groundfish fishing capacity reduction program."
+}

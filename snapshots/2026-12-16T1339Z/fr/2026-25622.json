@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-25622",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Passenger Vehicle and Light Truck Tires From the Socialist Republic of Vietnam: Final Results of the Countervailing Duty Administrative Review; 2024",
+  "date": "2026-12-16",
+  "doc_type": "Notice",
+  "agencies": [
+   "Commerce Department",
+   "International Trade Administration"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25622/passenger-vehicle-and-light-truck-tires-from-the-socialist-republic-of-vietnam-final-results-of-the",
+  "term": "Loan Programs Office"
+ },
+ "fetched_at": "2026-12-16T13:57:15+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Loan+Programs+Office&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "The U.S. Department of Commerce (Commerce) determines that producers and exporters of passenger vehicle and light truck tires (PVLT) from the Socialist Republic of Vietnam (Vietnam) received countervailable subsidies during the period of review (POR) January 1, 2024, through December 31, 2024."
+}

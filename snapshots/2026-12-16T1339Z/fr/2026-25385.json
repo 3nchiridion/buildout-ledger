@@ -1,0 +1,19 @@
+{
+ "item": {
+  "id": "fr:2026-25385",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact",
+  "date": "2026-12-14",
+  "doc_type": "Notice",
+  "agencies": [
+   "Nuclear Regulatory Commission"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of",
+  "term": "artificial intelligence infrastructure"
+ },
+ "fetched_at": "2026-12-16T13:57:14+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=artificial+intelligence+infrastructure&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "The U.S. Nuclear Regulatory Commission (NRC) is issuing an environmental assessment (EA) and finding of no significant impact (FONSI) evaluating the reasonably foreseeable environmental effects from proposed Federal actions related to reauthorizing power operations at Duane Arnold Energy Center (DAEC). Specifically, the NRC is considering issuance of an exemption and three license amendments, which were requested by NextEra Energy Duane Arnold, LLC (NEDA) to support the potential reauthorization of power operations at DAEC. The U.S. Department of Energy Office of Energy Dominance Financing is a cooperating agency."
+}

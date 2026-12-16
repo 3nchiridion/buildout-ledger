@@ -1,0 +1,19 @@
+{
+ "item": {
+  "id": "fr:2026-23982",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Preventing Outages and Enhancing the Resilience of the Electric Grid Formula Grants to States and Indian Tribes",
+  "date": "2026-11-25",
+  "doc_type": "Notice",
+  "agencies": [
+   "Energy Department"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23982/preventing-outages-and-enhancing-the-resilience-of-the-electric-grid-formula-grants-to-states-and",
+  "term": "large loads"
+ },
+ "fetched_at": "2026-12-16T13:57:16+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=large+loads&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-14&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "The U.S. Department of Energy (DOE or the Department) and National Energy Technology Laboratory (NETL) intends to issue on behalf of the DOE Office of Electricity (OE), Amendment 000010 to DE-FOA- 0002736 Infrastructure Investment and Jobs Act (IIJA)--Preventing Outages and Enhancing the Resilience of the Electric Grid Formula Grants to States and Indian Tribes in Quarter (Q) 1 Fiscal Year (FY) 2027. Amendment 000010 to DE-FOA-0002736 will provide access to FY 2025 and FY 2026 formula grant allocations, which are available at www.netl.doe.gov/iijahub/grid-resilience. This \"Notice of Intent\" is for informational purposes only. The Department is not seeking comments on the information in this notice and all information contained in this notice is subject to change."
+}

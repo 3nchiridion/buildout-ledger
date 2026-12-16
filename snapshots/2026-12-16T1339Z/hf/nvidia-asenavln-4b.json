@@ -1,0 +1,114 @@
+{
+ "item": {
+  "id": "hf:nvidia/asenavln-4b",
+  "kind": "model_repo",
+  "entities": [
+   "nemotron"
+  ],
+  "lab_on_map": true,
+  "org": "nvidia",
+  "grade": "announced",
+  "title": "nvidia/asenavln-4b (image-text-to-text)",
+  "date": "2026-12-02",
+  "url": "https://huggingface.co/nvidia/asenavln-4b",
+  "request": "https://huggingface.co/api/models?author=nvidia&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-16T13:57:33+00:00",
+ "request": "https://huggingface.co/api/models?author=nvidia&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b10680dc047dd3fc22f29cd",
+  "id": "nvidia/asenavln-4b",
+  "author": "nvidia",
+  "gated": false,
+  "lastModified": "2026-12-02T18:53:54.000Z",
+  "likes": 1,
+  "private": false,
+  "sha": "99061da317e612db070ce3eeef3e3fade5bc2bc4",
+  "downloads": 2971,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "qwen3_vl",
+   "image-text-to-text",
+   "vision-language-navigation",
+   "embodied-ai",
+   "robotics",
+   "conversational",
+   "arxiv:2609.39207",
+   "base_model:Qwen/Qwen3-VL-4B-Instruct",
+   "base_model:finetune:Qwen/Qwen3-VL-4B-Instruct",
+   "license:other",
+   "endpoints_compatible",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "createdAt": "2026-12-02T18:48:45.000Z",
+  "modelId": "nvidia/asenavln-4b",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "LICENSE"
+   },
+   {
+    "rfilename": "MODEL_CARD.md"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "THIRD_PARTY_BASE_MODEL_NOTICES.txt"
+   },
+   {
+    "rfilename": "added_tokens.json"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "generation_config.json"
+   },
+   {
+    "rfilename": "licenses/APACHE-2.0.txt"
+   },
+   {
+    "rfilename": "licenses/NVIDIA-OneWay-Noncommercial-License-22Mar2022.pdf"
+   },
+   {
+    "rfilename": "merges.txt"
+   },
+   {
+    "rfilename": "model-00001-of-00002.safetensors"
+   },
+   {
+    "rfilename": "model-00002-of-00002.safetensors"
+   },
+   {
+    "rfilename": "model.safetensors.index.json"
+   },
+   {
+    "rfilename": "preprocessor_config.json"
+   },
+   {
+    "rfilename": "special_tokens_map.json"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   },
+   {
+    "rfilename": "video_preprocessor_config.json"
+   },
+   {
+    "rfilename": "vocab.json"
+   }
+  ]
+ }
+}
