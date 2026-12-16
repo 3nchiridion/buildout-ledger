@@ -26,7 +26,8 @@ import csv, datetime as dt, html.parser, json, os, re, sys, time, urllib.error, 
 import xml.etree.ElementTree as ET
 
 UA = "buildoutledger-collector/1.0 (+https://buildoutledger.com/ai/)"
-SEC_UA = os.environ.get("SEC_USER_AGENT") or UA
+# One line only: a line break in the repo variable makes every SEC request fail before it is sent (16 Dec 2026).
+SEC_UA = " ".join((os.environ.get("SEC_USER_AGENT") or "").split()) or UA
 TIMEOUT = 40
 _NOW = dt.datetime.now(dt.timezone.utc)
 TODAY = _NOW.date()
