@@ -1,0 +1,61 @@
+# The AI Buildout Ledger's collector (loop approved by Derek, 15 Dec 2026; the schedule waits for his yes).
+# Reads SEC EDGAR, SEC XBRL, company newsroom feeds, the Federal Register and USAspending for entities already on the
+# map, keyless, and commits raw snapshots plus a digest of what is new to the `ai-collect` branch only.
+# It never touches main or the site and spends no model tokens. Public repo + standard runner = no Actions charge.
+name: AI collector
+on:
+  # schedule:
+  #   - cron: "15 22 * * *"   # 22:15 UTC (5:15 PM ET), after most US filings and releases; turn on with Derek's yes
+  workflow_dispatch:
+    inputs:
+      lookback_days:
+        description: "Days back to look (3 normally; 35 to backfill since the last published run)"
+        required: false
+        default: "3"
+  push:
+    branches: [ai-collect-run]   # test runs from a branch
+permissions:
+  contents: write
+concurrency:
+  group: ai-collect
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Open the ai-collect branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -e
+          URL="https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
+          cd "$RUNNER_TEMP"
+          if git ls-remote --exit-code --heads "$URL" ai-collect >/dev/null 2>&1; then
+            git clone -q --depth 1 --branch ai-collect "$URL" c
+          else
+            mkdir c && cd c && git init -q && git checkout -q --orphan ai-collect && git remote add origin "$URL"
+            printf '%s\n' "# AI collector snapshots" "" "Raw responses from public, keyless primary sources, one folder per collector run, written by .github/workflows/ai-collect.yml on main." "Each folder has digest.json (what is new since the run before) and summary.json (every read, ok or failed). state.json remembers what has been seen." > README.md
+          fi
+      - name: Collect
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+        run: |
+          python3 ai/collect/collector.py ai/collect/registry.json ai/raw/declared.json ai/raw/xbrl_facts.csv \
+            "$RUNNER_TEMP/c/state.json" "$RUNNER_TEMP/c/snapshots" --lookback "${{ github.event.inputs.lookback_days || '3' }}"
+      - name: Commit snapshots to the ai-collect branch
+        if: always()
+        run: |
+          set -e
+          cd "$RUNNER_TEMP/c"
+          git add -A
+          git -c user.name="buildoutledger-collector" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "AI snapshots $(date -u +%Y-%m-%dT%H:%MZ) (${GITHUB_EVENT_NAME}, ${GITHUB_SHA::7})" || { echo "nothing new"; exit 0; }
+          git push -q origin HEAD:ai-collect
+          NEW=$(python3 -c "import json,glob;f=sorted(glob.glob('snapshots/*/digest.json'))[-1];print(json.load(open(f))['new_items'])")
+          echo "### AI collector: $NEW new item(s)" >> "$GITHUB_STEP_SUMMARY"

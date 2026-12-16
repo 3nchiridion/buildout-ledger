@@ -1,0 +1,353 @@
+#!/usr/bin/env python3
+"""The AI Buildout Ledger's collector. Runs in GitHub Actions (open network, keyless), never in the ledger build, and
+spends no model tokens. It finds what is new since its last run at primary sources for entities already on the map, keeps
+each raw response with its URL and time, and writes a digest. It never writes ledger rows: the daily run reads the digest
+and the snapshots from git and decides what becomes an event.
+
+Reads:
+  SEC EDGAR submissions   every entity with a CIK in ai/raw/declared.json, plus registry sec.sec_tickers
+                          (new 8-K/6-K/10-Q/10-K/20-F/S-1 filings; the 8-K and 6-K press-release text is kept)
+  SEC XBRL companyconcept every concept in declared.json "concepts" (facts not yet in ai/raw/xbrl_facts.csv)
+  rss                     a company's own newsroom feed (item text is kept)
+  federal_register        Federal Register documents by term and agency
+  usaspending             federal awards to tracked recipients
+
+<run> is the UTC time of the run, YYYY-MM-DDTHHMMZ.
+Usage: python3 collector.py REGISTRY.json DECLARED.json XBRL.csv STATE.json OUT_DIR [--lookback DAYS]
+Writes OUT_DIR/<run>/<kind>/<id>.json per item, OUT_DIR/<run>/digest.json (new items only),
+OUT_DIR/<run>/summary.json (each read: ok, count, error) and updates STATE.json (what has been seen).
+SEC asks automated clients to name a contact in the User-Agent: set SEC_USER_AGENT (repository variable) to
+"Build Out Ledger <contact address>"; without it a generic agent is sent and SEC may refuse. Standard library only."""
+import csv, datetime as dt, html.parser, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
+
+UA = "buildoutledger-collector/1.0 (+https://buildoutledger.com/ai/)"
+SEC_UA = os.environ.get("SEC_USER_AGENT") or UA
+TIMEOUT = 40
+_NOW = dt.datetime.now(dt.timezone.utc)
+TODAY = _NOW.date()
+STAMP = _NOW.strftime("%Y-%m-%dT%H%MZ")   # one folder per run, so two runs on one day never overwrite each other
+
+
+def http(url, body=None, headers=None, tries=3, backoff=2, sec=False):
+    h = {"User-Agent": SEC_UA if sec else UA, "Accept": "application/json, application/xml, text/xml, text/html;q=0.9, */*;q=0.5"}
+    if body is not None:
+        h["Content-Type"] = "application/json"
+    h.update(headers or {})
+    data = json.dumps(body).encode() if body is not None else None
+    last = None
+    for k in range(tries):
+        req = urllib.request.Request(url, data=data, headers=h, method="POST" if data is not None else "GET")
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                out = {"status": r.status, "text": r.read().decode("utf-8", "replace")}
+                if sec:
+                    time.sleep(0.15)  # SEC fair access: well under 10 requests a second
+                return out
+        except urllib.error.HTTPError as e:
+            last = {"status": e.code, "text": e.read().decode("utf-8", "replace")[:2000]}
+            if e.code not in (429, 500, 502, 503, 504):
+                return last
+        except Exception as e:  # network error: retry
+            last = {"status": None, "text": f"{type(e).__name__}: {e}"}
+        time.sleep(backoff * (k + 1))
+    return last
+
+
+class _Text(html.parser.HTMLParser):
+    SKIP = {"script", "style", "noscript", "svg", "head", "nav", "footer"}
+    BLOCK = {"p", "div", "br", "li", "tr", "h1", "h2", "h3", "h4", "h5", "h6", "table", "section", "article"}
+
+    def __init__(self):
+        super().__init__(); self.out = []; self.skip = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.SKIP: self.skip += 1
+        elif tag in self.BLOCK: self.out.append("\n")
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIP and self.skip: self.skip -= 1
+        elif tag in self.BLOCK: self.out.append("\n")
+
+    def handle_data(self, d):
+        if not self.skip: self.out.append(d)
+
+
+def to_text(markup, limit):
+    p = _Text()
+    try:
+        p.feed(markup)
+    except Exception:
+        return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", markup))[:limit]
+    t = "".join(p.out).replace("\xa0", " ")
+    t = re.sub(r"[ \t\r\f\v]+", " ", t)
+    t = re.sub(r"\n\s*\n+", "\n\n", t).strip()
+    return t[:limit]
+
+
+def since_date(lookback):
+    return TODAY - dt.timedelta(days=lookback)
+
+
+# ---------- reads ----------
+
+def sec_targets(declared, reg, log):
+    """(entity, cik10, sec_name) for every declared CIK plus the registry's tickers."""
+    out = {e["id"]: (e["cik"].zfill(10), e["name"]) for e in declared["entities"] if e.get("cik")}
+    tick = reg["sec"].get("sec_tickers") or {}
+    if tick:
+        r = http("https://www.sec.gov/files/company_tickers.json", sec=True)
+        try:
+            j = json.loads(r["text"]); by = {v["ticker"].upper(): v for v in j.values()}
+            for ent, t in tick.items():
+                v = by.get(t.upper())
+                if not v: log.append(f"sec_tickers: {t} ({ent}) not in SEC's ticker file"); continue
+                out.setdefault(ent, (str(v["cik_str"]).zfill(10), v["title"]))
+        except Exception as e:
+            log.append(f"sec_tickers: ticker file unreadable ({r and r.get('status')}): {e}")
+    return [(ent, cik, name) for ent, (cik, name) in sorted(out.items())]
+
+
+def sec_filings(ent, cik, sec_name, reg, since, seen, write, log):
+    cfg = reg["sec"]; items = []
+    url = f"https://data.sec.gov/submissions/CIK{cik}.json"
+    r = http(url, sec=True)
+    if r["status"] != 200:
+        raise RuntimeError(f"submissions {cik}: HTTP {r['status']}")
+    rec = json.loads(r["text"])["filings"]["recent"]
+    for i, accn in enumerate(rec["accessionNumber"]):
+        form, filed = rec["form"][i], rec["filingDate"][i]
+        if form not in cfg["forms"] or dt.date.fromisoformat(filed) < since:
+            continue
+        key = f"sec:{accn}"
+        if key in seen:
+            continue
+        cikn = str(int(cik)); nodash = accn.replace("-", "")
+        base = f"https://www.sec.gov/Archives/edgar/data/{cikn}/{nodash}/"
+        primary = base + rec["primaryDocument"][i] if rec["primaryDocument"][i] else base
+        it = {"id": key, "kind": "sec_filing", "entities": [ent], "grade": "filed", "form": form, "accn": accn,
+              "filed": filed, "report_date": rec.get("reportDate", [""] * (i + 1))[i], "items_8k": rec.get("items", [""] * (i + 1))[i],
+              "sec_name": sec_name, "description": rec.get("primaryDocDescription", [""] * (i + 1))[i],
+              "url": primary, "index_url": base, "title": f"{sec_name} {form} filed {filed}"}
+        docs = []
+        if form in cfg["text_forms"]:
+            idx = http(base + "index.json", sec=True)
+            names = []
+            try:
+                names = [x["name"] for x in json.loads(idx["text"])["directory"]["item"]]
+            except Exception:
+                pass
+            ex = [n for n in names if re.search(r"ex-?99", n, re.I) and n.lower().endswith((".htm", ".html", ".txt"))]
+            for n in (ex or [rec["primaryDocument"][i]])[: cfg["max_docs_per_filing"]]:
+                d = http(base + n, sec=True)
+                if d["status"] == 200:
+                    docs.append({"url": base + n, "text": to_text(d["text"], cfg["max_chars_per_doc"])})
+        it["snapshot"] = write("sec", f"{ent}-{nodash}", {"item": it, "fetched_at": now(), "request": url, "documents": docs})
+        items.append(it); seen[key] = str(TODAY)
+    return items
+
+
+def sec_xbrl(declared, xbrl_csv, reg, seen, write, log):
+    have = set()
+    if os.path.exists(xbrl_csv):
+        with open(xbrl_csv) as f:
+            for r in csv.DictReader(f):
+                have.add((r["entity"], r["concept"], r["accn"], r["start"], r["end"]))
+    cik = {e["id"]: e["cik"].zfill(10) for e in declared["entities"] if e.get("cik")}
+    window = TODAY - dt.timedelta(days=reg["sec"]["xbrl_window_days"])
+    items, errs = [], []
+    for key in sorted(declared.get("concepts", {})):
+        ent, concept = key.split("|", 1)
+        if ent not in cik:
+            continue
+        url = f"https://data.sec.gov/api/xbrl/companyconcept/CIK{cik[ent]}/us-gaap/{concept}.json"
+        r = http(url, sec=True)
+        if r["status"] != 200:
+            errs.append(f"{key}: HTTP {r['status']}"); continue
+        rows = []
+        for unit, facts in json.loads(r["text"]).get("units", {}).items():
+            if unit != "USD":
+                continue
+            for x in facts:
+                if x.get("form") not in ("10-Q", "10-K", "10-Q/A", "10-K/A") or dt.date.fromisoformat(x["filed"]) < window:
+                    continue
+                t = (ent, concept, x["accn"], x.get("start", ""), x["end"])
+                if t in have or f"xbrl:{'|'.join(t)}" in seen:
+                    continue
+                rows.append({"entity": ent, "concept": concept, "start": x.get("start", ""), "end": x["end"], "val": x["val"],
+                             "accn": x["accn"], "form": x["form"], "filed": x["filed"]})
+        if rows:
+            it = {"id": f"xbrl:{key}:{max(r['filed'] for r in rows)}", "kind": "xbrl_facts", "entities": [ent], "grade": "filed",
+                  "concept": concept, "rows": len(rows), "url": url, "title": f"{len(rows)} new XBRL fact(s): {ent} {concept}"}
+            it["snapshot"] = write("xbrl", f"{ent}-{concept}", {"item": it, "fetched_at": now(), "request": url, "csv_rows": rows})
+            items.append(it)
+            for x in rows:
+                seen[f"xbrl:{x['entity']}|{x['concept']}|{x['accn']}|{x['start']}|{x['end']}"] = str(TODAY)
+    return items, errs
+
+
+def _feed_items(text):
+    root = ET.fromstring(text.encode("utf-8") if isinstance(text, str) else text)
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    out = []
+    for i in root.iter("item"):
+        out.append({"title": (i.findtext("title") or "").strip(), "link": (i.findtext("link") or "").strip(),
+                    "guid": (i.findtext("guid") or i.findtext("link") or "").strip(), "date": (i.findtext("pubDate") or "").strip(),
+                    "summary": i.findtext("description") or ""})
+    for e in root.iter("{http://www.w3.org/2005/Atom}entry"):
+        link = e.find("a:link", ns)
+        out.append({"title": (e.findtext("a:title", "", ns) or "").strip(), "link": link.get("href") if link is not None else "",
+                    "guid": e.findtext("a:id", "", ns) or "", "date": e.findtext("a:updated", "", ns) or e.findtext("a:published", "", ns) or "",
+                    "summary": e.findtext("a:summary", "", ns) or ""})
+    return out
+
+
+def _parse_date(s):
+    import email.utils
+    try:
+        return email.utils.parsedate_to_datetime(s).date()
+    except Exception:
+        try:
+            return dt.date.fromisoformat(s[:10])
+        except Exception:
+            return None
+
+
+def rss(e, since, seen, write, max_items=12):
+    r = http(e["url"])
+    if r["status"] != 200:
+        raise RuntimeError(f"HTTP {r['status']}")
+    items = []
+    kws = [k.lower() for k in e.get("keywords") or []]
+    for f in _feed_items(r["text"]):
+        key = f"rss:{e['id']}:{f['guid'] or f['link']}"
+        d = _parse_date(f["date"])
+        if key in seen or (d and d < since):
+            continue
+        hay = (f["title"] + " " + to_text(f["summary"], 2000)).lower()
+        if kws and not any(k in hay for k in kws):
+            seen[key] = str(TODAY); continue   # off-topic: never shown
+        if len(items) >= max_items:
+            continue                             # left unseen, so the next run picks it up
+        seen[key] = str(TODAY)
+        page = http(f["link"]) if f["link"] else None
+        body = to_text(page["text"], 25000) if page and page.get("status") == 200 else ""
+        it = {"id": key, "kind": "newsroom", "entities": e["entities"], "grade": e["grade"], "title": f["title"],
+              "date": str(d) if d else f["date"], "url": f["link"], "feed": e["url"]}
+        slug = re.sub(r"[^a-z0-9]+", "-", f["title"].lower())[:60].strip("-") or "item"
+        it["snapshot"] = write("rss", f"{e['id']}-{slug}", {"item": it, "fetched_at": now(), "request": e["url"],
+                                                              "summary": to_text(f["summary"], 3000), "page_text": body,
+                                                              "page_status": page and page.get("status")})
+        items.append(it)
+    return items
+
+
+def federal_register(e, since, seen, write):
+    items = []
+    for term in e["terms"]:
+        q = [("per_page", "50"), ("order", "newest"), ("conditions[term]", term), ("conditions[publication_date][gte]", str(since))]
+        q += [("conditions[agencies][]", a) for a in e.get("agencies", [])]
+        q += [("fields[]", f) for f in ("document_number", "title", "type", "abstract", "html_url", "publication_date", "agencies")]
+        url = "https://www.federalregister.gov/api/v1/documents.json?" + urllib.parse.urlencode(q)
+        r = http(url)
+        if r["status"] != 200:
+            raise RuntimeError(f"{term}: HTTP {r['status']}")
+        for d in json.loads(r["text"]).get("results", []):
+            key = f"fr:{d['document_number']}"
+            if key in seen:
+                continue
+            seen[key] = str(TODAY)
+            it = {"id": key, "kind": "federal_register", "entities": [], "grade": e["grade"], "title": d["title"], "date": d["publication_date"],
+                  "doc_type": d.get("type"), "agencies": [a.get("name") for a in d.get("agencies") or []], "url": d["html_url"], "term": term}
+            it["snapshot"] = write("fr", d["document_number"], {"item": it, "fetched_at": now(), "request": url, "abstract": d.get("abstract")})
+            items.append(it)
+    return items
+
+
+def usaspending(e, since, seen, write):
+    items = []
+    url = "https://api.usaspending.gov/api/v2/search/spending_by_award/"
+    for group, codes in e["award_groups"].items():
+        amount_field = "Loan Value" if group == "loans" else "Award Amount"
+        body = {"filters": {"recipient_search_text": e["recipients"], "award_type_codes": codes,
+                            "time_period": [{"start_date": str(since), "end_date": str(TODAY)}]},
+                "fields": ["Award ID", "Recipient Name", amount_field, "Description", "Start Date", "Awarding Agency", "Awarding Sub Agency"],
+                "limit": 100, "page": 1, "sort": amount_field, "order": "desc"}
+        r = http(url, body=body)
+        if r["status"] != 200:
+            raise RuntimeError(f"{group}: HTTP {r['status']}")
+        for a in json.loads(r["text"]).get("results", []):
+            amt = a.get(amount_field) or 0
+            gid = a.get("generated_internal_id") or a.get("Award ID")
+            key = f"usa:{gid}"
+            if key in seen or amt < e.get("min_amount_usd", 0):
+                continue
+            seen[key] = str(TODAY)
+            it = {"id": key, "kind": "federal_award", "entities": [], "grade": e["grade"], "recipient": a.get("Recipient Name"),
+                  "amount_usd": amt, "award_group": group, "agency": a.get("Awarding Agency"), "date": a.get("Start Date"),
+                  "title": f"{a.get('Awarding Agency')} {group[:-1]} to {a.get('Recipient Name')}: ${amt:,.0f}",
+                  "url": f"https://www.usaspending.gov/award/{gid}"}
+            it["snapshot"] = write("usa", re.sub(r"[^A-Za-z0-9_-]+", "-", str(gid))[:80], {"item": it, "fetched_at": now(), "request": {"url": url, "body": body}, "award": a})
+            items.append(it)
+    return items
+
+
+def now():
+    return dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+
+
+def main(argv):
+    if len(argv) < 6:
+        print(__doc__); return 2
+    reg_p, dec_p, xbrl_p, state_p, out = argv[1:6]
+    lookback = int(argv[argv.index("--lookback") + 1]) if "--lookback" in argv else None
+    reg = json.load(open(reg_p)); declared = json.load(open(dec_p))
+    since = since_date(lookback or reg.get("lookback_days", 3))
+    state = json.load(open(state_p)) if os.path.exists(state_p) else {"seen": {}}
+    seen = state["seen"]
+    day = os.path.join(out, STAMP); os.makedirs(day, exist_ok=True)
+
+    def write(kind, name, obj):
+        rel = f"{kind}/{re.sub(r'[^A-Za-z0-9_.-]+', '-', name)}.json"
+        os.makedirs(os.path.join(day, kind), exist_ok=True)
+        with open(os.path.join(day, rel), "w") as f:
+            json.dump(obj, f, indent=1)
+        return f"snapshots/{STAMP}/{rel}"
+
+    digest, summary, log = [], [], []
+
+    def run(rid, fn):
+        try:
+            got = fn(); digest.extend(got); summary.append({"id": rid, "ok": True, "new": len(got)})
+        except Exception as e:
+            summary.append({"id": rid, "ok": False, "error": f"{type(e).__name__}: {e}"[:400]})
+
+    for ent, cik, name in sec_targets(declared, reg, log):
+        run(f"sec:{ent}", lambda ent=ent, cik=cik, name=name: sec_filings(ent, cik, name, reg, since, seen, write, log))
+    try:
+        got, errs = sec_xbrl(declared, xbrl_p, reg, seen, write, log)
+        digest.extend(got); summary.append({"id": "xbrl", "ok": not errs, "new": len(got), "errors": errs})
+    except Exception as e:
+        summary.append({"id": "xbrl", "ok": False, "error": f"{type(e).__name__}: {e}"[:400]})
+    for e in reg["reads"]:
+        fn = {"rss": rss, "federal_register": federal_register, "usaspending": usaspending}[e["kind"]]
+        run(e["id"], lambda e=e, fn=fn: fn(e, since, seen, write))
+
+    # forget what is far older than any lookback, so the state file stays small
+    cut = str(TODAY - dt.timedelta(days=400))
+    state["seen"] = {k: v for k, v in seen.items() if v >= cut}
+    state["last_run"] = now()
+    meta = {"run": STAMP, "date": str(TODAY), "run_at": now(), "since": str(since), "sec_user_agent_set": bool(os.environ.get("SEC_USER_AGENT")),
+            "new_items": len(digest), "failed_reads": [s["id"] for s in summary if not s["ok"]], "log": log}
+    json.dump({**meta, "items": digest}, open(os.path.join(day, "digest.json"), "w"), indent=1)
+    json.dump({**meta, "reads": summary}, open(os.path.join(day, "summary.json"), "w"), indent=1)
+    json.dump(state, open(state_p, "w"), indent=0, sort_keys=True)
+    print(f"{STAMP}: {len(digest)} new item(s) since {since}; {len(meta['failed_reads'])} read(s) failed")
+    for s in summary:
+        if not s["ok"]:
+            print("  failed:", s["id"], s.get("error") or s.get("errors"))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

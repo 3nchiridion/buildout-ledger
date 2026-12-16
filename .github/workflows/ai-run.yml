@@ -1,0 +1,100 @@
+# The AI Buildout Ledger's daily and weekly runs (loop approved by Derek, 15 Dec 2026; schedules and the credential
+# wait for his yes). The agent only edits ai/raw/ from the collector's snapshots; publishing is the deterministic
+# ai/tools/publish_run.sh, which merges a daily run only when the merge rule says AUTO and the harness gate says PASS.
+# A day with nothing new in the collector's digest ends before the agent starts, so it costs nothing.
+name: AI ledger run
+on:
+  # schedule:
+  #   - cron: "45 23 * * *"   # daily, 23:45 UTC, 90 minutes after the collector
+  #   - cron: "0 15 * * 0"    # weekly map pass, Sundays 15:00 UTC
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "daily or weekly"
+        required: true
+        default: daily
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+concurrency:
+  group: ai-run
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      new: ${{ steps.d.outputs.new }}
+      mode: ${{ steps.d.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: d
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          [ -z "$MODE" ] && { [ "${{ github.event.schedule }}" = "0 15 * * 0" ] && MODE=weekly || MODE=daily; }
+          git fetch -q origin '+refs/heads/ai-collect:refs/remotes/origin/ai-collect' || true
+          NEW=$(python3 - <<'PY'
+          import json, subprocess
+          done = set(json.load(open("ai/collect/processed.json"))["processed"])
+          ls = subprocess.run(["git", "ls-tree", "--name-only", "origin/ai-collect", "snapshots/"], capture_output=True, text=True).stdout.split()
+          n = 0
+          for f in ls:
+              if f.split("/")[-1] in done: continue
+              s = subprocess.run(["git", "show", f"origin/ai-collect:{f}/digest.json"], capture_output=True, text=True).stdout
+              n += json.loads(s)["new_items"] if s else 0
+          print(n)
+          PY
+          )
+          echo "new=$NEW" >> "$GITHUB_OUTPUT"; echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "### $MODE run: $NEW unprocessed item(s) in the collector's digests" >> "$GITHUB_STEP_SUMMARY"
+  run:
+    needs: check
+    if: needs.check.outputs.mode == 'weekly' || needs.check.outputs.new != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      HAS_OAUTH: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+      HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+      MODE: ${{ needs.check.outputs.mode }}
+      PROMPT: >-
+        Follow ai/RUNBOOK.md: the ${{ needs.check.outputs.mode }} run for today. You are running in GitHub Actions:
+        do steps 1 to 5 of the run (for weekly, steps 1 and 2) and stop; this workflow publishes afterwards.
+        Write held items and proposals to $RUNNER_TEMP/ai-run-notes.md.
+      TOOLS: '--model ${{ vars.AI_RUN_MODEL || ''claude-opus-5-5'' }} --max-turns 80 --allowedTools "Read,Edit,Write,Glob,Grep,Task,Bash(git fetch:*),Bash(git show:*),Bash(git ls-tree:*),Bash(git log:*),Bash(git diff:*),Bash(python3:*)"'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false   # the agent's copy cannot push; only the publish step can
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: No credential yet
+        if: env.HAS_OAUTH != 'true' && env.HAS_KEY != 'true'
+        run: |
+          echo "No CLAUDE_CODE_OAUTH_TOKEN or ANTHROPIC_API_KEY secret is set, so the run stops here." | tee -a "$GITHUB_STEP_SUMMARY"
+          exit 1
+      - name: Agent run (Claude subscription)
+        if: env.HAS_OAUTH == 'true'
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: ${{ env.PROMPT }}
+          claude_args: ${{ env.TOOLS }}
+      - name: Agent run (API key)
+        if: env.HAS_OAUTH != 'true' && env.HAS_KEY == 'true'
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: ${{ env.PROMPT }}
+          claude_args: ${{ env.TOOLS }}
+      - name: Publish (merge rule + gate decide)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          bash ai/tools/publish_run.sh "$MODE" "$(TZ=America/New_York date +%F)" | tee -a "$GITHUB_STEP_SUMMARY"
