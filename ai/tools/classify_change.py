@@ -19,7 +19,9 @@ Usage: python3 ai/tools/classify_change.py [--base REF] [--head REF] [--json OUT
   Exit 0 = AUTO, 10 = NEEDS DEREK, 1 = the change is broken (unreadable data, a row without a source)."""
 import csv, io, json, subprocess, sys
 
-DATA = {"ai/raw/declared.json", "ai/raw/xbrl_facts.csv", "ai/ledger.json", "ai/verification.json", "ai/collect/processed.json"}
+DATA = {"ai/raw/declared.json", "ai/raw/xbrl_facts.csv", "ai/ledger.json", "ai/verification.json", "ai/collect/processed.json",
+        "ai/collect/misses.jsonl"}
+APPEND_ONLY_FILES = {"ai/collect/misses.jsonl"}   # the loop's log of its own misses: lines are only ever added
 PRIMARY = {"filed", "announced"}
 APPEND_ONLY = {  # list name -> (key field, required source fields)
     "events": ("id", ("source_url", "grade", "date")),
@@ -48,6 +50,12 @@ def classify(base, head):
     for f in files:
         if f not in DATA:
             needs.append(f"file {f} is not ledger data (page, visuals, code or config wait for Derek)")
+        elif f in APPEND_ONLY_FILES:
+            a, b = show(base, f) or "", show(head, f) or ""
+            if not b.startswith(a):
+                needs.append(f"{f}: existing lines edited or removed")
+            else:
+                auto.append(f"{f}: {len(b[len(a):].splitlines())} line(s) added")
     if "ai/raw/declared.json" in files:
         try:
             old = json.loads(show(base, "ai/raw/declared.json") or "{}")

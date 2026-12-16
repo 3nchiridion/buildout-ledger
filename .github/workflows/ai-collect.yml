@@ -1,15 +1,18 @@
-# The AI Buildout Ledger's collector (loop approved by Derek, 15 Dec 2026; the schedule waits for his yes).
-# Reads SEC EDGAR, SEC XBRL, company newsroom feeds, the Federal Register and USAspending for entities already on the
-# map, keyless, and commits raw snapshots plus a digest of what is new to the `ai-collect` branch only.
+# The AI Buildout Ledger's collector and self-audit (loop approved by Derek on 15 Dec 2026; he said "Turn it on" the
+# same day, so the schedule is on from the merge of this file).
+# Reads SEC EDGAR, SEC XBRL, company newsroom feeds, the Federal Register, USAspending and Hugging Face for entities
+# already on the map, keyless, then re-audits a batch of older rows (ai/tools/audit.py), and commits raw snapshots,
+# a digest of what is new and the audit to the `ai-collect` branch only. The first run looks back to the last published
+# run (registry backfill_since), so it fills the hole since 14 Nov 2026 by itself.
 # It never touches main or the site and spends no model tokens. Public repo + standard runner = no Actions charge.
 name: AI collector
 on:
-  # schedule:
-  #   - cron: "15 22 * * *"   # 22:15 UTC (5:15 PM ET), after most US filings and releases; turn on with Derek's yes
+  schedule:
+    - cron: "15 22 * * *"   # 22:15 UTC (5:15 PM ET), after most US filings and releases
   workflow_dispatch:
     inputs:
       lookback_days:
-        description: "Days back to look (3 normally; 35 to backfill since the last published run)"
+        description: "Days back to look (3 normally; a read's first run already looks back to the last published run)"
         required: false
         default: "3"
   push:
@@ -48,6 +51,14 @@ jobs:
         run: |
           python3 ai/collect/collector.py ai/collect/registry.json ai/raw/declared.json ai/raw/xbrl_facts.csv \
             "$RUNNER_TEMP/c/state.json" "$RUNNER_TEMP/c/snapshots" --lookback "${{ github.event.inputs.lookback_days || '3' }}"
+      - name: Audit older records
+        if: always()
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+        run: |
+          RUN_DIR=$(ls -d "$RUNNER_TEMP"/c/snapshots/*/ | sort | tail -1)
+          python3 ai/tools/audit.py ai/raw/declared.json ai/ledger.json ai/collect/registry.json ai/collect/coverage.json \
+            ai/collect/processed.json "$RUNNER_TEMP/c" "$RUN_DIR" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Commit snapshots to the ai-collect branch
         if: always()
         run: |
