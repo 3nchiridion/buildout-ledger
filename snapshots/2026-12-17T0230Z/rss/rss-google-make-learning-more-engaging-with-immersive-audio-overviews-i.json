@@ -1,0 +1,21 @@
+{
+ "item": {
+  "id": "rss:rss-google:https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+  "kind": "newsroom",
+  "entities": [
+   "google",
+   "gemini",
+   "tpu"
+  ],
+  "grade": "announced",
+  "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+  "date": "2026-12-16",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+  "feed": "https://blog.google/rss/"
+ },
+ "fetched_at": "2026-12-17T02:47:57+00:00",
+ "request": "https://blog.google/rss/",
+ "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+ "page_text": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.\n\nKelly Lau-Kee\n\nGroup Product Manager, Gemini Notebook\n\nDec 16, 2026\n\nToday, we\u2019re introducing Immersive Audio Overviews in beta for one of Gemini Notebook\u2019s most popular features. Our classic Deep Dive and Brief formats will continue to be available.\n\nPeople have created more than 250 million Audio Overviews to learn and understand their most personal and complex topics. With this new immersive format, you can customize your own experience with music, sound effects, and multiple speakers, languages, and accents.\n\nNotebook will suggest formats based on your sources to help get you started, or you can make your own and tailor it to how you learn best. Turn your vocabulary notes into a language lesson, a dense report into a crisp explainer, or your class notes into a rich documentary.\n\nThis Audio Overview format is rolling out in the coming weeks on web and mobile to eligible consumer, Workspace, and Education accounts (for users 18 and older).\n\nTry it out and share your feedback with us on X or Discord.\n\n Posted in:\n\n Related stories\n\n Gemini Notebook\n\n Raising the bar on quality in Gemini Notebook\n\n By\n\n Anuja Agrawal\n\n & \n Rahul Nagurtha\n\n Gemini Notebook\n\n Create comics with Gemini Notebook.\n\n Gemini Notebook\n\n Transform notes, research, and sources into interactive sites with Gemini Notebook.\n\n By\n\n Maria Ines Aranguren\n\n Android\n\n Gemini Intelligence: New features, on more devices\n\n By\n\n Karthik Thirumalai",
+ "page_status": 200
+}

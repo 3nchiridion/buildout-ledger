@@ -1,0 +1,85 @@
+{
+ "run": "2026-12-17T0230Z",
+ "date": "2026-12-17",
+ "run_at": "2026-12-17T02:48:07+00:00",
+ "since": "2026-12-14",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 4,
+ "failed_reads": [
+  "sec:amazon",
+  "sec:broadcom",
+  "sec:coreweave",
+  "sec:google",
+  "sec:meta",
+  "sec:microsoft",
+  "sec:nvidia",
+  "sec:oracle",
+  "xbrl"
+ ],
+ "log": [
+  "sec_tickers: ticker file unreadable (None): Expecting value: line 1 column 1 (char 0)"
+ ],
+ "items": [
+  {
+   "id": "rss:rss-google:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "date": "2026-12-16",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-17T0230Z/rss/rss-google-pushing-the-frontier-of-natural-conversations-with-gemini-li.json"
+  },
+  {
+   "id": "rss:rss-google:https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+   "date": "2026-12-16",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-17T0230Z/rss/rss-google-make-learning-more-engaging-with-immersive-audio-overviews-i.json"
+  },
+  {
+   "id": "rss:rss-google:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "date": "2026-12-16",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-17T0230Z/rss/rss-google-advancing-frontier-cyber-defense-with-gemini-titanium.json"
+  },
+  {
+   "id": "rss:rss-google:https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "Drive more ROI in 2027 with December\u2019s Google Marketing Platform Drop",
+   "date": "2026-12-16",
+   "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-17T0230Z/rss/rss-google-drive-more-roi-in-2027-with-december-s-google-marketing-plat.json"
+  }
+ ]
+}
