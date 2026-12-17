@@ -1,0 +1,55 @@
+{
+ "id": "buidl-solana",
+ "token": "buidl",
+ "chain": "solana",
+ "kind": "solana_spl",
+ "address": "GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+ "fetched_at": "2026-12-17T07:40:42+00:00",
+ "explorer_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+ "address_source": {
+  "title": "Securitize release, BlackRock and Securitize Debut New BUIDL Share Class on Solana Network, 25 Mar 2025 (PR Newswire)",
+  "url": "https://www.prnewswire.com/news-releases/blackrock-and-securitize-debut-new-buidl-share-class-on-solana-network-302410160.html"
+ },
+ "value_rule": {
+  "type": "usd_per_token",
+  "usd": 1
+ },
+ "calls": [
+  {
+   "request": {
+    "url": "https://api.mainnet-beta.solana.com",
+    "method": "POST",
+    "body": {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "method": "getTokenSupply",
+     "params": [
+      "GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+      {
+       "commitment": "finalized"
+      }
+     ]
+    }
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "Date": "Thu, 17 Dec 2026 07:40:42 GMT",
+     "Content-Type": "application/json; charset=utf-8"
+    },
+    "text": "{\"jsonrpc\":\"2.0\",\"result\":{\"context\":{\"apiVersion\":\"4.5.0\",\"slot\":482525046},\"value\":{\"amount\":\"365780181700000\",\"decimals\":6,\"uiAmount\":365780181.7,\"uiAmountString\":\"365780181.7\"}},\"id\":1}\n"
+   }
+  }
+ ],
+ "parsed": {
+  "raw_supply": "365780181700000",
+  "decimals": 6,
+  "at": {
+   "slot": 482525046
+  },
+  "supply_text": "365780181.700000",
+  "supply": 365780181.7
+ },
+ "ok": true,
+ "value_usd": 365780181.7
+}
