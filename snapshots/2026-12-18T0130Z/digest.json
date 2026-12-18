@@ -1,0 +1,69 @@
+{
+ "run": "2026-12-18T0130Z",
+ "date": "2026-12-18",
+ "run_at": "2026-12-18T01:48:15+00:00",
+ "since": "2026-12-15",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 3,
+ "failed_reads": [
+  "sec:amazon",
+  "sec:broadcom",
+  "sec:coreweave",
+  "sec:google",
+  "sec:meta",
+  "sec:microsoft",
+  "sec:nvidia",
+  "sec:oracle",
+  "xbrl"
+ ],
+ "log": [
+  "sec_tickers: ticker file unreadable (None): Expecting value: line 1 column 1 (char 0)"
+ ],
+ "items": [
+  {
+   "id": "rss:rss-openai:https://openai.com/index/global-post-election-report",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "Global post-election report",
+   "date": "2026-12-17",
+   "url": "https://openai.com/index/global-post-election-report",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-18T0130Z/rss/rss-openai-global-post-election-report.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/business/customer-stories/perfectted",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "PerfectTed is making AI everyone\u2019s advantage",
+   "date": "2026-12-17",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-18T0130Z/rss/rss-openai-perfectted-is-making-ai-everyone-s-advantage.json"
+  },
+  {
+   "id": "fr:2026-25689",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-12-17",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25689/combined-notice-of-filings-1",
+   "term": "large load interconnection",
+   "snapshot": "snapshots/2026-12-18T0130Z/fr/2026-25689.json"
+  }
+ ]
+}

@@ -59,7 +59,37 @@
 "flow:f-fluidstack-terawulf": "2026-12-17",
 "flow:f-goog-aep": "2026-12-17",
 "flow:f-goog-anth-equity": "2026-12-17",
-"flow:f-goog-avgo": "2026-12-17"
+"flow:f-goog-avgo": "2026-12-17",
+"flow:f-goog-brookfield": "2026-12-18",
+"flow:f-goog-cfs": "2026-12-18",
+"flow:f-goog-cipher": "2026-12-18",
+"flow:f-goog-intersect": "2026-12-18",
+"flow:f-goog-kairos": "2026-12-18",
+"flow:f-goog-nextera": "2026-12-18",
+"flow:f-goog-spacex": "2026-12-18",
+"flow:f-goog-terawulf": "2026-12-18",
+"flow:f-goog-waymo": "2026-12-18",
+"flow:f-humain-amd": "2026-12-18",
+"flow:f-humain-nvda": "2026-12-18",
+"flow:f-hyperion-plant": "2026-12-18",
+"flow:f-inte-figure": "2026-12-18",
+"flow:f-meta-amd": "2026-12-18",
+"flow:f-meta-crwv": "2026-12-18",
+"flow:f-meta-entergy": "2026-12-18",
+"flow:f-meta-goog-tpu": "2026-12-18",
+"flow:f-meta-hyperion": "2026-12-18",
+"flow:f-meta-nebius": "2026-12-18",
+"flow:f-meta-nextera": "2026-12-18",
+"flow:f-meta-nvda": "2026-12-18",
+"flow:f-meta-oklo": "2026-12-18",
+"flow:f-meta-terrapower": "2026-12-18",
+"flow:f-meta-vistra": "2026-12-18",
+"flow:f-mgx-aip": "2026-12-18",
+"flow:f-mgx-anth": "2026-12-18",
+"flow:f-micr-wayve": "2026-12-18",
+"flow:f-microsoft-aip": "2026-12-18",
+"flow:f-msft-anth-equity": "2026-12-18",
+"flow:f-msft-iren": "2026-12-18"
 },
 "dead": {
 "https://investor.asml.com/news-releases/news-release-details/asml-mistral-ai-enter-strategic-partnership": 1,
@@ -67,6 +97,8 @@
 "https://www.businesswire.com/news/home/20260720395324/en/": 1,
 "https://www.constellationr.com/node/41173": 1,
 "https://www.eweek.com/news/anthropic-965b-valuation-claude-ai-startup/": 1,
-"https://www.tipranks.com/news/the-fly/cipher-mining-signs-168-mw-10-year-ai-hosting-agreement-with-fluidstack-thefly": 1
+"https://www.finanzen.net/nachricht/aktien/humain-expands-strategic-partnership-with-nvidia-advancing-global-ai-infrastructure-with-xai-global-ai-and-aws-at-the-u-s-saudi-investment-forum-15293495": 1,
+"https://www.gasprocessingnews.com/news/2025/08/entergy-to-build-gas-plants-for-metas-ai-data-center": 1,
+"https://www.tipranks.com/news/the-fly/cipher-mining-signs-168-mw-10-year-ai-hosting-agreement-with-fluidstack-thefly": 2
 }
 }
