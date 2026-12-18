@@ -1,0 +1,51 @@
+{
+ "id": "jltxx-solana",
+ "token": "jltxx",
+ "chain": "solana",
+ "kind": "solana_spl",
+ "address": "J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+ "fetched_at": "2026-12-18T07:01:51+00:00",
+ "explorer_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+ "address_source": {
+  "title": "J.P. Morgan Asset Management release, Expands Access to Its Tokenized Money Market Funds on Solana, 22 Oct 2026",
+  "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-asset-management-expands-access-to-tokenized-money-market-funds-solana/"
+ },
+ "value_rule": null,
+ "calls": [
+  {
+   "request": {
+    "url": "https://api.mainnet-beta.solana.com",
+    "method": "POST",
+    "body": {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "method": "getTokenSupply",
+     "params": [
+      "J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+      {
+       "commitment": "finalized"
+      }
+     ]
+    }
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "Date": "Fri, 18 Dec 2026 07:01:51 GMT",
+     "Content-Type": "application/json; charset=utf-8"
+    },
+    "text": "{\"jsonrpc\":\"2.0\",\"result\":{\"context\":{\"apiVersion\":\"4.5.1\",\"slot\":482914006},\"value\":{\"amount\":\"67866260333\",\"decimals\":2,\"uiAmount\":678662603.33,\"uiAmountString\":\"678662603.33\"}},\"id\":1}\n"
+   }
+  }
+ ],
+ "parsed": {
+  "raw_supply": "67866260333",
+  "decimals": 2,
+  "at": {
+   "slot": 482914006
+  },
+  "supply_text": "678662603.33",
+  "supply": 678662603.33
+ },
+ "ok": true
+}

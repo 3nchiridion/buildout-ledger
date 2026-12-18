@@ -1,0 +1,43 @@
+{
+ "id": "usdc-ethereum",
+ "token": "usdc",
+ "chain": "ethereum",
+ "kind": "blockscout_v2",
+ "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+ "fetched_at": "2026-12-18T07:01:35+00:00",
+ "explorer_url": "https://eth.blockscout.com/token/0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+ "address_source": {
+  "title": "Address already on the ledger (on-chain reading since 14 Nov 2026); checked by the verifier",
+  "url": "https://buildoutledger.com/tokenization/"
+ },
+ "value_rule": {
+  "type": "usd_per_token",
+  "usd": 1
+ },
+ "calls": [
+  {
+   "request": {
+    "url": "https://eth.blockscout.com/api/v2/tokens/0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "method": "GET",
+    "body": null
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "Date": "Fri, 18 Dec 2026 07:01:36 GMT",
+     "Content-Type": "application/json; charset=utf-8"
+    },
+    "text": "{\"address_hash\":\"0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48\",\"burn_address_balances\":[{\"address_hash\":\"0x000000000000000000000000000000000000dEaD\",\"value\":\"57670836558\"}],\"burned_supply\":null,\"calculated_circulating_supply\":null,\"circulating_market_cap\":\"69333451910\",\"circulating_supply\":\"69374704842.13008\",\"decimals\":\"6\",\"exchange_rate\":\"0.999404\",\"holders_count\":\"9654490\",\"icon_url\":\"https://raw.githubusercontent.com/ulyanas/frontend-configs/add-usdc-eurc-latest-token-icons/configs/token-icons/USDC_latest.svg\",\"name\":\"USDC\",\"new_ui_multiplier\":null,\"reputation\":\"ok\",\"symbol\":\"USDC\",\"total_supply\":\"46580009960914353\",\"type\":\"ERC-20\",\"ui_multiplier\":null,\"ui_multiplier_effective_at\":null,\"volume_24h\":\"15623582012\"}"
+   }
+  }
+ ],
+ "parsed": {
+  "raw_supply": "46580009960914353",
+  "decimals": "6",
+  "holders": "9654490",
+  "supply_text": "46580009960.914353",
+  "supply": 46580009960.91435
+ },
+ "ok": true,
+ "value_usd": 46580009960.91
+}

@@ -1,0 +1,43 @@
+{
+ "id": "rlusd-ethereum",
+ "token": "rlusd",
+ "chain": "ethereum",
+ "kind": "blockscout_v2",
+ "address": "0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD",
+ "fetched_at": "2026-12-18T07:01:40+00:00",
+ "explorer_url": "https://eth.blockscout.com/token/0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD",
+ "address_source": {
+  "title": "Address already on the ledger (on-chain reading since 14 Nov 2026); checked by the verifier",
+  "url": "https://buildoutledger.com/tokenization/"
+ },
+ "value_rule": {
+  "type": "usd_per_token",
+  "usd": 1
+ },
+ "calls": [
+  {
+   "request": {
+    "url": "https://eth.blockscout.com/api/v2/tokens/0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD",
+    "method": "GET",
+    "body": null
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "Date": "Fri, 18 Dec 2026 07:01:40 GMT",
+     "Content-Type": "application/json; charset=utf-8"
+    },
+    "text": "{\"address_hash\":\"0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD\",\"burn_address_balances\":[{\"address_hash\":\"0x0000000000000000000000000000000000000000\",\"value\":\"0\"},{\"address_hash\":\"0x000000000000000000000000000000000000dEaD\",\"value\":\"445753107158213941\"}],\"burned_supply\":\"445753107158213941\",\"calculated_circulating_supply\":\"2209196559627832341420196465\",\"circulating_market_cap\":\"2952039094\",\"circulating_supply\":\"2953187676.10229\",\"decimals\":\"18\",\"exchange_rate\":\"0.999611\",\"holders_count\":\"13667\",\"icon_url\":\"https://assets.coingecko.com/coins/images/39651/small/RLUSD_200x200_%281%29.png?1727376633\",\"name\":\"Ripple USD\",\"new_ui_multiplier\":null,\"reputation\":\"ok\",\"symbol\":\"RLUSD\",\"total_supply\":\"2209196560073585448578410406\",\"type\":\"ERC-20\",\"ui_multiplier\":null,\"ui_multiplier_effective_at\":null,\"volume_24h\":\"484334209\"}"
+   }
+  }
+ ],
+ "parsed": {
+  "raw_supply": "2209196560073585448578410406",
+  "decimals": "18",
+  "holders": "13667",
+  "supply_text": "2209196560.073585448578410406",
+  "supply": 2209196560.0735855
+ },
+ "ok": true,
+ "value_usd": 2209196560.07
+}
