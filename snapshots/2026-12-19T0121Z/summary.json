@@ -1,0 +1,209 @@
+{
+ "run": "2026-12-19T0121Z",
+ "date": "2026-12-19",
+ "run_at": "2026-12-19T01:39:29+00:00",
+ "since": "2026-12-16",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 10,
+ "failed_reads": [
+  "sec:amazon",
+  "sec:broadcom",
+  "sec:coreweave",
+  "sec:google",
+  "sec:meta",
+  "sec:microsoft",
+  "sec:nvidia",
+  "sec:oracle",
+  "xbrl"
+ ],
+ "log": [
+  "sec_tickers: ticker file unreadable (None): Expecting value: line 1 column 1 (char 0)"
+ ],
+ "reads": [
+  {
+   "id": "sec:amazon",
+   "ok": false,
+   "error": "RuntimeError: submissions 0001018724: HTTP None",
+   "since": "2026-11-14"
+  },
+  {
+   "id": "sec:broadcom",
+   "ok": false,
+   "error": "RuntimeError: submissions 0001730168: HTTP None",
+   "since": "2026-11-14"
+  },
+  {
+   "id": "sec:coreweave",
+   "ok": false,
+   "error": "RuntimeError: submissions 0001769628: HTTP None",
+   "since": "2026-11-14"
+  },
+  {
+   "id": "sec:google",
+   "ok": false,
+   "error": "RuntimeError: submissions 0001652044: HTTP None",
+   "since": "2026-11-14"
+  },
+  {
+   "id": "sec:meta",
+   "ok": false,
+   "error": "RuntimeError: submissions 0001326801: HTTP None",
+   "since": "2026-11-14"
+  },
+  {
+   "id": "sec:microsoft",
+   "ok": false,
+   "error": "RuntimeError: submissions 0000789019: HTTP None",
+   "since": "2026-11-14"
+  },
+  {
+   "id": "sec:nvidia",
+   "ok": false,
+   "error": "RuntimeError: submissions 0001045810: HTTP None",
+   "since": "2026-11-14"
+  },
+  {
+   "id": "sec:oracle",
+   "ok": false,
+   "error": "RuntimeError: submissions 0001341439: HTTP None",
+   "since": "2026-11-14"
+  },
+  {
+   "id": "xbrl",
+   "ok": false,
+   "new": 0,
+   "errors": [
+    "amazon|FinanceLeaseLiability: HTTP None",
+    "amazon|LongTermDebt: HTTP None",
+    "amazon|NetCashProvidedByUsedInOperatingActivities: HTTP None",
+    "amazon|OperatingLeaseLiability: HTTP None",
+    "amazon|PaymentsForRepurchaseOfCommonStock: HTTP None",
+    "amazon|PaymentsToAcquireProductiveAssets: HTTP None",
+    "amazon|ProceedsFromIssuanceOfLongTermDebt: HTTP None",
+    "amazon|ProceedsFromIssuanceOfSeniorLongTermDebt: HTTP None",
+    "amazon|UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount: HTTP None",
+    "broadcom|FinanceLeaseLiability: HTTP None",
+    "broadcom|LongTermDebt: HTTP None",
+    "broadcom|NetCashProvidedByUsedInOperatingActivities: HTTP None",
+    "broadcom|OperatingLeaseLiability: HTTP None",
+    "broadcom|PaymentsForRepurchaseOfCommonStock: HTTP None",
+    "broadcom|ProceedsFromIssuanceOfLongTermDebt: HTTP None",
+    "broadcom|ProceedsFromIssuanceOfSeniorLongTermDebt: HTTP None",
+    "broadcom|RevenueRemainingPerformanceObligation: HTTP None",
+    "broadcom|UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount: HTTP None",
+    "coreweave|FinanceLeaseLiability: HTTP None",
+    "coreweave|LongTermDebt: HTTP None",
+    "coreweave|NetCashProvidedByUsedInOperatingActivities: HTTP None",
+    "coreweave|OperatingLeaseLiability: HTTP None",
+    "coreweave|PaymentsForRepurchaseOfCommonStock: HTTP None",
+    "coreweave|PaymentsToAcquirePropertyPlantAndEquipment: HTTP None",
+    "coreweave|ProceedsFromIssuanceOfLongTermDebt: HTTP None",
+    "coreweave|ProceedsFromIssuanceOfSeniorLongTermDebt: HTTP None",
+    "coreweave|RevenueRemainingPerformanceObligation: HTTP None",
+    "coreweave|UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount: HTTP None",
+    "google|FinanceLeaseLiability: HTTP None",
+    "google|LongTermDebt: HTTP None",
+    "google|NetCashProvidedByUsedInOperatingActivities: HTTP None",
+    "google|OperatingLeaseLiability: HTTP None",
+    "google|PaymentsForRepurchaseOfCommonStock: HTTP None",
+    "google|PaymentsToAcquirePropertyPlantAndEquipment: HTTP None",
+    "google|ProceedsFromIssuanceOfLongTermDebt: HTTP None",
+    "google|ProceedsFromIssuanceOfSeniorLongTermDebt: HTTP None",
+    "google|RevenueRemainingPerformanceObligation: HTTP None",
+    "google|UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount: HTTP None",
+    "meta|FinanceLeaseLiability: HTTP None",
+    "meta|LongTermDebt: HTTP None",
+    "meta|NetCashProvidedByUsedInOperatingActivities: HTTP None",
+    "meta|OperatingLeaseLiability: HTTP None",
+    "meta|PaymentsForRepurchaseOfCommonStock: HTTP None",
+    "meta|PaymentsToAcquirePropertyPlantAndEquipment: HTTP None",
+    "meta|ProceedsFromIssuanceOfLongTermDebt: HTTP None",
+    "meta|ProceedsFromIssuanceOfSeniorLongTermDebt: HTTP None",
+    "meta|UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount: HTTP None",
+    "microsoft|FinanceLeaseLiability: HTTP None",
+    "microsoft|LongTermDebt: HTTP None",
+    "microsoft|NetCashProvidedByUsedInOperatingActivities: HTTP None",
+    "microsoft|OperatingLeaseLiability: HTTP None",
+    "microsoft|PaymentsForRepurchaseOfCommonStock: HTTP None",
+    "microsoft|PaymentsToAcquirePropertyPlantAndEquipment: HTTP None",
+    "microsoft|ProceedsFromIssuanceOfLongTermDebt: HTTP None",
+    "microsoft|ProceedsFromIssuanceOfSeniorLongTermDebt: HTTP None",
+    "microsoft|RevenueRemainingPerformanceObligation: HTTP None",
+    "microsoft|UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount: HTTP None",
+    "nvidia|FinanceLeaseLiability: HTTP None",
+    "nvidia|LongTermDebt: HTTP None",
+    "nvidia|NetCashProvidedByUsedInOperatingActivities: HTTP None",
+    "nvidia|OperatingLeaseLiability: HTTP None",
+    "nvidia|PaymentsForRepurchaseOfCommonStock: HTTP None",
+    "nvidia|PaymentsToAcquireBusinessesNetOfCashAcquired: HTTP None",
+    "nvidia|PaymentsToAcquireEquitySecuritiesFvNi: HTTP None",
+    "nvidia|PaymentsToAcquireOtherInvestments: HTTP None",
+    "nvidia|PaymentsToAcquireProductiveAssets: HTTP None",
+    "nvidia|ProceedsFromIssuanceOfLongTermDebt: HTTP None",
+    "nvidia|ProceedsFromIssuanceOfSeniorLongTermDebt: HTTP None",
+    "nvidia|Revenues: HTTP None",
+    "nvidia|UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount: HTTP None",
+    "oracle|FinanceLeaseLiability: HTTP None",
+    "oracle|LongTermDebt: HTTP None",
+    "oracle|NetCashProvidedByUsedInOperatingActivities: HTTP None",
+    "oracle|OperatingLeaseLiability: HTTP None",
+    "oracle|PaymentsForRepurchaseOfCommonStock: HTTP None",
+    "oracle|PaymentsToAcquirePropertyPlantAndEquipment: HTTP None",
+    "oracle|ProceedsFromIssuanceOfLongTermDebt: HTTP None",
+    "oracle|ProceedsFromIssuanceOfSeniorLongTermDebt: HTTP None",
+    "oracle|RevenueRemainingPerformanceObligation: HTTP None",
+    "oracle|UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount: HTTP None"
+   ]
+  },
+  {
+   "id": "rss-openai",
+   "ok": true,
+   "new": 6,
+   "since": "2026-12-16",
+   "first_run": false
+  },
+  {
+   "id": "rss-nvidia",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-16",
+   "first_run": false
+  },
+  {
+   "id": "rss-google",
+   "ok": true,
+   "new": 1,
+   "since": "2026-12-16",
+   "first_run": false
+  },
+  {
+   "id": "rss-microsoft",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-16",
+   "first_run": false
+  },
+  {
+   "id": "fr-ai-infra",
+   "ok": true,
+   "new": 1,
+   "since": "2026-12-16",
+   "first_run": false
+  },
+  {
+   "id": "usa-awards-tracked",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-16",
+   "first_run": false
+  },
+  {
+   "id": "hf-open-weights",
+   "ok": true,
+   "new": 2,
+   "since": "2026-12-16",
+   "first_run": false
+  }
+ ]
+}

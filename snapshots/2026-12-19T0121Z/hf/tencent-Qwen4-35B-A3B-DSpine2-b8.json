@@ -1,0 +1,71 @@
+{
+ "item": {
+  "id": "hf:tencent/Qwen4-35B-A3B-DSpine2-b8",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "tencent",
+  "grade": "announced",
+  "title": "tencent/Qwen4-35B-A3B-DSpine2-b8 (text-generation)",
+  "date": "2026-12-17",
+  "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8",
+  "request": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-19T01:39:29+00:00",
+ "request": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b23cb1cc5a925ba1836f2c3",
+  "id": "tencent/Qwen4-35B-A3B-DSpine2-b8",
+  "author": "tencent",
+  "gated": false,
+  "lastModified": "2026-12-18T11:44:33.000Z",
+  "likes": 17,
+  "private": false,
+  "sha": "52c91fbb36fb9e9e6de6300869b931fd9b18c97e",
+  "downloads": 14,
+  "tags": [
+   "safetensors",
+   "qwen3",
+   "dspine",
+   "dspine2",
+   "speculative-decoding",
+   "draft-model",
+   "sglang",
+   "text-generation",
+   "license:apache-2.0",
+   "region:us"
+  ],
+  "pipeline_tag": "text-generation",
+  "createdAt": "2026-12-17T11:44:28.000Z",
+  "modelId": "tencent/Qwen4-35B-A3B-DSpine2-b8",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "LICENSE.txt"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "comparison_by_context.png"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "export_manifest.json"
+   },
+   {
+    "rfilename": "generation_config.json"
+   },
+   {
+    "rfilename": "model.safetensors"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   }
+  ]
+ }
+}
