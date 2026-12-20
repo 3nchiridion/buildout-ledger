@@ -1,4 +1,10 @@
 {
  "about": "Collector runs (folders on the ai-collect branch) that a daily run has already read. Written by the run, read by ai/tools/publish_run.sh and .github/workflows/ai-run.yml.",
- "processed": []
+ "processed": [
+  "2026-12-16T1339Z",
+  "2026-12-17T0230Z",
+  "2026-12-18T0130Z",
+  "2026-12-19T0121Z",
+  "2026-12-20T0101Z"
+ ]
 }
