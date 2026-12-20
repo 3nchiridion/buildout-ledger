@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-11-14",
+ "as_of": "2026-12-20",
  "schema": {
   "grades": {
    "filed": "Regulatory filing (SEC XBRL)",
@@ -5478,18 +5478,18 @@
    "payee": "plant",
    "type": "capex",
    "status": "cash_moved",
-   "amount_usd": 75660000000,
+   "amount_usd": 94452000000,
    "amount_qualifier": "trailing four quarters",
-   "date": "2026-09-11",
-   "available": "2026-09-11",
-   "as_of": "2026-08-31",
+   "date": "2026-12-15",
+   "available": "2026-12-15",
+   "as_of": "2026-11-30",
    "grade": "filed",
    "definition": "Capital expenditures (cash-flow statement).",
-   "source_title": "SEC XBRL, 10-Q 0001193125-26-389274",
+   "source_title": "SEC XBRL, 10-Q 0001193125-26-497485",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
    "level": "map",
    "derived": true,
-   "derivation": "sum of observations o-oracle-capex-2025-11-30, o-oracle-capex-2026-02-28, o-oracle-capex-2026-05-31, o-oracle-capex-2026-08-31",
+   "derivation": "sum of observations o-oracle-capex-2026-02-28, o-oracle-capex-2026-05-31, o-oracle-capex-2026-08-31, o-oracle-capex-2026-11-30",
    "title": "Oracle capital spending",
    "label": "Capex, last 4 qtrs",
    "history": [
@@ -5527,6 +5527,13 @@
      "as_of": "2026-08-31",
      "amount_qualifier": "trailing four quarters",
      "source_title": "SEC XBRL, 10-Q 0001193125-26-389274"
+    },
+    {
+     "available": "2026-12-15",
+     "amount_usd": 94452000000,
+     "as_of": "2026-11-30",
+     "amount_qualifier": "trailing four quarters",
+     "source_title": "SEC XBRL, 10-Q 0001193125-26-497485"
     }
    ]
   },
@@ -5536,18 +5543,18 @@
    "payee": "plant",
    "type": "capex",
    "status": "cash_moved",
-   "amount_usd": 7354000000,
+   "amount_usd": 10140000000,
    "amount_qualifier": "trailing four quarters",
-   "date": "2026-08-26",
-   "available": "2026-08-26",
-   "as_of": "2026-07-26",
+   "date": "2026-12-09",
+   "available": "2026-12-09",
+   "as_of": "2026-10-25",
    "grade": "filed",
    "definition": "Purchases related to property and equipment and intangible assets (cash-flow statement).",
-   "source_title": "SEC XBRL, 10-Q 0001045810-26-000075",
+   "source_title": "SEC XBRL, 10-Q 0001045810-26-000101",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsToAcquireProductiveAssets.json",
    "level": "map",
    "derived": true,
-   "derivation": "sum of observations o-nvidia-capex-2025-10-26, o-nvidia-capex-2026-01-25, o-nvidia-capex-2026-04-26, o-nvidia-capex-2026-07-26",
+   "derivation": "sum of observations o-nvidia-capex-2026-01-25, o-nvidia-capex-2026-04-26, o-nvidia-capex-2026-07-26, o-nvidia-capex-2026-10-25",
    "title": "Nvidia capital spending",
    "label": "Capex, last 4 qtrs",
    "history": [
@@ -5592,6 +5599,13 @@
      "as_of": "2026-07-26",
      "amount_qualifier": "trailing four quarters",
      "source_title": "SEC XBRL, 10-Q 0001045810-26-000075"
+    },
+    {
+     "available": "2026-12-09",
+     "amount_usd": 10140000000,
+     "as_of": "2026-10-25",
+     "amount_qualifier": "trailing four quarters",
+     "source_title": "SEC XBRL, 10-Q 0001045810-26-000101"
     }
    ]
   },
@@ -5745,18 +5759,18 @@
    "payee": "plant",
    "type": "capex",
    "status": "cash_moved",
-   "amount_usd": 20565649000,
+   "amount_usd": 27618000000,
    "amount_qualifier": "trailing four quarters",
-   "date": "2026-08-12",
-   "available": "2026-08-12",
-   "as_of": "2026-06-30",
+   "date": "2026-11-12",
+   "available": "2026-11-12",
+   "as_of": "2026-09-30",
    "grade": "filed",
    "definition": "Purchases of property and equipment (cash-flow statement).",
-   "source_title": "SEC XBRL, 10-Q 0001769628-26-000366",
+   "source_title": "SEC XBRL, 10-Q 0001769628-26-000465",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001769628/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
    "level": "map",
    "derived": true,
-   "derivation": "sum of observations o-coreweave-capex-2025-09-30, o-coreweave-capex-2025-12-31, o-coreweave-capex-2026-03-31, o-coreweave-capex-2026-06-30",
+   "derivation": "sum of observations o-coreweave-capex-2025-12-31, o-coreweave-capex-2026-03-31, o-coreweave-capex-2026-06-30, o-coreweave-capex-2026-09-30",
    "title": "CoreWeave capital spending",
    "label": "Capex, last 4 qtrs",
    "history": [
@@ -5801,6 +5815,13 @@
      "as_of": "2026-06-30",
      "amount_qualifier": "trailing four quarters",
      "source_title": "SEC XBRL, 10-Q 0001769628-26-000366"
+    },
+    {
+     "available": "2026-11-12",
+     "amount_usd": 27618000000,
+     "as_of": "2026-09-30",
+     "amount_qualifier": "trailing four quarters",
+     "source_title": "SEC XBRL, 10-Q 0001769628-26-000465"
     }
    ]
   },
@@ -5810,14 +5831,14 @@
    "payee": "oracle",
    "type": "debt",
    "status": "cash_moved",
-   "amount_usd": 46093000000,
-   "amount_qualifier": "fiscal year to 2026-05-31",
-   "date": "2026-06-22",
-   "available": "2026-06-22",
-   "as_of": "2026-05-31",
+   "amount_usd": 9951000000,
+   "amount_qualifier": "fiscal year to 2026-11-30",
+   "date": "2026-12-15",
+   "available": "2026-12-15",
+   "as_of": "2026-11-30",
    "grade": "filed",
    "definition": "Proceeds from issuing senior long-term debt (cash-flow statement), gross of repayments.",
-   "source_title": "SEC XBRL, 10-K 0001193125-26-277521",
+   "source_title": "SEC XBRL, 10-Q 0001193125-26-497485",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/ProceedsFromIssuanceOfSeniorLongTermDebt.json",
    "level": "map",
    "title": "Oracle borrows through senior notes",
@@ -5843,6 +5864,13 @@
      "as_of": "2026-05-31",
      "amount_qualifier": "fiscal year to 2026-05-31",
      "source_title": "SEC XBRL, 10-K 0001193125-26-277521"
+    },
+    {
+     "available": "2026-12-15",
+     "amount_usd": 9951000000,
+     "as_of": "2026-11-30",
+     "amount_qualifier": "fiscal year to 2026-11-30",
+     "source_title": "SEC XBRL, 10-Q 0001193125-26-497485"
     }
    ]
   }
@@ -5879,12 +5907,12 @@
    "derivation": null,
    "grade": "filed",
    "form": "10-Q",
-   "accn": "0001018724-25-000123",
-   "available": "2025-10-31",
-   "as_of": "2025-10-31",
+   "accn": "0001018724-26-000040",
+   "available": "2026-10-30",
+   "as_of": "2026-10-30",
    "definition": "Purchases of property and equipment, gross (cash-flow statement). Not net of proceeds from sales and incentives; excludes finance leases.",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/PaymentsToAcquireProductiveAssets.json",
-   "source_title": "SEC XBRL, 10-Q 0001018724-25-000123"
+   "source_title": "SEC XBRL, 10-Q 0001018724-26-000040"
   },
   {
    "id": "o-amazon-capex-2025-12-31",
@@ -5895,7 +5923,7 @@
    "period_end": "2025-12-31",
    "value_usd": 39522000000,
    "derived": true,
-   "derivation": "131819000000 (to 2025-12-31, 0001018724-26-000004) minus 92297000000 (to 2025-09-30, 0001018724-25-000123)",
+   "derivation": "131819000000 (to 2025-12-31, 0001018724-26-000004) minus 92297000000 (to 2025-09-30, 0001018724-26-000040)",
    "grade": "filed",
    "form": "10-K",
    "accn": "0001018724-26-000004",
@@ -6058,6 +6086,25 @@
    "source_title": "SEC XBRL, 10-Q 0001730168-26-000080"
   },
   {
+   "id": "o-broadcom-rpo-2026-11-01",
+   "subject": "broadcom",
+   "metric": "rpo",
+   "concept": "RevenueRemainingPerformanceObligation",
+   "period_start": null,
+   "period_end": "2026-11-01",
+   "value_usd": 186000000000,
+   "derived": false,
+   "derivation": null,
+   "grade": "filed",
+   "form": "10-K",
+   "accn": "0001730168-26-000094",
+   "available": "2026-12-16",
+   "as_of": "2026-12-16",
+   "definition": "Remaining performance obligations: contracted revenue not yet recognized, at period end.",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/RevenueRemainingPerformanceObligation.json",
+   "source_title": "SEC XBRL, 10-K 0001730168-26-000094"
+  },
+  {
    "id": "o-coreweave-capex-2025-03-31",
    "subject": "coreweave",
    "metric": "capex",
@@ -6121,9 +6168,9 @@
    "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
    "period_start": "2025-10-01",
    "period_end": "2025-12-31",
-   "value_usd": 4059761000,
+   "value_usd": 4060000000,
    "derived": true,
-   "derivation": "10309000000 (to 2025-12-31, 0001769628-26-000104) minus 6249239000 (to 2025-09-30, 0001769628-25-000062)",
+   "derivation": "10309000000 (to 2025-12-31, 0001769628-26-000104) minus 6249000000 (to 2025-09-30, 0001769628-26-000465)",
    "grade": "filed",
    "form": "10-K",
    "accn": "0001769628-26-000104",
@@ -6170,6 +6217,25 @@
    "definition": "Purchases of property and equipment (cash-flow statement).",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001769628/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
    "source_title": "SEC XBRL, 10-Q 0001769628-26-000366"
+  },
+  {
+   "id": "o-coreweave-capex-2026-09-30",
+   "subject": "coreweave",
+   "metric": "capex",
+   "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "value_usd": 9441000000,
+   "derived": true,
+   "derivation": "23558000000 (to 2026-09-30, 0001769628-26-000465) minus 14117000000 (to 2026-06-30, 0001769628-26-000366)",
+   "grade": "filed",
+   "form": "10-Q",
+   "accn": "0001769628-26-000465",
+   "available": "2026-11-12",
+   "as_of": "2026-11-12",
+   "definition": "Purchases of property and equipment (cash-flow statement).",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001769628/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
+   "source_title": "SEC XBRL, 10-Q 0001769628-26-000465"
   },
   {
    "id": "o-coreweave-rpo-2025-06-30",
@@ -6267,6 +6333,25 @@
    "source_title": "SEC XBRL, 10-Q 0001769628-26-000366"
   },
   {
+   "id": "o-coreweave-rpo-2026-09-30",
+   "subject": "coreweave",
+   "metric": "rpo",
+   "concept": "RevenueRemainingPerformanceObligation",
+   "period_start": null,
+   "period_end": "2026-09-30",
+   "value_usd": 132300000000,
+   "derived": false,
+   "derivation": null,
+   "grade": "filed",
+   "form": "10-Q",
+   "accn": "0001769628-26-000465",
+   "available": "2026-11-12",
+   "as_of": "2026-11-12",
+   "definition": "Remaining performance obligations: contracted revenue not yet recognized, at period end.",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001769628/us-gaap/RevenueRemainingPerformanceObligation.json",
+   "source_title": "SEC XBRL, 10-Q 0001769628-26-000465"
+  },
+  {
    "id": "o-google-capex-2025-03-31",
    "subject": "google",
    "metric": "capex",
@@ -6332,7 +6417,7 @@
    "period_end": "2025-12-31",
    "value_usd": 27851000000,
    "derived": true,
-   "derivation": "91447000000 (to 2025-12-31, 0001652044-26-000018) minus 63596000000 (to 2025-09-30, 0001652044-25-000091)",
+   "derivation": "91447000000 (to 2025-12-31, 0001652044-26-000018) minus 63596000000 (to 2025-09-30, 0001652044-26-000084)",
    "grade": "filed",
    "form": "10-K",
    "accn": "0001652044-26-000018",
@@ -6579,7 +6664,7 @@
    "period_end": "2025-12-31",
    "value_usd": 21383000000,
    "derived": true,
-   "derivation": "69691000000 (to 2025-12-31, 0001628280-26-003942) minus 48308000000 (to 2025-09-30, 0001628280-25-047240)",
+   "derivation": "69691000000 (to 2025-12-31, 0001628280-26-003942) minus 48308000000 (to 2025-09-30, 0001628280-26-066773)",
    "grade": "filed",
    "form": "10-K",
    "accn": "0001628280-26-003942",
@@ -6696,12 +6781,12 @@
    "derivation": null,
    "grade": "filed",
    "form": "10-Q",
-   "accn": "0001193125-25-256321",
-   "available": "2025-10-29",
-   "as_of": "2025-10-29",
+   "accn": "0001193125-26-436133",
+   "available": "2026-10-28",
+   "as_of": "2026-10-28",
    "definition": "Cash paid for additions to property and equipment (cash-flow statement). Excludes assets acquired under finance leases.",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
-   "source_title": "SEC XBRL, 10-Q 0001193125-25-256321"
+   "source_title": "SEC XBRL, 10-Q 0001193125-26-436133"
   },
   {
    "id": "o-microsoft-capex-2025-12-31",
@@ -6940,7 +7025,7 @@
    "period_end": "2025-10-26",
    "value_usd": 1636000000,
    "derived": true,
-   "derivation": "4758000000 (to 2025-10-26, 0001045810-25-000230) minus 3122000000 (to 2025-07-27, 0001045810-25-000209)",
+   "derivation": "4758000000 (to 2025-10-26, 0001045810-25-000230) minus 3122000000 (to 2025-07-27, 0001045810-26-000075)",
    "grade": "filed",
    "form": "10-Q",
    "accn": "0001045810-25-000230",
@@ -6959,7 +7044,7 @@
    "period_end": "2026-01-25",
    "value_usd": 1284000000,
    "derived": true,
-   "derivation": "6042000000 (to 2026-01-25, 0001045810-26-000021) minus 4758000000 (to 2025-10-26, 0001045810-25-000230)",
+   "derivation": "6042000000 (to 2026-01-25, 0001045810-26-000021) minus 4758000000 (to 2025-10-26, 0001045810-26-000101)",
    "grade": "filed",
    "form": "10-K",
    "accn": "0001045810-26-000021",
@@ -7008,6 +7093,25 @@
    "source_title": "SEC XBRL, 10-Q 0001045810-26-000075"
   },
   {
+   "id": "o-nvidia-capex-2026-10-25",
+   "subject": "nvidia",
+   "metric": "capex",
+   "concept": "PaymentsToAcquireProductiveAssets",
+   "period_start": "2026-07-27",
+   "period_end": "2026-10-25",
+   "value_usd": 4422000000,
+   "derived": true,
+   "derivation": "8856000000 (to 2026-10-25, 0001045810-26-000101) minus 4434000000 (to 2026-07-26, 0001045810-26-000075)",
+   "grade": "filed",
+   "form": "10-Q",
+   "accn": "0001045810-26-000101",
+   "available": "2026-12-09",
+   "as_of": "2026-12-09",
+   "definition": "Purchases related to property and equipment and intangible assets (cash-flow statement).",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsToAcquireProductiveAssets.json",
+   "source_title": "SEC XBRL, 10-Q 0001045810-26-000101"
+  },
+  {
    "id": "o-nvidia-revenue-2025-07-27",
    "subject": "nvidia",
    "metric": "revenue",
@@ -7019,12 +7123,12 @@
    "derivation": null,
    "grade": "filed",
    "form": "10-Q",
-   "accn": "0001045810-25-000209",
-   "available": "2025-08-27",
-   "as_of": "2025-08-27",
+   "accn": "0001045810-26-000075",
+   "available": "2026-08-26",
+   "as_of": "2026-08-26",
    "definition": "Total revenue, all segments. Not data-center revenue alone.",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
-   "source_title": "SEC XBRL, 10-Q 0001045810-25-000209"
+   "source_title": "SEC XBRL, 10-Q 0001045810-26-000075"
   },
   {
    "id": "o-nvidia-revenue-2025-10-26",
@@ -7038,12 +7142,12 @@
    "derivation": null,
    "grade": "filed",
    "form": "10-Q",
-   "accn": "0001045810-25-000230",
-   "available": "2025-11-19",
-   "as_of": "2025-11-19",
+   "accn": "0001045810-26-000101",
+   "available": "2026-12-09",
+   "as_of": "2026-12-09",
    "definition": "Total revenue, all segments. Not data-center revenue alone.",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
-   "source_title": "SEC XBRL, 10-Q 0001045810-25-000230"
+   "source_title": "SEC XBRL, 10-Q 0001045810-26-000101"
   },
   {
    "id": "o-nvidia-revenue-2026-01-25",
@@ -7054,7 +7158,7 @@
    "period_end": "2026-01-25",
    "value_usd": 68127000000,
    "derived": true,
-   "derivation": "215938000000 (to 2026-01-25, 0001045810-26-000021) minus 147811000000 (to 2025-10-26, 0001045810-25-000230)",
+   "derivation": "215938000000 (to 2026-01-25, 0001045810-26-000021) minus 147811000000 (to 2025-10-26, 0001045810-26-000101)",
    "grade": "filed",
    "form": "10-K",
    "accn": "0001045810-26-000021",
@@ -7103,6 +7207,25 @@
    "source_title": "SEC XBRL, 10-Q 0001045810-26-000075"
   },
   {
+   "id": "o-nvidia-revenue-2026-10-25",
+   "subject": "nvidia",
+   "metric": "revenue",
+   "concept": "Revenues",
+   "period_start": "2026-07-27",
+   "period_end": "2026-10-25",
+   "value_usd": 115844000000,
+   "derived": false,
+   "derivation": null,
+   "grade": "filed",
+   "form": "10-Q",
+   "accn": "0001045810-26-000101",
+   "available": "2026-12-09",
+   "as_of": "2026-12-09",
+   "definition": "Total revenue, all segments. Not data-center revenue alone.",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
+   "source_title": "SEC XBRL, 10-Q 0001045810-26-000101"
+  },
+  {
    "id": "o-oracle-capex-2025-08-31",
    "subject": "oracle",
    "metric": "capex",
@@ -7114,12 +7237,12 @@
    "derivation": null,
    "grade": "filed",
    "form": "10-Q",
-   "accn": "0001193125-25-200095",
-   "available": "2025-09-10",
-   "as_of": "2025-09-10",
+   "accn": "0001193125-26-389274",
+   "available": "2026-09-11",
+   "as_of": "2026-09-11",
    "definition": "Capital expenditures (cash-flow statement).",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
-   "source_title": "SEC XBRL, 10-Q 0001193125-25-200095"
+   "source_title": "SEC XBRL, 10-Q 0001193125-26-389274"
   },
   {
    "id": "o-oracle-capex-2025-11-30",
@@ -7130,7 +7253,7 @@
    "period_end": "2025-11-30",
    "value_usd": 12033000000,
    "derived": true,
-   "derivation": "20535000000 (to 2025-11-30, 0001193125-25-315925) minus 8502000000 (to 2025-08-31, 0001193125-25-200095)",
+   "derivation": "20535000000 (to 2025-11-30, 0001193125-25-315925) minus 8502000000 (to 2025-08-31, 0001193125-26-389274)",
    "grade": "filed",
    "form": "10-Q",
    "accn": "0001193125-25-315925",
@@ -7149,7 +7272,7 @@
    "period_end": "2026-02-28",
    "value_usd": 18635000000,
    "derived": true,
-   "derivation": "39170000000 (to 2026-02-28, 0001193125-26-101045) minus 20535000000 (to 2025-11-30, 0001193125-25-315925)",
+   "derivation": "39170000000 (to 2026-02-28, 0001193125-26-101045) minus 20535000000 (to 2025-11-30, 0001193125-26-497485)",
    "grade": "filed",
    "form": "10-Q",
    "accn": "0001193125-26-101045",
@@ -7198,6 +7321,25 @@
    "source_title": "SEC XBRL, 10-Q 0001193125-26-389274"
   },
   {
+   "id": "o-oracle-capex-2026-11-30",
+   "subject": "oracle",
+   "metric": "capex",
+   "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+   "period_start": "2026-09-01",
+   "period_end": "2026-11-30",
+   "value_usd": 30825000000,
+   "derived": true,
+   "derivation": "59324000000 (to 2026-11-30, 0001193125-26-497485) minus 28499000000 (to 2026-08-31, 0001193125-26-389274)",
+   "grade": "filed",
+   "form": "10-Q",
+   "accn": "0001193125-26-497485",
+   "available": "2026-12-15",
+   "as_of": "2026-12-15",
+   "definition": "Capital expenditures (cash-flow statement).",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
+   "source_title": "SEC XBRL, 10-Q 0001193125-26-497485"
+  },
+  {
    "id": "o-oracle-debt_proceeds-2026-02-28",
    "subject": "oracle",
    "metric": "debt_proceeds",
@@ -7206,7 +7348,7 @@
    "period_end": "2026-02-28",
    "value_usd": 26664000000,
    "derived": true,
-   "derivation": "44544000000 (to 2026-02-28, 0001193125-26-101045) minus 17880000000 (to 2025-11-30, 0001193125-25-315925)",
+   "derivation": "44544000000 (to 2026-02-28, 0001193125-26-101045) minus 17880000000 (to 2025-11-30, 0001193125-26-497485)",
    "grade": "filed",
    "form": "10-Q",
    "accn": "0001193125-26-101045",
@@ -7348,6 +7490,25 @@
    "definition": "Remaining performance obligations: contracted revenue not yet recognized, at period end.",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/RevenueRemainingPerformanceObligation.json",
    "source_title": "SEC XBRL, 10-Q 0001193125-26-389274"
+  },
+  {
+   "id": "o-oracle-rpo-2026-11-30",
+   "subject": "oracle",
+   "metric": "rpo",
+   "concept": "RevenueRemainingPerformanceObligation",
+   "period_start": null,
+   "period_end": "2026-11-30",
+   "value_usd": 638000000000,
+   "derived": false,
+   "derivation": null,
+   "grade": "filed",
+   "form": "10-Q",
+   "accn": "0001193125-26-497485",
+   "available": "2026-12-15",
+   "as_of": "2026-12-15",
+   "definition": "Remaining performance obligations: contracted revenue not yet recognized, at period end.",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/RevenueRemainingPerformanceObligation.json",
+   "source_title": "SEC XBRL, 10-Q 0001193125-26-497485"
   }
  ],
  "events": [
@@ -7853,21 +8014,6 @@
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsToAcquireProductiveAssets.json"
   },
   {
-   "id": "e-o-nvidia-revenue-2025-07-27",
-   "date": "2025-08-27",
-   "entities": [
-    "nvidia"
-   ],
-   "flow": null,
-   "observation": "o-nvidia-revenue-2025-07-27",
-   "level": "entity",
-   "title": "Nvidia revenue $46.7B for period ending 2025-07-27",
-   "detail": "Total revenue, all segments. Not data-center revenue alone.",
-   "grade": "filed",
-   "source_title": "SEC XBRL, 10-Q 0001045810-25-000209",
-   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json"
-  },
-  {
    "id": "e-f-goog-cfs",
    "date": "2025-08-28",
    "entities": [
@@ -7986,21 +8132,6 @@
    "grade": "filed",
    "source_title": "SEC XBRL, 10-Q 0001730168-25-000098",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/RevenueRemainingPerformanceObligation.json"
-  },
-  {
-   "id": "e-o-oracle-capex-2025-08-31",
-   "date": "2025-09-10",
-   "entities": [
-    "oracle"
-   ],
-   "flow": null,
-   "observation": "o-oracle-capex-2025-08-31",
-   "level": "entity",
-   "title": "Oracle capital spending $8.5B for period ending 2025-08-31",
-   "detail": "Capital expenditures (cash-flow statement).",
-   "grade": "filed",
-   "source_title": "SEC XBRL, 10-Q 0001193125-25-200095",
-   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
   },
   {
    "id": "e-o-oracle-rpo-2025-08-31",
@@ -8543,21 +8674,6 @@
    "source_url": "https://s21.q4cdn.com/399680738/files/doc_financials/2025/q3/META-Q3-2025-Earnings-Call-Transcript.pdf"
   },
   {
-   "id": "e-o-microsoft-capex-2025-09-30",
-   "date": "2025-10-29",
-   "entities": [
-    "microsoft"
-   ],
-   "flow": null,
-   "observation": "o-microsoft-capex-2025-09-30",
-   "level": "entity",
-   "title": "Microsoft capital spending $19.4B for period ending 2025-09-30 (+14% vs prior period)",
-   "detail": "Cash paid for additions to property and equipment (cash-flow statement). Excludes assets acquired under finance leases.",
-   "grade": "filed",
-   "source_title": "SEC XBRL, 10-Q 0001193125-25-256321",
-   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
-  },
-  {
    "id": "e-o-microsoft-rpo-2025-09-30",
    "date": "2025-10-29",
    "entities": [
@@ -8646,21 +8762,6 @@
    "grade": "reported",
    "source_title": "Fortune, 31 Oct 2025",
    "source_url": "https://fortune.com/2025/10/31/metas-27-billion-bet-turns-ai-compute-into-wall-streets-hottest-new-investment/"
-  },
-  {
-   "id": "e-o-amazon-capex-2025-09-30",
-   "date": "2025-10-31",
-   "entities": [
-    "amazon"
-   ],
-   "flow": null,
-   "observation": "o-amazon-capex-2025-09-30",
-   "level": "entity",
-   "title": "Amazon capital spending $35.1B for period ending 2025-09-30 (+9% vs prior period)",
-   "detail": "Purchases of property and equipment, gross (cash-flow statement). Not net of proceeds from sales and incentives; excludes finance leases.",
-   "grade": "filed",
-   "source_title": "SEC XBRL, 10-Q 0001018724-25-000123",
-   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/PaymentsToAcquireProductiveAssets.json"
   },
   {
    "id": "e-f-amzn-cipher",
@@ -8929,25 +9030,10 @@
    "observation": "o-nvidia-capex-2025-10-26",
    "level": "entity",
    "title": "Nvidia capital spending $1.6B for period ending 2025-10-26 (-14% vs prior period)",
-   "detail": "Purchases related to property and equipment and intangible assets (cash-flow statement). Derived: 4758000000 (to 2025-10-26, 0001045810-25-000230) minus 3122000000 (to 2025-07-27, 0001045810-25-000209)",
+   "detail": "Purchases related to property and equipment and intangible assets (cash-flow statement). Derived: 4758000000 (to 2025-10-26, 0001045810-25-000230) minus 3122000000 (to 2025-07-27, 0001045810-26-000075)",
    "grade": "filed",
    "source_title": "SEC XBRL, 10-Q 0001045810-25-000230",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsToAcquireProductiveAssets.json"
-  },
-  {
-   "id": "e-o-nvidia-revenue-2025-10-26",
-   "date": "2025-11-19",
-   "entities": [
-    "nvidia"
-   ],
-   "flow": null,
-   "observation": "o-nvidia-revenue-2025-10-26",
-   "level": "entity",
-   "title": "Nvidia revenue $57.0B for period ending 2025-10-26 (+22% vs prior period)",
-   "detail": "Total revenue, all segments. Not data-center revenue alone.",
-   "grade": "filed",
-   "source_title": "SEC XBRL, 10-Q 0001045810-25-000230",
-   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json"
   },
   {
    "id": "e-r-ant-opus45",
@@ -9035,7 +9121,7 @@
    "observation": "o-oracle-capex-2025-11-30",
    "level": "entity",
    "title": "Oracle capital spending $12.0B for period ending 2025-11-30 (+42% vs prior period)",
-   "detail": "Capital expenditures (cash-flow statement). Derived: 20535000000 (to 2025-11-30, 0001193125-25-315925) minus 8502000000 (to 2025-08-31, 0001193125-25-200095)",
+   "detail": "Capital expenditures (cash-flow statement). Derived: 20535000000 (to 2025-11-30, 0001193125-25-315925) minus 8502000000 (to 2025-08-31, 0001193125-26-389274)",
    "grade": "filed",
    "source_title": "SEC XBRL, 10-Q 0001193125-25-315925",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
@@ -9381,7 +9467,7 @@
    "observation": "o-meta-capex-2025-12-31",
    "level": "entity",
    "title": "Meta capital spending $21.4B for period ending 2025-12-31 (+14% vs prior period)",
-   "detail": "Purchases of property and equipment (cash-flow statement). Excludes finance leases and the off-balance-sheet Hyperion venture. Derived: 69691000000 (to 2025-12-31, 0001628280-26-003942) minus 48308000000 (to 2025-09-30, 0001628280-25-047240)",
+   "detail": "Purchases of property and equipment (cash-flow statement). Excludes finance leases and the off-balance-sheet Hyperion venture. Derived: 69691000000 (to 2025-12-31, 0001628280-26-003942) minus 48308000000 (to 2025-09-30, 0001628280-26-066773)",
    "grade": "filed",
    "source_title": "SEC XBRL, 10-K 0001628280-26-003942",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
@@ -9440,7 +9526,7 @@
    "observation": "o-google-capex-2025-12-31",
    "level": "entity",
    "title": "Google capital spending $27.9B for period ending 2025-12-31 (+16% vs prior period)",
-   "detail": "Purchases of property and equipment (cash-flow statement), Alphabet-wide. Excludes finance leases. Derived: 91447000000 (to 2025-12-31, 0001652044-26-000018) minus 63596000000 (to 2025-09-30, 0001652044-25-000091)",
+   "detail": "Purchases of property and equipment (cash-flow statement), Alphabet-wide. Excludes finance leases. Derived: 91447000000 (to 2025-12-31, 0001652044-26-000018) minus 63596000000 (to 2025-09-30, 0001652044-26-000084)",
    "grade": "filed",
    "source_title": "SEC XBRL, 10-K 0001652044-26-000018",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
@@ -9486,7 +9572,7 @@
    "observation": "o-amazon-capex-2025-12-31",
    "level": "entity",
    "title": "Amazon capital spending $39.5B for period ending 2025-12-31 (+13% vs prior period)",
-   "detail": "Purchases of property and equipment, gross (cash-flow statement). Not net of proceeds from sales and incentives; excludes finance leases. Derived: 131819000000 (to 2025-12-31, 0001018724-26-000004) minus 92297000000 (to 2025-09-30, 0001018724-25-000123)",
+   "detail": "Purchases of property and equipment, gross (cash-flow statement). Not net of proceeds from sales and incentives; excludes finance leases. Derived: 131819000000 (to 2025-12-31, 0001018724-26-000004) minus 92297000000 (to 2025-09-30, 0001018724-26-000040)",
    "grade": "filed",
    "source_title": "SEC XBRL, 10-K 0001018724-26-000004",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/PaymentsToAcquireProductiveAssets.json"
@@ -9695,7 +9781,7 @@
    "observation": "o-nvidia-capex-2026-01-25",
    "level": "entity",
    "title": "Nvidia capital spending $1.3B for period ending 2026-01-25 (-22% vs prior period)",
-   "detail": "Purchases related to property and equipment and intangible assets (cash-flow statement). Derived: 6042000000 (to 2026-01-25, 0001045810-26-000021) minus 4758000000 (to 2025-10-26, 0001045810-25-000230)",
+   "detail": "Purchases related to property and equipment and intangible assets (cash-flow statement). Derived: 6042000000 (to 2026-01-25, 0001045810-26-000021) minus 4758000000 (to 2025-10-26, 0001045810-26-000101)",
    "grade": "filed",
    "source_title": "SEC XBRL, 10-K 0001045810-26-000021",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsToAcquireProductiveAssets.json"
@@ -9710,7 +9796,7 @@
    "observation": "o-nvidia-revenue-2026-01-25",
    "level": "entity",
    "title": "Nvidia revenue $68.1B for period ending 2026-01-25 (+20% vs prior period)",
-   "detail": "Total revenue, all segments. Not data-center revenue alone. Derived: 215938000000 (to 2026-01-25, 0001045810-26-000021) minus 147811000000 (to 2025-10-26, 0001045810-25-000230)",
+   "detail": "Total revenue, all segments. Not data-center revenue alone. Derived: 215938000000 (to 2026-01-25, 0001045810-26-000021) minus 147811000000 (to 2025-10-26, 0001045810-26-000101)",
    "grade": "filed",
    "source_title": "SEC XBRL, 10-K 0001045810-26-000021",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json"
@@ -9770,7 +9856,7 @@
    "observation": "o-coreweave-capex-2025-12-31",
    "level": "entity",
    "title": "CoreWeave capital spending $4.1B for period ending 2025-12-31 (+70% vs prior period)",
-   "detail": "Purchases of property and equipment (cash-flow statement). Derived: 10309000000 (to 2025-12-31, 0001769628-26-000104) minus 6249239000 (to 2025-09-30, 0001769628-25-000062)",
+   "detail": "Purchases of property and equipment (cash-flow statement). Derived: 10309000000 (to 2025-12-31, 0001769628-26-000104) minus 6249000000 (to 2025-09-30, 0001769628-26-000465)",
    "grade": "filed",
    "source_title": "SEC XBRL, 10-K 0001769628-26-000104",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001769628/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
@@ -9876,7 +9962,7 @@
    "observation": "o-oracle-capex-2026-02-28",
    "level": "entity",
    "title": "Oracle capital spending $18.6B for period ending 2026-02-28 (+55% vs prior period)",
-   "detail": "Capital expenditures (cash-flow statement). Derived: 39170000000 (to 2026-02-28, 0001193125-26-101045) minus 20535000000 (to 2025-11-30, 0001193125-25-315925)",
+   "detail": "Capital expenditures (cash-flow statement). Derived: 39170000000 (to 2026-02-28, 0001193125-26-101045) minus 20535000000 (to 2025-11-30, 0001193125-26-497485)",
    "grade": "filed",
    "source_title": "SEC XBRL, 10-Q 0001193125-26-101045",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
@@ -9891,7 +9977,7 @@
    "observation": "o-oracle-debt_proceeds-2026-02-28",
    "level": "entity",
    "title": "Oracle senior debt raised $26.7B for period ending 2026-02-28",
-   "detail": "Proceeds from issuing senior long-term debt (cash-flow statement), gross of repayments. Derived: 44544000000 (to 2026-02-28, 0001193125-26-101045) minus 17880000000 (to 2025-11-30, 0001193125-25-315925)",
+   "detail": "Proceeds from issuing senior long-term debt (cash-flow statement), gross of repayments. Derived: 44544000000 (to 2026-02-28, 0001193125-26-101045) minus 17880000000 (to 2025-11-30, 0001193125-26-497485)",
    "grade": "filed",
    "source_title": "SEC XBRL, 10-Q 0001193125-26-101045",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/ProceedsFromIssuanceOfSeniorLongTermDebt.json"
@@ -11125,6 +11211,21 @@
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsToAcquireProductiveAssets.json"
   },
   {
+   "id": "e-o-nvidia-revenue-2025-07-27",
+   "date": "2026-08-26",
+   "entities": [
+    "nvidia"
+   ],
+   "flow": null,
+   "observation": "o-nvidia-revenue-2025-07-27",
+   "level": "entity",
+   "title": "Nvidia revenue $46.7B for period ending 2025-07-27",
+   "detail": "Total revenue, all segments. Not data-center revenue alone.",
+   "grade": "filed",
+   "source_title": "SEC XBRL, 10-Q 0001045810-26-000075",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json"
+  },
+  {
    "id": "e-o-nvidia-revenue-2026-07-26",
    "date": "2026-08-26",
    "entities": [
@@ -11244,6 +11345,21 @@
    "grade": "filed",
    "source_title": "SEC XBRL, 10-Q 0001730168-26-000080",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/RevenueRemainingPerformanceObligation.json"
+  },
+  {
+   "id": "e-o-oracle-capex-2025-08-31",
+   "date": "2026-09-11",
+   "entities": [
+    "oracle"
+   ],
+   "flow": null,
+   "observation": "o-oracle-capex-2025-08-31",
+   "level": "entity",
+   "title": "Oracle capital spending $8.5B for period ending 2025-08-31",
+   "detail": "Capital expenditures (cash-flow statement).",
+   "grade": "filed",
+   "source_title": "SEC XBRL, 10-Q 0001193125-26-389274",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
   },
   {
    "id": "e-o-oracle-capex-2026-08-31",
@@ -11734,6 +11850,21 @@
    "source_url": "https://walnutinvest.com/stats/ai-capex-statistics"
   },
   {
+   "id": "e-o-microsoft-capex-2025-09-30",
+   "date": "2026-10-28",
+   "entities": [
+    "microsoft"
+   ],
+   "flow": null,
+   "observation": "o-microsoft-capex-2025-09-30",
+   "level": "entity",
+   "title": "Microsoft capital spending $19.4B for period ending 2025-09-30 (+14% vs prior period)",
+   "detail": "Cash paid for additions to property and equipment (cash-flow statement). Excludes assets acquired under finance leases.",
+   "grade": "filed",
+   "source_title": "SEC XBRL, 10-Q 0001193125-26-436133",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
+  },
+  {
    "id": "e-o-microsoft-capex-2026-09-30",
    "date": "2026-10-28",
    "entities": [
@@ -11806,6 +11937,21 @@
    "grade": "filed",
    "source_title": "SEC XBRL, 10-Q 0001652044-26-000084",
    "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/RevenueRemainingPerformanceObligation.json"
+  },
+  {
+   "id": "e-o-amazon-capex-2025-09-30",
+   "date": "2026-10-30",
+   "entities": [
+    "amazon"
+   ],
+   "flow": null,
+   "observation": "o-amazon-capex-2025-09-30",
+   "level": "entity",
+   "title": "Amazon capital spending $35.1B for period ending 2025-09-30 (+9% vs prior period)",
+   "detail": "Purchases of property and equipment, gross (cash-flow statement). Not net of proceeds from sales and incentives; excludes finance leases.",
+   "grade": "filed",
+   "source_title": "SEC XBRL, 10-Q 0001018724-26-000040",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/PaymentsToAcquireProductiveAssets.json"
   },
   {
    "id": "e-o-amazon-capex-2026-09-30",
@@ -12097,6 +12243,640 @@
    "grade": "announced",
    "source_title": "Google, Gemini 4 Carbon is now available",
    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+  },
+  {
+   "id": "e-m-nbis-backlog-2609",
+   "date": "2026-11-12",
+   "entities": [
+    "nebius"
+   ],
+   "flow": null,
+   "metric": "m-nbis-backlog-2609",
+   "level": "entity",
+   "title": "Nebius contracted backlog: $38.7B as of 2026-09-30",
+   "detail": "Remaining performance obligations as Nebius states them in the notes to its unaudited interim financial statements at 30 September 2026: the transaction price allocated to unsatisfied or partially unsatisfied performance obligations, made up of deferred revenue and unbilled contract revenue under non-cancelable contracts, excluding obligations with an original duration of one year or less. Nebius says 40% is expected to be recognized in the 24 months ending 30 September 2028, 40% between months 25 and 48 and the remainder after that, and that all of it is attributed to its Nebius AI cloud business.",
+   "grade": "filed",
+   "source_title": "Nebius Group Form 6-K, Exhibit 99.2 (unaudited condensed consolidated financial statements for the three and nine months ended 30 September 2026), 12 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
+  },
+  {
+   "id": "e-o-coreweave-capex-2026-09-30",
+   "date": "2026-11-12",
+   "entities": [
+    "coreweave"
+   ],
+   "flow": null,
+   "observation": "o-coreweave-capex-2026-09-30",
+   "level": "entity",
+   "title": "CoreWeave capital spending $9.4B for period ending 2026-09-30 (+47% vs prior period)",
+   "detail": "Purchases of property and equipment (cash-flow statement). Derived: 23558000000 (to 2026-09-30, 0001769628-26-000465) minus 14117000000 (to 2026-06-30, 0001769628-26-000366)",
+   "grade": "filed",
+   "source_title": "SEC XBRL, 10-Q 0001769628-26-000465",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001769628/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
+  },
+  {
+   "id": "e-o-coreweave-rpo-2026-09-30",
+   "date": "2026-11-12",
+   "entities": [
+    "coreweave"
+   ],
+   "flow": null,
+   "observation": "o-coreweave-rpo-2026-09-30",
+   "level": "entity",
+   "title": "CoreWeave contracted backlog $132.3B for period ending 2026-09-30 (+28% vs prior period)",
+   "detail": "Remaining performance obligations: contracted revenue not yet recognized, at period end.",
+   "grade": "filed",
+   "source_title": "SEC XBRL, 10-Q 0001769628-26-000465",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001769628/us-gaap/RevenueRemainingPerformanceObligation.json"
+  },
+  {
+   "id": "e-ferc-large-load-filings-1116",
+   "date": "2026-11-16",
+   "entities": [],
+   "flow": null,
+   "level": "map",
+   "title": "CAISO, MISO, NYISO and PJM file large-load tariff changes at FERC",
+   "detail": "FERC's notice of filings, published 23 Nov 2026, lists large-load filings received 16-18 Nov: CAISO (ER27-532-000, a resubmitted large load tariff amendment, and ER27-506-001, an amendment filed 18 Nov), MISO (ER27-526-000, large load review, cost recovery and transmission services), NYISO with the New York transmission owners (ER27-529-000, integration of large loads, effective 2/1/2027) and PJM (ER27-531-000, large loads and compliance with EL26-67, effective 3/16/2027; ER27-522-000, operational requirements for large computational load and annual reporting, effective 1/16/2027). It also lists large-load interconnection tariff revisions from LS Power Grid California and DesertLink, and responses to the show cause order in EL26-71 from Viridon Path 15, Horizon West Transmission, GridLiance West and Trans Bay Cable. The notice records receipt of the filings only.",
+   "grade": "filed",
+   "source_title": "Federal Register, FERC Combined Notice of Filings #1, 23 Nov 2026 (91 FR 75506)",
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23765.htm"
+  },
+  {
+   "id": "e-baba-qwen4-max",
+   "date": "2026-11-19",
+   "entities": [
+    "alibaba"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Alibaba says it recently launched Qwen4-Max, a 2.4T-parameter model",
+   "detail": "The results release says Alibaba recently launched Qwen4-Max, built on a new mixture-of-experts architecture with 2.4 trillion backbone parameters and native visual capabilities. The release does not give a launch date.",
+   "grade": "filed",
+   "source_title": "Alibaba Form 6-K, Exhibit 99.1: September quarter 2026 results announcement, 19 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm"
+  },
+  {
+   "id": "e-baba-sep26-results",
+   "date": "2026-11-19",
+   "entities": [
+    "alibaba"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Alibaba's September-quarter AI Cloud and Compute Services revenue up 53%; capex up 60% to RMB50.5B",
+   "detail": "For the quarter ended September 30, 2026, revenue from AI Cloud and Compute Services was RMB60,973 million (US$9,094 million), a 53% increase from the same quarter last year. AI-related product revenue was RMB17,918 million (US$2,673 million), the thirteenth consecutive quarter of triple-digit year-over-year growth. Capital expenditures were RMB50,477 million (US$7,529 million), up 60% from RMB31,501 million in the same quarter of 2025; the release attributes the rise to continued investment in AI infrastructure to meet customer demand.",
+   "grade": "filed",
+   "source_title": "Alibaba Form 6-K, Exhibit 99.1: September quarter 2026 results announcement, 19 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm"
+  },
+  {
+   "id": "e-baba-zhenwu-v900",
+   "date": "2026-11-19",
+   "entities": [
+    "alibaba"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Alibaba's T-Head unveils the Zhenwu V900 AI chip, due in Q1 2027",
+   "detail": "The results release says T-Head unveiled the Zhenwu V900 at the Apsara Conference in September: a next-generation AI chip for training and inference, with commercial release scheduled for the first quarter of 2027. A next-generation supernode product that integrates the V900 with other proprietary interconnect, networking and storage chips is also scheduled for launch in the first quarter of 2027.",
+   "grade": "filed",
+   "source_title": "Alibaba Form 6-K, Exhibit 99.1: September quarter 2026 results announcement, 19 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm"
+  },
+  {
+   "id": "e-bis-remote-access-ifr",
+   "date": "2026-11-19",
+   "entities": [],
+   "flow": null,
+   "level": "map",
+   "title": "BIS rule adds license requirements on advanced chips and rescinds the AI Diffusion Rule",
+   "detail": "Interim final rule, effective 19 Nov 2026; comments due 19 Jan 2027. It sets new restrictions, with a license requirement that excludes commercial recommender systems, on exports, reexports and in-country transfers to overseas data centers that remotely supply significant volumes of compute to companies headquartered in Country Group D:5 or Macau. Data centers, foreign foundries and chip exporters must do due diligence on their customers, including any direct or indirect ownership or control by persons in Country Group D:5 or Macau. The rule also requires a license for advanced semiconductors going to Indonesia, Malaysia, Singapore, Thailand or Brazil, and any further country the Secretary of Commerce designates; that requirement does not apply to semiconductors destined to companies headquartered in the United States, or whose ultimate parent is, if certain reporting requirements are met. It amends the presumptions facing front-end chip fabricators and chip packagers that export advanced-node logic chips, and rescinds the regulations implementing the AI Diffusion Rule, which it says was never enforced.",
+   "grade": "filed",
+   "source_title": "Federal Register, Addressing Remote Access to Advanced Semiconductors, 19 Nov 2026 (91 FR 74970)",
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+  },
+  {
+   "id": "e-goog-cad-notes-price",
+   "date": "2026-11-19",
+   "entities": [
+    "google"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Alphabet prices C$6B of Canadian-dollar senior notes in four series",
+   "detail": "Prospectus supplement dated 19 November 2026 for C$6,000,000,000 of notes: C$2,000,000,000 of 4.100% notes due 24 November 2029, C$1,250,000,000 of 4.800% notes due 24 November 2034, C$1,500,000,000 of 5.325% notes due 24 November 2038 and C$1,250,000,000 of 6.000% notes due 24 November 2066. Public offering prices are 99.754%, 99.626%, 99.781% and 99.985% of principal. The notes are senior unsecured obligations. Estimated net proceeds are approximately C$5.97 billion after underwriting discounts and estimated offering expenses, for general corporate purposes, which may include the repayment of outstanding debt. Delivery was expected on or about 24 November 2026.",
+   "grade": "filed",
+   "source_title": "Alphabet Form 424B2 prospectus supplement, 19 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526470750/d115240d424b2.htm"
+  },
+  {
+   "id": "e-goog-cad-notes-close",
+   "date": "2026-11-24",
+   "entities": [
+    "google"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Alphabet closes its C$6B Canadian-dollar senior notes offering",
+   "detail": "Alphabet closed its underwritten public offering of C$6 billion aggregate principal amount of Canadian dollar-denominated senior notes on 24 November 2026: C$2,000,000,000 of 4.100% notes due 2029, C$1,250,000,000 of 4.800% notes due 2034, C$1,500,000,000 of 5.325% notes due 2038 and C$1,250,000,000 of 6.000% notes due 2066.",
+   "grade": "filed",
+   "source_title": "Alphabet Form 8-K, 24 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm"
+  },
+  {
+   "id": "e-bis-entity-list-1125",
+   "date": "2026-11-25",
+   "entities": [],
+   "flow": null,
+   "level": "map",
+   "title": "BIS adds seven entities in Malaysia, Singapore and Thailand to the Entity List",
+   "detail": "Final rule, effective 23 Nov 2026. Added: MSFusion Sdn. Bhd., PT Megaspeed International and Speedmatrix Sdn Bhd (Malaysia); Apex Enterprise Solutions (Singapore) Private Limited, Megaspeed International Pte. Ltd. and Swiftdata Pte. Ltd. (Singapore); Megaspeed (Thailand) Co., Ltd. (Thailand). BIS cites the significant risk of these entities being or becoming involved in the diversion of advanced computing commodities to unauthorized end uses or end users. Each is added with a license requirement for all items subject to the EAR, reviewed under a presumption of denial.",
+   "grade": "filed",
+   "source_title": "Federal Register, Additions to the Entity List, 25 Nov 2026 (91 FR 76148)",
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+  },
+  {
+   "id": "e-amzn-conv-2030",
+   "date": "2026-12-01",
+   "entities": [
+    "amazon"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Amazon prices $13.0B of 0.75% convertible senior notes due 2030",
+   "detail": "Private offering under Rule 144A of $13.0 billion aggregate principal amount of 0.75% Convertible Senior Notes due 2030, priced at a premium of approximately 30% over the $262.48 last reported sale price of Amazon's common stock on 1 December 2026. The notes mature on 15 January 2030. The initial conversion rate is 2.9306 shares per $1,000 principal amount, an initial conversion price of approximately $341.23 a share. The initial purchasers have an option to buy up to an additional $2.0 billion within 13 days of first issue. Net proceeds are expected to be approximately $12.96 billion (approximately $14.95 billion with the option), of which approximately $1,385 million pays for capped call transactions; the remainder is for general corporate purposes, which may include, but are not limited to, repayment of debt, acquisitions, investments, working capital, investments in its subsidiaries and capital expenditures. Closing was expected on 4 December 2026.",
+   "grade": "filed",
+   "source_title": "Amazon Form 8-K, Exhibit 99.2 (pricing release), 1 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-2.htm"
+  },
+  {
+   "id": "e-mrvl-lumentum",
+   "date": "2026-12-01",
+   "entities": [
+    "marvell"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Marvell's 10-Q reports its agreement to acquire Lumentum in an all-stock deal",
+   "detail": "On November 1, 2026 Marvell entered into a merger agreement to acquire Lumentum Holdings, a provider of high-performance lasers, optical transceivers, optical circuit switching and specialized compound semiconductor manufacturing. Each Lumentum common share converts into 4.500 Marvell shares. Marvell's goal is to close by the end of calendar 2027, subject to both companies' stockholders, regulatory approval and other conditions. Termination fees: Marvell $5.8 billion or Lumentum $2.9 billion under certain circumstances, and Marvell $3.2 billion in certain regulatory-related terminations. Holders of Lumentum's Series A convertible preferred stock may elect to receive one share of a new series of Marvell convertible preferred stock.",
+   "grade": "filed",
+   "source_title": "Marvell Form 10-Q, quarter ended 31 Oct 2026, filed 1 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+  },
+  {
+   "id": "e-mrvl-q3fy27",
+   "date": "2026-12-01",
+   "entities": [
+    "marvell"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Marvell reports record Q3 FY2027 revenue of $3.155B, up 52%",
+   "detail": "Net revenue for the third quarter of fiscal 2027 was $3.155 billion, up 52% year on year. The CEO says Data Center revenue growth accelerated to 75% year over year, AI-related bookings remain exceptionally strong, and the Data Center business should more than double year over year in the fourth fiscal quarter. Fourth-quarter net revenue is guided to $3.900 billion plus or minus 5%. The release also says Marvell is raising its fiscal 2028 revenue outlook compared with the guidance given at its October 6 Investor Day.",
+   "grade": "filed",
+   "source_title": "Marvell Form 8-K, Exhibit 99.1: third quarter fiscal 2027 results, 1 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm"
+  },
+  {
+   "id": "e-nvda-genesis-1b",
+   "date": "2026-12-02",
+   "entities": [
+    "nvidia"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Nvidia cites a $1B Genesis Mission commitment, delivered over five years",
+   "detail": "A 2 December 2026 session recap says Nvidia committed $1 billion in compute, people and expertise to the U.S. Department of Energy's Genesis Mission in July, to be delivered over five years. It also says a consortium of 70 partners, including Nvidia, has committed $2.5 billion in compute, model access and other resources.",
+   "grade": "announced",
+   "source_title": "Nvidia blog, What Matters Is Doing It: US Department of Energy's Dar\u00edo Gil and NVIDIA's Ian Buck on Genesis Mission's First Year, 2 Dec 2026",
+   "source_url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
+  },
+  {
+   "id": "e-r-qw-4-35b",
+   "date": "2026-12-03",
+   "entities": [
+    "alibaba"
+   ],
+   "flow": null,
+   "release": "r-qw-4-35b",
+   "level": "entity",
+   "title": "Qwen4-35B-A3B released, open weights",
+   "detail": "Public, ungated Hugging Face repository under an Apache-2.0 license tag, with architecture tag qwen4_moe. Dated by the repository's creation on 3 December 2026. No price stated.",
+   "grade": "announced",
+   "source_title": "Qwen, Qwen/Qwen4-35B-A3B (Hugging Face repository)",
+   "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "id": "e-crwv-power-2609",
+   "date": "2026-12-07",
+   "entities": [
+    "coreweave"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "CoreWeave states more than 1.7 GW of active power and more than 4.6 GW contracted",
+   "detail": "Prospectus supplement dated 7 December 2026: as of 30 September 2026 CoreWeave's 52 data centers were supported by more than 1.7 GW of active power, with more than 200 MW of active power added during the third quarter of 2026. Total contracted power extends to more than 4.6 GW as of that date, which it expects to roll out over the coming years. Since 30 September 2026 it has signed short-dated capacity contracts at pricing of approximately $40 million per megawatt, calculated as annualized revenue divided by power required to service the related clusters, with terms of approximately three to six months.",
+   "grade": "filed",
+   "source_title": "CoreWeave Form 424B2 prospectus supplement, 7 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm"
+  },
+  {
+   "id": "e-m-crwv-backlog-2609",
+   "date": "2026-12-07",
+   "entities": [
+    "coreweave"
+   ],
+   "flow": null,
+   "metric": "m-crwv-backlog-2609",
+   "level": "entity",
+   "title": "CoreWeave contracted backlog: $132.5B as of 2026-09-30",
+   "detail": "Revenue backlog as CoreWeave states it: remaining performance obligations plus other amounts it estimates will be recognized as revenue in future periods under committed customer contracts, subject to delivery and availability requirements. Remaining performance obligations at the same date were $132.3 billion.",
+   "grade": "filed",
+   "source_title": "CoreWeave Form 424B2 prospectus supplement, 7 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm"
+  },
+  {
+   "id": "e-tsla-spacex-talks-end",
+   "date": "2026-12-07",
+   "entities": [
+    "tesla",
+    "spacex"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Tesla and SpaceX end talks on a potential business combination",
+   "detail": "Tesla's 8-K says the special committees of Tesla and SpaceX had been negotiating the terms of a potential business combination but were unable to reach agreement, including on valuation. The companies have terminated discussions, the Tesla Special Committee has been dissolved and its advisers' engagements ended.",
+   "grade": "filed",
+   "source_title": "Tesla Form 8-K, Item 8.01, 7 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+  },
+  {
+   "id": "e-avgo-q4fy26",
+   "date": "2026-12-09",
+   "entities": [
+    "broadcom"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Broadcom reports $22.3B of AI semiconductor revenue for fiscal Q4 and expects $26.0B next quarter",
+   "detail": "Fourth quarter of fiscal 2026 (ended 1 November 2026): revenue of $35.4 billion, up 97% from the prior-year quarter; AI semiconductor revenue of $22.3 billion, up 245% year over year. For the first quarter of fiscal 2027, ending 31 January 2027, the release gives revenue guidance of approximately $38.7 billion and says Broadcom expects AI semiconductor revenue of $26.0 billion. Capital expenditures were $0.9 billion in the fourth quarter.",
+   "grade": "filed",
+   "source_title": "Broadcom Form 8-K, Exhibit 99.1 (results release), 9 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+  },
+  {
+   "id": "e-crwv-offering-2612",
+   "date": "2026-12-09",
+   "entities": [
+    "coreweave"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "CoreWeave closes a share and warrant offering with net proceeds of about $2,960.4M",
+   "detail": "Offering of 7,000,000 Class A shares, 43,000,000 pre-funded warrants and 50,000,000 detachable warrants, priced on 7 December 2026 and closed on 9 December 2026. Each share or pre-funded warrant was sold with one detachable warrant at a combined price of $60.00. Each detachable warrant is exercisable for one share at $95.00 and each pre-funded warrant at $0.000005; all warrants expire on 19 December 2031. Net proceeds were approximately $2,960.4 million after underwriting discounts and estimated offering expenses. J.P. Morgan Securities LLC was the representative of the underwriters.",
+   "grade": "filed",
+   "source_title": "CoreWeave Form 8-K, 9 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm"
+  },
+  {
+   "id": "e-o-nvidia-capex-2026-10-25",
+   "date": "2026-12-09",
+   "entities": [
+    "nvidia"
+   ],
+   "flow": null,
+   "observation": "o-nvidia-capex-2026-10-25",
+   "level": "entity",
+   "title": "Nvidia capital spending $4.4B for period ending 2026-10-25 (+65% vs prior period)",
+   "detail": "Purchases related to property and equipment and intangible assets (cash-flow statement). Derived: 8856000000 (to 2026-10-25, 0001045810-26-000101) minus 4434000000 (to 2026-07-26, 0001045810-26-000075)",
+   "grade": "filed",
+   "source_title": "SEC XBRL, 10-Q 0001045810-26-000101",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsToAcquireProductiveAssets.json"
+  },
+  {
+   "id": "e-o-nvidia-revenue-2025-10-26",
+   "date": "2026-12-09",
+   "entities": [
+    "nvidia"
+   ],
+   "flow": null,
+   "observation": "o-nvidia-revenue-2025-10-26",
+   "level": "entity",
+   "title": "Nvidia revenue $57.0B for period ending 2025-10-26 (+22% vs prior period)",
+   "detail": "Total revenue, all segments. Not data-center revenue alone.",
+   "grade": "filed",
+   "source_title": "SEC XBRL, 10-Q 0001045810-26-000101",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json"
+  },
+  {
+   "id": "e-o-nvidia-revenue-2026-10-25",
+   "date": "2026-12-09",
+   "entities": [
+    "nvidia"
+   ],
+   "flow": null,
+   "observation": "o-nvidia-revenue-2026-10-25",
+   "level": "entity",
+   "title": "Nvidia revenue $115.8B for period ending 2026-10-25 (+20% vs prior period)",
+   "detail": "Total revenue, all segments. Not data-center revenue alone.",
+   "grade": "filed",
+   "source_title": "SEC XBRL, 10-Q 0001045810-26-000101",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json"
+  },
+  {
+   "id": "e-r-oai-gpt63-astra",
+   "date": "2026-12-11",
+   "entities": [
+    "chatgpt",
+    "openai"
+   ],
+   "flow": null,
+   "release": "r-oai-gpt63-astra",
+   "level": "entity",
+   "title": "GPT-6.3 Astra released at $8 / $40 per 1M tokens",
+   "detail": "New flagship, rolling out from the day of the post in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users and in the API as gpt-6.3-astra. Adds audio and video understanding.",
+   "grade": "announced",
+   "source_title": "OpenAI, Introducing GPT-6.3 Astra",
+   "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  {
+   "id": "e-r-ds-v41flash",
+   "date": "2026-12-12",
+   "entities": [
+    "deepseek"
+   ],
+   "flow": null,
+   "release": "r-ds-v41flash",
+   "level": "entity",
+   "title": "DeepSeek-V4.1-Flash-1214 released, open weights",
+   "detail": "Public, ungated Hugging Face repository with an MIT license tag, tagged fp8. Dated by the repository's creation on 12 December 2026; last modified 14 December. No price stated.",
+   "grade": "announced",
+   "source_title": "DeepSeek, deepseek-ai/DeepSeek-V4.1-Flash-1214 (Hugging Face repository)",
+   "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "id": "e-crwv-ddtl45",
+   "date": "2026-12-14",
+   "entities": [
+    "coreweave"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "CoreWeave closes a $4.3B investment-grade delayed draw term loan",
+   "detail": "The DDTL 4.5 Facility is a $4.3 billion delayed draw term loan rated A- by Fitch, Baa1 by Moody's and A (low) by DBRS. It priced at SOFR plus 300 basis points with an implied yield of 7.4% (based on current 1-month SOFR, including the impact of original issue discount) and matures in December 2032. It is secured by substantially all assets of CoreWeave Financing DDTL IV-V, LLC and backed by a long-term contract with an investment-grade customer, which the release does not name. CoreWeave calls it its second non-recourse investment-grade facility and its eighth delayed draw term loan facility. Morgan Stanley and MUFG were joint lead arrangers and joint bookrunners. The release gives CoreWeave's weighted average cost of debt as 7.9% at the end of Q3 2026.",
+   "grade": "filed",
+   "source_title": "CoreWeave Form 8-K, Exhibit 99.1 (press release), 14 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm"
+  },
+  {
+   "id": "e-nrc-duane-arnold-fonsi",
+   "date": "2026-12-14",
+   "entities": [
+    "nextera",
+    "google"
+   ],
+   "flow": "f-goog-nextera",
+   "level": "entity",
+   "title": "NRC issues a finding of no significant impact for Duane Arnold's return to power",
+   "detail": "The NRC issued an environmental assessment and finding of no significant impact on NextEra Energy Duane Arnold's requests to resume power operations at the Iowa plant through 21 Feb 2034; NRC staff determined an environmental impact statement is not necessary. The requests are one exemption and three license amendments, which the notice describes as under consideration. The NRC puts the need at an option for 610 megawatts-electric of baseload power. NextEra Energy Duane Arnold cites a 25-year power purchase agreement signed in 2025 with Google to supply carbon-free energy from the plant to Google's cloud and artificial intelligence infrastructure in Iowa. The Department of Energy's Office of Energy Dominance Financing is a cooperating agency.",
+   "grade": "filed",
+   "source_title": "Federal Register, NextEra Energy Duane Arnold, LLC; Environmental Assessment and Finding of No Significant Impact, 14 Dec 2026 (91 FR 82288)",
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25385.htm"
+  },
+  {
+   "id": "e-orcl-abilene-done",
+   "date": "2026-12-14",
+   "entities": [
+    "oracle"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Oracle says its gigawatt-scale Abilene AI datacenter campus is complete",
+   "detail": "The Q2 fiscal 2027 release announces the completion of Oracle's gigawatt-scale AI datacenter campus in Abilene, Texas, and lists it among the quarter's highlights as completed ahead of schedule. It says early delivery of cloud capacity to customers, including Abilene, contributed to the quarter's cloud revenue growth.",
+   "grade": "filed",
+   "source_title": "Oracle Form 8-K, Exhibit 99.1 (Q2 fiscal 2027 results release), 14 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+  },
+  {
+   "id": "e-orcl-capex-fy27",
+   "date": "2026-12-14",
+   "entities": [
+    "oracle"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Oracle reaffirms $90-95B of fiscal 2027 capex; Q2 free cash flow is negative $24.4B",
+   "detail": "Oracle reaffirms full-year fiscal 2027 capital expenditures guidance of $90 to $95 billion and net cash outlay for capital expenditures of approximately $70 billion. Q2 capital expenditures were $30,825 million and first-half capital expenditures were $59,324 million. Q2 operating cash flow was $6.4 billion and free cash flow was negative $24.4 billion; the release says early delivery of datacenter capacity brought forward related capital expenditures and that Oracle does not expect the timing shift to change overall spending for the full year. It expects free cash flow in the second half of fiscal 2027 of approximately negative $5 billion.",
+   "grade": "filed",
+   "source_title": "Oracle Form 8-K, Exhibit 99.1 (Q2 fiscal 2027 results release), 14 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+  },
+  {
+   "id": "e-orcl-funding-q2fy27",
+   "date": "2026-12-14",
+   "entities": [
+    "oracle"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Oracle completes $20B of share and senior note offerings and says it is funded through fiscal 2030",
+   "detail": "During Q2 fiscal 2027 Oracle completed concurrent underwritten public offerings of common stock and senior notes, raising $20 billion in combined gross proceeds: approximately $10 billion from 86.2 million shares at $116.00 a share and $10 billion of senior notes. The release gives no coupons or maturities for the notes. It says this completes the $20 billion capital markets raise outlined at Investor Day and that Oracle is fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt. Oracle expects to defer approximately $110 billion in upfront cash outlays through $40 billion in contracted customer prepayments, $45 billion in contracted customer-provided hardware and $25 billion in contracted vendor financing.",
+   "grade": "filed",
+   "source_title": "Oracle Form 8-K, Exhibit 99.1 (Q2 fiscal 2027 results release), 14 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+  },
+  {
+   "id": "e-orcl-q2fy27-rpo",
+   "date": "2026-12-14",
+   "entities": [
+    "oracle",
+    "google",
+    "meta"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Oracle's contracted backlog reaches $638B, with $42B of new cloud contracts from Google, Meta and others",
+   "detail": "Q2 fiscal 2027 release (quarter ended 30 November 2026): remaining performance obligations ended the quarter at $638 billion, up $115 billion year over year. New Cloud Infrastructure contracts totaling $42 billion were signed during the quarter with Google, Meta and several other customers; the release does not split the $42 billion by customer. Cloud Infrastructure (IaaS) revenue was $10.0 billion, up 146%.",
+   "grade": "filed",
+   "source_title": "Oracle Form 8-K, Exhibit 99.1 (Q2 fiscal 2027 results release), 14 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+  },
+  {
+   "id": "e-o-oracle-capex-2026-11-30",
+   "date": "2026-12-15",
+   "entities": [
+    "oracle"
+   ],
+   "flow": null,
+   "observation": "o-oracle-capex-2026-11-30",
+   "level": "entity",
+   "title": "Oracle capital spending $30.8B for period ending 2026-11-30 (+8% vs prior period)",
+   "detail": "Capital expenditures (cash-flow statement). Derived: 59324000000 (to 2026-11-30, 0001193125-26-497485) minus 28499000000 (to 2026-08-31, 0001193125-26-389274)",
+   "grade": "filed",
+   "source_title": "SEC XBRL, 10-Q 0001193125-26-497485",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
+  },
+  {
+   "id": "e-o-oracle-rpo-2026-11-30",
+   "date": "2026-12-15",
+   "entities": [
+    "oracle"
+   ],
+   "flow": null,
+   "observation": "o-oracle-rpo-2026-11-30",
+   "level": "entity",
+   "title": "Oracle contracted backlog $638.0B for period ending 2026-11-30 (-4% vs prior period)",
+   "detail": "Remaining performance obligations: contracted revenue not yet recognized, at period end.",
+   "grade": "filed",
+   "source_title": "SEC XBRL, 10-Q 0001193125-26-497485",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/RevenueRemainingPerformanceObligation.json"
+  },
+  {
+   "id": "e-o-broadcom-rpo-2026-11-01",
+   "date": "2026-12-16",
+   "entities": [
+    "broadcom"
+   ],
+   "flow": null,
+   "observation": "o-broadcom-rpo-2026-11-01",
+   "level": "entity",
+   "title": "Broadcom contracted backlog $186.0B for period ending 2026-11-01 (+4% vs prior period)",
+   "detail": "Remaining performance obligations: contracted revenue not yet recognized, at period end.",
+   "grade": "filed",
+   "source_title": "SEC XBRL, 10-K 0001730168-26-000094",
+   "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/RevenueRemainingPerformanceObligation.json"
+  },
+  {
+   "id": "e-r-goog-titanium",
+   "date": "2026-12-16",
+   "entities": [
+    "gemini",
+    "google"
+   ],
+   "flow": null,
+   "release": "r-goog-titanium",
+   "level": "entity",
+   "title": "Gemini Titanium released (limited) at $6 / $30 per 1M tokens",
+   "detail": "Frontier cybersecurity model, available to approved partners through the new Fairwind Beacon tier of Google's Fairwind Program. Google says more partners, government agencies and critical infrastructure providers will reach it in Gemini for business via the API as the rollout progresses.",
+   "grade": "announced",
+   "source_title": "Google, Advancing frontier cyber defense with Gemini Titanium",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "id": "e-wulf-justified-notes",
+   "date": "2026-12-16",
+   "entities": [
+    "terawulf",
+    "anthropic"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "TeraWulf prices $5.25B of 10.250% notes for its Anthropic data center campus in Kentucky",
+   "detail": "Raylan Finance LLC, a TeraWulf subsidiary, priced $5.25 billion of 10.250% senior secured notes due 2031 at an issue price of 97.500%, expected to close on December 28, 2026. Net proceeds are to finance a portion of the construction and development of the Justified Data Campus in Hawesville, Kentucky, which comprises three data center buildings under a 20-year lease with Anthropic; the equity portion is expected to be funded with TeraWulf's existing capital. Under a letter agreement, TeraWulf and Anthropic share the interest cost: TeraWulf bears 8.5625% and Anthropic 1.6875% of the 10.250% per annum total.",
+   "grade": "filed",
+   "source_title": "TeraWulf Form 8-K, Exhibit 99.1: Pricing of $5.25 Billion of Senior Secured Notes to Finance Justified Data Campus, 16 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/tectonic-exx991pressreleas.htm"
+  },
+  {
+   "id": "e-mu-fq1-27",
+   "date": "2026-12-17",
+   "entities": [
+    "micron"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Micron reports record fiscal Q1 2027 revenue of $63.61B and guides to $68.0B",
+   "detail": "Revenue was $63.61 billion, against $54.23 billion in the prior quarter and $13.64 billion a year earlier; GAAP net income was $47.21 billion. Cloud Memory Business Unit revenue was $20,909 million and Core Data Center Business Unit revenue was $20,892 million. Investments in capital expenditures, net, were $11.73 billion. Fiscal Q2 revenue guidance is $68.0 billion plus or minus $1.5 billion. The release's subheading says Micron delivered record results and outlook on AI-driven demand and strong execution.",
+   "grade": "filed",
+   "source_title": "Micron Form 8-K, Exhibit 99.1: first quarter fiscal 2027 earnings release, 17 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+  },
+  {
+   "id": "e-tsmc-texas-fab",
+   "date": "2026-12-17",
+   "entities": [
+    "tsmc"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "TSMC plans a 2nm fab in Brazos County, Texas, with capex of about $22.6B",
+   "detail": "TSMC announced an investment plan to build and operate an advanced semiconductor fab in Brazos County, Texas, using its 2-nanometer technology, with the mutual understanding and commitment to support from the U.S. federal government, the State of Texas and local stakeholders. Total capital expenditure on the project is estimated to reach approximately US$22.6 billion. TSMC has initiated land purchases and commenced off-site physical work through orders for customized semiconductor equipment and long-lead facility parts. The release says the Texas facility would be TSMC's third manufacturing site in the United States.",
+   "grade": "filed",
+   "source_title": "TSMC Form 6-K, press release: Plan to Build and Operate an Advanced Semiconductor Fab in Texas, 17 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm"
+  },
+  {
+   "id": "e-m-mu-backlog-2612",
+   "date": "2026-12-18",
+   "entities": [
+    "micron"
+   ],
+   "flow": null,
+   "metric": "m-mu-backlog-2612",
+   "level": "entity",
+   "title": "Micron contracted backlog: $172.0B as of 2026-12-03",
+   "detail": "Transaction price allocated to remaining performance obligations at December 3, 2026, as Micron's 10-Q states it. About one-fourth is expected to be recognized as revenue over the next twelve months and the rest within seven years. The 10-Q says it is based on expected purchases to satisfy committed volumes and minimum pricing and is not expected to be indicative of future revenue under these contracts.",
+   "grade": "filed",
+   "source_title": "Micron Form 10-Q, quarter ended 3 Dec 2026, filed 18 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+  },
+  {
+   "id": "e-mu-capex-fy27",
+   "date": "2026-12-18",
+   "entities": [
+    "micron"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Micron expects about $24B of net capex in the first half of fiscal 2027",
+   "detail": "Micron's 10-Q estimates capital expenditures for property, plant and equipment, net of proceeds from government incentives, at approximately $24 billion in the first six months of 2027 and higher in the second half of 2027. The 10-Q says period references are to Micron's fiscal periods. At December 3, 2026 it had purchase obligations of approximately $5.06 billion for the acquisition of property, plant and equipment, substantially all expected to be paid within one year.",
+   "grade": "filed",
+   "source_title": "Micron Form 10-Q, quarter ended 3 Dec 2026, filed 18 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+  },
+  {
+   "id": "e-mu-deposits",
+   "date": "2026-12-18",
+   "entities": [
+    "micron"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Micron received $13.78B of customer deposits in fiscal Q1 2027",
+   "detail": "Micron's 10-Q says that in 2026 and the first quarter of 2027 it executed strategic customer agreements with binding commitments for specific contractually enforceable volumes over multi-year terms, structured as take-or-pay agreements. In connection with these agreements and other sales agreements it received cash deposits of $13.78 billion in the first quarter of 2027 and $12.75 billion in 2026. Deposits are returned if the customer meets its minimum purchase commitments, and nearly all are scheduled to be repaid between 2028 and 2033. Contract liabilities were $26.69 billion at December 3, 2026 and $12.91 billion at September 3, 2026, primarily customer deposits received in advance under the strategic customer agreements.",
+   "grade": "filed",
+   "source_title": "Micron Form 10-Q, quarter ended 3 Dec 2026, filed 18 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+  },
+  {
+   "id": "e-mu-marcy-25b",
+   "date": "2026-12-18",
+   "entities": [
+    "micron"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Micron plans a $25B advanced packaging facility in Marcy, New York",
+   "detail": "Micron's 10-Q says that in December 2026 it announced plans to invest $25 billion in an advanced packaging manufacturing facility in Marcy, New York, to support its HBM roadmap and accelerate its advanced packaging capabilities.",
+   "grade": "filed",
+   "source_title": "Micron Form 10-Q, quarter ended 3 Dec 2026, filed 18 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+  },
+  {
+   "id": "e-r-goog-helium",
+   "date": "2026-12-18",
+   "entities": [
+    "gemini",
+    "google"
+   ],
+   "flow": null,
+   "release": "r-goog-helium",
+   "level": "entity",
+   "title": "Gemini Helium released at $1.5 / $7.5 per 1M tokens",
+   "detail": "Built for speed, efficiency and high-volume tasks, with a 1M-token context window. Rolling out the same day in the Gemini API, Google AI Studio, Antigravity, Gemini for business and the Gemini app.",
+   "grade": "announced",
+   "source_title": "Google, Introducing Gemini Helium",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
   }
  ],
  "ranges": [
@@ -12951,6 +13731,87 @@
    "grade": "announced",
    "source_title": "Nvidia blog, Open From Data Center to Desktop: NVIDIA Expands Nemotron Family",
    "source_url": "https://blogs.nvidia.com/blog/nemotron-3.5-super-vl/"
+  },
+  {
+   "id": "r-oai-gpt63-astra",
+   "entity": "chatgpt",
+   "lab": "openai",
+   "model": "GPT-6.3 Astra",
+   "date": "2026-12-11",
+   "access": "general",
+   "open_weights": false,
+   "price_in": 8,
+   "price_out": 40,
+   "material": false,
+   "price_note": "Cached input $0.40. Unchanged from GPT-6.2 Astra.",
+   "note": "New flagship, rolling out from the day of the post in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users and in the API as gpt-6.3-astra. Adds audio and video understanding.",
+   "grade": "announced",
+   "source_title": "OpenAI, Introducing GPT-6.3 Astra",
+   "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  {
+   "id": "r-goog-helium",
+   "entity": "gemini",
+   "lab": "google",
+   "model": "Gemini Helium",
+   "date": "2026-12-18",
+   "access": "general",
+   "open_weights": false,
+   "price_in": 1.5,
+   "price_out": 7.5,
+   "material": false,
+   "note": "Built for speed, efficiency and high-volume tasks, with a 1M-token context window. Rolling out the same day in the Gemini API, Google AI Studio, Antigravity, Gemini for business and the Gemini app.",
+   "grade": "announced",
+   "source_title": "Google, Introducing Gemini Helium",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  {
+   "id": "r-goog-titanium",
+   "entity": "gemini",
+   "lab": "google",
+   "model": "Gemini Titanium",
+   "date": "2026-12-16",
+   "access": "limited",
+   "open_weights": false,
+   "price_in": 6,
+   "price_out": 30,
+   "material": false,
+   "note": "Frontier cybersecurity model, available to approved partners through the new Fairwind Beacon tier of Google's Fairwind Program. Google says more partners, government agencies and critical infrastructure providers will reach it in Gemini for business via the API as the rollout progresses.",
+   "grade": "announced",
+   "source_title": "Google, Advancing frontier cyber defense with Gemini Titanium",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "id": "r-ds-v41flash",
+   "entity": "deepseek",
+   "lab": "deepseek",
+   "model": "DeepSeek-V4.1-Flash-1214",
+   "date": "2026-12-12",
+   "access": "general",
+   "open_weights": true,
+   "price_in": null,
+   "price_out": null,
+   "material": false,
+   "note": "Public, ungated Hugging Face repository with an MIT license tag, tagged fp8. Dated by the repository's creation on 12 December 2026; last modified 14 December. No price stated.",
+   "grade": "announced",
+   "source_title": "DeepSeek, deepseek-ai/DeepSeek-V4.1-Flash-1214 (Hugging Face repository)",
+   "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "id": "r-qw-4-35b",
+   "entity": "alibaba",
+   "lab": "alibaba",
+   "model": "Qwen4-35B-A3B",
+   "date": "2026-12-03",
+   "access": "general",
+   "open_weights": true,
+   "price_in": null,
+   "price_out": null,
+   "material": false,
+   "note": "Public, ungated Hugging Face repository under an Apache-2.0 license tag, with architecture tag qwen4_moe. Dated by the repository's creation on 3 December 2026. No price stated.",
+   "grade": "announced",
+   "source_title": "Qwen, Qwen/Qwen4-35B-A3B (Hugging Face repository)",
+   "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   }
  ],
  "metrics": [
@@ -13389,6 +14250,46 @@
    "grade": "reported",
    "source_title": "24/7 Wall St., 14 Sep 2026",
    "source_url": "https://247wallst.com/investing/2026/09/14/nebius-keeps-getting-my-money-there-is-one-reason-and-it-is-not-hype/"
+  },
+  {
+   "definition": "Revenue backlog as CoreWeave states it: remaining performance obligations plus other amounts it estimates will be recognized as revenue in future periods under committed customer contracts, subject to delivery and availability requirements. Remaining performance obligations at the same date were $132.3 billion.",
+   "id": "m-crwv-backlog-2609",
+   "entity": "coreweave",
+   "metric": "backlog",
+   "value": 132500000000,
+   "unit": "usd",
+   "as_of": "2026-09-30",
+   "available": "2026-12-07",
+   "grade": "filed",
+   "source_title": "CoreWeave Form 424B2 prospectus supplement, 7 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm"
+  },
+  {
+   "definition": "Transaction price allocated to remaining performance obligations at December 3, 2026, as Micron's 10-Q states it. About one-fourth is expected to be recognized as revenue over the next twelve months and the rest within seven years. The 10-Q says it is based on expected purchases to satisfy committed volumes and minimum pricing and is not expected to be indicative of future revenue under these contracts.",
+   "id": "m-mu-backlog-2612",
+   "entity": "micron",
+   "metric": "backlog",
+   "value": 172000000000,
+   "unit": "usd",
+   "qualifier": "",
+   "as_of": "2026-12-03",
+   "available": "2026-12-18",
+   "grade": "filed",
+   "source_title": "Micron Form 10-Q, quarter ended 3 Dec 2026, filed 18 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+  },
+  {
+   "definition": "Remaining performance obligations as Nebius states them in the notes to its unaudited interim financial statements at 30 September 2026: the transaction price allocated to unsatisfied or partially unsatisfied performance obligations, made up of deferred revenue and unbilled contract revenue under non-cancelable contracts, excluding obligations with an original duration of one year or less. Nebius says 40% is expected to be recognized in the 24 months ending 30 September 2028, 40% between months 25 and 48 and the remainder after that, and that all of it is attributed to its Nebius AI cloud business.",
+   "id": "m-nbis-backlog-2609",
+   "entity": "nebius",
+   "metric": "backlog",
+   "value": 38700000000,
+   "unit": "usd",
+   "as_of": "2026-09-30",
+   "available": "2026-11-12",
+   "grade": "filed",
+   "source_title": "Nebius Group Form 6-K, Exhibit 99.2 (unaudited condensed consolidated financial statements for the three and nine months ended 30 September 2026), 12 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
   }
  ],
  "coverage": [
@@ -14070,6 +14971,16 @@
    "pass": true
   },
   {
+   "check": "quarter_vs_ytd",
+   "subject": "nvidia",
+   "metric": "revenue",
+   "period_end": "2026-10-25",
+   "reported_quarter": 115844000000,
+   "ytd_difference": 115844000000,
+   "abs_diff": 0,
+   "pass": true
+  },
+  {
    "check": "yoy_pct",
    "id": "c-anth-q3-yoy",
    "subject": "anthropic",
@@ -14287,9 +15198,9 @@
  ],
  "runs": [
   {
-   "id": "run-2026-11-14-tower",
-   "as_of": "2026-11-14",
-   "rows": 632
+   "id": "run-2026-12-20",
+   "as_of": "2026-12-20",
+   "rows": 690
   }
  ],
  "watchlist": [
@@ -14524,19 +15435,85 @@
   {
    "topic": "Gemini 4 Hydrogen",
    "note": "Held off the map on 14 Nov 2026: Google's announcement page could not be reached and coverage found so far describes leaks only. Re-add when a Google page confirms it."
+  },
+  {
+   "topic": "Gemini Neon and Hydrogen",
+   "note": "Google's Helium and Titanium posts and OpenAI's GPT-6.3 Astra post name Gemini Neon (also written Gemini 4 Neon) and Gemini Hydrogen. No Google release post for either was among the items collected from 10 December, so neither has a release row. Helium's post compares itself with Hydrogen but gives no Hydrogen release date."
+  },
+  {
+   "topic": "OpenAI releases before 11 December 2026",
+   "note": "The GPT-6.3 Astra post says its prices are unchanged from GPT-6.2 Astra, and OpenAI's Skydive post names GPT-6.1 Terra. No release post for either was in the collected items, which start with OpenAI's feed on 9 December, so neither has a release row."
+  },
+  {
+   "topic": "Nvidia GTC Washington announcements",
+   "note": "The collected Nvidia posts are session recaps. They mention the Kyber Galaxy orbital computing platform built with SpaceX, the Nemotron 4 family (Nemotron 4 Super due in early 2027), Nemotron 3.5 Decision (due 15 December) and DSX POD, without dollar or capacity figures. Nvidia's press releases were not reachable, so none is recorded."
+  },
+  {
+   "topic": "Qwen3.8 and the Qwen4 family",
+   "note": "Qwen4-35B-A3B is recorded from its Hugging Face repository only. Alibaba's own post on the Qwen4 family, and the Qwen3.8 models named as base models in other organizations' repositories, were not among the collected items."
+  },
+  {
+   "topic": "Open-weight labs not on the map",
+   "note": "Collected Hugging Face items include inclusionAI's LingSante-3.1-flash and LingSante-3.1-air-VL (MIT license tags) and a Tencent draft model for Qwen4-35B-A3B. Neither organization is on the map, so no release is recorded."
+  },
+  {
+   "topic": "SEC text of 10-K and 10-Q filings, 14 Nov to 20 Dec 2026",
+   "note": "www.sec.gov/Archives returned an 'undeclared automated tool' block page on 20 Dec 2026, so the text of Broadcom's 10-K (16 Dec), Nvidia's 10-Q (9 Dec) and Oracle's 10-Q (15 Dec) was not read. Their XBRL figures are on the map; their notes are not. The status of Nvidia's pending Hugging Face acquisition could not be checked in the Nvidia 10-Q. The main 8-K documents of Amazon (4 Dec), Broadcom (9 Dec), CoreWeave (14 Dec) and Oracle (14 Dec) were not in the snapshots either; only their press-release exhibits were read."
+  },
+  {
+   "topic": "Nvidia third-quarter fiscal 2027 results",
+   "note": "Nvidia's 17 Nov 2026 8-K lists a results release (Exhibit 99.1), CFO commentary (99.2) and supplemental financial information (99.3). None was in the collector's snapshot or reachable, so no data-center revenue, guidance or capex statement is recorded. Total revenue for the quarter is on the map from XBRL."
+  },
+  {
+   "topic": "Early-November 2026 bond and note offerings",
+   "note": "SEC's filing index lists prospectus supplements, term sheets or 8-Ks for Oracle (424B2, 424B5 and FWP on 2 Nov, 8-K on 4 Nov), Microsoft (424B2 on 2 Nov, 8-K on 4 Nov), Alphabet (424B5 and FWP on 2 Nov, 424B2 on 4 Nov, 8-K on 5 Nov) and Meta (424B5 and FWP filings of 3 to 6 Nov, 8-Ks on 5 and 12 Nov). Their text was not readable, so no amounts or maturities are recorded. This is the early-November bond-sale gap named above."
+  },
+  {
+   "topic": "CoreWeave third-quarter 2026 results",
+   "note": "The text of CoreWeave's 8-K of 10 Nov 2026 (results) and 10-Q of 12 Nov was not read. Its XBRL figures are on the map, with the 7 Dec prospectus supplement's revenue backlog and power figures."
+  },
+  {
+   "topic": "Oracle's new contracts with Google and Meta",
+   "note": "Oracle's 14 Dec 2026 release says $42 billion of new Cloud Infrastructure contracts were signed in the quarter with Google, Meta and several other customers, with no split by customer. It is recorded as an event, not as flows to Oracle."
+  },
+  {
+   "topic": "Unrecorded purchase obligations in XBRL",
+   "note": "Oracle ($62.196 billion at 30 Nov 2026, up from $34.15 billion at 31 Aug 2026), Broadcom ($130.471 billion at 1 Nov 2026) and Meta ($355.73 billion at 30 Sep 2026) tag unrecorded unconditional purchase obligations in XBRL. The concept is not on the map and the filing text that explains these amounts was not read, so none is recorded."
+  },
+  {
+   "topic": "FERC co-location decision, 17 Dec 2026",
+   "note": "FERC's open-meeting notice for 17 December 2026 lists the docket on large loads co-located at generating facilities (AD24-11-002) and Constellation Energy Generation v. PJM (EL25-20-002). FERC's own order was not reached from primary channels, so no outcome is recorded."
+  },
+  {
+   "topic": "Duane Arnold restart approval",
+   "note": "The NRC's environmental finding for Duane Arnold (Federal Register, 14 Dec 2026) describes the exemption and three license amendments as under consideration. A grant of them was not found in a primary source, so the restart approval is not recorded."
+  },
+  {
+   "topic": "Qwen4-Max",
+   "note": "Alibaba's 19 Nov 2026 results release says it recently launched Qwen4-Max (2.4 trillion backbone parameters) but gives no launch date, and the lab's own release post was not reachable, so no release row is added."
   }
  ],
  "backtest": {
   "from": "2026-09-01",
-  "to": "2026-11-14",
+  "to": "2026-12-20",
   "rows_at_from": 483,
-  "rows_at_to": 584,
+  "rows_at_to": 637,
   "new_rows": [
+   "e-amzn-conv-2030",
    "e-amzn-guide",
    "e-anth-onepwr",
    "e-anth-placement",
    "e-anth-s1",
    "e-anth-s1a2",
+   "e-avgo-q4fy26",
+   "e-baba-qwen4-max",
+   "e-baba-sep26-results",
+   "e-baba-zhenwu-v900",
+   "e-bis-entity-list-1125",
+   "e-bis-remote-access-ifr",
+   "e-crwv-ddtl45",
+   "e-crwv-offering-2612",
+   "e-crwv-power-2609",
    "e-f-amzn-constellation",
    "e-f-amzn-xenergy",
    "e-f-anth-amzn-aws-r2026-10-26",
@@ -14553,6 +15530,9 @@
    "e-f-nvda-nscale",
    "e-f-tsmc-anth",
    "e-f-tsmc-oai",
+   "e-ferc-large-load-filings-1116",
+   "e-goog-cad-notes-close",
+   "e-goog-cad-notes-price",
    "e-m-anth-commit-2609",
    "e-m-anth-rev-2025q1",
    "e-m-anth-rev-2025q2",
@@ -14563,37 +15543,67 @@
    "e-m-anth-rev-2026q3",
    "e-m-anth-rr-2610",
    "e-m-chatgpt-wau-2610",
+   "e-m-crwv-backlog-2609",
    "e-m-gemini-mau-2610",
    "e-m-gemini-tpm-2610",
+   "e-m-mu-backlog-2612",
    "e-m-nbis-backlog-2606",
+   "e-m-nbis-backlog-2609",
    "e-m-pplx-rr-2601",
    "e-m-pplx-rr-2609",
+   "e-mrvl-lumentum",
+   "e-mrvl-q3fy27",
    "e-msft-guide",
+   "e-mu-capex-fy27",
+   "e-mu-deposits",
+   "e-mu-fq1-27",
+   "e-mu-marcy-25b",
+   "e-nrc-duane-arnold-fonsi",
+   "e-nvda-genesis-1b",
    "e-nvda-hf-terms",
    "e-o-amazon-capex-2026-09-30",
    "e-o-broadcom-rpo-2026-08-02",
+   "e-o-broadcom-rpo-2026-11-01",
+   "e-o-coreweave-capex-2026-09-30",
+   "e-o-coreweave-rpo-2026-09-30",
    "e-o-google-capex-2026-09-30",
    "e-o-google-rpo-2026-09-30",
    "e-o-meta-capex-2026-09-30",
    "e-o-microsoft-capex-2026-09-30",
    "e-o-microsoft-rpo-2026-09-30",
+   "e-o-nvidia-capex-2026-10-25",
+   "e-o-nvidia-revenue-2026-10-25",
    "e-o-oracle-capex-2026-08-31",
+   "e-o-oracle-capex-2026-11-30",
    "e-o-oracle-rpo-2026-08-31",
+   "e-o-oracle-rpo-2026-11-30",
    "e-oai-round-11",
+   "e-orcl-abilene-done",
+   "e-orcl-capex-fy27",
+   "e-orcl-funding-q2fy27",
+   "e-orcl-q2fy27-rpo",
    "e-r-ant-fable51",
    "e-r-ant-fable52",
    "e-r-ant-haiku55",
    "e-r-ant-opus55",
    "e-r-ant-sonnet55",
+   "e-r-ds-v41flash",
    "e-r-goog-argon",
    "e-r-goog-carbon",
+   "e-r-goog-helium",
+   "e-r-goog-titanium",
    "e-r-meta-wonder",
    "e-r-nem-35supervl",
    "e-r-oai-gpt6-all",
    "e-r-oai-gpt6-astra",
    "e-r-oai-gpt6-sol",
    "e-r-oai-gpt61-sol",
+   "e-r-oai-gpt63-astra",
+   "e-r-qw-4-35b",
    "e-r-xai-grok47",
+   "e-tsla-spacex-talks-end",
+   "e-tsmc-texas-fab",
+   "e-wulf-justified-notes",
    "f-aep-bloom",
    "f-amzn-constellation",
    "f-amzn-xenergy",
@@ -14617,20 +15627,30 @@
    "m-anth-rev-2026q3",
    "m-anth-rr-2610",
    "m-chatgpt-wau-2610",
+   "m-crwv-backlog-2609",
    "m-gemini-mau-2610",
    "m-gemini-tpm-2610",
+   "m-mu-backlog-2612",
    "m-nbis-backlog-2606",
+   "m-nbis-backlog-2609",
    "m-pplx-rr-2601",
    "m-pplx-rr-2609",
    "o-amazon-capex-2026-09-30",
    "o-broadcom-rpo-2026-08-02",
+   "o-broadcom-rpo-2026-11-01",
+   "o-coreweave-capex-2026-09-30",
+   "o-coreweave-rpo-2026-09-30",
    "o-google-capex-2026-09-30",
    "o-google-rpo-2026-09-30",
    "o-meta-capex-2026-09-30",
    "o-microsoft-capex-2026-09-30",
    "o-microsoft-rpo-2026-09-30",
+   "o-nvidia-capex-2026-10-25",
+   "o-nvidia-revenue-2026-10-25",
    "o-oracle-capex-2026-08-31",
+   "o-oracle-capex-2026-11-30",
    "o-oracle-rpo-2026-08-31",
+   "o-oracle-rpo-2026-11-30",
    "u-samsung-asml",
    "u-tsmc-asml"
   ],
@@ -14661,7 +15681,11 @@
    ],
    "f-oracle-capex": [
     55663000000,
-    75660000000
+    94452000000
+   ],
+   "f-nvidia-capex": [
+    7354000000,
+    10140000000
    ],
    "f-meta-capex": [
     89325000000,
@@ -14670,6 +15694,14 @@
    "f-google-capex": [
     132402000000,
     159804000000
+   ],
+   "f-coreweave-capex": [
+    20565649000,
+    27618000000
+   ],
+   "f-orcl-debt": [
+    46093000000,
+    9951000000
    ]
   },
   "known_events": [
@@ -14793,32 +15825,55 @@
   ]
  },
  "verification": {
-  "verified_at": "2026-11-14",
-  "method": "Each cited source_url was fetched independently with WebFetch (7 SEC XBRL companyconcept endpoints, 13 web pages); filed rows were matched fact-by-fact on start/end/val/accn/filed and derived rows recomputed from year-to-date facts, announced/reported rows were checked against verbatim quotes from the page; SEC and page content was extracted by the fetch tool's model, so completeness of the fact lists rests on that extraction. A second pass on 14 Nov 2026 checked the 62 rows added that day the same way. A third pass on 14 Nov 2026 sent 178 pending rows to four independent checkers, each fetching every source itself. A fourth pass on 14 Nov 2026 checked the 41 new or still-unchecked rows; a row whose source refuses automated fetching counts as corroborated only when two independent reports quoting it agree.",
-  "rows_checked": 383,
+  "verified_at": "2026-12-20",
+  "method": "Each cited source_url was fetched independently with WebFetch (7 SEC XBRL companyconcept endpoints, 13 web pages); filed rows were matched fact-by-fact on start/end/val/accn/filed and derived rows recomputed from year-to-date facts, announced/reported rows were checked against verbatim quotes from the page; SEC and page content was extracted by the fetch tool's model, so completeness of the fact lists rests on that extraction. A second pass on 14 Nov 2026 checked the 62 rows added that day the same way. A third pass on 14 Nov 2026 sent 178 pending rows to four independent checkers, each fetching every source itself. A fourth pass on 14 Nov 2026 checked the 41 new or still-unchecked rows; a row whose source refuses automated fetching counts as corroborated only when two independent reports quoting it agree. A fifth pass on 20 Dec 2026 sent the 35 rows added from 14 Nov to 20 Dec to five fresh checkers, each fetching its sources itself; the 25 new XBRL facts were matched fact by fact against the data.sec.gov companyconcept API, and a second time by script. The checkers could not reach openai.com, blog.google, blogs.nvidia.com or huggingface.co, so the six rows that cite them were checked against the collector's saved copy of the page or repository metadata; the date of GPT-6.3 Astra comes from its feed item, and its 'weights not open' flag is not stated on the page, which describes API and product access only. One unsupported clause in e-mrvl-lumentum was removed and the row confirmed again. The Nebius remaining-performance-obligations metric (m-nbis-backlog-2609) was added after that pass; the checker's fetch tool cuts the exhibit off before the note, so it was confirmed against a saved copy of the page's full text. The three older rows still pending (r-oai-gpt56, m-amzn-backlog-2606, m-nbis-backlog-2606) could not be read by any checker.",
+  "rows_checked": 446,
   "counts": {
-   "observations": 35,
-   "flows": 13,
-   "events": 49,
-   "ranges": 2,
-   "confirmed": 87,
-   "rows_with_findings": 12,
-   "findings": 17
+   "observations": 8,
+   "flows": 0,
+   "events": 28,
+   "ranges": 0,
+   "confirmed": 44,
+   "rows_with_findings": 1,
+   "findings": 1,
+   "metrics": 3,
+   "releases": 5
   },
   "confirmed": [
    "e-amd-taiwan",
+   "e-amzn-conv-2030",
    "e-amzn-guide",
    "e-anth-goog-avgo",
    "e-anth-placement",
    "e-anth-s1a2",
    "e-anth-series-g",
+   "e-avgo-q4fy26",
+   "e-baba-qwen4-max",
+   "e-baba-sep26-results",
+   "e-baba-zhenwu-v900",
+   "e-bis-entity-list-1125",
+   "e-bis-remote-access-ifr",
+   "e-crwv-ddtl45",
+   "e-crwv-offering-2612",
+   "e-crwv-power-2609",
    "e-f-amzn-nvda-gpus",
    "e-f-oai-amzn-aws",
    "e-f-oai-msft-azure",
+   "e-ferc-large-load-filings-1116",
+   "e-goog-cad-notes-close",
+   "e-goog-cad-notes-price",
    "e-meta-hyperion-jv",
+   "e-mrvl-lumentum",
+   "e-mrvl-q3fy27",
    "e-msft-guide",
    "e-msft-oai-stake",
+   "e-mu-capex-fy27",
+   "e-mu-deposits",
+   "e-mu-fq1-27",
+   "e-mu-marcy-25b",
+   "e-nrc-duane-arnold-fonsi",
    "e-nvda-compute-finance",
+   "e-nvda-genesis-1b",
    "e-nvda-groq-20b",
    "e-nvda-hf-terms",
    "e-nvda-tsmc-az",
@@ -14859,8 +15914,15 @@
    "e-o-oracle-rpo-2026-08-31",
    "e-oai-orcl-45gw",
    "e-oai-round-122",
+   "e-orcl-abilene-done",
+   "e-orcl-capex-fy27",
+   "e-orcl-funding-q2fy27",
+   "e-orcl-q2fy27-rpo",
    "e-spacex-cursor-option",
    "e-spacex-terafab",
+   "e-tsla-spacex-talks-end",
+   "e-tsmc-texas-fab",
+   "e-wulf-justified-notes",
    "e-xai-spacex",
    "f-aip-aligned",
    "f-amazon-capex",
@@ -14991,6 +16053,7 @@
    "m-chatgpt-wau-2507",
    "m-chatgpt-wau-2602",
    "m-chatgpt-wau-2610",
+   "m-crwv-backlog-2609",
    "m-cursor-rr-2511",
    "m-gemini-mau-2607",
    "m-gemini-mau-2610",
@@ -14998,6 +16061,8 @@
    "m-gemini-tpm-2610",
    "m-metaai-mau-2507",
    "m-metaai-mau-2510",
+   "m-mu-backlog-2612",
+   "m-nbis-backlog-2609",
    "m-pplx-rr-2601",
    "m-pplx-rr-2609",
    "o-amazon-capex-2025-06-30",
@@ -15007,12 +16072,15 @@
    "o-amazon-capex-2026-06-30",
    "o-amazon-capex-2026-09-30",
    "o-blackstone-lancium",
+   "o-broadcom-rpo-2026-11-01",
    "o-coreweave-capex-2025-03-31",
    "o-coreweave-capex-2025-06-30",
    "o-coreweave-capex-2025-09-30",
    "o-coreweave-capex-2025-12-31",
    "o-coreweave-capex-2026-03-31",
    "o-coreweave-capex-2026-06-30",
+   "o-coreweave-capex-2026-09-30",
+   "o-coreweave-rpo-2026-09-30",
    "o-goog-spacex",
    "o-google-capex-2025-03-31",
    "o-google-capex-2025-06-30",
@@ -15040,16 +16108,19 @@
    "o-nvidia-capex-2026-01-25",
    "o-nvidia-capex-2026-04-26",
    "o-nvidia-capex-2026-07-26",
+   "o-nvidia-capex-2026-10-25",
    "o-nvidia-revenue-2025-07-27",
    "o-nvidia-revenue-2025-10-26",
    "o-nvidia-revenue-2026-01-25",
    "o-nvidia-revenue-2026-04-26",
    "o-nvidia-revenue-2026-07-26",
+   "o-nvidia-revenue-2026-10-25",
    "o-oracle-capex-2025-08-31",
    "o-oracle-capex-2025-11-30",
    "o-oracle-capex-2026-02-28",
    "o-oracle-capex-2026-05-31",
    "o-oracle-capex-2026-08-31",
+   "o-oracle-capex-2026-11-30",
    "o-oracle-debt_proceeds-2026-02-28",
    "o-oracle-debt_proceeds-2026-05-31",
    "o-oracle-rpo-2025-05-31",
@@ -15058,6 +16129,7 @@
    "o-oracle-rpo-2026-02-28",
    "o-oracle-rpo-2026-05-31",
    "o-oracle-rpo-2026-08-31",
+   "o-oracle-rpo-2026-11-30",
    "p-chatgpt",
    "p-claude",
    "p-copilot",
@@ -15082,8 +16154,11 @@
    "r-ds-v32",
    "r-ds-v32exp",
    "r-ds-v4",
+   "r-ds-v41flash",
    "r-ds-v4pro",
    "r-goog-gemini3",
+   "r-goog-helium",
+   "r-goog-titanium",
    "r-mis-m3",
    "r-mis-med31",
    "r-mis-small4",
@@ -15096,9 +16171,11 @@
    "r-oai-gpt6-all",
    "r-oai-gpt6-astra",
    "r-oai-gpt6-sol",
+   "r-oai-gpt63-astra",
    "r-qw-35",
    "r-qw-36p",
    "r-qw-37max",
+   "r-qw-4-35b",
    "r-qw-max",
    "r-xai-grok4",
    "r-xai-grok41",
@@ -15723,20 +16800,57 @@
     "expected": "",
     "found": "The cited alibabacloud.com/en/press-room page renders empty to the fetcher. The identical press release on alibabacloud.com/blog (and a Media OutReach copy), dated 2 Apr 2026, says the model is accessed via Model Studio and Qwen Chat and marks 'a significant advancement in agentic coding'. Only 'selected Qwen3.6 models' are to be open-sourced. DataNorth calls it 'Alibaba's third closed-source commercial model', available via the Model Studio API and designed for agentic coding. Gigazine says it was announced 2 Apr 2026, generally available via Qwen Chat and the Model Studio API, with agentic coding as the focus.",
     "note": "The cited alibabacloud.com/en/press-room page renders empty to the fetcher. The identical press release on alibabacloud.com/blog (and a Media OutReach copy), dated 2 Apr 2026, says the model is accessed via Model Studio and Qwen Chat and marks 'a significant advancement in agentic coding'. Only 'selected Qwen3.6 models' are to be open-sourced. DataNorth calls it 'Alibaba's third closed-source commercial model', available via the Model Studio API and designed for agentic coding. Gigazine says it was announced 2 Apr 2026, generally available via Qwen Chat and the Model Studio API, with agentic coding as the focus."
+   },
+   {
+    "row": "e-mrvl-lumentum",
+    "severity": "unsupported",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/R23.htm (Subsequent Events note of the cited 10-Q; the main mrvl-20261031.htm page text is cut off by the fetch tool at the debt note, so the note was read through its R-page rendering). Also read Marvell 8-K d352474d8k.htm (acc. 0001193125-26-442717) and R18.htm.",
+    "pass": "2026-12-20",
+    "found": "Unsupported clause: \"NVIDIA, as holder of Lumentum's Series A Convertible Preferred Stock, may elect to receive a new Marvell Series B convertible preferred\". The 10-Q note says only that each Lumentum Series A share converts into 4.500 Marvell shares or, \"at the holder's election\", \"one share of a new series of the Company's convertible preferred stock\"; it does not name NVIDIA as holder and does not call the new series \"Series B\" (R23 has no 'NVIDIA' or 'Series B'). The 8-K names it \"Marvell Series B Preferred Stock\" but also does not mention NVIDIA. R18 names NVIDIA only as buyer of Marvell's own $2.0B Series A (different security). Everything else is supported: merger agreement Nov 1, 2026; Lumentum a provider of lasers, optical transceivers, optical circuit switching, compound semiconductor manufacturing; 4.500 shares per common share; goal to close by end of calendar 2027 subject to both stockholder votes and regulatory approval; fees $5.8B (Marvell), $2.9B (Lumentum), $3.2B (Marvell, certain regulatory terminations); 10-Q filing date 2026-12-01 (index page).",
+    "note": "The row said NVIDIA, as holder of Lumentum's Series A preferred, could elect a new Marvell Series B preferred. The cited 10-Q does not name NVIDIA or a Series B there. The clause was removed, NVIDIA was taken off the row's entities, and the row was checked again against the filing's Subsequent Events note.",
+    "expected": "Every clause of the row on the cited page"
    }
   ],
   "addressed": [
+   "e-amzn-conv-2030",
    "e-anth-onepwr",
    "e-anth-s1",
    "e-anth-series-h",
    "e-anth-spacex-colossus",
+   "e-avgo-q4fy26",
+   "e-baba-qwen4-max",
+   "e-baba-sep26-results",
+   "e-baba-zhenwu-v900",
+   "e-bis-entity-list-1125",
+   "e-bis-remote-access-ifr",
+   "e-crwv-ddtl45",
+   "e-crwv-offering-2612",
+   "e-crwv-power-2609",
    "e-f-amzn-oai-equity",
    "e-f-nvda-oai-equity",
    "e-f-nvda-oai-loi",
    "e-f-oai-orcl-cloud",
    "e-f-orcl-nvda-gpus",
+   "e-ferc-large-load-filings-1116",
+   "e-goog-cad-notes-close",
+   "e-goog-cad-notes-price",
+   "e-mrvl-lumentum",
+   "e-mrvl-q3fy27",
+   "e-mu-capex-fy27",
+   "e-mu-deposits",
+   "e-mu-fq1-27",
+   "e-mu-marcy-25b",
+   "e-nrc-duane-arnold-fonsi",
+   "e-nvda-genesis-1b",
    "e-oai-round-11",
+   "e-orcl-abilene-done",
+   "e-orcl-capex-fy27",
+   "e-orcl-funding-q2fy27",
+   "e-orcl-q2fy27-rpo",
    "e-stargate-uae",
+   "e-tsla-spacex-talks-end",
+   "e-tsmc-texas-fab",
+   "e-wulf-justified-notes",
    "f-aep-bloom",
    "f-amd-anth-equity",
    "f-amzn-oai-equity",
@@ -15773,6 +16887,9 @@
    "f-xai-humain",
    "m-anth-rr-2605",
    "m-cc-rr-2511",
+   "m-crwv-backlog-2609",
+   "m-mu-backlog-2612",
+   "m-nbis-backlog-2609",
    "o-blueowl-hyperion",
    "o-spacex-xai",
    "observations:nvidia/capex (quarter ending 2025-07-27)",
@@ -15780,9 +16897,12 @@
    "p-tesla-fsd",
    "r-amzn-q3-26-capex",
    "r-ant-fable5",
+   "r-ds-v41flash",
    "r-goog-argon",
    "r-goog-carbon",
    "r-goog-gemini35f",
+   "r-goog-helium",
+   "r-goog-titanium",
    "r-meta-spark",
    "r-meta-wonder",
    "r-mis-med35",
@@ -15790,14 +16910,16 @@
    "r-oai-gpt5",
    "r-oai-gpt56",
    "r-oai-gpt61-sol",
+   "r-oai-gpt63-astra",
+   "r-qw-4-35b",
    "r-xai-grok45",
    "u-cursor-grok",
    "u-oai-g42"
   ],
   "pending": [
-   "r-oai-gpt56",
    "m-amzn-backlog-2606",
-   "m-nbis-backlog-2606"
+   "m-nbis-backlog-2606",
+   "r-oai-gpt56"
   ]
  }
 }

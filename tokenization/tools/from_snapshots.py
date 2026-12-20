@@ -38,6 +38,8 @@ for s in summ["reads"]:
         val = p["supply"] * float(e["value_rule"]["usd"]); basis = "total supply"
         note = f"{p['supply_text']} tokens at {where}, valued at ${e['value_rule']['usd']} a token. {ev}"
     elif rule == "supply_x_multiplier_x_close":
+        if not p.get("priced"):   # a pricing outage (Cboe refused the collector from 20 Nov 2026), not a zero balance: never write $0
+            print(f"skipped {tok}/{ch}: 0 of {p.get('tokens_listed')} tokens priced"); continue
         val = p["value_usd_priced"]; basis = "supply x issuer multiplier x last close"
         dates = sorted({t['close_date'] for t in p['tokens'] if t.get('close_date')})
         note = (f"{p['priced']} of {p['tokens_listed']} active tokens in the issuer's registry priced: supply read at {where}, times the multiplier in the issuer's registry, "

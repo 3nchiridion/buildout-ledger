@@ -2718,6 +2718,57 @@
    "level": "entity",
    "title": "BNY in Project Agorá's real-value testing",
    "label": "Real-value test participant"
+  },
+  {
+   "id": "l-occ-wlf",
+   "payer": "occ",
+   "payee": "wlf",
+   "type": "licensed",
+   "status": "announced",
+   "amount_usd": null,
+   "amount_qualifier": null,
+   "date": "2026-08-14",
+   "grade": "filed",
+   "definition": "Preliminary conditional approval of the charter application for World Liberty Trust Company, National Association, a proposed national trust bank in Bay Harbor Islands, Florida, wholly owned by WLTC Holdings LLC. The decision says the bank plans to issue USD1 to institutional clients, taking over from BitGo Bank & Trust, National Association, the current exclusive issuer and custodian for USD1, and that World Liberty Financial LLC and the bank share indirect common owners. Preliminary only: final approval to commence business comes after the pre-opening requirements are met.",
+   "source_title": "OCC Corporate Decision 1385, 14 Aug 2026",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf",
+   "level": "map",
+   "title": "OCC grants preliminary conditional approval to World Liberty Trust Company",
+   "label": "National trust charter"
+  },
+  {
+   "id": "l-occ-kraken",
+   "payer": "occ",
+   "payee": "kraken",
+   "type": "licensed",
+   "status": "announced",
+   "amount_usd": null,
+   "amount_qualifier": null,
+   "date": "2026-12-03",
+   "grade": "filed",
+   "definition": "Preliminary conditional approval of the application to charter Payward National Trust Company, New York, a proposed national trust bank and wholly owned subsidiary of Payward, Inc., which the decision calls the parent of the Payward group that operates under the Kraken brand. The bank would focus primarily on fiduciary custody services for digital assets. Preliminary only: final approval to commence business comes after the pre-opening requirements are met.",
+   "source_title": "OCC Corporate Decision 1399, 3 Dec 2026",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1399.pdf",
+   "level": "entity",
+   "title": "OCC grants preliminary conditional approval to Payward National Trust Company",
+   "label": "National trust charter"
+  },
+  {
+   "id": "l-occ-bridge",
+   "payer": "occ",
+   "payee": "bridge",
+   "type": "licensed",
+   "status": "announced",
+   "amount_usd": null,
+   "amount_qualifier": null,
+   "date": "2026-02-12",
+   "grade": "filed",
+   "definition": "Preliminary conditional approval of the application to charter Bridge National Trust Bank, New York, a proposed national trust bank wholly owned by Bridge Ventures LLC, a subsidiary of Stripe, Inc. The decision says Bridge Ventures issues the dollar stablecoin USDB through a subsidiary; the bank plans to issue USD-denominated stablecoins, including as the primary issuer of xUSD, and to provide digital asset custody, orchestration and reserve management services. Preliminary only: final approval to commence business comes after the pre-opening requirements are met.",
+   "source_title": "OCC Corporate Decision 1365, 12 Feb 2026",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1365.pdf",
+   "level": "entity",
+   "title": "OCC grants preliminary conditional approval to Bridge National Trust Bank",
+   "label": "National trust charter"
   }
  ],
  "events": [
@@ -3096,6 +3147,48 @@
    "grade": "announced",
    "source_title": "J.P. Morgan Asset Management press release, J.P. Morgan Asset Management Expands Access to Its Tokenized Money Market Funds on Solana, 22 Oct 2026",
    "source_url": "https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-asset-management-expands-access-to-tokenized-money-market-funds-solana/"
+  },
+  {
+   "id": "e-fdic-final",
+   "date": "2026-12-14",
+   "entities": [
+    "fdic"
+   ],
+   "flow": null,
+   "level": "map",
+   "title": "FDIC publishes its final GENIUS Act rule",
+   "detail": "Final rule at 91 FR 82356, effective 18 Jan 2027. It sets how FDIC-supervised banks apply to issue payment stablecoins through subsidiaries, prudential and risk management standards plus disclosure and reporting requirements for those issuers, and requirements for issuers and banks that provide payment stablecoin-related custodial and safekeeping services. It establishes a new 12 CFR Part 350, says payment stablecoins are not FDIC-insured, and updates the deposit insurance rules for tokenized deposits. The conditions are in the rule.",
+   "grade": "filed",
+   "source_title": "FDIC final rule, 91 FR 82356, 14 Dec 2026",
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25361.htm"
+  },
+  {
+   "id": "e-sec-bd-prop",
+   "date": "2026-12-17",
+   "entities": [
+    "sec"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "SEC proposes broker-dealer financial responsibility rules for tokenized securities and non-security crypto assets",
+   "detail": "Proposed rule, Release No. 34-107081, at 91 FR 83412. It would amend the broker-dealer net capital, customer protection, books and records, reporting, notification and securities count rules, and add a customer protection rule for non-security crypto assets, to account for their application to tokenized securities and non-security crypto assets. A proposal, not a rule in force; comments are due by 16 Feb 2027.",
+   "grade": "filed",
+   "source_title": "SEC proposed rule, Release No. 34-107081, 91 FR 83412, 17 Dec 2026",
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25711.htm"
+  },
+  {
+   "id": "e-occ-ppsi",
+   "date": "2026-12-14",
+   "entities": [
+    "occ"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "OCC opens applications and waiver requests for payment stablecoin issuers",
+   "detail": "The OCC published a booklet of its Comptroller's Licensing Manual on granting licenses to payment stablecoin issuers and announced it is accepting applications and waiver requests under the GENIUS Act. It understands that current US stablecoin issuers are likely to request a waiver from certain GENIUS Act requirements, and asks applicants to file as soon as possible so it can act on waiver requests by 18 Jan 2027, the effective date of the Act.",
+   "grade": "filed",
+   "source_title": "OCC News Release 2026-115, 14 Dec 2026",
+   "source_url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html"
   }
  ],
  "metrics": [
@@ -3336,6 +3429,48 @@
    "definition": "827,417.630 fine troy ounces vaulted in Switzerland at US$4,157.41 per ounce. This backs every issued token, including the 118,093.97 held for sale by a related entity.",
    "source_title": "BDO assurance report on the Tether Gold Reserves Report, 30 Sep 2026",
    "source_url": "https://gold.tether.to/docs/reports/attestations/ISAE_3000R_-_Opinion_TGRR_30.09.2026_RC187322026DV0235.pdf"
+  },
+  {
+   "id": "m-benji-net-2026-11",
+   "entity": "benji",
+   "metric": "reserve_assets",
+   "value": 1379384574.79,
+   "unit": "usd",
+   "qualifier": "",
+   "as_of": "2026-11-30",
+   "available": "2026-12-04",
+   "grade": "filed",
+   "definition": "Net assets of the series (netAssetOfSeries) in Form N-MFP3: portfolio securities at amortized cost, cash and other assets, less liabilities. One share class.",
+   "source_title": "Franklin Templeton Trust, Form N-MFP3 for 30 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1786958/000207169126029333/primary_doc.xml"
+  },
+  {
+   "id": "m-wtgxx-net-2026-11",
+   "entity": "wtgxx",
+   "metric": "reserve_assets",
+   "value": 676572102.87,
+   "unit": "usd",
+   "qualifier": "",
+   "as_of": "2026-11-30",
+   "available": "2026-12-04",
+   "grade": "filed",
+   "definition": "Net assets of the series (netAssetOfSeries) in Form N-MFP3: portfolio securities at amortized cost, cash and other assets, less liabilities. One share class.",
+   "source_title": "WisdomTree Digital Trust, Form N-MFP3 for 30 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1859001/000119312526488224/primary_doc.xml"
+  },
+  {
+   "id": "m-jltxx-net",
+   "entity": "jltxx",
+   "metric": "reserve_assets",
+   "value": 707551764.83,
+   "unit": "usd",
+   "qualifier": "",
+   "as_of": "2026-11-30",
+   "available": "2026-12-07",
+   "grade": "filed",
+   "definition": "Net assets of the series (netAssetOfSeries) in Form N-MFP3: portfolio securities at amortized cost, cash and other assets, less liabilities. One share class.",
+   "source_title": "JPMorgan Trust IV, Form N-MFP3 for 30 Nov 2026 (JPMorgan OnChain Liquidity-Token Money Market Fund)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126029354/primary_doc.xml"
   }
  ],
  "checks": [
@@ -3427,10 +3562,6 @@
    "note": "Tempo is listed as a chain by BitGo and Ondo. Who owns or runs it has no primary source here."
   },
   {
-   "topic": "World Liberty's own charter",
-   "note": "Press reports an OCC conditional approval on 14 Aug 2026 for World Liberty Trust Company. No OCC document was read."
-  },
-  {
    "topic": "History before the latest reading",
    "note": "Each token has one or two attested dates. From 15 Nov 2026 the collector keeps a raw snapshot of every on-chain read each day, so history builds forward. Month-end history back to January 2025 has not been collected."
   },
@@ -3455,10 +3586,6 @@
    "topic": "zerohash funding",
    "note": "Press reports a $104M round in September 2025 and later talks. Only its charter application is sourced.",
    "status": "not_disclosed"
-  },
-  {
-   "topic": "Fund filings not yet wired",
-   "note": "FYOXX is counted at the class net assets on Fidelity's fact sheet (grade announced). Its trust's N-MFP3 filings would give a filed figure; the filing index is on the watchlist (the CIK came from a tracker and is to be confirmed on the first read). Franklin's and WisdomTree's later monthly filings were not found in the listings read; the rows use July and August 2026."
   },
   {
    "topic": "What Franklin's and WisdomTree's funds hold",
@@ -3533,11 +3660,56 @@
   },
   {
    "topic": "FYOXX's chain",
-   "note": "Fidelity's fact sheet names no blockchain. Press (The Block, March 2025) reported from the registration filing that the OnChain class records ownership on Ethereum; press, so no chain is drawn until a Fidelity page or filing is read."
+   "note": "Fidelity's fact sheet names no blockchain. Fidelity's Treasury Digital Fund prospectus of 25 Jul 2025 (Form 485BPOS) says the OnChain class currently uses the Ethereum network as the public blockchain for secondary recording of ownership, and that the transfer agent keeps the official record of ownership in book-entry form (https://www.sec.gov/Archives/edgar/data/917286/000113322825007435/ftdf-efp16749_485bpos.htm). No chain is drawn: the ledger's chain ties mean a token settles on that chain, and the prospectus says the blockchain record is not the official record. Derek to decide whether a secondary-recording tie belongs on the map."
   },
   {
    "topic": "How the collector reads chains",
    "note": "Since 15 Nov 2026 a GitHub Actions job (.github/workflows/tokenization-collect.yml) reads every address in tokenization/collect/registry.json over public, keyless explorers and RPCs and commits the raw responses to the repo's collect branch. Every address comes from the issuer's own release or registry. Readings cite the commit and file; explorers that block automated reading (some Blockscout instances) are not used."
+  },
+  {
+   "topic": "Robinhood Stock Tokens after 19 Nov 2026",
+   "note": "The count stays at the last priced reading, $152.8M on 19 Nov 2026 (203 tokens). From 20 Nov 2026 Cboe's delayed-quote service refused the collector (HTTP 403), so none of the 204 to 216 active tokens could be priced. Supply is still read each day, and a read that prices no token is now recorded as failed rather than as a balance. The figure lags until the price source works again or another primary one is chosen."
+  },
+  {
+   "topic": "Issuer reports and pages due since 15 Nov 2026",
+   "note": "The 20 Dec 2026 catch-up read the chains, SEC filings and regulators' documents, and Circle's transparency page, which gives USDC in circulation of $67.99 billion as of 17 Dec 2026. That figure is not counted: tokenized money counts only chain, attested or filed balances, and an issuer-stated total newer than the attested one would leave USDC counted at its Ethereum supply alone. It could not reach the other issuers' own pages or the accountants' report files, so these stay at their last read date: attestations for USDC, PYUSD, PAXG, USDG, USDT and XAUT (30 Sep 2026) and for USD1, USDGO and USDtb (31 Jul 2026); issuer pages for OUSG, USDY, USTB, YLDS and RLUSD (read 8 to 13 Nov 2026), USYC (27 Oct; Circle's USYC page refused the automated read with its own lockout page), bStocks (29 Jul) and Ondo Stocks (15 Aug). USTB is valued at Superstate's 12 Nov 2026 net asset value. The next run that can open these pages reads them."
+  },
+  {
+   "topic": "Collector days missing or partial",
+   "note": "The collector took no snapshot on 3 Dec 2026. On 20 Dec 2026 its Ethereum explorer reads failed for USDT, USDC, PYUSD, MONY, RLUSD, USDe, USDS, BUIDL and USTB. The latest chain reading is 19 Dec 2026 for the first seven; BUIDL on Ethereum was also read through a public RPC on 20 Dec; USTB is valued by hand and was not updated (see the issuer pages gap). The other chains were read on 20 Dec. Readings within a month replace each other unless the value moves 10% or more, so history between month-ends is not kept."
+  },
+  {
+   "topic": "FYOXX's reserve split by class",
+   "note": "Fidelity's N-MFP3 for 30 Nov 2026 gives the portfolio of Fidelity Treasury Digital Fund as a whole (net assets $59,228,571.50), and the fund has two classes. The OnChain class is $25,018,347.27 of that and the filing does not split the portfolio by class, so no reserve metric or backing rows are drawn for FYOXX.",
+   "status": "not_disclosed"
+  },
+  {
+   "topic": "FYOXX at 31 Oct 2026: two figures",
+   "note": "Fidelity's fact sheet (grade announced) gives $25.71M of class net assets at 31 Oct 2026, and that reading stays. The N-MFP3 for 31 Oct 2026 (accession 0000035402-26-006941) gives netAssetsOfClass of $25,790,161.30 for the OnChain class. The ledger holds one reading per fund and date, so the filed figure is not added; the 30 Nov 2026 reading is from the N-MFP3."
+  },
+  {
+   "topic": "JLTXX at 31 Aug 2026: two filed figures",
+   "note": "The semi-annual report's reading ($777,361 thousand of Token Shares net assets) stays. The N-MFP3 for 31 Aug 2026 (accession 0002071691-26-021284) gives netAssetsOfClass of $777,285,204.81 for the Token class, about $76,000 lower. The ledger holds one reading per fund and date, so the N-MFP3 figure is not added."
+  },
+  {
+   "topic": "Fund filings: what was read to 30 Nov 2026",
+   "note": "The monthly N-MFP3 filings of Franklin's, WisdomTree's, J.P. Morgan's and Fidelity's funds were read to 30 Nov 2026, replacing the 'not yet wired' gap above. The CIK first on the watchlist for FYOXX (0000877212) is registered at the SEC to another company (Zebra Technologies Corp); Fidelity's N-MFP3 filings for the fund are under Fidelity Hereford Street Trust (CIK 0000917286), and the watchlist now points there."
+  },
+  {
+   "topic": "Bank of England's final systemic stablecoin policy",
+   "note": "The Block (15 Dec 2026) reports the Bank of England published its final sterling systemic stablecoin policy statement and Code of Practice that day. The Bank's own page is on bankofengland.co.uk, which cannot be reached here, so no primary source was read and there is no row. The UK appears on the map only through the FCA's final rules."
+  },
+  {
+   "topic": "Franklin's euro tokenised money fund",
+   "note": "Press (Markets Media, Citywire) reports Franklin Templeton launched the Franklin OnChain Euro Liquidity Fund, a Luxembourg euro money market fund on its Benji platform, in late November 2026. Franklin's own page and any fund document were not reached, and no size is given, so there is no row."
+  },
+  {
+   "topic": "MAS tokenised MAS Bills",
+   "note": "Press (The Asian Banker, carrying a MAS release) reports MAS issued tokenised MAS Bills on its Singapore dollar test network, settled in wholesale CBDC; a search result dates the release to November 2026, which is not confirmed. mas.gov.sg cannot be reached here, so no primary source was read and there is no row."
+  },
+  {
+   "topic": "OCC trust-bank charters for firms not on the map",
+   "note": "OCC corporate decisions 1391 (Bastion Platforms Trust Company, conversion, 18 Sep 2026), 1392 (Catena Trust Bank, 18 Sep 2026), 1393 (Agora National Trust Bank, 18 Sep 2026) and 1395 (PAYO Digital Bank, 20 Nov 2026) approve national trust banks whose proposed activities involve stablecoins. None of the four firms is on the map and none of the decisions gives a token size, so none is drawn."
   }
  ],
  "chains_listed": [
@@ -4130,11 +4302,25 @@
     "f-buidl-on-bnb"
    ],
    "note": "Collector pass 1: Robinhood Stock Tokens' note had been rewritten with clauses from other pages; it is restored to the wording verified in batch three, with only the counting sentence added. BUIDL on BNB Chain now carries its own definition naming the joint Securitize and Binance release instead of the default 'the issuer lists this chain'."
+  },
+  {
+   "date": "2026-12-20",
+   "rows": [
+    "o-benji-all-2026-08-31",
+    "o-benji-all-2026-09-30",
+    "o-benji-all-2026-10-31",
+    "o-benji-all-2026-11-30",
+    "o-wtgxx-all-2026-09-30",
+    "o-wtgxx-all-2026-10-31",
+    "o-wtgxx-all-2026-11-30",
+    "o-fyoxx-all-2026-11-30",
+    "f-fyoxx-on-ethereum"
+   ],
+   "note": "Pass 19 found each of the eight new N-MFP3 readings carrying a clause from another document (the fund's summary prospectus, WisdomTree's fund page, Fidelity's fact sheet) that is not on the filing; the clauses were cut and pass 20 confirmed all eight against the filings. The same pass found that the prospectus does not support a 'settles' tie for FYOXX on Ethereum (it says the blockchain record is not the official record), so that row was removed and the fact is kept under the gap 'FYOXX's chain'. The older row o-mony-ethereum-2026-11-15 no longer exists: a later reading in the same month replaced it."
   }
  ],
  "verification_pending": [
   "h-ousg-fyoxx",
-  "o-mony-ethereum-2026-11-15",
   "o-ustb-ethereum-2026-11-15"
  ],
  "stress": {
@@ -4187,8 +4373,8 @@
    "entity": "fyoxx",
    "chain": "all",
    "method": "SEC filing index, keyless",
-   "url": "https://data.sec.gov/submissions/CIK0000877212.json",
-   "note": "CIK taken from a tracker (a pointer only). On the first read, confirm the filer is the trust that holds Fidelity Treasury Digital Fund and that the N-MFP3 covers the OnChain class."
+   "url": "https://data.sec.gov/submissions/CIK0000917286.json",
+   "note": "Fidelity Hereford Street Trust (CIK 0000917286) files the N-MFP3 for Fidelity Treasury Digital Fund (series S000089156); its filings for the fund are the ones that name 'Fidelity Treasury Digital Fund - OnChain Class' (class C000261149). The trust files six N-MFP3 a month, one per fund: match on the series name."
   },
   {
    "entity": "mony",
@@ -4203,6 +4389,13 @@
    "method": "Solana token supply, keyless",
    "url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
    "note": "Official mint from J.P. Morgan's release of 22 Oct 2026. Lookalike 'JLTXX' tokens exist on Pump.fun; read only this address. No keyless read is wired yet."
+  },
+  {
+   "entity": "jltxx",
+   "chain": "all",
+   "method": "SEC filing index, keyless",
+   "url": "https://data.sec.gov/submissions/CIK0001659326.json",
+   "note": "JPMorgan Trust IV files an N-MFP3 each month for each of its money funds: match on the series name 'JPMorgan OnChain Liquidity-Token Money Market Fund' (series S000101820)."
   }
  ],
  "backing": [
@@ -5053,6 +5246,198 @@
    "reserve_metric": "m-usdgo-res",
    "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Jul 2026",
    "source_url": "https://learn.anchorage.com/07.31.26_USDGO-Stablecoin-Attestation-Report-signed.pdf"
+  },
+  {
+   "id": "b-benji-5",
+   "token": "benji",
+   "asset_type": "govt",
+   "component": "Portfolio securities, at amortized cost",
+   "amount_usd": 1383331963.23,
+   "held_at": null,
+   "held_label": "Not named in the filing",
+   "counterpart": null,
+   "as_of": "2026-11-30",
+   "available": "2026-12-04",
+   "grade": "filed",
+   "reserve_metric": "m-benji-net-2026-11",
+   "source_title": "Franklin Templeton Trust, Form N-MFP3 for 30 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1786958/000207169126029333/primary_doc.xml"
+  },
+  {
+   "id": "b-benji-6",
+   "token": "benji",
+   "asset_type": "deposits",
+   "component": "Cash",
+   "amount_usd": 49588037.56,
+   "held_at": null,
+   "held_label": "Not named in the filing",
+   "counterpart": null,
+   "as_of": "2026-11-30",
+   "available": "2026-12-04",
+   "grade": "filed",
+   "reserve_metric": "m-benji-net-2026-11",
+   "source_title": "Franklin Templeton Trust, Form N-MFP3 for 30 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1786958/000207169126029333/primary_doc.xml"
+  },
+  {
+   "id": "b-benji-7",
+   "token": "benji",
+   "asset_type": "other",
+   "component": "Other assets",
+   "amount_usd": 2459147.82,
+   "held_at": null,
+   "held_label": "Not named in the filing",
+   "counterpart": null,
+   "as_of": "2026-11-30",
+   "available": "2026-12-04",
+   "grade": "filed",
+   "reserve_metric": "m-benji-net-2026-11",
+   "source_title": "Franklin Templeton Trust, Form N-MFP3 for 30 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1786958/000207169126029333/primary_doc.xml"
+  },
+  {
+   "id": "b-benji-8",
+   "token": "benji",
+   "asset_type": "other",
+   "component": "Liabilities",
+   "amount_usd": -55994573.82,
+   "held_at": null,
+   "held_label": "Not named in the filing",
+   "counterpart": null,
+   "as_of": "2026-11-30",
+   "available": "2026-12-04",
+   "grade": "filed",
+   "reserve_metric": "m-benji-net-2026-11",
+   "source_title": "Franklin Templeton Trust, Form N-MFP3 for 30 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1786958/000207169126029333/primary_doc.xml"
+  },
+  {
+   "id": "b-wtgxx-5",
+   "token": "wtgxx",
+   "asset_type": "govt",
+   "component": "Portfolio securities, at amortized cost",
+   "amount_usd": 678580037.27,
+   "held_at": null,
+   "held_label": "Not named in the filing",
+   "counterpart": null,
+   "as_of": "2026-11-30",
+   "available": "2026-12-04",
+   "grade": "filed",
+   "reserve_metric": "m-wtgxx-net-2026-11",
+   "source_title": "WisdomTree Digital Trust, Form N-MFP3 for 30 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1859001/000119312526488224/primary_doc.xml"
+  },
+  {
+   "id": "b-wtgxx-6",
+   "token": "wtgxx",
+   "asset_type": "deposits",
+   "component": "Cash",
+   "amount_usd": 99129.97,
+   "held_at": null,
+   "held_label": "Not named in the filing",
+   "counterpart": null,
+   "as_of": "2026-11-30",
+   "available": "2026-12-04",
+   "grade": "filed",
+   "reserve_metric": "m-wtgxx-net-2026-11",
+   "source_title": "WisdomTree Digital Trust, Form N-MFP3 for 30 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1859001/000119312526488224/primary_doc.xml"
+  },
+  {
+   "id": "b-wtgxx-7",
+   "token": "wtgxx",
+   "asset_type": "other",
+   "component": "Other assets",
+   "amount_usd": 33004.26,
+   "held_at": null,
+   "held_label": "Not named in the filing",
+   "counterpart": null,
+   "as_of": "2026-11-30",
+   "available": "2026-12-04",
+   "grade": "filed",
+   "reserve_metric": "m-wtgxx-net-2026-11",
+   "source_title": "WisdomTree Digital Trust, Form N-MFP3 for 30 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1859001/000119312526488224/primary_doc.xml"
+  },
+  {
+   "id": "b-wtgxx-8",
+   "token": "wtgxx",
+   "asset_type": "other",
+   "component": "Liabilities",
+   "amount_usd": -2140068.63,
+   "held_at": null,
+   "held_label": "Not named in the filing",
+   "counterpart": null,
+   "as_of": "2026-11-30",
+   "available": "2026-12-04",
+   "grade": "filed",
+   "reserve_metric": "m-wtgxx-net-2026-11",
+   "source_title": "WisdomTree Digital Trust, Form N-MFP3 for 30 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1859001/000119312526488224/primary_doc.xml"
+  },
+  {
+   "id": "b-jltxx-1",
+   "token": "jltxx",
+   "asset_type": "govt",
+   "component": "Portfolio securities, at amortized cost",
+   "amount_usd": 742727919.0,
+   "held_at": null,
+   "held_label": "Not named in the filing",
+   "counterpart": null,
+   "as_of": "2026-11-30",
+   "available": "2026-12-07",
+   "grade": "filed",
+   "reserve_metric": "m-jltxx-net",
+   "source_title": "JPMorgan Trust IV, Form N-MFP3 for 30 Nov 2026 (JPMorgan OnChain Liquidity-Token Money Market Fund)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126029354/primary_doc.xml"
+  },
+  {
+   "id": "b-jltxx-2",
+   "token": "jltxx",
+   "asset_type": "deposits",
+   "component": "Cash",
+   "amount_usd": 335.63,
+   "held_at": null,
+   "held_label": "Not named in the filing",
+   "counterpart": null,
+   "as_of": "2026-11-30",
+   "available": "2026-12-07",
+   "grade": "filed",
+   "reserve_metric": "m-jltxx-net",
+   "source_title": "JPMorgan Trust IV, Form N-MFP3 for 30 Nov 2026 (JPMorgan OnChain Liquidity-Token Money Market Fund)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126029354/primary_doc.xml"
+  },
+  {
+   "id": "b-jltxx-3",
+   "token": "jltxx",
+   "asset_type": "other",
+   "component": "Other assets",
+   "amount_usd": 36197.89,
+   "held_at": null,
+   "held_label": "Not named in the filing",
+   "counterpart": null,
+   "as_of": "2026-11-30",
+   "available": "2026-12-07",
+   "grade": "filed",
+   "reserve_metric": "m-jltxx-net",
+   "source_title": "JPMorgan Trust IV, Form N-MFP3 for 30 Nov 2026 (JPMorgan OnChain Liquidity-Token Money Market Fund)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126029354/primary_doc.xml"
+  },
+  {
+   "id": "b-jltxx-4",
+   "token": "jltxx",
+   "asset_type": "other",
+   "component": "Liabilities",
+   "amount_usd": -35212687.69,
+   "held_at": null,
+   "held_label": "Not named in the filing",
+   "counterpart": null,
+   "as_of": "2026-11-30",
+   "available": "2026-12-07",
+   "grade": "filed",
+   "reserve_metric": "m-jltxx-net",
+   "source_title": "JPMorgan Trust IV, Form N-MFP3 for 30 Nov 2026 (JPMorgan OnChain Liquidity-Token Money Market Fund)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126029354/primary_doc.xml"
   }
  ],
  "gate_policy": {
@@ -5096,6 +5481,16 @@
    "flags": [
     "tokenized assets moves +9.3% ($11.80B to $12.90B)",
     "buidl moves $170.3M to $1.10B"
+   ],
+   "published": true,
+   "note": "Flagged by the gate and published, per the gate rule."
+  },
+  {
+   "run": "run-2026-12-20",
+   "date": "2026-12-20",
+   "flags": [
+    "benji moves $720.9M to $1.38B",
+    "wtgxx moves $1.02B to $676.6M"
    ],
    "published": true,
    "note": "Flagged by the gate and published, per the gate rule."
