@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0001171843-26-007926",
+  "kind": "sec_filing",
+  "entities": [
+   "brookfield"
+  ],
+  "grade": "filed",
+  "form": "6-K",
+  "accn": "0001171843-26-007926",
+  "filed": "2026-12-07",
+  "report_date": "2026-12-07",
+  "items_8k": "",
+  "sec_name": "Brookfield Corp Ltd.",
+  "description": "FORM 6-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/2161815/000117184326007926/f6k_120726.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/2161815/000117184326007926/",
+  "title": "Brookfield Corp Ltd. 6-K filed 2026-12-07"
+ },
+ "fetched_at": "2026-12-20T23:22:09+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0002161815.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000117184326007926/f6k_120726.htm",
+   "text": "6-K\n1\nf6k_120726.htm\nFORM 6-K\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington,\nD.C. 20549\n\nForm 6-K\n\nREPORT OF FOREIGN PRIVATE ISSUER PURSUANT TO RULE 13a-16 OR 15d-16 UNDER THE SECURITIES EXCHANGE\nACT OF 1934\n\nFor the month of December 2026\n\nCommission File Number: 001-43559\n\nBROOKFIELD CORPORATION LTD.\n\n(Name of Registrant)\n\nBrookfield Place\n\n225 Liberty Street, 8th Floor\n\nNew York, NY 10281-1048\n\n(Address\nof principal executive office)\n\nIndicate by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F.\n\nForm 20-F\n[ X ] Form 40-F [ ]\n\nEXHIBIT INDEX \n\n Exhibit\n\n Description\n\n 99.1\n\n Press Release dated December 7, 2026 \n\nSIGNATURES\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its\nbehalf by the undersigned, thereunto duly authorized.\n\n BROOKFIELD CORPORATION LTD. \n\n (Registrant)\n\n Date: December 7, 2026\n\n /s/ Jonathan Mills \n\n Jonathan Mills\n\n Corporate Secretary"
+  }
+ ]
+}

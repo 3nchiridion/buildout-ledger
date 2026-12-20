@@ -1,0 +1,38 @@
+{
+ "item": {
+  "id": "xbrl:amazon|OperatingLeaseLiability:2026-10-30",
+  "kind": "xbrl_watch",
+  "entities": [
+   "amazon"
+  ],
+  "grade": "filed",
+  "concept": "OperatingLeaseLiability",
+  "rows": 2,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/OperatingLeaseLiability.json",
+  "title": "2 new XBRL fact(s): amazon OperatingLeaseLiability (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:35+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/OperatingLeaseLiability.json",
+ "csv_rows": [
+  {
+   "entity": "amazon",
+   "concept": "OperatingLeaseLiability",
+   "start": "",
+   "end": "2025-12-31",
+   "val": 89252000000,
+   "accn": "0001018724-26-000040",
+   "form": "10-Q",
+   "filed": "2026-10-30"
+  },
+  {
+   "entity": "amazon",
+   "concept": "OperatingLeaseLiability",
+   "start": "",
+   "end": "2026-09-30",
+   "val": 100288000000,
+   "accn": "0001018724-26-000040",
+   "form": "10-Q",
+   "filed": "2026-10-30"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0000753308-26-000090",
+  "kind": "sec_filing",
+  "entities": [
+   "nextera"
+  ],
+  "grade": "filed",
+  "form": "8-K",
+  "accn": "0000753308-26-000090",
+  "filed": "2026-12-02",
+  "report_date": "2026-12-02",
+  "items_8k": "8.01,9.01",
+  "sec_name": "NEXTERA ENERGY INC",
+  "description": "8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000090/nee-20261202.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000090/",
+  "title": "NEXTERA ENERGY INC 8-K filed 2026-12-02"
+ },
+ "fetched_at": "2026-12-20T23:22:24+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0000753308.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000090/nee-20261202.htm",
+   "text": "0000753308false0000037634FLfalse00007533082026-12-022026-12-020000753308nee:FloridaPowerLightCompanyMember2026-12-022026-12-020000753308us-gaap:CommonStockMember2026-12-022026-12-020000753308nee:CorporateUnits7.299Member2026-12-022026-12-020000753308nee:CorporateUnits7.234Member2026-12-022026-12-020000753308nee:CorporateUnits7.375Member2026-12-022026-12-02\n\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nFORM 8-K \n\nCURRENT REPORT\n\nPURSUANT TO SECTION 13 OR 15(d)\n\nOF THE SECURITIES EXCHANGE ACT OF 1934\n\nDate of earliest event reported: December 2, 2026 \n\nCommission\n\nFile\n\nNumberExact name of registrants as specified in their\n\ncharters, address of principal executive offices and\n\nregistrants' telephone numberIRS Employer\n\nIdentification\n\nNumber\n\n1-8841NEXTERA ENERGY, INC.59-2449419\n\n2-27612FLORIDA POWER & LIGHT COMPANY59-0247775\n\n700 Universe Boulevard \n\nJuno Beach, Florida 33408 \n\n(561) 694-4000 \n\nState or other jurisdiction of incorporation or organization: Florida \n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrants under any of the following provisions:\n\n\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nRegistrantsTitle of each classTrading Symbol(s)Name of each exchange\n\non which registered\n\nNextEra Energy, Inc.\nCommon Stock, $0.01 Par Value\nNEENew York Stock Exchange\n\n7.299% Corporate Units\n\nNEE.PRS\n\nNew York Stock Exchange\n\n7.234% Corporate Units\n\nNEE.PRT\n\nNew York Stock Exchange\n\n7.375% Corporate Units\nNEE.PRVNew York Stock Exchange\n\nFlorida Power & Light CompanyNone\n\nIndicate by check mark whether the registrants are an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).\n\nEmerging growth company \u2610 \n\nIf an emerging growth company, indicate by check mark if the registrants have elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nSECTION 8 \u2013 OTHER EVENTS\n\nItem 8.01 Other Events\n\nOn December 2, 2026, Florida Power & Light Company sold $218,037,000 principal amount of its Floating Rate Notes, Series due December 1, 2076 (Notes). The Notes bear interest at a rate equal to Compounded SOFR (a compounded Secured Overnight Financing Rate as specified in the Notes) minus 0.35%, calculated quarterly. The Notes were registered under the Securities Act of 1933 pursuant to Registration Statement Nos. 333-278184, 333-278184-01 and 333-278184-02. In connection with the sale of the Notes, this Current Report on Form 8-K is being filed to report certain documents as exhibits.\n\nSECTION 9 \u2013 FINANCIAL STATEMENTS AND EXHIBITS\n\nItem 9.01 Financial Statements and Exhibits\n\n(d) Exhibits.\n\nExhibit\n\nNumberDescription\n\n5(a)\nOpinion and Consent, dated December 2, 2026, of Squire Patton Boggs (US) LLP, counsel to Florida Power & Light Company, with respect to the Notes\n\n5(b)\nOpinion and Consent, dated December 2, 2026, of Morgan, Lewis & Bockius LLP, counsel to Florida Power & Light Company, with respect to the Notes\n\n101Interactive data files for this Form 8-K formatted in Inline XBRL\n\n104Cover Page Interactive Data File (formatted as Inline XBRL and contained in Exhibit 101)\n\n2\n\nSIGNATURES\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrants have duly caused this report to be signed on their behalf by the undersigned thereunto duly authorized.\n\nDate: December 2, 2026\n\nNEXTERA ENERGY, INC.\n\n(Registrant)\n\nWILLIAM J. GOUGH\n\nWilliam J. Gough\n\nVice President, Controller and Chief Accounting Officer\n\nFLORIDA POWER & LIGHT COMPANY\n\n(Registrant)\n\nAMIN A. MOHOMED\n\nAmin A. Mohomed\n\nVice President, FPL Accounting and Controller\n\n3"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "item": {
+  "id": "xbrl:meta|PaymentsForRepurchaseOfCommonStock:2026-10-22",
+  "kind": "xbrl_watch",
+  "entities": [
+   "meta"
+  ],
+  "grade": "filed",
+  "concept": "PaymentsForRepurchaseOfCommonStock",
+  "rows": 2,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+  "title": "2 new XBRL fact(s): meta PaymentsForRepurchaseOfCommonStock (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:48+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+ "csv_rows": [
+  {
+   "entity": "meta",
+   "concept": "PaymentsForRepurchaseOfCommonStock",
+   "start": "2025-01-01",
+   "end": "2025-09-30",
+   "val": 26248000000,
+   "accn": "0001628280-26-066773",
+   "form": "10-Q",
+   "filed": "2026-10-22"
+  },
+  {
+   "entity": "meta",
+   "concept": "PaymentsForRepurchaseOfCommonStock",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "val": 0,
+   "accn": "0001628280-26-066773",
+   "form": "10-Q",
+   "filed": "2026-10-22"
+  }
+ ]
+}

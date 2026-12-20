@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0001628280-26-077532",
+  "kind": "sec_filing",
+  "entities": [
+   "tesla"
+  ],
+  "grade": "filed",
+  "form": "8-K",
+  "accn": "0001628280-26-077532",
+  "filed": "2026-12-07",
+  "report_date": "2026-12-07",
+  "items_8k": "8.01",
+  "sec_name": "Tesla, Inc.",
+  "description": "8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/",
+  "title": "Tesla, Inc. 8-K filed 2026-12-07"
+ },
+ "fetched_at": "2026-12-20T23:22:29+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001318605.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+   "text": "FALSE000131860500013186052026-12-072026-12-07\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWASHINGTON, DC 20549 \n\nFORM 8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d) of the\n\nSecurities Exchange Act of 1934\n\nDate of report (Date of earliest event reported): December 7, 2026\n\nTesla, Inc.\n\n(Exact Name of Registrant as Specified in Charter)\n\nTexas001-3475691-2197729\n\n(State or Other Jurisdiction\n\nof Incorporation)(Commission\n\nFile Number)(I.R.S. Employer\n\nIdentification No.)\n\n1 Tesla Road\n\nAustin, Texas 78725\n\n(Address of Principal Executive Offices, and Zip Code)\n\n(512) 516-8177\n\nRegistrant\u2019s Telephone Number, Including Area Code\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):\n\noWritten communication pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\noSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\noPre-commencement communication pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\noPre-commencement communication pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each classTrading Symbol(s)Name of each exchange on which registered\n\nCommon stockTSLAThe Nasdaq Global Select Market\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR \u00a7230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR \u00a7240.12b-2).\n\nEmerging growth company o\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. o\n\nItem 8.01 Other Events.\n\nAs previously disclosed, the Board of Directors of Tesla, Inc. (\u201cTesla\u201d) had formed a special committee (the \u201cTesla Special Committee\u201d) to explore deepening Tesla\u2019s relationship with SpaceX, which could be through certain arrangements including without limitation a business combination. The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation. Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved and the engagements of advisors to the Tesla Special Committee have been terminated.\n\nSIGNATURES\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\nTESLA, INC.\n\nBy:/s/ Brandon Ehrhart\n\nBrandon Ehrhart\n\nGeneral Counsel and Corporate Secretary\n\nDate: December 7, 2026"
+  }
+ ]
+}

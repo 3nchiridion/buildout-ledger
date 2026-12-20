@@ -1,0 +1,38 @@
+{
+ "item": {
+  "id": "xbrl:broadcom|UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount:2026-12-16",
+  "kind": "xbrl_watch",
+  "entities": [
+   "broadcom"
+  ],
+  "grade": "filed",
+  "concept": "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "rows": 2,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount.json",
+  "title": "2 new XBRL fact(s): broadcom UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:40+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount.json",
+ "csv_rows": [
+  {
+   "entity": "broadcom",
+   "concept": "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+   "start": "",
+   "end": "2026-08-02",
+   "val": 126821000000,
+   "accn": "0001730168-26-000080",
+   "form": "10-Q",
+   "filed": "2026-09-10"
+  },
+  {
+   "entity": "broadcom",
+   "concept": "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+   "start": "",
+   "end": "2026-11-01",
+   "val": 130471000000,
+   "accn": "0001730168-26-000094",
+   "form": "10-K",
+   "filed": "2026-12-16"
+  }
+ ]
+}

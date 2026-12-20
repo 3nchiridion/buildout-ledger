@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0001104659-26-133437",
+  "kind": "sec_filing",
+  "entities": [
+   "brookfield"
+  ],
+  "grade": "filed",
+  "form": "6-K",
+  "accn": "0001104659-26-133437",
+  "filed": "2026-12-01",
+  "report_date": "2026-12-01",
+  "items_8k": "",
+  "sec_name": "Brookfield Corp Ltd.",
+  "description": "FORM 6-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133437/tm2630629d4_6k.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133437/",
+  "title": "Brookfield Corp Ltd. 6-K filed 2026-12-01"
+ },
+ "fetched_at": "2026-12-20T23:22:10+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0002161815.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133437/tm2630629d4_ex99-1.htm",
+   "text": "EX-99.1\n2\ntm2630629d4_ex99-1.htm\nEXHIBIT 99.1\n\nExhibit\n99.1\n\nNOTICE\nOF CHANGE IN CORPORATE STRUCTURE\n\nPursuant\nto Section 4.9 of National Instrument 51-102\n\nContinuous\nDisclosure Obligations\n\n1.Names\n of the Parties to the Transaction\n\nBrookfield\nCorporation Ltd. (\u201cBN\u201d)\n\nBrookfield\nCorporation (\u201cBrookfield Corp.\u201d)\n\nBrookfield\nWealth Solutions Ltd. (\u201cBWS\u201d)\n\nBrookfield\nCanada Corporation (\u201cBNCC\u201d)\n\n2.Description\n of the Transaction\n\nOn\nDecember 1, 2026, BN, Brookfield Corp. and BWS completed a reorganization pursuant to a court-approved plan of arrangement (the\n\u201cTransaction\u201d). Pursuant to the Transaction, among other things, (i) holders of class A limited voting shares\n(the \u201cBrookfield Corp. Shares\u201d) of Brookfield Corp. received BN class A limited voting shares (the \u201cBN Class A\nShares\u201d) in exchange for their Brookfield Corp. Shares on a one-for-one basis, other than certain Canadian holders who elected\nto receive class A non-voting exchangeable shares (\u201cExchangeable Shares\u201d) of BNCC, an indirect subsidiary of BN, or\na combination of BN Class A Shares and Exchangeable Shares and (ii) holders of BWS\u2019 class A exchangeable limited voting\nshares (the \u201cBWS Shares\u201d) received one BN Class A Share for each BWS Share held.\n\n3.Effective\n Date of the Transaction\n\nDecember 1,\n2026.\n\n4.Name\n of Each Party, if Any, that Ceased to be a Reporting Issuer After the Transaction and of\n Each Continuing Entity\n\nBN\nand BNCC became reporting issuers in each province and territory of Canada (the \u201cJurisdictions\u201d) upon completion of\nthe Transaction.\n\nBWS\nhas applied to cease to be a reporting issuer in each of the Jurisdictions.\n\nBrookfield\nCorp. continues to be a reporting issuer in each of the Jurisdictions.\n\n5.Date\n of the Reporting Issuer\u2019s First Financial Year-End After the Transaction\n\nDecember 31,\n2026.\n\n- 2 -\n\n6.Periods, Including\n the Comparative Periods, if Any, of the Interim Financial Reports and the Annual Financial\n Statements Required to be Filed for the Reporting Issuer\u2019s First Financial Year After\n the Transaction\n\nThe\nfirst interim financial reports and annual financial statements of BN will be for the interim periods ending March 31, 2027, June 30,\n2027 and September 30, 2027 and the financial year ending December 31, 2026. The corresponding periods of the previous year\nwill be, respectively, the interim periods ended March 31, 2026, June 30, 2026 and September 30, 2026 and the financial\nyear ended December 31, 2025, in each case, of Brookfield Corp.\n\n7.Documents\n Filed under NI 51-102 that Describe the Transaction and Where those Documents can be Found\n in Electronic Format\n\nFurther\ninformation regarding the Transaction is contained in:\n\n(a)the\n news release of Brookfield Corp. dated May 26, 2026;\n\n(b)the\n management information circular of Brookfield Corp. dated June 5, 2026, in connection\n with the annual and special meeting of shareholders of Brookfield Corp. held on July 16,\n 2026;\n\n(c)the\n news release of Brookfield Corp. dated July 16, 2026; and\n\n(d)the\n news release of Brookfield Corp. dated November 12, 2026.\n\nCopies\nof these materials have been filed on SEDAR+ and are available under Brookfield Corp.\u2019s and BWS\u2019s profiles, as applicable,\nat www.sedarplus.ca.\n\nDATE:\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202f\u202fDecember\n1, 2026."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "item": {
+  "id": "xbrl:amazon|ProceedsFromIssuanceOfLongTermDebt:2026-10-30",
+  "kind": "xbrl_watch",
+  "entities": [
+   "amazon"
+  ],
+  "grade": "filed",
+  "concept": "ProceedsFromIssuanceOfLongTermDebt",
+  "rows": 6,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/ProceedsFromIssuanceOfLongTermDebt.json",
+  "title": "6 new XBRL fact(s): amazon ProceedsFromIssuanceOfLongTermDebt (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:36+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/ProceedsFromIssuanceOfLongTermDebt.json",
+ "csv_rows": [
+  {
+   "entity": "amazon",
+   "concept": "ProceedsFromIssuanceOfLongTermDebt",
+   "start": "2024-10-01",
+   "end": "2025-09-30",
+   "val": 746000000,
+   "accn": "0001018724-26-000040",
+   "form": "10-Q",
+   "filed": "2026-10-30"
+  },
+  {
+   "entity": "amazon",
+   "concept": "ProceedsFromIssuanceOfLongTermDebt",
+   "start": "2025-01-01",
+   "end": "2025-09-30",
+   "val": 746000000,
+   "accn": "0001018724-26-000040",
+   "form": "10-Q",
+   "filed": "2026-10-30"
+  },
+  {
+   "entity": "amazon",
+   "concept": "ProceedsFromIssuanceOfLongTermDebt",
+   "start": "2025-07-01",
+   "end": "2025-09-30",
+   "val": 0,
+   "accn": "0001018724-26-000040",
+   "form": "10-Q",
+   "filed": "2026-10-30"
+  },
+  {
+   "entity": "amazon",
+   "concept": "ProceedsFromIssuanceOfLongTermDebt",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "val": 130027000000,
+   "accn": "0001018724-26-000040",
+   "form": "10-Q",
+   "filed": "2026-10-30"
+  },
+  {
+   "entity": "amazon",
+   "concept": "ProceedsFromIssuanceOfLongTermDebt",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "val": 115100000000,
+   "accn": "0001018724-26-000040",
+   "form": "10-Q",
+   "filed": "2026-10-30"
+  },
+  {
+   "entity": "amazon",
+   "concept": "ProceedsFromIssuanceOfLongTermDebt",
+   "start": "2026-07-01",
+   "end": "2026-09-30",
+   "val": 48102000000,
+   "accn": "0001018724-26-000040",
+   "form": "10-Q",
+   "filed": "2026-10-30"
+  }
+ ]
+}

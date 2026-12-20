@@ -1,0 +1,23 @@
+{
+ "item": {
+  "id": "sec:0001193125-26-467927",
+  "kind": "sec_filing",
+  "entities": [
+   "google"
+  ],
+  "grade": "filed",
+  "form": "424B5",
+  "accn": "0001193125-26-467927",
+  "filed": "2026-11-19",
+  "report_date": "",
+  "items_8k": "",
+  "sec_name": "Google",
+  "description": "424B5",
+  "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526467927/d115240d424b5.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526467927/",
+  "title": "Google 424B5 filed 2026-11-19"
+ },
+ "fetched_at": "2026-12-20T23:22:18+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001652044.json",
+ "documents": []
+}

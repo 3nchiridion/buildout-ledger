@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0001045810-26-000088",
+  "kind": "sec_filing",
+  "entities": [
+   "nvidia"
+  ],
+  "grade": "filed",
+  "form": "8-K",
+  "accn": "0001045810-26-000088",
+  "filed": "2026-11-17",
+  "report_date": "2026-11-17",
+  "items_8k": "2.02,9.01",
+  "sec_name": "Nvidia",
+  "description": "8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/",
+  "title": "Nvidia 8-K filed 2026-11-17"
+ },
+ "fetched_at": "2026-12-20T23:22:25+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001045810.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+   "text": "0001045810false00010458102026-11-172026-11-17\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWASHINGTON, DC 20549\n\n______________\n\nFORM 8-K \n\nCURRENT REPORT\n\nPURSUANT TO SECTION 13 OR 15(d) OF\n\nTHE SECURITIES EXCHANGE ACT OF 1934\n\nDate of Report (Date of earliest event reported): November 17, 2026\n\nNVIDIA CORPORATION\n\n(Exact name of registrant as specified in its charter)\n\nDelaware0-2398594-3177549\n\n(State or other jurisdiction(Commission(IRS Employer\n\nof incorporation)File Number)Identification No.)\n\n2788 San Tomas Expressway, Santa Clara, CA 95051 \n\n(Address of principal executive offices) (Zip Code)\n\nRegistrant\u2019s telephone number, including area code: (408) 486-2000 \n\nNot Applicable\n\n(Former name or former address, if changed since last report)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each classTrading Symbol(s)Name of each exchange on which registered\n\nCommon Stock, $0.001 par value per shareNVDAThe Nasdaq Global Select Market\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). \n\n Emerging Growth Company \u2610 \n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nItem 2.02 Results of Operations and Financial Condition.\n\nOn November 17, 2026, NVIDIA Corporation, or the Company, issued a press release announcing its results for the quarter ended October 25, 2026. The press release is attached as Exhibit 99.1 and is incorporated herein by reference.\n\nAttached hereto as Exhibit 99.2 and incorporated by reference herein is financial information and commentary by Colette M. Kress, Interim Chief Executive Officer, Executive Vice President and Chief Financial Officer of the Company, regarding results for the quarter ended October 25, 2026, or the CFO Commentary. \n\nAttached hereto as Exhibit 99.3 and incorporated by reference herein is supplemental financial information for the quarter ended October 25, 2026, or the Supplemental Financial Information.\n\nThe CFO Commentary and the Supplemental Financial Information will be posted to https://investor.nvidia.com immediately after the filing of this Current Report.\n\nThe press release, CFO Commentary, and Supplemental Financial Information are furnished and shall not be deemed \"filed\" for purposes of Section 18 of the Securities Exchange Act of 1934, as amended, or subject to the liabilities of that Section or Sections 11 and 12(a)(2) of the Securities Act of 1933, as amended. The information in this Current Report shall not be incorporated by reference in any filing with the U.S. Securities and Exchange Commission made by the Company, whether made before or after the date hereof, regardless of any general incorporation language in such filing.\n\nItem 9.01 Financial Statements and Exhibits.\n\n(d) Exhibits\n\nExhibitDescription\n\n99.1\nPress Release, dated November 17, 2026, entitled \"NVIDIA Announces Financial Results for Third Quarter Fiscal 2027\"\n\n99.2\nCFO Commentary on Third Quarter Fiscal 2027 Results\n\n99.3\nSupplemental Financial Information for Third Quarter Fiscal 2027\n\n104The cover page of this Current Report on Form 8-K, formatted in inline XBRL (included as Exhibit 101)\n\nSIGNATURE \n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\nNVIDIA Corporation\n\nDate: November 17, 2026\nBy: /s/ Colette M. Kress\n\nColette M. Kress\n\nInterim Chief Executive Officer, Executive Vice President and Chief Financial Officer"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "item": {
+  "id": "xbrl:broadcom|LongTermDebt:2026-12-16",
+  "kind": "xbrl_watch",
+  "entities": [
+   "broadcom"
+  ],
+  "grade": "filed",
+  "concept": "LongTermDebt",
+  "rows": 4,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/LongTermDebt.json",
+  "title": "4 new XBRL fact(s): broadcom LongTermDebt (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:38+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/LongTermDebt.json",
+ "csv_rows": [
+  {
+   "entity": "broadcom",
+   "concept": "LongTermDebt",
+   "start": "",
+   "end": "2025-11-02",
+   "val": 65136000000,
+   "accn": "0001730168-26-000080",
+   "form": "10-Q",
+   "filed": "2026-09-10"
+  },
+  {
+   "entity": "broadcom",
+   "concept": "LongTermDebt",
+   "start": "",
+   "end": "2025-11-02",
+   "val": 65136000000,
+   "accn": "0001730168-26-000094",
+   "form": "10-K",
+   "filed": "2026-12-16"
+  },
+  {
+   "entity": "broadcom",
+   "concept": "LongTermDebt",
+   "start": "",
+   "end": "2026-08-02",
+   "val": 59419000000,
+   "accn": "0001730168-26-000080",
+   "form": "10-Q",
+   "filed": "2026-09-10"
+  },
+  {
+   "entity": "broadcom",
+   "concept": "LongTermDebt",
+   "start": "",
+   "end": "2026-11-01",
+   "val": 57223000000,
+   "accn": "0001730168-26-000094",
+   "form": "10-K",
+   "filed": "2026-12-16"
+  }
+ ]
+}

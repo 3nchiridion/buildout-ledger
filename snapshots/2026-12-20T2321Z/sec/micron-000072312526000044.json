@@ -1,0 +1,23 @@
+{
+ "item": {
+  "id": "sec:0000723125-26-000044",
+  "kind": "sec_filing",
+  "entities": [
+   "micron"
+  ],
+  "grade": "filed",
+  "form": "10-Q",
+  "accn": "0000723125-26-000044",
+  "filed": "2026-12-18",
+  "report_date": "2026-12-03",
+  "items_8k": "",
+  "sec_name": "MICRON TECHNOLOGY INC",
+  "description": "10-Q",
+  "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/",
+  "title": "MICRON TECHNOLOGY INC 10-Q filed 2026-12-18"
+ },
+ "fetched_at": "2026-12-20T23:22:21+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0000723125.json",
+ "documents": []
+}

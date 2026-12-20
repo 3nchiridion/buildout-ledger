@@ -1,0 +1,1604 @@
+{
+ "run": "2026-12-20T2321Z",
+ "date": "2026-12-20",
+ "run_at": "2026-12-20T23:23:07+00:00",
+ "since": "2026-12-17",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 95,
+ "failed_reads": [],
+ "log": [
+  "xbrl_watch: amazon does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: broadcom does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: meta does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: nvidia does not report FinanceLeaseLiability",
+  "xbrl_watch: nvidia does not report ProceedsFromIssuanceOfSeniorLongTermDebt"
+ ],
+ "items": [
+  {
+   "id": "sec:0000004904-26-000074",
+   "kind": "sec_filing",
+   "entities": [
+    "aep"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0000004904-26-000074",
+   "filed": "2026-12-08",
+   "report_date": "2026-12-08",
+   "items_8k": "5.02,7.01,9.01",
+   "sec_name": "AMERICAN ELECTRIC POWER CO INC",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/aep-20261208.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/",
+   "title": "AMERICAN ELECTRIC POWER CO INC 8-K filed 2026-12-08",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/aep-000000490426000074.json"
+  },
+  {
+   "id": "sec:0001104659-26-134524",
+   "kind": "sec_filing",
+   "entities": [
+    "alibaba"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001104659-26-134524",
+   "filed": "2026-12-04",
+   "report_date": "2026-12-04",
+   "items_8k": "",
+   "sec_name": "Alibaba Group Holding Ltd",
+   "description": "FORM 6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926134524/tm2631280d1_6k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926134524/",
+   "title": "Alibaba Group Holding Ltd 6-K filed 2026-12-04",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/alibaba-000110465926134524.json"
+  },
+  {
+   "id": "sec:0001104659-26-133074",
+   "kind": "sec_filing",
+   "entities": [
+    "alibaba"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001104659-26-133074",
+   "filed": "2026-12-01",
+   "report_date": "2026-12-01",
+   "items_8k": "",
+   "sec_name": "Alibaba Group Holding Ltd",
+   "description": "FORM 6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926133074/tm2630976d1_6k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926133074/",
+   "title": "Alibaba Group Holding Ltd 6-K filed 2026-12-01",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/alibaba-000110465926133074.json"
+  },
+  {
+   "id": "sec:0001104659-26-130757",
+   "kind": "sec_filing",
+   "entities": [
+    "alibaba"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001104659-26-130757",
+   "filed": "2026-11-23",
+   "report_date": "2026-11-23",
+   "items_8k": "",
+   "sec_name": "Alibaba Group Holding Ltd",
+   "description": "FORM 6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130757/tm2630460d1_6k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130757/",
+   "title": "Alibaba Group Holding Ltd 6-K filed 2026-11-23",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/alibaba-000110465926130757.json"
+  },
+  {
+   "id": "sec:0001104659-26-130115",
+   "kind": "sec_filing",
+   "entities": [
+    "alibaba"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001104659-26-130115",
+   "filed": "2026-11-19",
+   "report_date": "2026-11-19",
+   "items_8k": "",
+   "sec_name": "Alibaba Group Holding Ltd",
+   "description": "FORM 6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_6k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/",
+   "title": "Alibaba Group Holding Ltd 6-K filed 2026-11-19",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/alibaba-000110465926130115.json"
+  },
+  {
+   "id": "sec:0001104659-26-134848",
+   "kind": "sec_filing",
+   "entities": [
+    "amazon"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001104659-26-134848",
+   "filed": "2026-12-04",
+   "report_date": "2026-12-01",
+   "items_8k": "8.01,9.01",
+   "sec_name": "Amazon",
+   "description": "FORM 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/",
+   "title": "Amazon 8-K filed 2026-12-04",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/amazon-000110465926134848.json"
+  },
+  {
+   "id": "sec:0000002488-26-000223",
+   "kind": "sec_filing",
+   "entities": [
+    "amd"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0000002488-26-000223",
+   "filed": "2026-12-08",
+   "report_date": "2026-12-02",
+   "items_8k": "5.02",
+   "sec_name": "ADVANCED MICRO DEVICES INC",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/",
+   "title": "ADVANCED MICRO DEVICES INC 8-K filed 2026-12-08",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/amd-000000248826000223.json"
+  },
+  {
+   "id": "sec:0000002488-26-000218",
+   "kind": "sec_filing",
+   "entities": [
+    "amd"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0000002488-26-000218",
+   "filed": "2026-11-20",
+   "report_date": "2026-11-18",
+   "items_8k": "5.03,9.01",
+   "sec_name": "ADVANCED MICRO DEVICES INC",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/",
+   "title": "ADVANCED MICRO DEVICES INC 8-K filed 2026-11-20",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/amd-000000248826000218.json"
+  },
+  {
+   "id": "sec:0001193125-26-462340",
+   "kind": "sec_filing",
+   "entities": [
+    "amd"
+   ],
+   "grade": "filed",
+   "form": "8-K/A",
+   "accn": "0001193125-26-462340",
+   "filed": "2026-11-16",
+   "report_date": "2026-09-26",
+   "items_8k": "3.02",
+   "sec_name": "ADVANCED MICRO DEVICES INC",
+   "description": "8-K/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/",
+   "title": "ADVANCED MICRO DEVICES INC 8-K/A filed 2026-11-16",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/amd-000119312526462340.json"
+  },
+  {
+   "id": "sec:0001858681-26-000074",
+   "kind": "sec_filing",
+   "entities": [
+    "apollo"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001858681-26-000074",
+   "filed": "2026-12-09",
+   "report_date": "2026-12-08",
+   "items_8k": "5.02,7.01,9.01",
+   "sec_name": "Apollo Global Management, Inc.",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000074/apo-20261208.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000074/",
+   "title": "Apollo Global Management, Inc. 8-K filed 2026-12-09",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/apollo-000185868126000074.json"
+  },
+  {
+   "id": "sec:0001730168-26-000094",
+   "kind": "sec_filing",
+   "entities": [
+    "broadcom"
+   ],
+   "grade": "filed",
+   "form": "10-K",
+   "accn": "0001730168-26-000094",
+   "filed": "2026-12-16",
+   "report_date": "2026-11-01",
+   "items_8k": "",
+   "sec_name": "Broadcom",
+   "description": "10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/",
+   "title": "Broadcom 10-K filed 2026-12-16",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/broadcom-000173016826000094.json"
+  },
+  {
+   "id": "sec:0001730168-26-000089",
+   "kind": "sec_filing",
+   "entities": [
+    "broadcom"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001730168-26-000089",
+   "filed": "2026-12-09",
+   "report_date": "2026-12-09",
+   "items_8k": "2.02,8.01,9.01",
+   "sec_name": "Broadcom",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/",
+   "title": "Broadcom 8-K filed 2026-12-09",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/broadcom-000173016826000089.json"
+  },
+  {
+   "id": "sec:0001104659-26-135293",
+   "kind": "sec_filing",
+   "entities": [
+    "brookfield"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001104659-26-135293",
+   "filed": "2026-12-07",
+   "report_date": "2026-12-07",
+   "items_8k": "",
+   "sec_name": "Brookfield Corp Ltd.",
+   "description": "FORM 6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926135293/tm2630629d7_6k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926135293/",
+   "title": "Brookfield Corp Ltd. 6-K filed 2026-12-07",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/brookfield-000110465926135293.json"
+  },
+  {
+   "id": "sec:0001171843-26-007926",
+   "kind": "sec_filing",
+   "entities": [
+    "brookfield"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001171843-26-007926",
+   "filed": "2026-12-07",
+   "report_date": "2026-12-07",
+   "items_8k": "",
+   "sec_name": "Brookfield Corp Ltd.",
+   "description": "FORM 6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000117184326007926/f6k_120726.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2161815/000117184326007926/",
+   "title": "Brookfield Corp Ltd. 6-K filed 2026-12-07",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/brookfield-000117184326007926.json"
+  },
+  {
+   "id": "sec:0001104659-26-134084",
+   "kind": "sec_filing",
+   "entities": [
+    "brookfield"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001104659-26-134084",
+   "filed": "2026-12-03",
+   "report_date": "2026-12-03",
+   "items_8k": "",
+   "sec_name": "Brookfield Corp Ltd.",
+   "description": "FORM 6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926134084/tm2630629d2_6k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926134084/",
+   "title": "Brookfield Corp Ltd. 6-K filed 2026-12-03",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/brookfield-000110465926134084.json"
+  },
+  {
+   "id": "sec:0001104659-26-133437",
+   "kind": "sec_filing",
+   "entities": [
+    "brookfield"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001104659-26-133437",
+   "filed": "2026-12-01",
+   "report_date": "2026-12-01",
+   "items_8k": "",
+   "sec_name": "Brookfield Corp Ltd.",
+   "description": "FORM 6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133437/tm2630629d4_6k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133437/",
+   "title": "Brookfield Corp Ltd. 6-K filed 2026-12-01",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/brookfield-000110465926133437.json"
+  },
+  {
+   "id": "sec:0001868275-26-000130",
+   "kind": "sec_filing",
+   "entities": [
+    "constellation"
+   ],
+   "grade": "filed",
+   "form": "8-K/A",
+   "accn": "0001868275-26-000130",
+   "filed": "2026-12-11",
+   "report_date": "2026-12-07",
+   "items_8k": "5.02,9.01",
+   "sec_name": "Constellation Energy Corp",
+   "description": "8-K/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/ceg-20261207.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/",
+   "title": "Constellation Energy Corp 8-K/A filed 2026-12-11",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/constellation-000186827526000130.json"
+  },
+  {
+   "id": "sec:0001868275-26-000125",
+   "kind": "sec_filing",
+   "entities": [
+    "constellation"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001868275-26-000125",
+   "filed": "2026-12-09",
+   "report_date": "2026-12-09",
+   "items_8k": "5.02,9.01",
+   "sec_name": "Constellation Energy Corp",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/",
+   "title": "Constellation Energy Corp 8-K filed 2026-12-09",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/constellation-000186827526000125.json"
+  },
+  {
+   "id": "sec:0001769628-26-000496",
+   "kind": "sec_filing",
+   "entities": [
+    "coreweave"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001769628-26-000496",
+   "filed": "2026-12-14",
+   "report_date": "2026-12-11",
+   "items_8k": "1.01,2.03,7.01,9.01",
+   "sec_name": "CoreWeave",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/",
+   "title": "CoreWeave 8-K filed 2026-12-14",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/coreweave-000176962826000496.json"
+  },
+  {
+   "id": "sec:0001769628-26-000490",
+   "kind": "sec_filing",
+   "entities": [
+    "coreweave"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001769628-26-000490",
+   "filed": "2026-12-09",
+   "report_date": "2026-12-07",
+   "items_8k": "8.01,9.01",
+   "sec_name": "CoreWeave",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/",
+   "title": "CoreWeave 8-K filed 2026-12-09",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/coreweave-000176962826000490.json"
+  },
+  {
+   "id": "sec:0001628280-26-077548",
+   "kind": "sec_filing",
+   "entities": [
+    "coreweave"
+   ],
+   "grade": "filed",
+   "form": "424B2",
+   "accn": "0001628280-26-077548",
+   "filed": "2026-12-07",
+   "report_date": "",
+   "items_8k": "",
+   "sec_name": "CoreWeave",
+   "description": "424B2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/",
+   "title": "CoreWeave 424B2 filed 2026-12-07",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/coreweave-000162828026077548.json"
+  },
+  {
+   "id": "sec:0001628280-26-077540",
+   "kind": "sec_filing",
+   "entities": [
+    "coreweave"
+   ],
+   "grade": "filed",
+   "form": "424B2",
+   "accn": "0001628280-26-077540",
+   "filed": "2026-12-07",
+   "report_date": "",
+   "items_8k": "",
+   "sec_name": "CoreWeave",
+   "description": "424B2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/",
+   "title": "CoreWeave 424B2 filed 2026-12-07",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/coreweave-000162828026077540.json"
+  },
+  {
+   "id": "sec:0000936340-26-000184",
+   "kind": "sec_filing",
+   "entities": [
+    "dte"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0000936340-26-000184",
+   "filed": "2026-12-11",
+   "report_date": "2026-12-09",
+   "items_8k": "5.02",
+   "sec_name": "DTE ENERGY CO",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634026000184/dte-20261209.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/936340/000093634026000184/",
+   "title": "DTE ENERGY CO 8-K filed 2026-12-11",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/dte-000093634026000184.json"
+  },
+  {
+   "id": "sec:0001193125-26-475911",
+   "kind": "sec_filing",
+   "entities": [
+    "dte"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001193125-26-475911",
+   "filed": "2026-11-24",
+   "report_date": "2026-11-18",
+   "items_8k": "1.01,2.03,9.01",
+   "sec_name": "DTE ENERGY CO",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000119312526475911/d126028d8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/936340/000119312526475911/",
+   "title": "DTE ENERGY CO 8-K filed 2026-11-24",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/dte-000119312526475911.json"
+  },
+  {
+   "id": "sec:0001193125-26-475973",
+   "kind": "sec_filing",
+   "entities": [
+    "google"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001193125-26-475973",
+   "filed": "2026-11-24",
+   "report_date": "2026-11-24",
+   "items_8k": "8.01,9.01",
+   "sec_name": "Google",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/",
+   "title": "Google 8-K filed 2026-11-24",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/google-000119312526475973.json"
+  },
+  {
+   "id": "sec:0001193125-26-470750",
+   "kind": "sec_filing",
+   "entities": [
+    "google"
+   ],
+   "grade": "filed",
+   "form": "424B2",
+   "accn": "0001193125-26-470750",
+   "filed": "2026-11-23",
+   "report_date": "",
+   "items_8k": "",
+   "sec_name": "Google",
+   "description": "424B2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526470750/d115240d424b2.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526470750/",
+   "title": "Google 424B2 filed 2026-11-23",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/google-000119312526470750.json"
+  },
+  {
+   "id": "sec:0001193125-26-469213",
+   "kind": "sec_filing",
+   "entities": [
+    "google"
+   ],
+   "grade": "filed",
+   "form": "FWP",
+   "accn": "0001193125-26-469213",
+   "filed": "2026-11-20",
+   "report_date": "",
+   "items_8k": "",
+   "sec_name": "Google",
+   "description": "FWP",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526469213/d21316dfwp.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526469213/",
+   "title": "Google FWP filed 2026-11-20",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/google-000119312526469213.json"
+  },
+  {
+   "id": "sec:0001193125-26-467927",
+   "kind": "sec_filing",
+   "entities": [
+    "google"
+   ],
+   "grade": "filed",
+   "form": "424B5",
+   "accn": "0001193125-26-467927",
+   "filed": "2026-11-19",
+   "report_date": "",
+   "items_8k": "",
+   "sec_name": "Google",
+   "description": "424B5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526467927/d115240d424b5.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526467927/",
+   "title": "Google 424B5 filed 2026-11-19",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/google-000119312526467927.json"
+  },
+  {
+   "id": "sec:0001140361-26-046374",
+   "kind": "sec_filing",
+   "entities": [
+    "iren"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001140361-26-046374",
+   "filed": "2026-12-01",
+   "report_date": "2026-11-24",
+   "items_8k": "5.07,9.01",
+   "sec_name": "IREN Ltd",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126046374/ef20086906_8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126046374/",
+   "title": "IREN Ltd 8-K filed 2026-12-01",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/iren-000114036126046374.json"
+  },
+  {
+   "id": "sec:0001628280-26-078397",
+   "kind": "sec_filing",
+   "entities": [
+    "marvell"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001628280-26-078397",
+   "filed": "2026-12-10",
+   "report_date": "2026-12-10",
+   "items_8k": "8.01,9.01",
+   "sec_name": "Marvell Technology, Inc.",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/",
+   "title": "Marvell Technology, Inc. 8-K filed 2026-12-10",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/marvell-000162828026078397.json"
+  },
+  {
+   "id": "sec:0001835632-26-000034",
+   "kind": "sec_filing",
+   "entities": [
+    "marvell"
+   ],
+   "grade": "filed",
+   "form": "10-Q",
+   "accn": "0001835632-26-000034",
+   "filed": "2026-12-01",
+   "report_date": "2026-10-31",
+   "items_8k": "",
+   "sec_name": "Marvell Technology, Inc.",
+   "description": "FORM 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/",
+   "title": "Marvell Technology, Inc. 10-Q filed 2026-12-01",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/marvell-000183563226000034.json"
+  },
+  {
+   "id": "sec:0001104659-26-133339",
+   "kind": "sec_filing",
+   "entities": [
+    "marvell"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001104659-26-133339",
+   "filed": "2026-12-01",
+   "report_date": "2026-12-01",
+   "items_8k": "2.02,9.01",
+   "sec_name": "Marvell Technology, Inc.",
+   "description": "FORM 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/",
+   "title": "Marvell Technology, Inc. 8-K filed 2026-12-01",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/marvell-000110465926133339.json"
+  },
+  {
+   "id": "sec:0001628280-26-077948",
+   "kind": "sec_filing",
+   "entities": [
+    "meta"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001628280-26-077948",
+   "filed": "2026-12-08",
+   "report_date": "2026-12-03",
+   "items_8k": "5.02",
+   "sec_name": "Meta",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/",
+   "title": "Meta 8-K filed 2026-12-08",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/meta-000162828026077948.json"
+  },
+  {
+   "id": "sec:0001628280-26-075541",
+   "kind": "sec_filing",
+   "entities": [
+    "meta"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001628280-26-075541",
+   "filed": "2026-11-23",
+   "report_date": "2026-11-18",
+   "items_8k": "8.01",
+   "sec_name": "Meta",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/",
+   "title": "Meta 8-K filed 2026-11-23",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/meta-000162828026075541.json"
+  },
+  {
+   "id": "sec:0000723125-26-000044",
+   "kind": "sec_filing",
+   "entities": [
+    "micron"
+   ],
+   "grade": "filed",
+   "form": "10-Q",
+   "accn": "0000723125-26-000044",
+   "filed": "2026-12-18",
+   "report_date": "2026-12-03",
+   "items_8k": "",
+   "sec_name": "MICRON TECHNOLOGY INC",
+   "description": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/",
+   "title": "MICRON TECHNOLOGY INC 10-Q filed 2026-12-18",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/micron-000072312526000044.json"
+  },
+  {
+   "id": "sec:0000723125-26-000042",
+   "kind": "sec_filing",
+   "entities": [
+    "micron"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0000723125-26-000042",
+   "filed": "2026-12-17",
+   "report_date": "2026-12-17",
+   "items_8k": "2.02,9.01",
+   "sec_name": "MICRON TECHNOLOGY INC",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/",
+   "title": "MICRON TECHNOLOGY INC 8-K filed 2026-12-17",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/micron-000072312526000042.json"
+  },
+  {
+   "id": "sec:0001193125-26-492053",
+   "kind": "sec_filing",
+   "entities": [
+    "microsoft"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001193125-26-492053",
+   "filed": "2026-12-09",
+   "report_date": "2026-12-08",
+   "items_8k": "5.07",
+   "sec_name": "Microsoft",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/",
+   "title": "Microsoft 8-K filed 2026-12-09",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/microsoft-000119312526492053.json"
+  },
+  {
+   "id": "sec:0000753308-26-000092",
+   "kind": "sec_filing",
+   "entities": [
+    "nextera"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0000753308-26-000092",
+   "filed": "2026-12-04",
+   "report_date": "2026-12-04",
+   "items_8k": "8.01,9.01",
+   "sec_name": "NEXTERA ENERGY INC",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000092/nee-20261204.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000092/",
+   "title": "NEXTERA ENERGY INC 8-K filed 2026-12-04",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/nextera-000075330826000092.json"
+  },
+  {
+   "id": "sec:0000753308-26-000090",
+   "kind": "sec_filing",
+   "entities": [
+    "nextera"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0000753308-26-000090",
+   "filed": "2026-12-02",
+   "report_date": "2026-12-02",
+   "items_8k": "8.01,9.01",
+   "sec_name": "NEXTERA ENERGY INC",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000090/nee-20261202.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000090/",
+   "title": "NEXTERA ENERGY INC 8-K filed 2026-12-02",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/nextera-000075330826000090.json"
+  },
+  {
+   "id": "sec:0001045810-26-000101",
+   "kind": "sec_filing",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "filed",
+   "form": "10-Q",
+   "accn": "0001045810-26-000101",
+   "filed": "2026-12-09",
+   "report_date": "2026-10-25",
+   "items_8k": "",
+   "sec_name": "Nvidia",
+   "description": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+   "title": "Nvidia 10-Q filed 2026-12-09",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/nvidia-000104581026000101.json"
+  },
+  {
+   "id": "sec:0001045810-26-000100",
+   "kind": "sec_filing",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001045810-26-000100",
+   "filed": "2026-12-09",
+   "report_date": "2026-12-07",
+   "items_8k": "5.02",
+   "sec_name": "Nvidia",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/",
+   "title": "Nvidia 8-K filed 2026-12-09",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/nvidia-000104581026000100.json"
+  },
+  {
+   "id": "sec:0001045810-26-000090",
+   "kind": "sec_filing",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001045810-26-000090",
+   "filed": "2026-11-23",
+   "report_date": "2026-11-22",
+   "items_8k": "5.02,9.01",
+   "sec_name": "Nvidia",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/",
+   "title": "Nvidia 8-K filed 2026-11-23",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/nvidia-000104581026000090.json"
+  },
+  {
+   "id": "sec:0001045810-26-000088",
+   "kind": "sec_filing",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001045810-26-000088",
+   "filed": "2026-11-17",
+   "report_date": "2026-11-17",
+   "items_8k": "2.02,9.01",
+   "sec_name": "Nvidia",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/",
+   "title": "Nvidia 8-K filed 2026-11-17",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/nvidia-000104581026000088.json"
+  },
+  {
+   "id": "sec:0001849056-26-000055",
+   "kind": "sec_filing",
+   "entities": [
+    "oklo"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001849056-26-000055",
+   "filed": "2026-11-17",
+   "report_date": "2026-11-11",
+   "items_8k": "1.01,9.01",
+   "sec_name": "Oklo Inc.",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849056/000184905626000055/oklo-20261111.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1849056/000184905626000055/",
+   "title": "Oklo Inc. 8-K filed 2026-11-17",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/oklo-000184905626000055.json"
+  },
+  {
+   "id": "sec:0001193125-26-497485",
+   "kind": "sec_filing",
+   "entities": [
+    "oracle"
+   ],
+   "grade": "filed",
+   "form": "10-Q",
+   "accn": "0001193125-26-497485",
+   "filed": "2026-12-15",
+   "report_date": "2026-11-30",
+   "items_8k": "",
+   "sec_name": "Oracle",
+   "description": "10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/",
+   "title": "Oracle 10-Q filed 2026-12-15",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/oracle-000119312526497485.json"
+  },
+  {
+   "id": "sec:0001193125-26-495937",
+   "kind": "sec_filing",
+   "entities": [
+    "oracle"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001193125-26-495937",
+   "filed": "2026-12-14",
+   "report_date": "2026-12-14",
+   "items_8k": "2.02,8.01,9.01",
+   "sec_name": "Oracle",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/",
+   "title": "Oracle 8-K filed 2026-12-14",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/oracle-000119312526495937.json"
+  },
+  {
+   "id": "sec:0001193125-26-470351",
+   "kind": "sec_filing",
+   "entities": [
+    "oracle"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001193125-26-470351",
+   "filed": "2026-11-20",
+   "report_date": "2026-11-18",
+   "items_8k": "5.07",
+   "sec_name": "Oracle",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/",
+   "title": "Oracle 8-K filed 2026-11-20",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/oracle-000119312526470351.json"
+  },
+  {
+   "id": "sec:0001628280-26-079803",
+   "kind": "sec_filing",
+   "entities": [
+    "terawulf"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001628280-26-079803",
+   "filed": "2026-12-16",
+   "report_date": "2026-12-16",
+   "items_8k": "7.01,8.01,9.01",
+   "sec_name": "TERAWULF INC.",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/wulf-20261216.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/",
+   "title": "TERAWULF INC. 8-K filed 2026-12-16",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/terawulf-000162828026079803.json"
+  },
+  {
+   "id": "sec:0001628280-26-078720",
+   "kind": "sec_filing",
+   "entities": [
+    "terawulf"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001628280-26-078720",
+   "filed": "2026-12-14",
+   "report_date": "2026-12-14",
+   "items_8k": "7.01,8.01,9.01",
+   "sec_name": "TERAWULF INC.",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/wulf-20261214.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/",
+   "title": "TERAWULF INC. 8-K filed 2026-12-14",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/terawulf-000162828026078720.json"
+  },
+  {
+   "id": "sec:0001628280-26-077532",
+   "kind": "sec_filing",
+   "entities": [
+    "tesla"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001628280-26-077532",
+   "filed": "2026-12-07",
+   "report_date": "2026-12-07",
+   "items_8k": "8.01",
+   "sec_name": "Tesla, Inc.",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/",
+   "title": "Tesla, Inc. 8-K filed 2026-12-07",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/tesla-000162828026077532.json"
+  },
+  {
+   "id": "sec:0001628280-26-077324",
+   "kind": "sec_filing",
+   "entities": [
+    "tesla"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001628280-26-077324",
+   "filed": "2026-12-04",
+   "report_date": "2026-12-03",
+   "items_8k": "5.07",
+   "sec_name": "Tesla, Inc.",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/",
+   "title": "Tesla, Inc. 8-K filed 2026-12-04",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/tesla-000162828026077324.json"
+  },
+  {
+   "id": "sec:0001046179-26-000878",
+   "kind": "sec_filing",
+   "entities": [
+    "tsmc"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001046179-26-000878",
+   "filed": "2026-12-17",
+   "report_date": "2026-12-17",
+   "items_8k": "",
+   "sec_name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "description": "6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/",
+   "title": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD 6-K filed 2026-12-17",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/tsmc-000104617926000878.json"
+  },
+  {
+   "id": "sec:0001046179-26-000876",
+   "kind": "sec_filing",
+   "entities": [
+    "tsmc"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001046179-26-000876",
+   "filed": "2026-12-16",
+   "report_date": "2026-12-16",
+   "items_8k": "",
+   "sec_name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "description": "6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/",
+   "title": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD 6-K filed 2026-12-16",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/tsmc-000104617926000876.json"
+  },
+  {
+   "id": "sec:0001046179-26-000870",
+   "kind": "sec_filing",
+   "entities": [
+    "tsmc"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001046179-26-000870",
+   "filed": "2026-12-10",
+   "report_date": "2026-11-30",
+   "items_8k": "",
+   "sec_name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "description": "6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/",
+   "title": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD 6-K filed 2026-12-10",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/tsmc-000104617926000870.json"
+  },
+  {
+   "id": "sec:0001046179-26-000807",
+   "kind": "sec_filing",
+   "entities": [
+    "tsmc"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001046179-26-000807",
+   "filed": "2026-11-25",
+   "report_date": "2026-11-25",
+   "items_8k": "",
+   "sec_name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "description": "6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/",
+   "title": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD 6-K filed 2026-11-25",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/tsmc-000104617926000807.json"
+  },
+  {
+   "id": "sec:0001046179-26-000805",
+   "kind": "sec_filing",
+   "entities": [
+    "tsmc"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001046179-26-000805",
+   "filed": "2026-11-25",
+   "report_date": "2026-10-31",
+   "items_8k": "",
+   "sec_name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "description": "6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/",
+   "title": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD 6-K filed 2026-11-25",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/tsmc-000104617926000805.json"
+  },
+  {
+   "id": "sec:0001140361-26-044139",
+   "kind": "sec_filing",
+   "entities": [
+    "vistra"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001140361-26-044139",
+   "filed": "2026-11-16",
+   "report_date": "2026-11-16",
+   "items_8k": "7.01",
+   "sec_name": "Vistra Corp.",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126044139/ef20085745_8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126044139/",
+   "title": "Vistra Corp. 8-K filed 2026-11-16",
+   "snapshot": "snapshots/2026-12-20T2321Z/sec/vistra-000114036126044139.json"
+  },
+  {
+   "id": "xbrl:amazon|FinanceLeaseLiability:2026-10-30",
+   "kind": "xbrl_watch",
+   "entities": [
+    "amazon"
+   ],
+   "grade": "filed",
+   "concept": "FinanceLeaseLiability",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/FinanceLeaseLiability.json",
+   "title": "2 new XBRL fact(s): amazon FinanceLeaseLiability (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/amazon-FinanceLeaseLiability.json"
+  },
+  {
+   "id": "xbrl:amazon|LongTermDebt:2026-10-30",
+   "kind": "xbrl_watch",
+   "entities": [
+    "amazon"
+   ],
+   "grade": "filed",
+   "concept": "LongTermDebt",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/LongTermDebt.json",
+   "title": "2 new XBRL fact(s): amazon LongTermDebt (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/amazon-LongTermDebt.json"
+  },
+  {
+   "id": "xbrl:amazon|NetCashProvidedByUsedInOperatingActivities:2026-10-30",
+   "kind": "xbrl_watch",
+   "entities": [
+    "amazon"
+   ],
+   "grade": "filed",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "rows": 6,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetCashProvidedByUsedInOperatingActivities.json",
+   "title": "6 new XBRL fact(s): amazon NetCashProvidedByUsedInOperatingActivities (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/amazon-NetCashProvidedByUsedInOperatingActivities.json"
+  },
+  {
+   "id": "xbrl:amazon|OperatingLeaseLiability:2026-10-30",
+   "kind": "xbrl_watch",
+   "entities": [
+    "amazon"
+   ],
+   "grade": "filed",
+   "concept": "OperatingLeaseLiability",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/OperatingLeaseLiability.json",
+   "title": "2 new XBRL fact(s): amazon OperatingLeaseLiability (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/amazon-OperatingLeaseLiability.json"
+  },
+  {
+   "id": "xbrl:amazon|ProceedsFromIssuanceOfLongTermDebt:2026-10-30",
+   "kind": "xbrl_watch",
+   "entities": [
+    "amazon"
+   ],
+   "grade": "filed",
+   "concept": "ProceedsFromIssuanceOfLongTermDebt",
+   "rows": 6,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/ProceedsFromIssuanceOfLongTermDebt.json",
+   "title": "6 new XBRL fact(s): amazon ProceedsFromIssuanceOfLongTermDebt (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/amazon-ProceedsFromIssuanceOfLongTermDebt.json"
+  },
+  {
+   "id": "xbrl:broadcom|LongTermDebt:2026-12-16",
+   "kind": "xbrl_watch",
+   "entities": [
+    "broadcom"
+   ],
+   "grade": "filed",
+   "concept": "LongTermDebt",
+   "rows": 4,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/LongTermDebt.json",
+   "title": "4 new XBRL fact(s): broadcom LongTermDebt (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/broadcom-LongTermDebt.json"
+  },
+  {
+   "id": "xbrl:broadcom|NetCashProvidedByUsedInOperatingActivities:2026-12-16",
+   "kind": "xbrl_watch",
+   "entities": [
+    "broadcom"
+   ],
+   "grade": "filed",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "rows": 5,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/NetCashProvidedByUsedInOperatingActivities.json",
+   "title": "5 new XBRL fact(s): broadcom NetCashProvidedByUsedInOperatingActivities (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/broadcom-NetCashProvidedByUsedInOperatingActivities.json"
+  },
+  {
+   "id": "xbrl:broadcom|OperatingLeaseLiability:2026-12-16",
+   "kind": "xbrl_watch",
+   "entities": [
+    "broadcom"
+   ],
+   "grade": "filed",
+   "concept": "OperatingLeaseLiability",
+   "rows": 1,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/OperatingLeaseLiability.json",
+   "title": "1 new XBRL fact(s): broadcom OperatingLeaseLiability (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/broadcom-OperatingLeaseLiability.json"
+  },
+  {
+   "id": "xbrl:broadcom|PaymentsForRepurchaseOfCommonStock:2026-12-16",
+   "kind": "xbrl_watch",
+   "entities": [
+    "broadcom"
+   ],
+   "grade": "filed",
+   "concept": "PaymentsForRepurchaseOfCommonStock",
+   "rows": 5,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+   "title": "5 new XBRL fact(s): broadcom PaymentsForRepurchaseOfCommonStock (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/broadcom-PaymentsForRepurchaseOfCommonStock.json"
+  },
+  {
+   "id": "xbrl:broadcom|ProceedsFromIssuanceOfLongTermDebt:2026-12-16",
+   "kind": "xbrl_watch",
+   "entities": [
+    "broadcom"
+   ],
+   "grade": "filed",
+   "concept": "ProceedsFromIssuanceOfLongTermDebt",
+   "rows": 5,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/ProceedsFromIssuanceOfLongTermDebt.json",
+   "title": "5 new XBRL fact(s): broadcom ProceedsFromIssuanceOfLongTermDebt (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/broadcom-ProceedsFromIssuanceOfLongTermDebt.json"
+  },
+  {
+   "id": "xbrl:broadcom|UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount:2026-12-16",
+   "kind": "xbrl_watch",
+   "entities": [
+    "broadcom"
+   ],
+   "grade": "filed",
+   "concept": "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount.json",
+   "title": "2 new XBRL fact(s): broadcom UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/broadcom-UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount.json"
+  },
+  {
+   "id": "xbrl:coreweave|FinanceLeaseLiability:2026-11-12",
+   "kind": "xbrl_watch",
+   "entities": [
+    "coreweave"
+   ],
+   "grade": "filed",
+   "concept": "FinanceLeaseLiability",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001769628/us-gaap/FinanceLeaseLiability.json",
+   "title": "2 new XBRL fact(s): coreweave FinanceLeaseLiability (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/coreweave-FinanceLeaseLiability.json"
+  },
+  {
+   "id": "xbrl:coreweave|NetCashProvidedByUsedInOperatingActivities:2026-11-12",
+   "kind": "xbrl_watch",
+   "entities": [
+    "coreweave"
+   ],
+   "grade": "filed",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001769628/us-gaap/NetCashProvidedByUsedInOperatingActivities.json",
+   "title": "2 new XBRL fact(s): coreweave NetCashProvidedByUsedInOperatingActivities (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/coreweave-NetCashProvidedByUsedInOperatingActivities.json"
+  },
+  {
+   "id": "xbrl:coreweave|OperatingLeaseLiability:2026-11-12",
+   "kind": "xbrl_watch",
+   "entities": [
+    "coreweave"
+   ],
+   "grade": "filed",
+   "concept": "OperatingLeaseLiability",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001769628/us-gaap/OperatingLeaseLiability.json",
+   "title": "2 new XBRL fact(s): coreweave OperatingLeaseLiability (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/coreweave-OperatingLeaseLiability.json"
+  },
+  {
+   "id": "xbrl:coreweave|ProceedsFromIssuanceOfLongTermDebt:2026-11-12",
+   "kind": "xbrl_watch",
+   "entities": [
+    "coreweave"
+   ],
+   "grade": "filed",
+   "concept": "ProceedsFromIssuanceOfLongTermDebt",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001769628/us-gaap/ProceedsFromIssuanceOfLongTermDebt.json",
+   "title": "2 new XBRL fact(s): coreweave ProceedsFromIssuanceOfLongTermDebt (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/coreweave-ProceedsFromIssuanceOfLongTermDebt.json"
+  },
+  {
+   "id": "xbrl:google|FinanceLeaseLiability:2026-10-29",
+   "kind": "xbrl_watch",
+   "entities": [
+    "google"
+   ],
+   "grade": "filed",
+   "concept": "FinanceLeaseLiability",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/FinanceLeaseLiability.json",
+   "title": "2 new XBRL fact(s): google FinanceLeaseLiability (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/google-FinanceLeaseLiability.json"
+  },
+  {
+   "id": "xbrl:google|NetCashProvidedByUsedInOperatingActivities:2026-10-29",
+   "kind": "xbrl_watch",
+   "entities": [
+    "google"
+   ],
+   "grade": "filed",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/NetCashProvidedByUsedInOperatingActivities.json",
+   "title": "2 new XBRL fact(s): google NetCashProvidedByUsedInOperatingActivities (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/google-NetCashProvidedByUsedInOperatingActivities.json"
+  },
+  {
+   "id": "xbrl:google|OperatingLeaseLiability:2026-10-29",
+   "kind": "xbrl_watch",
+   "entities": [
+    "google"
+   ],
+   "grade": "filed",
+   "concept": "OperatingLeaseLiability",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/OperatingLeaseLiability.json",
+   "title": "2 new XBRL fact(s): google OperatingLeaseLiability (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/google-OperatingLeaseLiability.json"
+  },
+  {
+   "id": "xbrl:google|PaymentsForRepurchaseOfCommonStock:2026-10-29",
+   "kind": "xbrl_watch",
+   "entities": [
+    "google"
+   ],
+   "grade": "filed",
+   "concept": "PaymentsForRepurchaseOfCommonStock",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+   "title": "2 new XBRL fact(s): google PaymentsForRepurchaseOfCommonStock (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/google-PaymentsForRepurchaseOfCommonStock.json"
+  },
+  {
+   "id": "xbrl:meta|NetCashProvidedByUsedInOperatingActivities:2026-10-22",
+   "kind": "xbrl_watch",
+   "entities": [
+    "meta"
+   ],
+   "grade": "filed",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/NetCashProvidedByUsedInOperatingActivities.json",
+   "title": "2 new XBRL fact(s): meta NetCashProvidedByUsedInOperatingActivities (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/meta-NetCashProvidedByUsedInOperatingActivities.json"
+  },
+  {
+   "id": "xbrl:meta|PaymentsForRepurchaseOfCommonStock:2026-10-22",
+   "kind": "xbrl_watch",
+   "entities": [
+    "meta"
+   ],
+   "grade": "filed",
+   "concept": "PaymentsForRepurchaseOfCommonStock",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+   "title": "2 new XBRL fact(s): meta PaymentsForRepurchaseOfCommonStock (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/meta-PaymentsForRepurchaseOfCommonStock.json"
+  },
+  {
+   "id": "xbrl:meta|ProceedsFromIssuanceOfLongTermDebt:2026-10-22",
+   "kind": "xbrl_watch",
+   "entities": [
+    "meta"
+   ],
+   "grade": "filed",
+   "concept": "ProceedsFromIssuanceOfLongTermDebt",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/ProceedsFromIssuanceOfLongTermDebt.json",
+   "title": "2 new XBRL fact(s): meta ProceedsFromIssuanceOfLongTermDebt (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/meta-ProceedsFromIssuanceOfLongTermDebt.json"
+  },
+  {
+   "id": "xbrl:meta|UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount:2026-10-22",
+   "kind": "xbrl_watch",
+   "entities": [
+    "meta"
+   ],
+   "grade": "filed",
+   "concept": "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+   "rows": 1,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount.json",
+   "title": "1 new XBRL fact(s): meta UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/meta-UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount.json"
+  },
+  {
+   "id": "xbrl:microsoft|FinanceLeaseLiability:2026-10-28",
+   "kind": "xbrl_watch",
+   "entities": [
+    "microsoft"
+   ],
+   "grade": "filed",
+   "concept": "FinanceLeaseLiability",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/FinanceLeaseLiability.json",
+   "title": "2 new XBRL fact(s): microsoft FinanceLeaseLiability (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/microsoft-FinanceLeaseLiability.json"
+  },
+  {
+   "id": "xbrl:microsoft|LongTermDebt:2026-10-28",
+   "kind": "xbrl_watch",
+   "entities": [
+    "microsoft"
+   ],
+   "grade": "filed",
+   "concept": "LongTermDebt",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/LongTermDebt.json",
+   "title": "2 new XBRL fact(s): microsoft LongTermDebt (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/microsoft-LongTermDebt.json"
+  },
+  {
+   "id": "xbrl:microsoft|NetCashProvidedByUsedInOperatingActivities:2026-10-28",
+   "kind": "xbrl_watch",
+   "entities": [
+    "microsoft"
+   ],
+   "grade": "filed",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/NetCashProvidedByUsedInOperatingActivities.json",
+   "title": "2 new XBRL fact(s): microsoft NetCashProvidedByUsedInOperatingActivities (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/microsoft-NetCashProvidedByUsedInOperatingActivities.json"
+  },
+  {
+   "id": "xbrl:microsoft|OperatingLeaseLiability:2026-10-28",
+   "kind": "xbrl_watch",
+   "entities": [
+    "microsoft"
+   ],
+   "grade": "filed",
+   "concept": "OperatingLeaseLiability",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/OperatingLeaseLiability.json",
+   "title": "2 new XBRL fact(s): microsoft OperatingLeaseLiability (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/microsoft-OperatingLeaseLiability.json"
+  },
+  {
+   "id": "xbrl:microsoft|PaymentsForRepurchaseOfCommonStock:2026-10-28",
+   "kind": "xbrl_watch",
+   "entities": [
+    "microsoft"
+   ],
+   "grade": "filed",
+   "concept": "PaymentsForRepurchaseOfCommonStock",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+   "title": "2 new XBRL fact(s): microsoft PaymentsForRepurchaseOfCommonStock (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/microsoft-PaymentsForRepurchaseOfCommonStock.json"
+  },
+  {
+   "id": "xbrl:nvidia|LongTermDebt:2026-12-09",
+   "kind": "xbrl_watch",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "filed",
+   "concept": "LongTermDebt",
+   "rows": 4,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/LongTermDebt.json",
+   "title": "4 new XBRL fact(s): nvidia LongTermDebt (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/nvidia-LongTermDebt.json"
+  },
+  {
+   "id": "xbrl:nvidia|NetCashProvidedByUsedInOperatingActivities:2026-12-09",
+   "kind": "xbrl_watch",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "filed",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "rows": 4,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetCashProvidedByUsedInOperatingActivities.json",
+   "title": "4 new XBRL fact(s): nvidia NetCashProvidedByUsedInOperatingActivities (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/nvidia-NetCashProvidedByUsedInOperatingActivities.json"
+  },
+  {
+   "id": "xbrl:nvidia|OperatingLeaseLiability:2026-12-09",
+   "kind": "xbrl_watch",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "filed",
+   "concept": "OperatingLeaseLiability",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/OperatingLeaseLiability.json",
+   "title": "2 new XBRL fact(s): nvidia OperatingLeaseLiability (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/nvidia-OperatingLeaseLiability.json"
+  },
+  {
+   "id": "xbrl:nvidia|PaymentsForRepurchaseOfCommonStock:2026-12-09",
+   "kind": "xbrl_watch",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "filed",
+   "concept": "PaymentsForRepurchaseOfCommonStock",
+   "rows": 4,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+   "title": "4 new XBRL fact(s): nvidia PaymentsForRepurchaseOfCommonStock (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/nvidia-PaymentsForRepurchaseOfCommonStock.json"
+  },
+  {
+   "id": "xbrl:nvidia|PaymentsToAcquireBusinessesNetOfCashAcquired:2026-12-09",
+   "kind": "xbrl_watch",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "filed",
+   "concept": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "rows": 4,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json",
+   "title": "4 new XBRL fact(s): nvidia PaymentsToAcquireBusinessesNetOfCashAcquired (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/nvidia-PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "id": "xbrl:oracle|FinanceLeaseLiability:2026-12-15",
+   "kind": "xbrl_watch",
+   "entities": [
+    "oracle"
+   ],
+   "grade": "filed",
+   "concept": "FinanceLeaseLiability",
+   "rows": 4,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/FinanceLeaseLiability.json",
+   "title": "4 new XBRL fact(s): oracle FinanceLeaseLiability (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/oracle-FinanceLeaseLiability.json"
+  },
+  {
+   "id": "xbrl:oracle|NetCashProvidedByUsedInOperatingActivities:2026-12-15",
+   "kind": "xbrl_watch",
+   "entities": [
+    "oracle"
+   ],
+   "grade": "filed",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "rows": 4,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/NetCashProvidedByUsedInOperatingActivities.json",
+   "title": "4 new XBRL fact(s): oracle NetCashProvidedByUsedInOperatingActivities (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/oracle-NetCashProvidedByUsedInOperatingActivities.json"
+  },
+  {
+   "id": "xbrl:oracle|OperatingLeaseLiability:2026-12-15",
+   "kind": "xbrl_watch",
+   "entities": [
+    "oracle"
+   ],
+   "grade": "filed",
+   "concept": "OperatingLeaseLiability",
+   "rows": 4,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/OperatingLeaseLiability.json",
+   "title": "4 new XBRL fact(s): oracle OperatingLeaseLiability (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/oracle-OperatingLeaseLiability.json"
+  },
+  {
+   "id": "xbrl:oracle|UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount:2026-12-15",
+   "kind": "xbrl_watch",
+   "entities": [
+    "oracle"
+   ],
+   "grade": "filed",
+   "concept": "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+   "rows": 2,
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount.json",
+   "title": "2 new XBRL fact(s): oracle UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount (concept not on the map: weekly pass)",
+   "snapshot": "snapshots/2026-12-20T2321Z/xbrl/oracle-UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount.json"
+  },
+  {
+   "id": "usa:CONT_AWD_70B02C27F00000035_7014_70B02C20D00000019_7014",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "ANDURIL INDUSTRIES, INC.",
+   "amount_usd": 10000000.0,
+   "award_group": "contracts",
+   "agency": "Department of Homeland Security",
+   "date": "2026-12-18",
+   "title": "Department of Homeland Security contract to ANDURIL INDUSTRIES, INC.: $10,000,000",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70B02C27F00000035_7014_70B02C20D00000019_7014",
+   "snapshot": "snapshots/2026-12-20T2321Z/usa/CONT_AWD_70B02C27F00000035_7014_70B02C20D00000019_7014.json"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "item": {
+  "id": "xbrl:microsoft|FinanceLeaseLiability:2026-10-28",
+  "kind": "xbrl_watch",
+  "entities": [
+   "microsoft"
+  ],
+  "grade": "filed",
+  "concept": "FinanceLeaseLiability",
+  "rows": 2,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/FinanceLeaseLiability.json",
+  "title": "2 new XBRL fact(s): microsoft FinanceLeaseLiability (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:49+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/FinanceLeaseLiability.json",
+ "csv_rows": [
+  {
+   "entity": "microsoft",
+   "concept": "FinanceLeaseLiability",
+   "start": "",
+   "end": "2026-06-30",
+   "val": 66594000000,
+   "accn": "0001193125-26-436133",
+   "form": "10-Q",
+   "filed": "2026-10-28"
+  },
+  {
+   "entity": "microsoft",
+   "concept": "FinanceLeaseLiability",
+   "start": "",
+   "end": "2026-09-30",
+   "val": 70973000000,
+   "accn": "0001193125-26-436133",
+   "form": "10-Q",
+   "filed": "2026-10-28"
+  }
+ ]
+}

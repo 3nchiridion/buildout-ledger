@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "xbrl:broadcom|OperatingLeaseLiability:2026-12-16",
+  "kind": "xbrl_watch",
+  "entities": [
+   "broadcom"
+  ],
+  "grade": "filed",
+  "concept": "OperatingLeaseLiability",
+  "rows": 1,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/OperatingLeaseLiability.json",
+  "title": "1 new XBRL fact(s): broadcom OperatingLeaseLiability (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:38+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/OperatingLeaseLiability.json",
+ "csv_rows": [
+  {
+   "entity": "broadcom",
+   "concept": "OperatingLeaseLiability",
+   "start": "",
+   "end": "2026-11-01",
+   "val": 1159000000,
+   "accn": "0001730168-26-000094",
+   "form": "10-K",
+   "filed": "2026-12-16"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "item": {
+  "id": "xbrl:nvidia|PaymentsToAcquireBusinessesNetOfCashAcquired:2026-12-09",
+  "kind": "xbrl_watch",
+  "entities": [
+   "nvidia"
+  ],
+  "grade": "filed",
+  "concept": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+  "rows": 4,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json",
+  "title": "4 new XBRL fact(s): nvidia PaymentsToAcquireBusinessesNetOfCashAcquired (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:54+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json",
+ "csv_rows": [
+  {
+   "entity": "nvidia",
+   "concept": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "start": "2025-01-27",
+   "end": "2025-07-27",
+   "val": 677000000,
+   "accn": "0001045810-26-000075",
+   "form": "10-Q",
+   "filed": "2026-08-26"
+  },
+  {
+   "entity": "nvidia",
+   "concept": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "start": "2025-01-27",
+   "end": "2025-10-26",
+   "val": 1370000000,
+   "accn": "0001045810-26-000101",
+   "form": "10-Q",
+   "filed": "2026-12-09"
+  },
+  {
+   "entity": "nvidia",
+   "concept": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "start": "2026-01-26",
+   "end": "2026-07-26",
+   "val": 298000000,
+   "accn": "0001045810-26-000075",
+   "form": "10-Q",
+   "filed": "2026-08-26"
+  },
+  {
+   "entity": "nvidia",
+   "concept": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "start": "2026-01-26",
+   "end": "2026-10-25",
+   "val": 3031000000,
+   "accn": "0001045810-26-000101",
+   "form": "10-Q",
+   "filed": "2026-12-09"
+  }
+ ]
+}

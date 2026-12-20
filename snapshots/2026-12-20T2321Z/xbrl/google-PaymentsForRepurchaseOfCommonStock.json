@@ -1,0 +1,38 @@
+{
+ "item": {
+  "id": "xbrl:google|PaymentsForRepurchaseOfCommonStock:2026-10-29",
+  "kind": "xbrl_watch",
+  "entities": [
+   "google"
+  ],
+  "grade": "filed",
+  "concept": "PaymentsForRepurchaseOfCommonStock",
+  "rows": 2,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+  "title": "2 new XBRL fact(s): google PaymentsForRepurchaseOfCommonStock (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:45+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+ "csv_rows": [
+  {
+   "entity": "google",
+   "concept": "PaymentsForRepurchaseOfCommonStock",
+   "start": "2025-01-01",
+   "end": "2025-09-30",
+   "val": 39810000000,
+   "accn": "0001652044-26-000084",
+   "form": "10-Q",
+   "filed": "2026-10-29"
+  },
+  {
+   "entity": "google",
+   "concept": "PaymentsForRepurchaseOfCommonStock",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "val": 0,
+   "accn": "0001652044-26-000084",
+   "form": "10-Q",
+   "filed": "2026-10-29"
+  }
+ ]
+}

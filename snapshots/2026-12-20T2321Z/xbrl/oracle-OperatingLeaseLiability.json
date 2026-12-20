@@ -1,0 +1,58 @@
+{
+ "item": {
+  "id": "xbrl:oracle|OperatingLeaseLiability:2026-12-15",
+  "kind": "xbrl_watch",
+  "entities": [
+   "oracle"
+  ],
+  "grade": "filed",
+  "concept": "OperatingLeaseLiability",
+  "rows": 4,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/OperatingLeaseLiability.json",
+  "title": "4 new XBRL fact(s): oracle OperatingLeaseLiability (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:57+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/OperatingLeaseLiability.json",
+ "csv_rows": [
+  {
+   "entity": "oracle",
+   "concept": "OperatingLeaseLiability",
+   "start": "",
+   "end": "2026-05-31",
+   "val": 30190000000,
+   "accn": "0001193125-26-389274",
+   "form": "10-Q",
+   "filed": "2026-09-11"
+  },
+  {
+   "entity": "oracle",
+   "concept": "OperatingLeaseLiability",
+   "start": "",
+   "end": "2026-05-31",
+   "val": 30190000000,
+   "accn": "0001193125-26-497485",
+   "form": "10-Q",
+   "filed": "2026-12-15"
+  },
+  {
+   "entity": "oracle",
+   "concept": "OperatingLeaseLiability",
+   "start": "",
+   "end": "2026-08-31",
+   "val": 34621000000,
+   "accn": "0001193125-26-389274",
+   "form": "10-Q",
+   "filed": "2026-09-11"
+  },
+  {
+   "entity": "oracle",
+   "concept": "OperatingLeaseLiability",
+   "start": "",
+   "end": "2026-11-30",
+   "val": 42488000000,
+   "accn": "0001193125-26-497485",
+   "form": "10-Q",
+   "filed": "2026-12-15"
+  }
+ ]
+}

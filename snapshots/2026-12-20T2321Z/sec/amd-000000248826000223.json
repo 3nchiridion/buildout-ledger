@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0000002488-26-000223",
+  "kind": "sec_filing",
+  "entities": [
+   "amd"
+  ],
+  "grade": "filed",
+  "form": "8-K",
+  "accn": "0000002488-26-000223",
+  "filed": "2026-12-08",
+  "report_date": "2026-12-02",
+  "items_8k": "5.02",
+  "sec_name": "ADVANCED MICRO DEVICES INC",
+  "description": "8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/",
+  "title": "ADVANCED MICRO DEVICES INC 8-K filed 2026-12-08"
+ },
+ "fetched_at": "2026-12-20T23:22:04+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0000002488.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+   "text": "0000002488false00000024882026-12-022026-12-02\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nFORM 8-K \n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\n\nDecember 2, 2026\n\nDate of Report (Date of earliest event reported)\n\nADVANCED MICRO DEVICES, INC. \n\n(Exact name of registrant as specified in its charter)\n\nDelaware\n\n001-07882\n\n94-1692300\n\n(State or Other Jurisdiction of\n\nIncorporation)\n\n(Commission\n\nFile Number)\n\n(IRS Employer\n\nIdentification Number)\n\n2485 Augustine Drive \n\nSanta Clara, California 95054 \n\n(Address of principal executive offices) (Zip Code)\n\n(408) 749-4000 \n\n(Registrant\u2019s telephone number, including area code)\n\nN/A\n\n(Former Name or Former Address, if Changed Since Last Report)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading Symbol(s)\n\n Name of each exchange on which registered\n\nCommon Stock, $0.01 par value\n\nAMD\n\nThe Nasdaq Global Select Market\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). Emerging growth company \u2610 \n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 \n\nItem 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.\n\nAppointment of Mark Papermaster as President and Chief Technology Officer\n\nOn December 8, 2026, Advanced Micro Devices, Inc. (\u201cAMD\u201d) announced that Mark Papermaster has been appointed as President of AMD effective as of the same day. Mr. Papermaster will also continue to serve as Chief Technology Officer of AMD. \n\nMr. Papermaster, age 65, had been serving as Executive Vice President and Chief Technology Officer of AMD, responsible for the company's technical direction and product development since January 2019.\n\nThere are no arrangements or understandings between Mr. Papermaster and any other person pursuant to which he was selected as an officer of AMD. There are no family relationships between Mr. Papermaster and any director or executive officer of AMD, nor does Mr. Papermaster have a direct or indirect material interest in any transaction required to be disclosed pursuant to Item 404(a) of Regulation S-K.\n\nRetirement of Forrest Norrod, Executive Vice President and General Manager of the Data Center Solutions Business Group \n\nOn December 2, 2026, Mr. Forrest Norrod, Executive Vice President and General Manager of the Data Center Solutions Business Group notified AMD of his intention to retire from AMD, effective September 16, 2027 (\u201cRetirement Date\u201d). Effective December 8, 2026, Mr. Norrod will continue to serve on an advisory basis, as Executive Vice President, Networking and Systems Strategy until his Retirement Date. \n\nSIGNATURES\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\nDate: December 8, 2026\nADVANCED MICRO DEVICES, INC.\n\nBy:\n\n/s/ Ava Hahn\n\nName:\n\nAva Hahn\n\nTitle:\n\nSenior Vice President, General Counsel and Corporate Secretary"
+  }
+ ]
+}

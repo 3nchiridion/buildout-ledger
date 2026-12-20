@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0001769628-26-000496",
+  "kind": "sec_filing",
+  "entities": [
+   "coreweave"
+  ],
+  "grade": "filed",
+  "form": "8-K",
+  "accn": "0001769628-26-000496",
+  "filed": "2026-12-14",
+  "report_date": "2026-12-11",
+  "items_8k": "1.01,2.03,7.01,9.01",
+  "sec_name": "CoreWeave",
+  "description": "8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/",
+  "title": "CoreWeave 8-K filed 2026-12-14"
+ },
+ "fetched_at": "2026-12-20T23:22:12+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001769628.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm",
+   "text": "EX-99.1\n4\nex991ddtl45.htm\nEX-99.1\n\nEXHIBIT 99.1\n\nCoreWeave Closes $4.3 Billion Investment-Grade Financing Facility, Further Capitalizing on the Strength of its Contracted Customer Demand\n\nDecember 14, 2026\n\n\u25cfFacility backed by long-term contract with investment-grade customer\n\n\u25cfCoreWeave\u2019s second non-recourse investment-grade facility, rated A- / Baa1 / A (low) \n\n\u25cfPriced at a SOFR + 300 basis points amid strong investor demand\n\nLIVINGSTON, N.J.-- CoreWeave, Inc. (Nasdaq: CRWV), The Essential Cloud for AI\u00ae, today announced it has closed a $4.3 billion investment-grade rated delayed draw term loan facility (\u201cDDTL 4.5 Facility\u201d). The new financing carries an implied yield of 7.4%1 and supports CoreWeave\u2019s continued expansion of AI infrastructure at scale while further lowering its weighted average cost of debt which was 7.9% at the end of Q3 2026, down from 12.2%2 at CoreWeave\u2019s IPO in March 2025.\n\nThe DDTL 4.5 Facility received ratings of A- by Fitch, Baa1 by Moody\u2019s, and A (low) by DBRS, reflecting CoreWeave\u2019s strong operating track record and the quality of its HPC infrastructure and the associated customer contract. \n\n\u201cThis financing is a clear sign of the confidence lenders have in our business,\u201d said Brannin McBee, co-founder and chief development officer at CoreWeave. \u201cOur financing model is underpinned by the strength of our customer commitments and our track record of execution at scale, enabling us to deliver the AI cloud platform our customers need to build and scale their AI applications.\u201d\n\nThe DDTL 4.5 Facility priced at SOFR + 300 basis points and matures in December 2032. It is secured by substantially all assets of CoreWeave Financing DDTL IV-V, LLC.\n\nThis financing vehicle is CoreWeave\u2019s second non-recourse investment-grade facility and its eighth delayed draw term loan facility, structured to be repaid through customer-contracted cash flows. The financing builds on CoreWeave's previously announced $8.5 billion investment-grade DDTL 4.0 facility completed in March 2026, as well as its $3.1 billion DDTL 5.0 facility completed in May 2026 and $2.6 billion DDTL 5.5 facility completed in August 2026. . CoreWeave's self-amortizing financing structures have enabled it to repay more than $4 billion of infrastructure financing through September 30, 2026. \n\nMorgan Stanley and Mitsubishi UFJ Financial Group (MUFG) served as joint lead arrangers and joint bookrunners for the transaction.\n\n1 Based on current 1-month SOFR; includes impact of OID. \n\n2 Weighted average cost of debt as of December 31, 2024.\n\nAbout CoreWeave\n\nCoreWeave is The Essential Cloud for AI\u00ae. Built for pioneers by pioneers, CoreWeave delivers a fully integrated platform of technology and teams that enables innovators to move at the pace of innovation, building and scaling AI with confidence. Trusted by 9 of the 10 leading foundation model providers, CoreWeave serves as a force multiplier by combining superior infrastructure performance with deep technical expertise to accelerate human discovery. Established in 2017, CoreWeave completed its public listing on Nasdaq (CRWV) in March 2025.\n\npress@coreweave.com \n\nInvestor-Relations@coreweave.com \n\nSource: CoreWeave, Inc."
+  }
+ ]
+}

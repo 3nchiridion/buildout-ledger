@@ -1,0 +1,38 @@
+{
+ "item": {
+  "id": "xbrl:microsoft|OperatingLeaseLiability:2026-10-28",
+  "kind": "xbrl_watch",
+  "entities": [
+   "microsoft"
+  ],
+  "grade": "filed",
+  "concept": "OperatingLeaseLiability",
+  "rows": 2,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/OperatingLeaseLiability.json",
+  "title": "2 new XBRL fact(s): microsoft OperatingLeaseLiability (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:50+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/OperatingLeaseLiability.json",
+ "csv_rows": [
+  {
+   "entity": "microsoft",
+   "concept": "OperatingLeaseLiability",
+   "start": "",
+   "end": "2026-06-30",
+   "val": 21925000000,
+   "accn": "0001193125-26-436133",
+   "form": "10-Q",
+   "filed": "2026-10-28"
+  },
+  {
+   "entity": "microsoft",
+   "concept": "OperatingLeaseLiability",
+   "start": "",
+   "end": "2026-09-30",
+   "val": 27477000000,
+   "accn": "0001193125-26-436133",
+   "form": "10-Q",
+   "filed": "2026-10-28"
+  }
+ ]
+}

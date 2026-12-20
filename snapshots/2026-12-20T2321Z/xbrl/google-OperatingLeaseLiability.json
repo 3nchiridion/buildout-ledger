@@ -1,0 +1,38 @@
+{
+ "item": {
+  "id": "xbrl:google|OperatingLeaseLiability:2026-10-29",
+  "kind": "xbrl_watch",
+  "entities": [
+   "google"
+  ],
+  "grade": "filed",
+  "concept": "OperatingLeaseLiability",
+  "rows": 2,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/OperatingLeaseLiability.json",
+  "title": "2 new XBRL fact(s): google OperatingLeaseLiability (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:44+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/OperatingLeaseLiability.json",
+ "csv_rows": [
+  {
+   "entity": "google",
+   "concept": "OperatingLeaseLiability",
+   "start": "",
+   "end": "2025-12-31",
+   "val": 15954000000,
+   "accn": "0001652044-26-000084",
+   "form": "10-Q",
+   "filed": "2026-10-29"
+  },
+  {
+   "entity": "google",
+   "concept": "OperatingLeaseLiability",
+   "start": "",
+   "end": "2026-09-30",
+   "val": 20508000000,
+   "accn": "0001652044-26-000084",
+   "form": "10-Q",
+   "filed": "2026-10-29"
+  }
+ ]
+}

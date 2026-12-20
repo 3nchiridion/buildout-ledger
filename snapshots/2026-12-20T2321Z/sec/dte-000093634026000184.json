@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0000936340-26-000184",
+  "kind": "sec_filing",
+  "entities": [
+   "dte"
+  ],
+  "grade": "filed",
+  "form": "8-K",
+  "accn": "0000936340-26-000184",
+  "filed": "2026-12-11",
+  "report_date": "2026-12-09",
+  "items_8k": "5.02",
+  "sec_name": "DTE ENERGY CO",
+  "description": "8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634026000184/dte-20261209.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/936340/000093634026000184/",
+  "title": "DTE ENERGY CO 8-K filed 2026-12-11"
+ },
+ "fetched_at": "2026-12-20T23:22:15+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0000936340.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634026000184/dte-20261209.htm",
+   "text": "0000936340false00009363402026-12-092026-12-090000936340us-gaap:CommonStockMember2026-12-092026-12-090000936340dte:SeriesE20175.25JuniorSubordinatedDebenturesDue2077Member2026-12-092026-12-090000936340dte:SeriesG20204375JuniorSubordinatedDebenturesDue2080Member2026-12-092026-12-090000936340dte:SeriesE20214375JuniorSubordinatedDebenturesDue2081Member2026-12-092026-12-090000936340dte:SeriesH20256.25JuniorSubordinatedDebenturesDue2085Member2026-12-092026-12-09\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\n_____________________________\n\nFORM 8-K \n\n_____________________________\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\n\nDate of Report (Date of earliest event reported): December 09, 2026\n\nCommission File Number: 1-11607 \n\nDTE Energy Company\n\nMichigan38-3217752\n\n(State or other jurisdiction of incorporation or organization)(I.R.S Employer Identification No.)\n\nRegistrants address of principal executive offices: One Energy Plaza, Detroit, Michigan 48226-1221 \n\nRegistrants telephone number, including area code: (313) 235-4000 \n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of Each Class\n\nTrading Symbol(s)\n\nName of Exchange on which Registered\n\nCommon stock, without par value\nDTE\n\nNew York Stock Exchange\n\n2017 Series E 5.25% Junior Subordinated Debentures due 2077\nDTW\n\nNew York Stock Exchange\n\n2020 Series G 4.375% Junior Subordinated Debentures due 2080DTB\nNew York Stock Exchange\n\n2021 Series E 4.375% Junior Subordinated Debentures due 2081DTGNew York Stock Exchange\n\n2025 Series H 6.25% Junior Subordinated Debentures due 2085DTKNew York Stock Exchange\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 under the Securities Act (17 CFR 230.405) or Rule 12b-2 under Exchange Act (17 CFR 240.12b-2). \n\nEmerging growth company \u2610 \n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nItem 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers\n\nOn December 9, 2026, the Board of Directors of DTE Energy Company approved the planned retirement of Trevor F. Lauer, Vice Chairman and Group President. Effective January 1, 2027, Mr. Lauer will transition to become a Special Advisor to the CEO through July 2027 to ensure a smooth transition.\n\nSIGNATURES\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrants have duly caused this report to be signed on their behalf by the undersigned hereunto duly authorized.\n\nDecember 11, 2026\n\nDTE Energy Company\n\n(Registrant)\n\n/s/Lisa A. Muschong \n\nLisa A. Muschong\n\nVice President, Corporate Secretary and\n\nChief of Staff"
+  }
+ ]
+}

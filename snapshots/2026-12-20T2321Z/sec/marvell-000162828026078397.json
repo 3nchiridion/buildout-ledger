@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0001628280-26-078397",
+  "kind": "sec_filing",
+  "entities": [
+   "marvell"
+  ],
+  "grade": "filed",
+  "form": "8-K",
+  "accn": "0001628280-26-078397",
+  "filed": "2026-12-10",
+  "report_date": "2026-12-10",
+  "items_8k": "8.01,9.01",
+  "sec_name": "Marvell Technology, Inc.",
+  "description": "8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/",
+  "title": "Marvell Technology, Inc. 8-K filed 2026-12-10"
+ },
+ "fetched_at": "2026-12-20T23:22:19+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001835632.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm",
+   "text": "0001835632false00018356322026-12-102026-12-10\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\n_________________________\n\nFORM 8-K \n\n_________________________\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d) of the \n\nSecurities Exchange Act of 1934\n\nDate of Report: December 10, 2026\n\n(Date of earliest event reported)\n\n_________________________\n\nMARVELL TECHNOLOGY, INC.\n\n(Exact name of registrant as specified in its charter)\n\n _________________________\n\nDelaware\n\n001-40357\n\n85-3971597\n\n(State or other jurisdiction of\n\nincorporation)\n\n(Commission File Number)\n\n(IRS Employer Identification No.)\n\n1000 N. West Street, Suite 1200 \n\nWilmington, Delaware 19801 \n\n(Address of principal executive offices, including Zip Code)\n\n(302) 295-4840 \n\n(Registrant\u2019s telephone number, including area code)\n\n_________________________\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\nTrading\n\nSymbol\n\nName of each exchange\n\non which registered\n\nCommon StockMRVLThe Nasdaq Stock Market, LLC\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). Emerging growth company \u2610 \n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u00a8 \n\nItem 8.01 Other Events.\n\nOn December 10, 2026, Marvell Technology, Inc. (the \"Company\") announced that its Board of Directors had declared the payment of its quarterly dividend of $0.06 per share to be paid on January 28, 2027 to stockholders of common stock, including preferred stock on an as converted to common stock basis, of record as of January 8, 2027. A copy of the press release is furnished herewith as Exhibit 99.1 and is incorporated by reference herein. The payment of future quarterly cash dividends is subject to, among other things, the best interests of the Company and its stockholders, its results of operations, cash balances and future cash requirements, financial condition, statutory requirements of Delaware law, and other factors that the Board of Directors may deem relevant.\n\nItem 9.01 Financial Statements and Exhibits.\n\n(d) Exhibits.\n\n99.1 Press Release dated December 10, 2026, titled \u201cMarvell Technology, Inc. Declares Quarterly Dividend Payment\u201d\n\n104 Cover Page Interactive Data File (the cover page XBRL tags are embedded within the Inline XBRL document)\n\nSIGNATURE\n\nPursuant to the requirements of the Securities Exchange Act of 1934, as amended, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\nMARVELL TECHNOLOGY, INC.\n\nDate: December 10, 2026By:/s/ Mark Casper\n\nMark Casper\n\nEVP, Chief Legal Officer and Secretary"
+  }
+ ]
+}

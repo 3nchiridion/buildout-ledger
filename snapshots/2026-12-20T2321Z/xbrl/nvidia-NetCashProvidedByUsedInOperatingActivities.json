@@ -1,0 +1,58 @@
+{
+ "item": {
+  "id": "xbrl:nvidia|NetCashProvidedByUsedInOperatingActivities:2026-12-09",
+  "kind": "xbrl_watch",
+  "entities": [
+   "nvidia"
+  ],
+  "grade": "filed",
+  "concept": "NetCashProvidedByUsedInOperatingActivities",
+  "rows": 4,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetCashProvidedByUsedInOperatingActivities.json",
+  "title": "4 new XBRL fact(s): nvidia NetCashProvidedByUsedInOperatingActivities (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:53+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetCashProvidedByUsedInOperatingActivities.json",
+ "csv_rows": [
+  {
+   "entity": "nvidia",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "start": "2025-01-27",
+   "end": "2025-07-27",
+   "val": 42779000000,
+   "accn": "0001045810-26-000075",
+   "form": "10-Q",
+   "filed": "2026-08-26"
+  },
+  {
+   "entity": "nvidia",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "start": "2025-01-27",
+   "end": "2025-10-26",
+   "val": 66530000000,
+   "accn": "0001045810-26-000101",
+   "form": "10-Q",
+   "filed": "2026-12-09"
+  },
+  {
+   "entity": "nvidia",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "start": "2026-01-26",
+   "end": "2026-07-26",
+   "val": 74421000000,
+   "accn": "0001045810-26-000075",
+   "form": "10-Q",
+   "filed": "2026-08-26"
+  },
+  {
+   "entity": "nvidia",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "start": "2026-01-26",
+   "end": "2026-10-25",
+   "val": 122675000000,
+   "accn": "0001045810-26-000101",
+   "form": "10-Q",
+   "filed": "2026-12-09"
+  }
+ ]
+}

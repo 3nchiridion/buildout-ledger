@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0001628280-26-077948",
+  "kind": "sec_filing",
+  "entities": [
+   "meta"
+  ],
+  "grade": "filed",
+  "form": "8-K",
+  "accn": "0001628280-26-077948",
+  "filed": "2026-12-08",
+  "report_date": "2026-12-03",
+  "items_8k": "5.02",
+  "sec_name": "Meta",
+  "description": "8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/",
+  "title": "Meta 8-K filed 2026-12-08"
+ },
+ "fetched_at": "2026-12-20T23:22:20+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001326801.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+   "text": "0001326801false00013268012026-12-032026-12-030001326801us-gaap:CommonClassAMember2026-12-032026-12-030001326801us-gaap:SeriesAPreferredStockMember2026-12-032026-12-030001326801meta:A4.300SeniorNotesDue2031Member2026-12-032026-12-030001326801meta:A4.650SeniorNotesDue2033Member2026-12-032026-12-030001326801meta:A4.900SeniorNotesDue2035Member2026-12-032026-12-030001326801meta:A5.400SeniorNotesDue2038Member2026-12-032026-12-030001326801meta:A6.050SeniorNotesDue2044Member2026-12-032026-12-030001326801meta:A6.400SeniorNotesDue2065Member2026-12-032026-12-03\n\nUNITED STATES\n\n SECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549 \n\nFORM 8-K \n\nCURRENT REPORT\n\n PURSUANT TO SECTION 13 or 15(d) OF \n\n THE SECURITIES EXCHANGE ACT OF 1934\n\nDate of Report (Date of earliest event reported): December 3, 2026 \n\nMeta Platforms, Inc.\n\n(Exact name of registrant as specified in its charter)\n\nDelaware001-3555120-1665019\n\n(State or Other Jurisdiction \n\nof Incorporation)(Commission \n\nFile Number)(IRS Employer \n\nIdentification No.)\n\n1 Meta Way, Menlo Park, California 94025 \n\n(Address of principal executive offices and Zip Code)\n\n(650) 543-4800 \n\n(Registrant\u2019s telephone number, including area code)\n\nN/A\n\n(Former name or former address, if changed since last report)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each classTrading Symbol(s)Name of each exchange on which registered\n\nClass A Common Stock, $0.000006 par valueMETAThe Nasdaq Stock Market LLC\n\nDepositary Shares, each representing a 1/20th interest in a share of 6.50% Series A Mandatory Convertible Preferred Stock, $0.000006 par valueMETAMThe Nasdaq Stock Market LLC\n\n4.300% Senior Notes due 2031The Nasdaq Stock Market LLC\n\n4.650% Senior Notes due 2033The Nasdaq Stock Market LLC\n\n4.900% Senior Notes due 2035The Nasdaq Stock Market LLC\n\n5.400% Senior Notes due 2038The Nasdaq Stock Market LLC\n\n6.050% Senior Notes due 2044The Nasdaq Stock Market LLC\n\n6.400% Senior Notes due 2065The Nasdaq Stock Market LLC\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). \n\nEmerging growth company\u2610\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n\nItem 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.\n\n(b) The Board of Directors (the \u201cBoard\u201d) of Meta Platforms, Inc. (the \u201cCompany\u201d) regularly reviews its designation of the Company\u2019s \u201cofficers\u201d as defined under Rule 16a-1(f) and Rule 3b-7 (the \u201cApplicable Rules\u201d) of the U.S. Securities Exchange Act of 1934, including in light of the Company\u2019s strategic priorities and organizational structure. On December 3, 2026, the Board determined that Andrew Bosworth, the Company\u2019s Chief Technology Officer, is no longer required to be designated an \u201cofficer\u201d in accordance with the Applicable Rules, effective immediately. Mr. Bosworth continues his responsibilities as Chief Technology Officer.\n\nSIGNATURES\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\nMETA PLATFORMS, INC.\n\nDate: December 8, 2026By:\n/s/ Katherine R. Kelly\n\nName:\nKatherine R. Kelly\n\nTitle:\nVice President and Corporate Secretary"
+  }
+ ]
+}

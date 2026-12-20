@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0001046179-26-000807",
+  "kind": "sec_filing",
+  "entities": [
+   "tsmc"
+  ],
+  "grade": "filed",
+  "form": "6-K",
+  "accn": "0001046179-26-000807",
+  "filed": "2026-11-25",
+  "report_date": "2026-11-25",
+  "items_8k": "",
+  "sec_name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+  "description": "6-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/",
+  "title": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD 6-K filed 2026-11-25"
+ },
+ "fetched_at": "2026-12-20T23:22:32+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001046179.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm",
+   "text": "6-K\n1\ntsm-dividendadjustmentx202.htm\n6-K\n\n1934 Act Registration No. 1-14700\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\n_____________________________\n\nFORM 6-K\n\n_____________________________\n\nREPORT OF FOREIGN PRIVATE ISSUER\n\nPURSUANT TO RULE 13a-16 OR 15d-16 UNDER\n\nTHE SECURITIES EXCHANGE ACT OF 1934\n\nFor the month of November 2026\n\n(Commission File Number: 001-14700)\n\n_____________________________\n\nTaiwan Semiconductor Manufacturing Company Limited\n\n(Translation of Registrant\u2019s Name Into English)\n\n_____________________________\n\nNo. 8, Li-Hsin Road 6\n\nHsinchu Science Park\n\nHsinchu 300-096, Taiwan\nRepublic of China\n(Address of Principal Executive Offices)\n\n_____________________________\n\nIndicate by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F.\n\nForm 20-F x Form 40-F o\n\nIndicate by check mark if the registrant is submitting the Form 6-K in papers as permitted by Regulation S-T Rule 101(b)(1): o\n\nIndicate by check mark if the registrant is submitting the Form 6-K in papers as permitted by Regulation S-T Rule 101(b)(7): o\n\nSIGNATURES\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized.\n\nTaiwan Semiconductor Manufacturing Company Limited\n\nDate: November 25, 2026By /s/ Wendell Huang \n\n Wendell Huang\n\n Senior Vice President and Chief Financial Officer\n\nAdjustment to Cash Dividend Per Share\n\nTSMC Board of Directors on August 11, 2026 approved to distribute NT$181,526,590,469 as cash dividend (NT$7.0 per common share) for the second quarter of 2026, and the dividend will be paid on January 7, 2027. Due to the reclamation of shares from 2024 restricted stock awards during the period between the date the Company's board approved said dividend distribution and the record date of the distribution, the number of common shares outstanding has changed slightly, resulting in a miniscule difference in the dividend per share compared to the original amount approved by the Company's board. The cash dividend for the second quarter of 2026 is hereby adjusted to NT$7.00000137 per common share."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "item": {
+  "id": "xbrl:nvidia|OperatingLeaseLiability:2026-12-09",
+  "kind": "xbrl_watch",
+  "entities": [
+   "nvidia"
+  ],
+  "grade": "filed",
+  "concept": "OperatingLeaseLiability",
+  "rows": 2,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/OperatingLeaseLiability.json",
+  "title": "2 new XBRL fact(s): nvidia OperatingLeaseLiability (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:53+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/OperatingLeaseLiability.json",
+ "csv_rows": [
+  {
+   "entity": "nvidia",
+   "concept": "OperatingLeaseLiability",
+   "start": "",
+   "end": "2026-07-26",
+   "val": 5494000000,
+   "accn": "0001045810-26-000075",
+   "form": "10-Q",
+   "filed": "2026-08-26"
+  },
+  {
+   "entity": "nvidia",
+   "concept": "OperatingLeaseLiability",
+   "start": "",
+   "end": "2026-10-25",
+   "val": 6342000000,
+   "accn": "0001045810-26-000101",
+   "form": "10-Q",
+   "filed": "2026-12-09"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "item": {
+  "id": "sec:0001835632-26-000034",
+  "kind": "sec_filing",
+  "entities": [
+   "marvell"
+  ],
+  "grade": "filed",
+  "form": "10-Q",
+  "accn": "0001835632-26-000034",
+  "filed": "2026-12-01",
+  "report_date": "2026-10-31",
+  "items_8k": "",
+  "sec_name": "Marvell Technology, Inc.",
+  "description": "FORM 10-Q",
+  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/",
+  "title": "Marvell Technology, Inc. 10-Q filed 2026-12-01"
+ },
+ "fetched_at": "2026-12-20T23:22:19+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001835632.json",
+ "documents": []
+}

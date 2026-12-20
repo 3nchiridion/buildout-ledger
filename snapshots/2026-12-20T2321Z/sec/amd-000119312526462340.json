@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0001193125-26-462340",
+  "kind": "sec_filing",
+  "entities": [
+   "amd"
+  ],
+  "grade": "filed",
+  "form": "8-K/A",
+  "accn": "0001193125-26-462340",
+  "filed": "2026-11-16",
+  "report_date": "2026-09-26",
+  "items_8k": "3.02",
+  "sec_name": "ADVANCED MICRO DEVICES INC",
+  "description": "8-K/A",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/",
+  "title": "ADVANCED MICRO DEVICES INC 8-K/A filed 2026-11-16"
+ },
+ "fetched_at": "2026-12-20T23:22:05+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0000002488.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm",
+   "text": "ADVANCED MICRO DEVICES INC true 0000002488 0000002488 2026-09-26 2026-09-26 \n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nFORM 8-K/A\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d)\n\nof the Securities Exchange Act of 1934\n\nSeptember 26, 2026\n\nDate of Report (Date of earliest event reported)\n\n ADVANCED MICRO DEVICES, INC. \n\n(Exact name of registrant as specified in its charter)\n\nDelaware\n\n001-07882\n\n94-1692300\n\n(State or Other Jurisdiction\n\nof Incorporation)\n\n(Commission\n\nFile Number)\n\n(IRS Employer\n\nIdentification Number)\n\n2485 Augustine Drive\n\nSanta Clara, California 95054\n\n(Address of principal executive offices) (Zip Code)\n\n(408) 749-4000\n\n(Registrant\u2019s telephone number, including area code)\n\nN/A\n\n(Former Name or Former Address, if Changed Since Last Report)\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u2610\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u2610\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u2610\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u2610\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each class\n\nTrading\n\nSymbol(s)\n\nName of each exchange\n\non which registered\n\nCommon Stock, $0.01 par value\n\nAMD\n\nThe Nasdaq Global Select Market\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).\n\nEmerging growth company\u2002\u2610\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\u2002\u2610\n\nExplanatory Note \n\nThis Current Report on Form 8-K/A amends and supplements our Current Report on Form 8-K filed on September 28, 2026 (the \u201cOriginal 8-K\u201d) to provide final information regarding the number of shares of common stock, par value $0.01 per share (\u201cCommon Stock\u201d), of Advanced Micro Devices, Inc. (the \u201cCompany\u201d) issued in connection with the closing of the acquisition of World Labs Technologies, Inc. (\u201cWorld Labs\u201d) by the Company. \n\nItem\u20093.02\n\nUnregistered Sales of Equity Securities \n\nAs previously reported, on September 26, 2026, the Company entered into an Agreement and Plan of Merger (the \u201cMerger Agreement\u201d) to acquire all of the equity interests in World Labs (the \u201cAcquisition\u201d) for a total purchase price of approximately $8.2 billion to be paid in shares of Common Stock to stockholders of World Labs, subject to adjustment. As disclosed in the Original 8-K, the number of shares of Common Stock to be issued in connection with the Acquisition was not known at that time because it was to be calculated based on the daily volume-weighted average price of a share of Common Stock on the Nasdaq Global Select Market over the ten (10) consecutive trading-day period ending on and including the second trading day immediately preceding the closing date of the Acquisition. \n\nThe closing of the Acquisition occurred on November 13, 2026, and the Company issued an aggregate of 14,978,322 shares of Common Stock to former stockholders of World Labs in accordance with the terms of the Merger Agreement. \n\nThe Company issued the shares of Common Stock in reliance upon the exemptions from registration afforded by Section 4(a)(2) of the Securities Act of 1933, as amended (the \u201cSecurities Act\u201d), and/or Rule 506 of Regulation D promulgated under the Securities Act. The issuance was not conducted in connection with a public offering, and no general solicitation or advertisement was made or relied upon in connection with the issuance of the shares. \n\nSIGNATURES \n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. \n\nDate: November 16, 2026 \n\nADVANCED MICRO DEVICES, INC.\n\nBy:\n\n/s/ Ava Hahn\n\nName:\n\nAva Hahn\n\nTitle:\n\nSenior Vice President, General Counsel and Corporate Secretary"
+  }
+ ]
+}

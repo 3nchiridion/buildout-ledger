@@ -1,0 +1,23 @@
+{
+ "item": {
+  "id": "sec:0001045810-26-000101",
+  "kind": "sec_filing",
+  "entities": [
+   "nvidia"
+  ],
+  "grade": "filed",
+  "form": "10-Q",
+  "accn": "0001045810-26-000101",
+  "filed": "2026-12-09",
+  "report_date": "2026-10-25",
+  "items_8k": "",
+  "sec_name": "Nvidia",
+  "description": "10-Q",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+  "title": "Nvidia 10-Q filed 2026-12-09"
+ },
+ "fetched_at": "2026-12-20T23:22:24+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001045810.json",
+ "documents": []
+}

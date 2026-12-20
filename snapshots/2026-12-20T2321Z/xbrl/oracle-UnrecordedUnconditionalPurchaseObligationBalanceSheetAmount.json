@@ -1,0 +1,38 @@
+{
+ "item": {
+  "id": "xbrl:oracle|UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount:2026-12-15",
+  "kind": "xbrl_watch",
+  "entities": [
+   "oracle"
+  ],
+  "grade": "filed",
+  "concept": "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "rows": 2,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount.json",
+  "title": "2 new XBRL fact(s): oracle UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:59+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount.json",
+ "csv_rows": [
+  {
+   "entity": "oracle",
+   "concept": "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+   "start": "",
+   "end": "2026-08-31",
+   "val": 34150000000,
+   "accn": "0001193125-26-389274",
+   "form": "10-Q",
+   "filed": "2026-09-11"
+  },
+  {
+   "entity": "oracle",
+   "concept": "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+   "start": "",
+   "end": "2026-11-30",
+   "val": 62196000000,
+   "accn": "0001193125-26-497485",
+   "form": "10-Q",
+   "filed": "2026-12-15"
+  }
+ ]
+}

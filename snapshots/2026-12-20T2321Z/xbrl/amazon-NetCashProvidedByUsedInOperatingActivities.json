@@ -1,0 +1,78 @@
+{
+ "item": {
+  "id": "xbrl:amazon|NetCashProvidedByUsedInOperatingActivities:2026-10-30",
+  "kind": "xbrl_watch",
+  "entities": [
+   "amazon"
+  ],
+  "grade": "filed",
+  "concept": "NetCashProvidedByUsedInOperatingActivities",
+  "rows": 6,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetCashProvidedByUsedInOperatingActivities.json",
+  "title": "6 new XBRL fact(s): amazon NetCashProvidedByUsedInOperatingActivities (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:35+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetCashProvidedByUsedInOperatingActivities.json",
+ "csv_rows": [
+  {
+   "entity": "amazon",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "start": "2024-10-01",
+   "end": "2025-09-30",
+   "val": 130691000000,
+   "accn": "0001018724-26-000040",
+   "form": "10-Q",
+   "filed": "2026-10-30"
+  },
+  {
+   "entity": "amazon",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "start": "2025-01-01",
+   "end": "2025-09-30",
+   "val": 85055000000,
+   "accn": "0001018724-26-000040",
+   "form": "10-Q",
+   "filed": "2026-10-30"
+  },
+  {
+   "entity": "amazon",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "start": "2025-07-01",
+   "end": "2025-09-30",
+   "val": 35525000000,
+   "accn": "0001018724-26-000040",
+   "form": "10-Q",
+   "filed": "2026-10-30"
+  },
+  {
+   "entity": "amazon",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "start": "2025-10-01",
+   "end": "2026-09-30",
+   "val": 168300000000,
+   "accn": "0001018724-26-000040",
+   "form": "10-Q",
+   "filed": "2026-10-30"
+  },
+  {
+   "entity": "amazon",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "start": "2026-01-01",
+   "end": "2026-09-30",
+   "val": 113841000000,
+   "accn": "0001018724-26-000040",
+   "form": "10-Q",
+   "filed": "2026-10-30"
+  },
+  {
+   "entity": "amazon",
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "start": "2026-07-01",
+   "end": "2026-09-30",
+   "val": 42422000000,
+   "accn": "0001018724-26-000040",
+   "form": "10-Q",
+   "filed": "2026-10-30"
+  }
+ ]
+}

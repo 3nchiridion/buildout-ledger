@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "xbrl:meta|UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount:2026-10-22",
+  "kind": "xbrl_watch",
+  "entities": [
+   "meta"
+  ],
+  "grade": "filed",
+  "concept": "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "rows": 1,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount.json",
+  "title": "1 new XBRL fact(s): meta UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:49+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount.json",
+ "csv_rows": [
+  {
+   "entity": "meta",
+   "concept": "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+   "start": "",
+   "end": "2026-09-30",
+   "val": 355730000000,
+   "accn": "0001628280-26-066773",
+   "form": "10-Q",
+   "filed": "2026-10-22"
+  }
+ ]
+}

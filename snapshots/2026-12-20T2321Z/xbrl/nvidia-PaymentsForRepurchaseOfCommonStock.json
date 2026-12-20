@@ -1,0 +1,58 @@
+{
+ "item": {
+  "id": "xbrl:nvidia|PaymentsForRepurchaseOfCommonStock:2026-12-09",
+  "kind": "xbrl_watch",
+  "entities": [
+   "nvidia"
+  ],
+  "grade": "filed",
+  "concept": "PaymentsForRepurchaseOfCommonStock",
+  "rows": 4,
+  "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+  "title": "4 new XBRL fact(s): nvidia PaymentsForRepurchaseOfCommonStock (concept not on the map: weekly pass)"
+ },
+ "fetched_at": "2026-12-20T23:22:53+00:00",
+ "request": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+ "csv_rows": [
+  {
+   "entity": "nvidia",
+   "concept": "PaymentsForRepurchaseOfCommonStock",
+   "start": "2025-01-27",
+   "end": "2025-07-27",
+   "val": 23815000000,
+   "accn": "0001045810-26-000075",
+   "form": "10-Q",
+   "filed": "2026-08-26"
+  },
+  {
+   "entity": "nvidia",
+   "concept": "PaymentsForRepurchaseOfCommonStock",
+   "start": "2025-01-27",
+   "end": "2025-10-26",
+   "val": 36271000000,
+   "accn": "0001045810-26-000101",
+   "form": "10-Q",
+   "filed": "2026-12-09"
+  },
+  {
+   "entity": "nvidia",
+   "concept": "PaymentsForRepurchaseOfCommonStock",
+   "start": "2026-01-26",
+   "end": "2026-07-26",
+   "val": 39044000000,
+   "accn": "0001045810-26-000075",
+   "form": "10-Q",
+   "filed": "2026-08-26"
+  },
+  {
+   "entity": "nvidia",
+   "concept": "PaymentsForRepurchaseOfCommonStock",
+   "start": "2026-01-26",
+   "end": "2026-10-25",
+   "val": 61166000000,
+   "accn": "0001045810-26-000101",
+   "form": "10-Q",
+   "filed": "2026-12-09"
+  }
+ ]
+}
