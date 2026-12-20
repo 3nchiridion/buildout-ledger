@@ -12975,7 +12975,7 @@
   },
   {
    "topic": "Issuer reports and pages due since 15 Nov 2026",
-   "note": "The 20 Dec 2026 catch-up read the chains, SEC filings and regulators' documents. It could not reach the issuers' own pages and accountants' report files, so these stay at their last read date: attestations for USDC, PYUSD, PAXG, USDG, USDT and XAUT (30 Sep 2026) and for USD1, USDGO and USDtb (31 Jul 2026); issuer pages for OUSG, USDY, USTB, YLDS and RLUSD (read 8 to 13 Nov 2026), USYC (27 Oct), bStocks (29 Jul) and Ondo Stocks (15 Aug). USTB is valued at Superstate's 12 Nov 2026 net asset value. The next run that can open these pages reads them."
+   "note": "The 20 Dec 2026 catch-up read the chains, SEC filings and regulators' documents, and Circle's transparency page, which gives USDC in circulation of $67.99 billion as of 17 Dec 2026. That figure is not counted: tokenized money counts only chain, attested or filed balances, and an issuer-stated total newer than the attested one would leave USDC counted at its Ethereum supply alone. It could not reach the other issuers' own pages or the accountants' report files, so these stay at their last read date: attestations for USDC, PYUSD, PAXG, USDG, USDT and XAUT (30 Sep 2026) and for USD1, USDGO and USDtb (31 Jul 2026); issuer pages for OUSG, USDY, USTB, YLDS and RLUSD (read 8 to 13 Nov 2026), USYC (27 Oct; Circle's USYC page refused the automated read with its own lockout page), bStocks (29 Jul) and Ondo Stocks (15 Aug). USTB is valued at Superstate's 12 Nov 2026 net asset value. The next run that can open these pages reads them."
   },
   {
    "topic": "Collector days missing or partial",
