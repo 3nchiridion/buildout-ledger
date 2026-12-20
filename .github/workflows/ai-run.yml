@@ -99,6 +99,12 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           prompt: ${{ env.PROMPT }}
           claude_args: ${{ env.TOOLS }}
+      - name: Why the agent run stopped
+        if: failure()
+        run: |
+          # The action hides its output; print only the final result line so a failed run says why (bad token, limit, ...).
+          F="$RUNNER_TEMP/claude-execution-output.json"
+          [ -f "$F" ] && jq -r '[.[] | select(.type=="result")] | last | "Agent result: " + ((.result // "no text") | tostring | .[0:500])' "$F" | tee -a "$GITHUB_STEP_SUMMARY" || echo "No agent output file."
       - name: Publish (merge rule + gate decide)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
