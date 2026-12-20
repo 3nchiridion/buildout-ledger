@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-25890",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; NOAA Financial Assistance Performance Progress Reports",
+  "date": "2026-12-21",
+  "doc_type": "Notice",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25890/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+  "term": "data center"
+ },
+ "fetched_at": "2026-12-20T01:19:37+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=data+center&conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-17&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "The Department of Commerce, in accordance with the Paperwork Reduction Act of 1995 (PRA), invites the general public and other Federal agencies to comment on proposed, and continuing information collections, which helps us assess the impact of our information collection requirements and minimize the public's reporting burden. This notice pertains to a revision and extension of the approved collection of information for NOAA Financial Assistance Performance Progress Reports. The purpose of this notice is to allow for 60 days of public comment preceding submission of the collection to OMB."
+}

@@ -1,0 +1,136 @@
+{
+ "run": "2026-12-20T0101Z",
+ "date": "2026-12-20",
+ "run_at": "2026-12-20T01:19:42+00:00",
+ "since": "2026-12-17",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 7,
+ "failed_reads": [
+  "sec:amazon",
+  "sec:broadcom",
+  "sec:coreweave",
+  "sec:google",
+  "sec:meta",
+  "sec:microsoft",
+  "sec:nvidia",
+  "sec:oracle",
+  "xbrl"
+ ],
+ "log": [
+  "sec_tickers: ticker file unreadable (None): Expecting value: line 1 column 1 (char 0)"
+ ],
+ "items": [
+  {
+   "id": "fr:2026-25921",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Fisheries of the South Atlantic; Southeast Data, Assessment, and Review; Public Meeting",
+   "date": "2026-12-21",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25921/fisheries-of-the-south-atlantic-southeast-data-assessment-and-review-public-meeting",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-20T0101Z/fr/2026-25921.json"
+  },
+  {
+   "id": "fr:2026-25906",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+   "date": "2026-12-21",
+   "doc_type": "Proposed Rule",
+   "agencies": [
+    "Energy Department"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-20T0101Z/fr/2026-25906.json"
+  },
+  {
+   "id": "fr:2026-25903",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Export Administration Regulations: Combined Space Reform (CSR)",
+   "date": "2026-12-21",
+   "doc_type": "Rule",
+   "agencies": [
+    "Commerce Department",
+    "Industry and Security Bureau"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-20T0101Z/fr/2026-25903.json"
+  },
+  {
+   "id": "fr:2026-25891",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Observer Programs' Information That Can Be Gathered Only Through Questions",
+   "date": "2026-12-21",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25891/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-20T0101Z/fr/2026-25891.json"
+  },
+  {
+   "id": "fr:2026-25890",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; NOAA Financial Assistance Performance Progress Reports",
+   "date": "2026-12-21",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25890/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-20T0101Z/fr/2026-25890.json"
+  },
+  {
+   "id": "fr:2026-25884",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; State and Local Government Finance and Public Employment & Payroll Collections",
+   "date": "2026-12-21",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "Census Bureau"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25884/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-20T0101Z/fr/2026-25884.json"
+  },
+  {
+   "id": "fr:2026-25850",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-12-21",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25850/combined-notice-of-filings-1",
+   "term": "interconnection queue",
+   "snapshot": "snapshots/2026-12-20T0101Z/fr/2026-25850.json"
+  }
+ ]
+}
