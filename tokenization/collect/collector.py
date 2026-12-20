@@ -166,11 +166,18 @@ def main():
         calls = []
         try:
             p = read(e, calls)
-            rec.update({"calls": calls, "parsed": p, "ok": True})
-            rule = e.get("value_rule") or {}
-            if rule.get("type") == "usd_per_token":
-                rec["value_usd"] = round(p["supply"] * float(rule["usd"]), 2)
-            log.append(f"{t0} OK   {e['id']}: {p.get('supply_text')}")
+            if p.get("tokens_listed") and not p.get("priced"):
+                # The supplies were read but no token could be priced (from 20 Nov 2026 Cboe's delayed-quote service answered
+                # HTTP 403): that is a pricing outage, not a zero balance. Keep the supplies in the snapshot, but do not call the read OK.
+                first = next((t.get("price_error") for t in p.get("tokens", []) if t.get("price_error")), "")
+                rec.update({"calls": calls, "parsed": p, "ok": False, "error": f"0 of {p['tokens_listed']} tokens priced ({first[:120]!r})"})
+                log.append(f"{t0} FAIL {e['id']}: 0 of {p['tokens_listed']} tokens priced; supplies kept in the snapshot")
+            else:
+                rec.update({"calls": calls, "parsed": p, "ok": True})
+                rule = e.get("value_rule") or {}
+                if rule.get("type") == "usd_per_token":
+                    rec["value_usd"] = round(p["supply"] * float(rule["usd"]), 2)
+                log.append(f"{t0} OK   {e['id']}: {p.get('supply_text')}")
         except Exception as ex:
             rec.update({"calls": calls, "ok": False, "error": f"{type(ex).__name__}: {ex}"})
             log.append(f"{t0} FAIL {e['id']}: {type(ex).__name__}: {ex}")
