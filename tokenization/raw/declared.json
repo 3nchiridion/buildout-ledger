@@ -1048,7 +1048,7 @@
    "type": "company",
    "tier": "instruments",
    "cik": null,
-   "note": "Backed Finance AG (Zug). Its Jersey company Backed Assets (JE) Limited issues xStocks. Kraken agreed to buy it in December 2025.",
+   "note": "Backed Finance AG (Zug). Its Jersey company Backed Assets (JE) Limited issues xStocks. Kraken agreed to buy it in December 2025, and the deal closed in January 2026.",
    "layer": "instruments",
    "kind": "company",
    "parent": null
@@ -1392,6 +1392,28 @@
    "layer": "ledgers",
    "kind": "ledger",
    "parent": null
+  },
+  {
+   "id": "bullish",
+   "name": "Bullish",
+   "type": "company",
+   "tier": "distribution",
+   "cik": "0001872195",
+   "note": "Listed on the NYSE as BLSH. Buying Equiniti, a transfer agent.",
+   "layer": "distribution",
+   "kind": "company",
+   "parent": null
+  },
+  {
+   "id": "equiniti",
+   "name": "Equiniti",
+   "type": "company",
+   "tier": "issuance",
+   "cik": null,
+   "note": "A global transfer agent, by Bullish's description. Bullish has agreed to buy it.",
+   "layer": "issuance",
+   "kind": "company",
+   "parent": null
   }
  ],
  "flows": [
@@ -1717,7 +1739,21 @@
    "level": "map",
    "title": "USDC reserves held in the Circle Reserve Fund",
    "label": "Reserves in the fund",
-   "as_of": "2026-09-30"
+   "as_of": "2026-09-30",
+   "revisions": [
+    {
+     "date": "2026-11-25",
+     "title": "USDC reserves in the Circle Reserve Fund: $58.97B at 30 Oct 2026",
+     "note": "Total Circle Reserve Fund assets of $58,967,656,236 out of $70,531,865,375 of reserves at 30 Oct 2026.",
+     "amount_usd": 58967656236,
+     "amount_qualifier": "84% of reserves",
+     "grade": "attested",
+     "status": "cash_moved",
+     "as_of": "2026-10-30",
+     "source_title": "Circle USDC examination report, October 2026",
+     "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf"
+    }
+   ]
   },
   {
    "id": "t-crf-blk",
@@ -1795,6 +1831,20 @@
    "as_of": "2026-07-31",
    "held_on": [
     "solana"
+   ],
+   "revisions": [
+    {
+     "date": "2026-09-28",
+     "title": "USDGO reserves in BUIDL: $462.5M at 31 Aug 2026",
+     "note": "BUIDL at fair value of $462,545,429 out of $1,248,950,562 of reserves at 31 Aug 2026, held on Solana.",
+     "amount_usd": 462545429,
+     "amount_qualifier": "37% of reserves",
+     "grade": "attested",
+     "status": "cash_moved",
+     "as_of": "2026-08-31",
+     "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+     "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf"
+    }
    ]
   },
   {
@@ -2223,7 +2273,21 @@
    "level": "map",
    "title": "USDGO reserves include JLTXX",
    "label": "Holds",
-   "as_of": "2026-07-31"
+   "as_of": "2026-07-31",
+   "revisions": [
+    {
+     "date": "2026-09-28",
+     "title": "USDGO holds $674.3M of money fund CUSIP 46655R119 at 31 Aug 2026",
+     "note": "The money market fund schedule lists CUSIP 46655R119 at $674,279,453 and CUSIP 38151N205 at $99,693,768, together $773,973,221, at 31 Aug 2026.",
+     "amount_usd": 674279453,
+     "amount_qualifier": "87% of USDGO's money fund holdings",
+     "grade": "attested",
+     "status": "cash_moved",
+     "as_of": "2026-08-31",
+     "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+     "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf"
+    }
+   ]
   },
   {
    "id": "t-invesco-ustb",
@@ -2410,7 +2474,21 @@
    "source_url": "https://www.payward.com/press-release/kraken-acquires-backed-xstocks-expansion",
    "level": "map",
    "title": "Kraken agrees to buy Backed",
-   "label": "Acquisition"
+   "label": "Acquisition",
+   "revisions": [
+    {
+     "date": "2026-02-03",
+     "title": "Kraken closes its purchase of Backed",
+     "note": "Kraken says that in January 2026 Payward closed the acquisition of Backed. No price is given.",
+     "amount_usd": null,
+     "amount_qualifier": "price not disclosed",
+     "grade": "announced",
+     "status": "cash_moved",
+     "as_of": "2026-02-03",
+     "source_title": "Kraken blog, 2025 full-year financial highlights, 3 Feb 2026",
+     "source_url": "https://blog.kraken.com/news/kraken-2025-financials"
+    }
+   ]
   },
   {
    "id": "t-ondo-ondostocks",
@@ -2769,6 +2847,23 @@
    "level": "entity",
    "title": "OCC grants preliminary conditional approval to Bridge National Trust Bank",
    "label": "National trust charter"
+  },
+  {
+   "id": "d-bullish-equiniti",
+   "payer": "bullish",
+   "payee": "equiniti",
+   "type": "equity",
+   "status": "contracted",
+   "amount_usd": 4200000000,
+   "amount_qualifier": "transaction value as stated by Bullish",
+   "date": "2026-12-17",
+   "grade": "announced",
+   "definition": "Bullish agreed in May 2026 to acquire Equiniti in a $4.2 billion transaction. On 17 Dec 2026 it said it had received all of the regulatory approvals required to close and expects to complete the acquisition on 6 Jan 2027, subject to customary closing conditions. Not closed.",
+   "source_title": "Bullish press release, 17 Dec 2026 (Form 6-K, exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001872195/000143774926040089/ex_1059479.htm",
+   "level": "map",
+   "title": "Bullish is buying Equiniti for $4.2B",
+   "label": "Acquisition"
   }
  ],
  "events": [
@@ -3189,6 +3284,67 @@
    "grade": "filed",
    "source_title": "OCC News Release 2026-115, 14 Dec 2026",
    "source_url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html"
+  },
+  {
+   "id": "e-nasdaq-latitude",
+   "date": "2026-12-10",
+   "entities": [
+    "nasdaq",
+    "bny",
+    "kraken",
+    "canton"
+   ],
+   "flow": null,
+   "level": "map",
+   "title": "Nasdaq plans a trading venue for issuer-sponsored tokenized equities",
+   "detail": "Nasdaq announced plans for Latitude ATS, a venue for issuer-sponsored tokenized equities (Nasdaq Equity Tokens), operated by its subsidiary LeveL Markets. Launch is expected in Q2 2027, subject to regulatory approval. BNY and Payward are expected to serve as initial settlement counterparties. The three completed a proof of concept in a test environment on the Canton Network.",
+   "grade": "announced",
+   "source_title": "Nasdaq press release, Nasdaq to Launch Issuer-Centric Venue for Tokenized Equities, 10 Dec 2026",
+   "source_url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities"
+  },
+  {
+   "id": "e-sec-wt-etf",
+   "date": "2026-12-15",
+   "entities": [
+    "sec",
+    "wisdomtree"
+   ],
+   "flow": null,
+   "level": "map",
+   "title": "SEC staff gives no-action relief for WisdomTree's proposed tokenized ETF",
+   "detail": "Staff of the Division of Investment Management said it would not recommend enforcement action in connection with the proposed operation of the WisdomTree 500 Digital ETF as an exchange-traded fund whose shares can be represented by a digital token on a supported blockchain. It is a staff position based on the facts in WisdomTree's letter, not a rule or a Commission approval, and it has no legal force or effect. The provisions and conditions are in the letter.",
+   "grade": "filed",
+   "source_title": "SEC Division of Investment Management, staff no-action letter, WisdomTree Digital Management, Inc., 15 Dec 2026",
+   "source_url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526"
+  },
+  {
+   "id": "e-coinbase-ishares",
+   "date": "2026-12-16",
+   "entities": [
+    "coinbase",
+    "base"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Coinbase adds tokens referencing 11 iShares ETFs on Base",
+   "detail": "Coinbase says eligible customers can trade 11 tokens on Base that reference iShares ETFs, each backed by an underlying ETF share held in trust with a regulated custodian. The tokens are separate products and not shares of the ETFs. Coinbase Tokenized Stocks are issued by Coinbase Onchain SPV, Ltd and are only available in eligible jurisdictions. No amount outstanding is given.",
+   "grade": "announced",
+   "source_title": "Coinbase blog, The Next Phase of Growth for Coinbase Tokenized Stocks on Base, 16 Dec 2026",
+   "source_url": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base"
+  },
+  {
+   "id": "e-payward-xpo",
+   "date": "2026-12-17",
+   "entities": [
+    "kraken"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Payward launches xPO, for private companies to raise capital with tokens",
+   "detail": "xPO tokens give economic exposure to private company shares without direct share ownership, voting or governance rights, and are issued by Payward Digital Solutions Ltd. The first three offerings are expected to launch in January 2027, and Payward is targeting over $1 billion in aggregate through the initial round of sales. Not available in the US or to US persons.",
+   "grade": "announced",
+   "source_title": "Payward press release, Payward Launches xPO, 17 Dec 2026",
+   "source_url": "https://www.payward.com/press-release/payward-launches-xpo"
   }
  ],
  "metrics": [
@@ -3471,6 +3627,48 @@
    "definition": "Net assets of the series (netAssetOfSeries) in Form N-MFP3: portfolio securities at amortized cost, cash and other assets, less liabilities. One share class.",
    "source_title": "JPMorgan Trust IV, Form N-MFP3 for 30 Nov 2026 (JPMorgan OnChain Liquidity-Token Money Market Fund)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126029354/primary_doc.xml"
+  },
+  {
+   "id": "m-usdc-res-2026-10",
+   "entity": "usdc",
+   "metric": "reserve_assets",
+   "value": 70531865375,
+   "unit": "usd",
+   "qualifier": "",
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "definition": "Fair value of USDC reserve assets. Circle Reserve Fund $58.97B: $25.40B Treasuries, $32.44B Treasury repo, $1.00B cash and $0.12B net amounts due to the fund. Outside the fund $11.56B: $10.63B cash at regulated financial institutions, $1.89B Treasuries, less $0.96B net amounts owed by Circle. No bank is named.",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf"
+  },
+  {
+   "id": "m-usd1-res-2026-10",
+   "entity": "usd1",
+   "metric": "reserve_assets",
+   "value": 3875116068,
+   "unit": "usd",
+   "qualifier": "",
+   "as_of": "2026-10-31",
+   "available": "2026-11-24",
+   "grade": "attested",
+   "definition": "Redemption assets: $2,793,848,658 in a government money market fund (CUSIP 31607A703) and $1,081,267,410 in demand deposit accounts. No bank or fund manager is named.",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0"
+  },
+  {
+   "id": "m-usdgo-res-2026-08",
+   "entity": "usdgo",
+   "metric": "reserve_assets",
+   "value": 1248950562,
+   "unit": "usd",
+   "qualifier": "",
+   "as_of": "2026-08-31",
+   "available": "2026-09-28",
+   "grade": "attested",
+   "definition": "Reserve assets: $773,973,221 money market funds (CUSIPs 38151N205 and 46655R119), $462,545,429 BUIDL, $12,431,912 cash.",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf"
   }
  ],
  "checks": [
@@ -3524,6 +3722,24 @@
    "round_to": 1000000,
    "basis": "Form 10-Q key operating indicators: USDC in circulation $73,879 million",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/crcl-20260930.htm"
+  },
+  {
+   "check": "reserves_cover_tokens",
+   "subject": "usdc",
+   "reserves": "m-usdc-res-2026-10",
+   "as_of": "2026-10-30"
+  },
+  {
+   "check": "reserves_cover_tokens",
+   "subject": "usd1",
+   "reserves": "m-usd1-res-2026-10",
+   "as_of": "2026-10-31"
+  },
+  {
+   "check": "reserves_cover_tokens",
+   "subject": "usdgo",
+   "reserves": "m-usdgo-res-2026-08",
+   "as_of": "2026-08-31"
   }
  ],
  "gaps": [
@@ -3547,7 +3763,7 @@
   },
   {
    "topic": "Overlap between tokens",
-   "note": "USDtb and USDGO hold $710M of BUIDL as reserves. BUIDL is now read on seven of its eight chains, but its total is still partial (BNB Chain is not read), so the overlap is shown and not netted."
+   "note": "USDtb and USDGO hold $860M of BUIDL as reserves (USDGO $462.5M at 31 Aug 2026, USDtb $397.7M at 31 Jul 2026). BUIDL is now read on seven of its eight chains, but its total is still partial (BNB Chain is not read), so the overlap is shown and not netted."
   },
   {
    "topic": "Regimes not yet on the ledger",
@@ -3642,10 +3858,6 @@
    "status": "not_disclosed"
   },
   {
-   "topic": "Kraken's purchase of Backed",
-   "note": "Kraken agreed to buy Backed Finance AG on 2 Dec 2025. Payward's July 2026 page says 8 of the 15 largest tokenized stocks are issued by Payward, which suggests the deal closed, but no closing notice has been read. The deal stays 'signed, not closed' and is listed in pending_close."
-  },
-  {
    "topic": "Securitize's tokenized stocks' size",
    "note": "Securitize publishes no total for Securitize Stocks or for tokenized SECZ, so both are shown without a balance. Press put tokenized SECZ at about $295M at launch (CryptoBriefing, carried by KuCoin): press, never counted."
   },
@@ -3672,11 +3884,11 @@
   },
   {
    "topic": "Issuer reports and pages due since 15 Nov 2026",
-   "note": "The 20 Dec 2026 catch-up read the chains, SEC filings and regulators' documents, and Circle's transparency page, which gives USDC in circulation of $67.99 billion as of 17 Dec 2026. That figure is not counted: tokenized money counts only chain, attested or filed balances, and an issuer-stated total newer than the attested one would leave USDC counted at its Ethereum supply alone. It could not reach the other issuers' own pages or the accountants' report files, so these stay at their last read date: attestations for USDC, PYUSD, PAXG, USDG, USDT and XAUT (30 Sep 2026) and for USD1, USDGO and USDtb (31 Jul 2026); issuer pages for OUSG, USDY, USTB, YLDS and RLUSD (read 8 to 13 Nov 2026), USYC (27 Oct; Circle's USYC page refused the automated read with its own lockout page), bStocks (29 Jul) and Ondo Stocks (15 Aug). USTB is valued at Superstate's 12 Nov 2026 net asset value. The next run that can open these pages reads them."
+   "note": "On 21 Dec 2026 three newer reports were read: USDC (30 Oct 2026), USD1 (31 Oct 2026) and USDGO (31 Aug 2026). The issuers' own transparency pages could not be opened by the unattended run (each read waits for an approval nobody is there to give), so these stay at their last read date: attestations for PYUSD, PAXG, USDG, USDT and XAUT (30 Sep 2026) and USDtb (31 Jul 2026); issuer pages for OUSG, USDY, USTB, YLDS and RLUSD (read 8 to 13 Nov 2026), USYC (27 Oct), bStocks (29 Jul) and Ondo Stocks (15 Aug). A newer PYUSD report exists as a file on framerusercontent.com but could not be opened. No link to a USDtb report after July or a USDGO report after August was found. On 20 Dec 2026 Circle's transparency page gave USDC in circulation of $67.99 billion as of 17 Dec 2026; that is issuer-stated and not counted, because tokenized money counts only chain, attested or filed balances. USTB is valued at Superstate's 12 Nov 2026 net asset value."
   },
   {
    "topic": "Collector days missing or partial",
-   "note": "The collector took no snapshot on 3 Dec 2026. On 20 Dec 2026 its Ethereum explorer reads failed for USDT, USDC, PYUSD, MONY, RLUSD, USDe, USDS, BUIDL and USTB. The latest chain reading is 19 Dec 2026 for the first seven; BUIDL on Ethereum was also read through a public RPC on 20 Dec; USTB is valued by hand and was not updated (see the issuer pages gap). The other chains were read on 20 Dec. Readings within a month replace each other unless the value moves 10% or more, so history between month-ends is not kept."
+   "note": "The collector took no snapshot on 3 Dec 2026. On 20 and 21 Dec 2026 its Ethereum explorer reads failed for USDT, USDC, PYUSD, MONY, RLUSD, USDe, USDS, BUIDL and USTB, and the daily run could not open the same explorer pages on 21 Dec. The latest chain reading is 19 Dec 2026 for the first seven; BUIDL on Ethereum is also read through a public RPC and is current to 21 Dec; USTB is valued by hand and was not updated (see the issuer pages gap). The other chains were read on 21 Dec. Readings within a month replace each other unless the value moves 10% or more, so history between month-ends is not kept."
   },
   {
    "topic": "FYOXX's reserve split by class",
@@ -3710,6 +3922,18 @@
   {
    "topic": "OCC trust-bank charters for firms not on the map",
    "note": "OCC corporate decisions 1391 (Bastion Platforms Trust Company, conversion, 18 Sep 2026), 1392 (Catena Trust Bank, 18 Sep 2026), 1393 (Agora National Trust Bank, 18 Sep 2026) and 1395 (PAYO Digital Bank, 20 Nov 2026) approve national trust banks whose proposed activities involve stablecoins. None of the four firms is on the map and none of the decisions gives a token size, so none is drawn."
+  },
+  {
+   "topic": "Coinbase Tokenized Stocks' size",
+   "note": "Coinbase's 16 Dec 2026 post gives a cumulative trading volume and no amount outstanding, so the product is an event and not a token on the map."
+  },
+  {
+   "topic": "Bank tokenised deposits: Lloyds and Wells Fargo",
+   "note": "Lloyds (release of 7 Dec 2026) launched a wallet for tokenised deposits and tokenised money market funds, first for select clients, on a public blockchain it does not name. Wells Fargo (release of 4 Aug 2026) plans tokenized deposits on a proprietary platform. Neither release gives an amount and neither bank is on the map, so neither is drawn."
+  },
+  {
+   "topic": "SEC staff relief for Equiniti's tokenization programme",
+   "note": "Press (The Block, 18 Dec 2026) reports an SEC staff no-action letter for Equiniti and Bullish on converting shares to tokens. The letter itself was not found on sec.gov, so there is no row; the acquisition is on the map from Bullish's own release."
   }
  ],
  "chains_listed": [
@@ -4035,6 +4259,22 @@
    "source_url": "https://www.aap.com.au/aapreleases/cision20251114ae21339",
    "qualifier": "a BNB Chain share class launched; the release gives no token address, so no amount is read",
    "definition": "Securitize and Binance's joint release says BUIDL is launching a new share class on BNB Chain. It gives no token address, so no amount is read."
+  },
+  {
+   "instrument": "usd1",
+   "chain": "aptos",
+   "grade": "attested",
+   "date": "2026-11-24",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0"
+  },
+  {
+   "instrument": "usd1",
+   "chain": "canton",
+   "grade": "attested",
+   "date": "2026-11-24",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0"
   }
  ],
  "pending_close": [
@@ -4046,11 +4286,11 @@
    "close_evidence": "Circle 8-K or 10-Q reporting completion"
   },
   {
-   "flow": "d-kraken-backed",
-   "signed": "2025-12-02",
-   "expected": "not stated",
-   "conditions": "not stated in Payward's release",
-   "close_evidence": "A Payward or Kraken release, or a Kraken SEC filing, reporting completion"
+   "flow": "d-bullish-equiniti",
+   "signed": "2026-05 (day not given)",
+   "expected": "2027-01-06",
+   "conditions": "customary closing conditions; Bullish says all required regulatory approvals are in",
+   "close_evidence": "Bullish 6-K or release reporting completion"
   }
  ],
  "corrections": [
@@ -4190,6 +4430,23 @@
     "entity jpmorgan"
    ],
    "note": "The player's name is now 'J.P. Morgan' (was 'J.P. Morgan (Kinexys)'). Kinexys, its blockchain unit, stays in the note; the bank appears in Project Agorá's testing as JPMorgan Chase Bank, N.A."
+  },
+  {
+   "date": "2026-12-21",
+   "rows": [
+    "d-kraken-backed",
+    "entity backed"
+   ],
+   "note": "The deal was shown as signed, not closed. Kraken's 3 Feb 2026 post says it closed in January 2026. A revision now carries the close, the note on Backed says so, and the entry leaves pending_close."
+  },
+  {
+   "date": "2026-12-21",
+   "rows": [
+    "h-usdc-crf",
+    "h-usdgo-buidl",
+    "h-usdgo-jltxx"
+   ],
+   "note": "Amounts updated from newer reports (USDC at 30 Oct 2026, USDGO at 31 Aug 2026). The earlier figures stay in each row's definition."
   }
  ],
  "reference_edges": [],
@@ -4317,6 +4574,15 @@
     "f-fyoxx-on-ethereum"
    ],
    "note": "Pass 19 found each of the eight new N-MFP3 readings carrying a clause from another document (the fund's summary prospectus, WisdomTree's fund page, Fidelity's fact sheet) that is not on the filing; the clauses were cut and pass 20 confirmed all eight against the filings. The same pass found that the prospectus does not support a 'settles' tie for FYOXX on Ethereum (it says the blockchain record is not the official record), so that row was removed and the fact is kept under the gap 'FYOXX's chain'. The older row o-mony-ethereum-2026-11-15 no longer exists: a later reading in the same month replaced it."
+  },
+  {
+   "date": "2026-12-21",
+   "rows": [
+    "b-usdgo-8",
+    "e-nasdaq-latitude",
+    "d-bullish-equiniti"
+   ],
+   "note": "Pass 1 of 21 Dec 2026: the USDGO report names no fund for CUSIP 46655R119, so the name JLTXX is cut from the reserve line (the match to J.P. Morgan's product page stays on h-usdgo-jltxx). The clause calling Payward Kraken's parent is not on Nasdaq's page and is cut. The Equiniti deal now carries the closing conditions Bullish states."
   }
  ],
  "verification_pending": [
@@ -5438,6 +5704,214 @@
    "reserve_metric": "m-jltxx-net",
    "source_title": "JPMorgan Trust IV, Form N-MFP3 for 30 Nov 2026 (JPMorgan OnChain Liquidity-Token Money Market Fund)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126029354/primary_doc.xml"
+  },
+  {
+   "id": "b-usdc-8",
+   "token": "usdc",
+   "asset_type": "tbills",
+   "component": "US Treasury securities in the Circle Reserve Fund",
+   "amount_usd": 25400521275,
+   "held_at": "crf",
+   "held_label": "Circle Reserve Fund",
+   "counterpart": null,
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "reserve_metric": "m-usdc-res-2026-10",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf"
+  },
+  {
+   "id": "b-usdc-9",
+   "token": "usdc",
+   "asset_type": "repo",
+   "component": "US Treasury repurchase agreements in the Circle Reserve Fund",
+   "amount_usd": 32442000000,
+   "held_at": "crf",
+   "held_label": "Circle Reserve Fund",
+   "counterpart": null,
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "reserve_metric": "m-usdc-res-2026-10",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf"
+  },
+  {
+   "id": "b-usdc-10",
+   "token": "usdc",
+   "asset_type": "deposits",
+   "component": "Cash held in the Circle Reserve Fund",
+   "amount_usd": 1003464665,
+   "held_at": "crf",
+   "held_label": "Circle Reserve Fund",
+   "counterpart": null,
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "reserve_metric": "m-usdc-res-2026-10",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf"
+  },
+  {
+   "id": "b-usdc-11",
+   "token": "usdc",
+   "asset_type": "other",
+   "component": "Net amounts due to the Circle Reserve Fund, timing and settlement",
+   "amount_usd": 121670296,
+   "held_at": "crf",
+   "held_label": "Circle Reserve Fund",
+   "counterpart": null,
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "reserve_metric": "m-usdc-res-2026-10",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf"
+  },
+  {
+   "id": "b-usdc-12",
+   "token": "usdc",
+   "asset_type": "tbills",
+   "component": "US Treasury securities held outside the fund",
+   "amount_usd": 1888539014,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": null,
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "reserve_metric": "m-usdc-res-2026-10",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf"
+  },
+  {
+   "id": "b-usdc-13",
+   "token": "usdc",
+   "asset_type": "deposits",
+   "component": "Cash held at regulated financial institutions",
+   "amount_usd": 10631263017,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": null,
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "reserve_metric": "m-usdc-res-2026-10",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf"
+  },
+  {
+   "id": "b-usdc-14",
+   "token": "usdc",
+   "asset_type": "other",
+   "component": "Net amounts owed by Circle, timing and settlement",
+   "amount_usd": -955592892,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": null,
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "reserve_metric": "m-usdc-res-2026-10",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf"
+  },
+  {
+   "id": "b-usd1-3",
+   "token": "usd1",
+   "asset_type": "mmf",
+   "component": "Government money market fund (CUSIP 31607A703; the report gives no fund name)",
+   "amount_usd": 2793848658,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": null,
+   "as_of": "2026-10-31",
+   "available": "2026-11-24",
+   "grade": "attested",
+   "reserve_metric": "m-usd1-res-2026-10",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0"
+  },
+  {
+   "id": "b-usd1-4",
+   "token": "usd1",
+   "asset_type": "deposits",
+   "component": "Demand deposit accounts at US commercial banks",
+   "amount_usd": 1081267410,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": null,
+   "as_of": "2026-10-31",
+   "available": "2026-11-24",
+   "grade": "attested",
+   "reserve_metric": "m-usd1-res-2026-10",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0"
+  },
+  {
+   "id": "b-usdgo-5",
+   "token": "usdgo",
+   "asset_type": "mmf",
+   "component": "Money market fund (CUSIP 38151N205; the report gives no fund name)",
+   "amount_usd": 99693768,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": null,
+   "as_of": "2026-08-31",
+   "available": "2026-09-28",
+   "grade": "attested",
+   "reserve_metric": "m-usdgo-res-2026-08",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf"
+  },
+  {
+   "id": "b-usdgo-6",
+   "token": "usdgo",
+   "asset_type": "token",
+   "component": "BUIDL, at fair value",
+   "amount_usd": 462545429,
+   "held_at": "anchorage",
+   "held_label": "Anchorage, self-custody",
+   "counterpart": "buidl",
+   "as_of": "2026-08-31",
+   "available": "2026-09-28",
+   "grade": "attested",
+   "reserve_metric": "m-usdgo-res-2026-08",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf"
+  },
+  {
+   "id": "b-usdgo-7",
+   "token": "usdgo",
+   "asset_type": "deposits",
+   "component": "Cash at FDIC-insured banks",
+   "amount_usd": 12431912,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": null,
+   "as_of": "2026-08-31",
+   "available": "2026-09-28",
+   "grade": "attested",
+   "reserve_metric": "m-usdgo-res-2026-08",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf"
+  },
+  {
+   "id": "b-usdgo-8",
+   "token": "usdgo",
+   "asset_type": "token",
+   "component": "Money market fund (CUSIP 46655R119; the report gives no fund name)",
+   "amount_usd": 674279453,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": "jltxx",
+   "as_of": "2026-08-31",
+   "available": "2026-09-28",
+   "grade": "attested",
+   "reserve_metric": "m-usdgo-res-2026-08",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf"
   }
  ],
  "gate_policy": {
@@ -5491,6 +5965,15 @@
    "flags": [
     "benji moves $720.9M to $1.38B",
     "wtgxx moves $1.02B to $676.6M"
+   ],
+   "published": true,
+   "note": "Flagged by the gate and published, per the gate rule."
+  },
+  {
+   "run": "run-2026-12-21",
+   "date": "2026-12-21",
+   "flags": [
+    "netting row h-usdgo-jltxx changed"
    ],
    "published": true,
    "note": "Flagged by the gate and published, per the gate rule."
