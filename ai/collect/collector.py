@@ -13,9 +13,9 @@ Reads:
   huggingface             new open-weight model repositories by lab (Hugging Face's public model API)
   federal_register        Federal Register documents by term and agency
   usaspending             federal awards to tracked recipients
-  press                   press leads: news articles (GDELT's public DOC API) whose headline names an entity on the map
-                          and a deal word; the article text is kept so a press-only (reported) row can cite it, and the
-                          daily run looks for a filing or company release that confirms it
+  press                   press leads: articles in the trade and business press's own RSS feeds whose headline names an
+                          entity on the map and a deal word; the article text is kept so a press-only (reported) row can
+                          cite it, and the daily run looks for a filing or company release that confirms it
 
 <run> is the UTC time of the run, YYYY-MM-DDTHHMMZ.
 Usage: python3 collector.py REGISTRY.json DECLARED.json XBRL.csv STATE.json OUT_DIR [--lookback DAYS]
@@ -353,85 +353,78 @@ def _press_names(declared, e):
 
 
 def press(e, since, seen, write, declared=None, log=None):
-    """Press leads from GDELT's DOC API (public, keyless; it asks for no more than one request every five seconds).
-    One query per group of names; an article is kept only when its headline names a company or investor on the map and
-    a deal word, is not a question or a stock pick, and is not a copy of a headline already kept (syndicated stories).
-    The time since `since` is read in windows of `window_days`, oldest first, within `budget_seconds`; the last window
-    read in full is remembered (seen["press:covered_until"]), so a backfill too long for one run carries over."""
+    """Press leads from the trade and business press's own RSS feeds (public, keyless, the article's own address).
+    An article is kept only when its headline names a company or investor on the map and a deal word, is not a
+    question or a stock pick, and is not a copy of a headline already kept. A feed marked `paged` (WordPress) is read
+    page by page back to `since`, so a first run fills the time since `backfill_since`. The read stops after
+    `budget_seconds`; seen["press:covered_until"] remembers the day it last read every feed back to, so a backfill too
+    long for one run carries over to the next."""
     names = _press_names(declared or {}, e)
     deal = re.compile(r"(?<![a-z0-9])(" + "|".join(e["deal_words"]) + r")(?![a-z0-9])")
     skip_title = [w.lower() for w in e.get("exclude_title", [])]
-    skip_dom = tuple(d.lower() for d in e.get("exclude_domains", []))
-    group = int(e.get("names_per_query", 12))
-    uniq = list(dict.fromkeys(n for _, n in names))
     deadline = time.time() + float(e.get("budget_seconds", 600))
     cov = seen.get("press:covered_until")
     start = min(since, dt.date.fromisoformat(cov)) if cov else since
-    step = dt.timedelta(days=int(e.get("window_days", 7)))
-    windows, w0 = [], start
-    while w0 <= TODAY:
-        windows.append((w0, min(w0 + step, TODAY + dt.timedelta(days=1)))); w0 += step
-    cap = int(e.get("max_items", 25)) * (1 if len(windows) == 1 else int(e.get("backfill_factor", 6)))
-    items, errors, tried, out_of_time, gap = [], [], 0, False, False
     seen.setdefault("press:covered_until", str(start))   # a first run cut short resumes from its own start
-    for ws, we in windows:
-        whole = True
-        for k in range(0, len(uniq), group):
+    cap = int(e.get("max_items", 25)) * (1 if (TODAY - start).days <= 7 else int(e.get("backfill_factor", 6)))
+    items, errors, out_of_time, complete = [], [], False, True
+
+    def consider(title, link, d, feed_url):
+        key = f"press:{link}"
+        if not link or key in seen:
+            return
+        t = " " + re.sub(r"[^a-z0-9$%.' ]+", " ", title.lower()) + " "
+        tkey = "press:t:" + re.sub(r"[^a-z0-9]+", "", title.lower())[:120]
+        ents = sorted({i for i, n in names if re.search(r"(?<![a-z0-9])" + re.escape(n.lower()) + r"(?![a-z0-9])", t)})
+        if not ents or not deal.search(t) or "?" in title or any(w in t for w in skip_title) or tkey in seen:
+            seen[key] = str(TODAY); return       # off-topic, an opinion piece or a syndicated copy: never shown
+        if len(items) >= cap or time.time() > deadline + 120:
+            return                               # left unseen, so the next run brings it back
+        seen[key] = seen[tkey] = str(TODAY)
+        page = http(link, tries=1, timeout=20)   # a publisher that hangs costs one short wait, not the run
+        body = to_text(page["text"], 25000) if page.get("status") == 200 else ""
+        dom = urllib.parse.urlparse(link).netloc.lower().removeprefix("www.")
+        it = {"id": key, "kind": "press_lead", "entities": ents, "grade": "reported", "title": title, "date": str(d) if d else "",
+              "url": link, "publisher": dom, "page_ok": bool(body), "feed": feed_url}
+        slug = re.sub(r"[^a-z0-9]+", "-", title.lower())[:60].strip("-") or "item"
+        it["snapshot"] = write("press", f"{dom or 'press'}-{slug}", {"item": it, "fetched_at": now(), "request": feed_url,
+                                                                    "page_text": body, "page_status": page.get("status")})
+        items.append(it)
+
+    for f in e["feeds"]:
+        for n in range(1, int(f.get("max_pages", 1 if not f.get("paged") else 60)) + 1):
             if time.time() > deadline:
                 out_of_time = True; break
-            chunk = uniq[k:k + group]
-            q = "(" + " OR ".join(f'"{n}"' if " " in n else n for n in chunk) + ") (" + " OR ".join(e["query_words"]) + ") sourcelang:english"
-            url = e["api"] + "?" + urllib.parse.urlencode({"query": q, "mode": "ArtList", "format": "json", "maxrecords": str(e.get("maxrecords", 75)),
-                                                         "sort": "DateDesc", "startdatetime": ws.strftime("%Y%m%d000000"),
-                                                         "enddatetime": we.strftime("%Y%m%d000000")})
-            if tried:
-                time.sleep(float(e.get("pause_seconds", 10)))
-            tried += 1
-            r = http(url, tries=1, timeout=60)
-            if r["status"] != 200:   # GDELT answers 429 when asked too often from one address: wait, then try once more
-                time.sleep(float(e.get("retry_seconds", 30)))
-                r = http(url, tries=1, timeout=60)
+            url = f["url"] if n == 1 else f["url"] + ("&" if "?" in f["url"] else "?") + f"paged={n}"
+            r = http(url, tries=2, timeout=30)
             if r["status"] != 200:
-                errors.append(f"HTTP {r['status']} for {ws} names {chunk[0]}..{chunk[-1]}"); whole = False; continue
+                errors.append(f"{f['url']} page {n}: HTTP {r['status']}"); complete = False; break
             try:
-                arts = json.loads(r["text"] or "{}").get("articles", [])
-            except json.JSONDecodeError:
-                errors.append(f"not JSON for {ws} names {chunk[0]}..: {(r['text'] or '')[:120]!r}"); whole = False; continue
-            for a in arts:
-                title, link, dom = (a.get("title") or "").strip(), (a.get("url") or "").strip(), (a.get("domain") or "").lower()
-                key = f"press:{link}"
-                if not link or key in seen:
+                feed = _feed_items(r["text"])
+            except ET.ParseError as x:
+                errors.append(f"{f['url']} page {n}: not a feed ({x})"); complete = False; break
+            dates = []
+            for x in feed:
+                d = _parse_date(x["date"])
+                if d:
+                    dates.append(d)
+                if d and d < start:
                     continue
-                t = " " + re.sub(r"[^a-z0-9$%.' ]+", " ", title.lower()) + " "
-                tkey = "press:t:" + re.sub(r"[^a-z0-9]+", "", title.lower())[:120]
-                ents = sorted({i for i, n in names if re.search(r"(?<![a-z0-9])" + re.escape(n.lower()) + r"(?![a-z0-9])", t)})
-                off = (not ents or not deal.search(t) or "?" in title or any(w in t for w in skip_title)
-                       or any(dom == d or dom.endswith("." + d) for d in skip_dom) or tkey in seen)
-                if off:
-                    seen[key] = str(TODAY); continue   # off-topic, an opinion piece or a syndicated copy: never shown
-                if len(items) >= cap or time.time() > deadline + 120:
-                    whole = False; continue              # left unseen, so a later run's window brings it back
-                seen[key] = seen[tkey] = str(TODAY)
-                day = (a.get("seendate") or "")[:8]
-                date = f"{day[:4]}-{day[4:6]}-{day[6:8]}" if len(day) == 8 else ""
-                page = http(link, tries=1, timeout=20)   # a publisher that hangs costs one short wait, not the run
-                body = to_text(page["text"], 25000) if page.get("status") == 200 else ""
-                it = {"id": key, "kind": "press_lead", "entities": ents, "grade": "reported", "title": title, "date": date,
-                      "url": link, "publisher": a.get("domain"), "page_ok": bool(body)}
-                slug = re.sub(r"[^a-z0-9]+", "-", title.lower())[:60].strip("-") or "item"
-                it["snapshot"] = write("press", f"{a.get('domain') or 'press'}-{slug}", {"item": it, "fetched_at": now(), "request": url,
-                                                                                        "page_text": body, "page_status": page.get("status")})
-                items.append(it)
+                consider(x["title"], x["link"], d, url)
+            if not feed or not f.get("paged") or (dates and min(dates) < start):
+                break
+            if n == int(f.get("max_pages", 60)):
+                complete = False                 # the feed's pages ran out before `start`: read again next run
+            time.sleep(float(f.get("pause_seconds", 1)))
         if out_of_time:
             break
-        gap = gap or not whole            # a window with a failed query is read again next run, and so is all after it
-        if not gap:
-            seen["press:covered_until"] = str(min(we, TODAY))
-    if errors and tried and len(errors) == tried:
+    if not errors and not out_of_time and complete:
+        seen["press:covered_until"] = str(TODAY)
+    if errors and len(errors) == len(e["feeds"]) and not items:
         raise RuntimeError("; ".join(errors)[:400])
     if log is not None and (errors or out_of_time):
-        log.append(f"press: {len(errors)} of {tried} queries failed" + (f"; time budget reached, read through {seen.get('press:covered_until')}" if out_of_time else "")
-                   + (": " + "; ".join(errors)[:300] if errors else ""))
+        log.append(f"press: {len(errors)} feed read(s) failed" + ("; time budget reached" if out_of_time else "")
+                   + f"; read back to {seen.get('press:covered_until')}" + (": " + "; ".join(errors)[:300] if errors else ""))
     return items
 
 
