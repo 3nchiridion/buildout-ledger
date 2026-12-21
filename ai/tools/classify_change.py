@@ -4,9 +4,11 @@ on 15 Dec 2026, written as code so no run can talk its way past it:
 
   AUTO (merges on its own)   sourced events on entities already on the map: new entity-level events, new releases,
                              new metrics, new XBRL fact rows, and revisions appended to an existing flow, each graded
-                             filed or announced (a primary source), plus the bookkeeping the build writes.
-  NEEDS DEREK                new entities, new flows, any change to an entity (layer, parent, kind, name), map-level
-                             events, press-only rows (grade reported or estimate), edits or removals of anything already
+                             filed or announced (a primary source), plus the bookkeeping the build writes. Since
+                             21 Dec 2026 (Derek): also new press-only (reported) flows between two entities already on
+                             the map, and new press-only entity-level events; they are shown and never counted.
+  NEEDS DEREK                new entities, other new flows, any change to an entity (layer, parent, kind, name), map-level
+                             events, other press-only rows (reported revisions, metrics and releases; estimates), edits or removals of anything already
                              published, structural lists (concepts, reference edges, corrections, ranges, stress,
                              pending close, metric defaults and checks), and any file that is not ledger data
                              (the page, images, styles, scripts: anything visual).
@@ -77,7 +79,13 @@ def classify(base, head):
         fo = {f["id"]: f for f in old.get("flows", [])}
         fn = {f["id"]: f for f in new.get("flows", [])}
         for i in sorted(set(fn) - set(fo)):
-            needs.append(f"new flow {i}: {fn[i].get('title')}")
+            x = fn[i]
+            if x.get("grade") == "reported" and x.get("payer") in ents_old and x.get("payee") in ents_old and x.get("level", "entity") == "entity" \
+                    and not x.get("revisions") and all(x.get(k) for k in ("source_url", "date", "title", "definition")):
+                # press-only tie between players already on the map: shown, never counted (Derek, 21 Dec 2026)
+                auto.append(f"new press-only flow {i} (reported, {x.get('date')}): {x.get('title')}")
+            else:
+                needs.append(f"new flow {i}: {x.get('title')}")
         for i in sorted(set(fo) - set(fn)):
             needs.append(f"flow {i} removed")
         for i in sorted(set(fo) & set(fn)):
@@ -122,7 +130,7 @@ def classify(base, head):
                 unknown = [e for e in ents if e not in known]
                 if unknown:
                     needs.append(f"new {name[:-1]} {i} names entities not on the map: {unknown}")
-                elif x.get("grade") not in PRIMARY:
+                elif x.get("grade") not in PRIMARY and not (name == "events" and x.get("grade") == "reported"):
                     needs.append(f"new {name[:-1]} {i} graded {x.get('grade')} (press-only)")
                 elif name == "events" and x.get("level") != "entity":
                     needs.append(f"new event {i} is level {x.get('level')} (map-level shifts wait for Derek)")

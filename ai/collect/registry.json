@@ -1,5 +1,5 @@
 {
-  "about": "What the AI collector reads. Public, keyless endpoints only. SEC filings and XBRL facts are filed (grade filed); a company's own newsroom feed is company-stated (grade announced); Federal Register and USAspending are government records (grade filed). Press is never collected here: a press-only claim waits for Derek. Entities with a CIK in ai/raw/declared.json are read automatically; sec_tickers adds tracked public companies whose declared row has no CIK (resolved at run time from SEC's own ticker file). A new feed or search needs its address_source.",
+  "about": "What the AI collector reads. Public, keyless endpoints only. SEC filings and XBRL facts are filed (grade filed); a company's own newsroom feed is company-stated (grade announced); Federal Register and USAspending are government records (grade filed). Press is collected only as leads (the press read, grade reported): articles whose headline names an entity on the map and a deal word, with the article text kept. A press-only row is shown and never counted, and the daily run looks for a filing or company release that confirms it. Entities with a CIK in ai/raw/declared.json are read automatically; sec_tickers adds tracked public companies whose declared row has no CIK (resolved at run time from SEC's own ticker file). A new feed or search needs its address_source.",
   "lookback_days": 3,
   "sec": {
     "forms": [
@@ -372,6 +372,89 @@
         "title": "Hugging Face public model API, list sorted by creation date; deepseek-ai, zai-org, moonshotai, MiniMaxAI, XiaomiMiMo, Qwen and stepfun-ai answered with their newest repositories when checked on 16 Dec 2026; the other organizations were not checked here",
         "url": "https://huggingface.co/docs/hub/api"
       }
+    },
+    {
+      "id": "press-deals",
+      "kind": "press",
+      "grade": "reported",
+      "api": "https://api.gdeltproject.org/api/v2/doc/doc",
+      "query_words": [
+        "invest",
+        "investment",
+        "invests",
+        "stake",
+        "funding",
+        "raises",
+        "valuation",
+        "acquire",
+        "acquisition",
+        "deal"
+      ],
+      "deal_words": [
+        "invest",
+        "stake",
+        "funding",
+        "fundrais",
+        "raise",
+        "round",
+        "valuation",
+        "backs",
+        "backed",
+        "backing",
+        "acquir",
+        "acquisition",
+        "buy",
+        "deal",
+        "agreement",
+        "contract",
+        "partnership",
+        "commit",
+        "financing",
+        "loan",
+        "bond",
+        "notes offering",
+        "ipo",
+        "merger",
+        "lease"
+      ],
+      "names": {
+        "figure": [
+          "Figure AI"
+        ],
+        "intersect": [
+          "Intersect Power"
+        ],
+        "lambda": [
+          "Lambda Labs",
+          "Lambda Inc"
+        ],
+        "alibaba": [
+          "Alibaba"
+        ],
+        "constellation": [
+          "Constellation Energy"
+        ],
+        "apollo": [
+          "Apollo Global",
+          "Apollo Management"
+        ],
+        "cursor": [
+          "Anysphere",
+          "Cursor AI"
+        ]
+      },
+      "names_per_query": 12,
+      "maxrecords": 75,
+      "max_items": 25,
+      "pause_seconds": 10,
+      "note": "Leads, not sources: a press-only row cites the article page itself, and only what its kept text says. Companies and investors on the map are matched by name (products through their makers); `names` replaces a map name that is a common word.",
+      "address_source": {
+        "title": "GDELT Project, DOC 2.0 API (public, keyless; asks for at most one request every five seconds). Checked from a Claude Code session on 21 Dec 2026: it answered with articles, and answered HTTP 429 to a second request six seconds later, hence the ten-second pause and one retry.",
+        "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/"
+      },
+      "retry_seconds": 30,
+      "window_days": 7,
+      "backfill_factor": 6
     }
   ],
   "backfill_since": "2026-11-14",
