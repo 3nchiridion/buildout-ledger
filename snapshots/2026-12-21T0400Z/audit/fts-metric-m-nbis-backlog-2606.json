@@ -1,0 +1,38 @@
+{
+ "row": "metric:m-nbis-backlog-2606",
+ "query": "\"Nebius\"",
+ "request": "https://efts.sec.gov/LATEST/search-index?q=%22Nebius%22&forms=8-K%2C8-K%2FA%2C10-Q%2C10-K%2CS-1%2CS-1%2FA%2C424B2%2C6-K%2C20-F&dateRange=custom&startdt=2026-06-23&enddt=2026-12-21",
+ "fetched_at": "2026-12-21T04:31:07+00:00",
+ "hits": [
+  {
+   "form": "8-K/A",
+   "filed": "2026-09-22",
+   "filer": "Stark Focus Group, Inc.  (SKFG)  (CIK 0001794942)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1794942/000164033426001589/stark_ex991.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-12",
+   "filer": "Nscale plc  (CIK 0002110365)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-08-20",
+   "filer": "SharonAI Holdings Inc.  (SHAZ, SHAZW)  (CIK 0002068385)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226039475/forms-1a.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-08-18",
+   "filer": "SharonAI Holdings Inc.  (SHAZ, SHAZW)  (CIK 0002068385)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226039014/forms-1a.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-08-11",
+   "filer": "SharonAI Holdings Inc.  (SHAZ, SHAZW)  (CIK 0002068385)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226037203/forms-1a.htm"
+  }
+ ]
+}

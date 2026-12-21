@@ -1,0 +1,20 @@
+{
+ "row": "metric:m-pplx-rr-2609",
+ "query": "\"Perplexity\"",
+ "request": "https://efts.sec.gov/LATEST/search-index?q=%22Perplexity%22&forms=8-K%2C8-K%2FA%2C10-Q%2C10-K%2CS-1%2CS-1%2FA%2C424B2%2C6-K%2C20-F&dateRange=custom&startdt=2026-08-27&enddt=2026-12-21",
+ "fetched_at": "2026-12-21T04:31:08+00:00",
+ "hits": [
+  {
+   "form": "S-1/A",
+   "filed": "2026-09-15",
+   "filer": "Change Agents Corporation.  (CHGA)  (CIK 0001630212)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1630212/000121390026100214/ea0305058-s1a2_change.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-09-16",
+   "filer": "Change Agents Corporation.  (CHGA)  (CIK 0001630212)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1630212/000121390026100576/ea0305711-s1a3_change.htm"
+  }
+ ]
+}
