@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "profile": "tokenization",
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "window_start": "2025-01-01",
  "schema": {
   "grades": {
@@ -1123,7 +1123,7 @@
    "type": "company",
    "tier": "instruments",
    "cik": null,
-   "note": "Backed Finance AG (Zug). Its Jersey company Backed Assets (JE) Limited issues xStocks. Kraken agreed to buy it in December 2025.",
+   "note": "Backed Finance AG (Zug). Its Jersey company Backed Assets (JE) Limited issues xStocks. Kraken agreed to buy it in December 2025, and the deal closed in January 2026.",
    "layer": "instruments",
    "kind": "company",
    "parent": null
@@ -1466,6 +1466,28 @@
    "note": "",
    "layer": "ledgers",
    "kind": "ledger",
+   "parent": null
+  },
+  {
+   "id": "bullish",
+   "name": "Bullish",
+   "type": "company",
+   "tier": "distribution",
+   "cik": "0001872195",
+   "note": "Listed on the NYSE as BLSH. Buying Equiniti, a transfer agent.",
+   "layer": "distribution",
+   "kind": "company",
+   "parent": null
+  },
+  {
+   "id": "equiniti",
+   "name": "Equiniti",
+   "type": "company",
+   "tier": "issuance",
+   "cik": null,
+   "note": "A global transfer agent, by Bullish's description. Bullish has agreed to buy it.",
+   "layer": "issuance",
+   "kind": "company",
    "parent": null
   }
  ],
@@ -1998,18 +2020,18 @@
    "payee": "crf",
    "type": "holding",
    "status": "cash_moved",
-   "amount_usd": 62467425775,
+   "amount_usd": 58967656236,
    "amount_qualifier": "84% of reserves",
    "date": "2026-10-26",
    "grade": "attested",
-   "definition": "Total Circle Reserve Fund assets of $62,467,425,775 out of $73,956,687,701 of reserves at 30 Sep 2026. The rest is $9,502,194,346 of cash at regulated financial institutions, $1,757,678,272 of Treasuries held directly and $229,389,308 of net amounts due to Circle.",
-   "source_title": "Circle USDC examination report, September 2026",
-   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20September%2026.pdf",
+   "definition": "Total Circle Reserve Fund assets of $62,467,425,775 out of $73,956,687,701 of reserves at 30 Sep 2026. The rest is $9,502,194,346 of cash at regulated financial institutions, $1,757,678,272 of Treasuries held directly and $229,389,308 of net amounts due to Circle. Update 2026-11-25: Total Circle Reserve Fund assets of $58,967,656,236 out of $70,531,865,375 of reserves at 30 Oct 2026.",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
    "level": "map",
    "title": "USDC reserves held in the Circle Reserve Fund",
    "label": "Reserves in the fund",
-   "as_of": "2026-09-30",
-   "available": "2026-10-26",
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
    "history": [
     {
      "available": "2026-10-26",
@@ -2017,6 +2039,14 @@
      "as_of": "2026-09-30",
      "amount_qualifier": "84% of reserves",
      "source_title": "Circle USDC examination report, September 2026",
+     "grade": "attested"
+    },
+    {
+     "available": "2026-11-25",
+     "amount_usd": 58967656236,
+     "as_of": "2026-10-30",
+     "amount_qualifier": "84% of reserves",
+     "source_title": "Circle USDC examination report, October 2026",
      "grade": "attested"
     }
    ]
@@ -2119,21 +2149,21 @@
    "payee": "buidl",
    "type": "holding",
    "status": "cash_moved",
-   "amount_usd": 312429373,
-   "amount_qualifier": "28% of reserves",
+   "amount_usd": 462545429,
+   "amount_qualifier": "37% of reserves",
    "date": "2026-08-28",
    "grade": "attested",
-   "definition": "BUIDL at fair value of $312,429,373 out of $1,116,301,304 of reserves at 31 Jul 2026, held on Solana; $792.8M is in two money market funds and $11.1M in cash.",
-   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Jul 2026",
-   "source_url": "https://learn.anchorage.com/07.31.26_USDGO-Stablecoin-Attestation-Report-signed.pdf",
+   "definition": "BUIDL at fair value of $312,429,373 out of $1,116,301,304 of reserves at 31 Jul 2026, held on Solana; $792.8M is in two money market funds and $11.1M in cash. Update 2026-09-28: BUIDL at fair value of $462,545,429 out of $1,248,950,562 of reserves at 31 Aug 2026, held on Solana.",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf",
    "level": "map",
    "title": "USDGO reserves held in BUIDL",
    "label": "Reserves in BUIDL",
-   "as_of": "2026-07-31",
+   "as_of": "2026-08-31",
    "held_on": [
     "solana"
    ],
-   "available": "2026-08-28",
+   "available": "2026-09-28",
    "history": [
     {
      "available": "2026-08-28",
@@ -2141,6 +2171,14 @@
      "as_of": "2026-07-31",
      "amount_qualifier": "28% of reserves",
      "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Jul 2026",
+     "grade": "attested"
+    },
+    {
+     "available": "2026-09-28",
+     "amount_usd": 462545429,
+     "as_of": "2026-08-31",
+     "amount_qualifier": "37% of reserves",
+     "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
      "grade": "attested"
     }
    ]
@@ -2847,18 +2885,18 @@
    "payee": "jltxx",
    "type": "holding",
    "status": "cash_moved",
-   "amount_usd": 693409879,
+   "amount_usd": 674279453,
    "amount_qualifier": "87% of USDGO's money fund holdings",
    "date": "2026-08-28",
    "grade": "attested",
-   "definition": "The USDGO report's money market fund schedule lists CUSIP 46655R119 at $693,409,879 and CUSIP 38151N205 at $99,400,695, together $792,810,574. J.P. Morgan Asset Management's product snapshot (https://am.jpmorgan.com/us/en/asset-management/adv/products/jpmorgan-onchain-liquidity-token-money-market-fund-token-class-46655r119.md) gives 46655R119 as JLTXX's CUSIP.",
-   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Jul 2026",
-   "source_url": "https://learn.anchorage.com/07.31.26_USDGO-Stablecoin-Attestation-Report-signed.pdf",
+   "definition": "The USDGO report's money market fund schedule lists CUSIP 46655R119 at $693,409,879 and CUSIP 38151N205 at $99,400,695, together $792,810,574. J.P. Morgan Asset Management's product snapshot (https://am.jpmorgan.com/us/en/asset-management/adv/products/jpmorgan-onchain-liquidity-token-money-market-fund-token-class-46655r119.md) gives 46655R119 as JLTXX's CUSIP. Update 2026-09-28: The money market fund schedule lists CUSIP 46655R119 at $674,279,453 and CUSIP 38151N205 at $99,693,768, together $773,973,221, at 31 Aug 2026.",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf",
    "level": "map",
    "title": "USDGO reserves include JLTXX",
    "label": "Holds",
-   "as_of": "2026-07-31",
-   "available": "2026-08-28",
+   "as_of": "2026-08-31",
+   "available": "2026-09-28",
    "history": [
     {
      "available": "2026-08-28",
@@ -2866,6 +2904,14 @@
      "as_of": "2026-07-31",
      "amount_qualifier": "87% of USDGO's money fund holdings",
      "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Jul 2026",
+     "grade": "attested"
+    },
+    {
+     "available": "2026-09-28",
+     "amount_usd": 674279453,
+     "as_of": "2026-08-31",
+     "amount_qualifier": "87% of USDGO's money fund holdings",
+     "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
      "grade": "attested"
     }
    ]
@@ -3165,26 +3211,34 @@
    "payer": "kraken",
    "payee": "backed",
    "type": "equity",
-   "status": "contracted",
+   "status": "cash_moved",
    "amount_usd": null,
-   "amount_qualifier": "terms not disclosed",
+   "amount_qualifier": "price not disclosed",
    "date": "2025-12-02",
    "grade": "announced",
-   "definition": "Kraken has agreed to acquire Backed Finance AG, the company driving the issuance of xStocks. No price, terms or closing date were given.",
-   "source_title": "Payward press release, Kraken to acquire Backed, 2 Dec 2025",
-   "source_url": "https://www.payward.com/press-release/kraken-acquires-backed-xstocks-expansion",
+   "definition": "Kraken has agreed to acquire Backed Finance AG, the company driving the issuance of xStocks. No price, terms or closing date were given. Update 2026-02-03: Kraken says that in January 2026 Payward closed the acquisition of Backed. No price is given.",
+   "source_title": "Kraken blog, 2025 full-year financial highlights, 3 Feb 2026",
+   "source_url": "https://blog.kraken.com/news/kraken-2025-financials",
    "level": "map",
    "title": "Kraken agrees to buy Backed",
    "label": "Acquisition",
-   "available": "2025-12-02",
-   "as_of": "2025-12-02",
+   "available": "2026-02-03",
+   "as_of": "2026-02-03",
    "history": [
     {
-     "available": "2025-12-02",
+     "available": "2025-12-10",
      "amount_usd": null,
      "as_of": "2025-12-02",
      "amount_qualifier": "terms not disclosed",
      "source_title": "Payward press release, Kraken to acquire Backed, 2 Dec 2025",
+     "grade": "announced"
+    },
+    {
+     "available": "2026-02-03",
+     "amount_usd": null,
+     "as_of": "2026-02-03",
+     "amount_qualifier": "price not disclosed",
+     "source_title": "Kraken blog, 2025 full-year financial highlights, 3 Feb 2026",
      "grade": "announced"
     }
    ]
@@ -3799,6 +3853,35 @@
    ]
   },
   {
+   "id": "d-bullish-equiniti",
+   "payer": "bullish",
+   "payee": "equiniti",
+   "type": "equity",
+   "status": "contracted",
+   "amount_usd": 4200000000,
+   "amount_qualifier": "transaction value as stated by Bullish",
+   "date": "2026-12-17",
+   "grade": "announced",
+   "definition": "Bullish agreed in May 2026 to acquire Equiniti in a $4.2 billion transaction. On 17 Dec 2026 it said it had received all of the regulatory approvals required to close and expects to complete the acquisition on 6 Jan 2027, subject to customary closing conditions. Not closed.",
+   "source_title": "Bullish press release, 17 Dec 2026 (Form 6-K, exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001872195/000143774926040089/ex_1059479.htm",
+   "level": "map",
+   "title": "Bullish is buying Equiniti for $4.2B",
+   "label": "Acquisition",
+   "available": "2026-12-17",
+   "as_of": "2026-12-17",
+   "history": [
+    {
+     "available": "2026-12-17",
+     "amount_usd": 4200000000,
+     "as_of": "2026-12-17",
+     "amount_qualifier": "transaction value as stated by Bullish",
+     "source_title": "Bullish press release, 17 Dec 2026 (Form 6-K, exhibit 99.1)",
+     "grade": "announced"
+    }
+   ]
+  },
+  {
    "id": "f-benji-issued",
    "payer": "franklin",
    "payee": "benji",
@@ -3900,16 +3983,16 @@
    "status": "cash_moved",
    "amount_usd": 59677456,
    "amount_qualifier": "total supply",
-   "date": "2026-12-20",
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
+   "date": "2026-12-21",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
    "grade": "onchain",
-   "definition": "Total supply. 59677455.910000 tokens at ledger version 8579143860, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-aptos.json, fetched 2026-12-20T06:56:54+00:00.",
+   "definition": "Total supply. 59677455.910000 tokens at ledger version 8592377645, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-aptos.json, fetched 2026-12-21T07:44:22+00:00.",
    "source_title": "Explorer page, Aptos: BUIDL contract",
    "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-buidl-aptos-2026-12-20",
+   "derivation": "latest observation o-buidl-aptos-2026-12-21",
    "title": "BUIDL on Aptos",
    "label": "On Aptos",
    "history": [
@@ -3922,9 +4005,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-20",
+     "available": "2026-12-21",
      "amount_usd": 59677456,
-     "as_of": "2026-12-20",
+     "as_of": "2026-12-21",
      "amount_qualifier": "total supply",
      "source_title": "Explorer page, Aptos: BUIDL contract",
      "grade": "onchain"
@@ -3939,16 +4022,16 @@
    "status": "cash_moved",
    "amount_usd": 12677029,
    "amount_qualifier": "total supply",
-   "date": "2026-12-20",
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
+   "date": "2026-12-21",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
    "grade": "onchain",
-   "definition": "Total supply. 12677029.380000 tokens at block 534996905, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-arbitrum.json, fetched 2026-12-20T06:56:51+00:00.",
+   "definition": "Total supply. 12677029.380000 tokens at block 535298549, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-arbitrum.json, fetched 2026-12-21T07:44:19+00:00.",
    "source_title": "Explorer page, Arbitrum: BUIDL contract",
    "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-buidl-arbitrum-2026-12-20",
+   "derivation": "latest observation o-buidl-arbitrum-2026-12-21",
    "title": "BUIDL on Arbitrum One",
    "label": "On Arbitrum One",
    "history": [
@@ -3961,9 +4044,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-20",
+     "available": "2026-12-21",
      "amount_usd": 12677029,
-     "as_of": "2026-12-20",
+     "as_of": "2026-12-21",
      "amount_qualifier": "total supply",
      "source_title": "Explorer page, Arbitrum: BUIDL contract",
      "grade": "onchain"
@@ -3978,16 +4061,16 @@
    "status": "cash_moved",
    "amount_usd": 319504867,
    "amount_qualifier": "total supply",
-   "date": "2026-12-20",
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
+   "date": "2026-12-21",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
    "grade": "onchain",
-   "definition": "Total supply. 319504867.480000 tokens at block 103608402, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-avalanche.json, fetched 2026-12-20T06:56:53+00:00.",
+   "definition": "Total supply. 319504867.480000 tokens at block 103691577, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-avalanche.json, fetched 2026-12-21T07:44:21+00:00.",
    "source_title": "Explorer page, Avalanche C-Chain: BUIDL contract",
    "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-buidl-avalanche-2026-12-20",
+   "derivation": "latest observation o-buidl-avalanche-2026-12-21",
    "title": "BUIDL on Avalanche",
    "label": "On Avalanche",
    "history": [
@@ -4008,9 +4091,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-20",
+     "available": "2026-12-21",
      "amount_usd": 319504867,
-     "as_of": "2026-12-20",
+     "as_of": "2026-12-21",
      "amount_qualifier": "total supply",
      "source_title": "Explorer page, Avalanche C-Chain: BUIDL contract",
      "grade": "onchain"
@@ -4025,16 +4108,16 @@
    "status": "cash_moved",
    "amount_usd": 160568860,
    "amount_qualifier": "total supply",
-   "date": "2026-12-20",
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
+   "date": "2026-12-21",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
    "grade": "onchain",
-   "definition": "Total supply. 160568860.077549 tokens at block 26669937, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-ethereum-rpc.json, fetched 2026-12-20T06:56:50+00:00.",
+   "definition": "Total supply. 160568860.077549 tokens at block 26677344, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-ethereum-rpc.json, fetched 2026-12-21T07:44:18+00:00.",
    "source_title": "Explorer page, Ethereum: BUIDL contract",
    "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-buidl-ethereum-2026-12-20",
+   "derivation": "latest observation o-buidl-ethereum-2026-12-21",
    "title": "BUIDL on Ethereum",
    "label": "On Ethereum",
    "history": [
@@ -4047,9 +4130,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-20",
+     "available": "2026-12-21",
      "amount_usd": 160568860,
-     "as_of": "2026-12-20",
+     "as_of": "2026-12-21",
      "amount_qualifier": "total supply",
      "source_title": "Explorer page, Ethereum: BUIDL contract",
      "grade": "onchain"
@@ -4064,16 +4147,16 @@
    "status": "cash_moved",
    "amount_usd": 26673466,
    "amount_qualifier": "total supply",
-   "date": "2026-12-20",
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
+   "date": "2026-12-21",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
    "grade": "onchain",
-   "definition": "Total supply. 26673465.940000 tokens at block 161075517, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-optimism.json, fetched 2026-12-20T06:56:51+00:00.",
+   "definition": "Total supply. 26673465.940000 tokens at block 161120141, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-optimism.json, fetched 2026-12-21T07:44:20+00:00.",
    "source_title": "Explorer page, OP Mainnet: BUIDL contract",
    "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-buidl-optimism-2026-12-20",
+   "derivation": "latest observation o-buidl-optimism-2026-12-21",
    "title": "BUIDL on OP Mainnet",
    "label": "On OP Mainnet",
    "history": [
@@ -4086,9 +4169,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-20",
+     "available": "2026-12-21",
      "amount_usd": 26673466,
-     "as_of": "2026-12-20",
+     "as_of": "2026-12-21",
      "amount_qualifier": "total supply",
      "source_title": "Explorer page, OP Mainnet: BUIDL contract",
      "grade": "onchain"
@@ -4103,16 +4186,16 @@
    "status": "cash_moved",
    "amount_usd": 12831560,
    "amount_qualifier": "total supply",
-   "date": "2026-12-20",
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
+   "date": "2026-12-21",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
    "grade": "onchain",
-   "definition": "Total supply. 12831559.790000 tokens at block 99362858, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-polygon.json, fetched 2026-12-20T06:56:52+00:00.",
+   "definition": "Total supply. 12831559.790000 tokens at block 99422357, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-polygon.json, fetched 2026-12-21T07:44:21+00:00.",
    "source_title": "Explorer page, Polygon PoS: BUIDL contract",
    "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-buidl-polygon-2026-12-20",
+   "derivation": "latest observation o-buidl-polygon-2026-12-21",
    "title": "BUIDL on Polygon PoS",
    "label": "On Polygon PoS",
    "history": [
@@ -4141,9 +4224,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-20",
+     "available": "2026-12-21",
      "amount_usd": 12831560,
-     "as_of": "2026-12-20",
+     "as_of": "2026-12-21",
      "amount_qualifier": "total supply",
      "source_title": "Explorer page, Polygon PoS: BUIDL contract",
      "grade": "onchain"
@@ -4158,16 +4241,16 @@
    "status": "cash_moved",
    "amount_usd": 365859990,
    "amount_qualifier": "total supply",
-   "date": "2026-12-20",
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
+   "date": "2026-12-21",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
    "grade": "onchain",
-   "definition": "Total supply. 365859989.800000 tokens at slot 483709465, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-solana.json, fetched 2026-12-20T06:56:55+00:00.",
+   "definition": "Total supply. 365859989.800000 tokens at slot 484122033, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-solana.json, fetched 2026-12-21T07:44:23+00:00.",
    "source_title": "Explorer page, Solana: BUIDL contract",
    "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-buidl-solana-2026-12-20",
+   "derivation": "latest observation o-buidl-solana-2026-12-21",
    "title": "BUIDL on Solana",
    "label": "On Solana",
    "history": [
@@ -4180,9 +4263,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-20",
+     "available": "2026-12-21",
      "amount_usd": 365859990,
-     "as_of": "2026-12-20",
+     "as_of": "2026-12-21",
      "amount_qualifier": "total supply",
      "source_title": "Explorer page, Solana: BUIDL contract",
      "grade": "onchain"
@@ -4353,16 +4436,16 @@
    "status": "cash_moved",
    "amount_usd": 29602173,
    "amount_qualifier": "total supply (token count)",
-   "date": "2026-12-20",
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
+   "date": "2026-12-21",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
    "grade": "onchain",
-   "definition": "Total supply (token count). 29602173.12 tokens at block 26669937. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/jltxx-ethereum.json, fetched 2026-12-20T06:56:57+00:00.",
+   "definition": "Total supply (token count). 29602173.12 tokens at block 26677344. A token count; the value per token was not read. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/jltxx-ethereum.json, fetched 2026-12-21T07:44:25+00:00.",
    "source_title": "Explorer page, Ethereum: JLTXX contract",
    "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-jltxx-ethereum-2026-12-20",
+   "derivation": "latest observation o-jltxx-ethereum-2026-12-21",
    "title": "JLTXX on Ethereum",
    "label": "On Ethereum",
    "history": [
@@ -4375,9 +4458,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-20",
+     "available": "2026-12-21",
      "amount_usd": 29602173,
-     "as_of": "2026-12-20",
+     "as_of": "2026-12-21",
      "amount_qualifier": "total supply (token count)",
      "source_title": "Explorer page, Ethereum: JLTXX contract",
      "grade": "onchain"
@@ -4392,16 +4475,16 @@
    "status": "cash_moved",
    "amount_usd": 678962649,
    "amount_qualifier": "total supply (token count)",
-   "date": "2026-12-20",
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
+   "date": "2026-12-21",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
    "grade": "onchain",
-   "definition": "Total supply (token count). 678962648.65 tokens at slot 483709470. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/jltxx-solana.json, fetched 2026-12-20T06:56:56+00:00.",
+   "definition": "Total supply (token count). 678962648.65 tokens at slot 484122038. A token count; the value per token was not read. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/jltxx-solana.json, fetched 2026-12-21T07:44:25+00:00.",
    "source_title": "Explorer page, Solana: JLTXX contract",
    "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-jltxx-solana-2026-12-20",
+   "derivation": "latest observation o-jltxx-solana-2026-12-21",
    "title": "JLTXX on Solana",
    "label": "On Solana",
    "history": [
@@ -4422,9 +4505,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-20",
+     "available": "2026-12-21",
      "amount_usd": 678962649,
-     "as_of": "2026-12-20",
+     "as_of": "2026-12-21",
      "amount_qualifier": "total supply (token count)",
      "source_title": "Explorer page, Solana: JLTXX contract",
      "grade": "onchain"
@@ -4478,16 +4561,16 @@
    "status": "cash_moved",
    "amount_usd": 6,
    "amount_qualifier": "total supply (token count)",
-   "date": "2026-12-20",
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
+   "date": "2026-12-21",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
    "grade": "onchain",
-   "definition": "Total supply (token count). 6.0000 tokens at slot 483709468. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/mony-solana.json, fetched 2026-12-20T06:56:55+00:00.",
+   "definition": "Total supply (token count). 6.0000 tokens at slot 484122036. A token count; the value per token was not read. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/mony-solana.json, fetched 2026-12-21T07:44:24+00:00.",
    "source_title": "Explorer page, Solana: MONY contract",
    "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-mony-solana-2026-12-20",
+   "derivation": "latest observation o-mony-solana-2026-12-21",
    "title": "MONY on Solana",
    "label": "On Solana",
    "history": [
@@ -4524,9 +4607,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-20",
+     "available": "2026-12-21",
      "amount_usd": 6,
-     "as_of": "2026-12-20",
+     "as_of": "2026-12-21",
      "amount_qualifier": "total supply (token count)",
      "source_title": "Explorer page, Solana: MONY contract",
      "grade": "onchain"
@@ -5038,16 +5121,16 @@
    "status": "cash_moved",
    "amount_usd": 731016155,
    "amount_qualifier": "total supply",
-   "date": "2026-12-20",
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
+   "date": "2026-12-21",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
    "grade": "onchain",
-   "definition": "Total supply. 731016154.9915377 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/rlusd-xrpl.json, fetched 2026-12-20T06:56:49+00:00.",
+   "definition": "Total supply. 731016154.6915462 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/rlusd-xrpl.json, fetched 2026-12-21T07:44:17+00:00.",
    "source_title": "XRPSCAN API, the XRP Ledger: RLUSD contract",
    "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-rlusd-xrpl-2026-12-20",
+   "derivation": "latest observation o-rlusd-xrpl-2026-12-21",
    "title": "RLUSD on XRP Ledger",
    "label": "On XRP Ledger",
    "history": [
@@ -5068,9 +5151,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-20",
+     "available": "2026-12-21",
      "amount_usd": 731016155,
-     "as_of": "2026-12-20",
+     "as_of": "2026-12-21",
      "amount_qualifier": "total supply",
      "source_title": "XRPSCAN API, the XRP Ledger: RLUSD contract",
      "grade": "onchain"
@@ -5083,18 +5166,18 @@
    "payee": "usd1",
    "type": "issued",
    "status": "cash_moved",
-   "amount_usd": 3996528668,
+   "amount_usd": 3846837649,
    "amount_qualifier": "redeemable tokens outstanding",
-   "date": "2026-08-27",
-   "available": "2026-08-27",
-   "as_of": "2026-07-31",
+   "date": "2026-11-24",
+   "available": "2026-11-24",
+   "as_of": "2026-10-31",
    "grade": "attested",
-   "definition": "Redeemable tokens outstanding. At 11:59 PM UTC.",
-   "source_title": "KPMG examination report on the USD1 Reserve Report, July 2026",
-   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_July_2026.pdf?version=0",
+   "definition": "Redeemable tokens outstanding. At 11:59 PM UTC: 3,874,661,689 minted less 27,824,040 temporarily access-restricted tokens.",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0",
    "level": "map",
    "derived": true,
-   "derivation": "latest observation o-usd1-all-2026-07-31",
+   "derivation": "latest observation o-usd1-all-2026-10-31",
    "title": "USD1 outstanding",
    "label": "Outstanding",
    "history": [
@@ -5105,6 +5188,14 @@
      "amount_qualifier": "redeemable tokens outstanding",
      "source_title": "KPMG examination report on the USD1 Reserve Report, July 2026",
      "grade": "attested"
+    },
+    {
+     "available": "2026-11-24",
+     "amount_usd": 3846837649,
+     "as_of": "2026-10-31",
+     "amount_qualifier": "redeemable tokens outstanding",
+     "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+     "grade": "attested"
     }
    ]
   },
@@ -5114,18 +5205,18 @@
    "payee": "bnb",
    "type": "settles",
    "status": "cash_moved",
-   "amount_usd": 1411252657,
+   "amount_usd": 1164703240,
    "amount_qualifier": "redeemable tokens outstanding",
-   "date": "2026-08-27",
-   "available": "2026-08-27",
-   "as_of": "2026-07-31",
+   "date": "2026-11-24",
+   "available": "2026-11-24",
+   "as_of": "2026-10-31",
    "grade": "attested",
    "definition": "Redeemable tokens outstanding.",
-   "source_title": "KPMG examination report on the USD1 Reserve Report, July 2026",
-   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_July_2026.pdf?version=0",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-usd1-bnb-2026-07-31",
+   "derivation": "latest observation o-usd1-bnb-2026-10-31",
    "title": "USD1 on BNB Smart Chain",
    "label": "On BNB Smart Chain",
    "history": [
@@ -5136,6 +5227,14 @@
      "amount_qualifier": "redeemable tokens outstanding",
      "source_title": "KPMG examination report on the USD1 Reserve Report, July 2026",
      "grade": "attested"
+    },
+    {
+     "available": "2026-11-24",
+     "amount_usd": 1164703240,
+     "as_of": "2026-10-31",
+     "amount_qualifier": "redeemable tokens outstanding",
+     "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+     "grade": "attested"
     }
    ]
   },
@@ -5145,18 +5244,18 @@
    "payee": "ethereum",
    "type": "settles",
    "status": "cash_moved",
-   "amount_usd": 1537017725,
+   "amount_usd": 1267454030,
    "amount_qualifier": "redeemable tokens outstanding",
-   "date": "2026-08-27",
-   "available": "2026-08-27",
-   "as_of": "2026-07-31",
+   "date": "2026-11-24",
+   "available": "2026-11-24",
+   "as_of": "2026-10-31",
    "grade": "attested",
-   "definition": "Redeemable tokens outstanding.",
-   "source_title": "KPMG examination report on the USD1 Reserve Report, July 2026",
-   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_July_2026.pdf?version=0",
+   "definition": "Redeemable tokens outstanding. After 27,824,040 temporarily access-restricted tokens.",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-usd1-ethereum-2026-07-31",
+   "derivation": "latest observation o-usd1-ethereum-2026-10-31",
    "title": "USD1 on Ethereum",
    "label": "On Ethereum",
    "history": [
@@ -5167,6 +5266,53 @@
      "amount_qualifier": "redeemable tokens outstanding",
      "source_title": "KPMG examination report on the USD1 Reserve Report, July 2026",
      "grade": "attested"
+    },
+    {
+     "available": "2026-11-24",
+     "amount_usd": 1267454030,
+     "as_of": "2026-10-31",
+     "amount_qualifier": "redeemable tokens outstanding",
+     "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+     "grade": "attested"
+    }
+   ]
+  },
+  {
+   "id": "f-usd1-on-solana",
+   "payer": "usd1",
+   "payee": "solana",
+   "type": "settles",
+   "status": "cash_moved",
+   "amount_usd": 1385124843,
+   "amount_qualifier": "redeemable tokens outstanding",
+   "date": "2026-11-24",
+   "available": "2026-11-24",
+   "as_of": "2026-10-31",
+   "grade": "attested",
+   "definition": "Redeemable tokens outstanding.",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0",
+   "level": "entity",
+   "derived": true,
+   "derivation": "latest observation o-usd1-solana-2026-10-31",
+   "title": "USD1 on Solana",
+   "label": "On Solana",
+   "history": [
+    {
+     "available": "2026-08-27",
+     "amount_usd": null,
+     "as_of": "2026-08-27",
+     "amount_qualifier": "listed by the issuer; no amount per chain",
+     "source_title": "KPMG examination report on the USD1 Reserve Report, July 2026",
+     "grade": "attested"
+    },
+    {
+     "available": "2026-11-24",
+     "amount_usd": 1385124843,
+     "as_of": "2026-10-31",
+     "amount_qualifier": "redeemable tokens outstanding",
+     "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+     "grade": "attested"
     }
    ]
   },
@@ -5176,18 +5322,18 @@
    "payee": "usdc",
    "type": "issued",
    "status": "cash_moved",
-   "amount_usd": 73878861314,
+   "amount_usd": 70453807800,
    "amount_qualifier": "in circulation",
-   "date": "2026-10-26",
-   "available": "2026-10-26",
-   "as_of": "2026-09-30",
+   "date": "2026-11-25",
+   "available": "2026-11-25",
+   "as_of": "2026-10-30",
    "grade": "attested",
-   "definition": "In circulation. USDC in circulation at 11:59 PM UTC: supply on approved chains of 75,866,964,179 less tokens allowed but not issued, access-denied tokens and pending burns.",
-   "source_title": "Circle USDC examination report, September 2026",
-   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20September%2026.pdf",
+   "definition": "In circulation. USDC in circulation at 11:59 PM UTC: supply on approved chains of 73,525,235,142 less tokens allowed but not issued, access-denied tokens and pending burns.",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
    "level": "map",
    "derived": true,
-   "derivation": "latest observation o-usdc-all-2026-09-30",
+   "derivation": "latest observation o-usdc-all-2026-10-30",
    "title": "USDC outstanding",
    "label": "Outstanding",
    "history": [
@@ -5197,6 +5343,14 @@
      "as_of": "2026-09-30",
      "amount_qualifier": "in circulation",
      "source_title": "Circle USDC examination report, September 2026",
+     "grade": "attested"
+    },
+    {
+     "available": "2026-11-25",
+     "amount_usd": 70453807800,
+     "as_of": "2026-10-30",
+     "amount_qualifier": "in circulation",
+     "source_title": "Circle USDC examination report, October 2026",
      "grade": "attested"
     }
    ]
@@ -5471,18 +5625,18 @@
    "payee": "usdgo",
    "type": "issued",
    "status": "cash_moved",
-   "amount_usd": 1112640495,
+   "amount_usd": 1244426424,
    "amount_qualifier": "redeemable tokens outstanding",
-   "date": "2026-08-28",
-   "available": "2026-08-28",
-   "as_of": "2026-07-31",
+   "date": "2026-09-28",
+   "available": "2026-09-28",
+   "as_of": "2026-08-31",
    "grade": "attested",
    "definition": "Redeemable tokens outstanding. At 11:59:59 PM UTC.",
-   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Jul 2026",
-   "source_url": "https://learn.anchorage.com/07.31.26_USDGO-Stablecoin-Attestation-Report-signed.pdf",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf",
    "level": "map",
    "derived": true,
-   "derivation": "latest observation o-usdgo-all-2026-07-31",
+   "derivation": "latest observation o-usdgo-all-2026-08-31",
    "title": "USDGO outstanding",
    "label": "Outstanding",
    "history": [
@@ -5493,6 +5647,14 @@
      "amount_qualifier": "redeemable tokens outstanding",
      "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Jul 2026",
      "grade": "attested"
+    },
+    {
+     "available": "2026-09-28",
+     "amount_usd": 1244426424,
+     "as_of": "2026-08-31",
+     "amount_qualifier": "redeemable tokens outstanding",
+     "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+     "grade": "attested"
     }
    ]
   },
@@ -5502,18 +5664,18 @@
    "payee": "solana",
    "type": "settles",
    "status": "cash_moved",
-   "amount_usd": 1112640495,
+   "amount_usd": 1244426424,
    "amount_qualifier": "redeemable tokens outstanding",
-   "date": "2026-08-28",
-   "available": "2026-08-28",
-   "as_of": "2026-07-31",
+   "date": "2026-09-28",
+   "available": "2026-09-28",
+   "as_of": "2026-08-31",
    "grade": "attested",
    "definition": "Redeemable tokens outstanding. All redeemable tokens are on Solana; the report also lists a Morph contract with a nil balance.",
-   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Jul 2026",
-   "source_url": "https://learn.anchorage.com/07.31.26_USDGO-Stablecoin-Attestation-Report-signed.pdf",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-usdgo-solana-2026-07-31",
+   "derivation": "latest observation o-usdgo-solana-2026-08-31",
    "title": "USDGO on Solana",
    "label": "On Solana",
    "history": [
@@ -5523,6 +5685,14 @@
      "as_of": "2026-07-31",
      "amount_qualifier": "redeemable tokens outstanding",
      "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Jul 2026",
+     "grade": "attested"
+    },
+    {
+     "available": "2026-09-28",
+     "amount_usd": 1244426424,
+     "as_of": "2026-08-31",
+     "amount_qualifier": "redeemable tokens outstanding",
+     "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
      "grade": "attested"
     }
    ]
@@ -5652,16 +5822,16 @@
    "status": "cash_moved",
    "amount_usd": 91195324349,
    "amount_qualifier": "total supply",
-   "date": "2026-12-20",
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
+   "date": "2026-12-21",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
    "grade": "onchain",
-   "definition": "Total supply. 91195324348.561735 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/usdt-tron.json, fetched 2026-12-20T06:56:49+00:00.",
+   "definition": "Total supply. 91195324348.561735 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/usdt-tron.json, fetched 2026-12-21T07:44:16+00:00.",
    "source_title": "Tronscan API, Tron: USDT contract",
    "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-usdt-tron-2026-12-20",
+   "derivation": "latest observation o-usdt-tron-2026-12-21",
    "title": "USDT on Tron",
    "label": "On Tron",
    "history": [
@@ -5674,9 +5844,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-20",
+     "available": "2026-12-21",
      "amount_usd": 91195324349,
-     "as_of": "2026-12-20",
+     "as_of": "2026-12-21",
      "amount_qualifier": "total supply",
      "source_title": "Tronscan API, Tron: USDT contract",
      "grade": "onchain"
@@ -6129,35 +6299,6 @@
      "as_of": "2026-10-26",
      "amount_qualifier": "redemption only; no amount per chain",
      "source_title": "Circle USDC examination report, September 2026",
-     "grade": "attested"
-    }
-   ]
-  },
-  {
-   "id": "f-usd1-on-solana",
-   "payer": "usd1",
-   "payee": "solana",
-   "type": "settles",
-   "status": "cash_moved",
-   "amount_usd": null,
-   "amount_qualifier": "listed by the issuer; no amount per chain",
-   "date": "2026-08-27",
-   "available": "2026-08-27",
-   "as_of": "2026-08-27",
-   "grade": "attested",
-   "definition": "The issuer lists this chain and publishes no separate amount for it.",
-   "source_title": "KPMG examination report on the USD1 Reserve Report, July 2026",
-   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_July_2026.pdf?version=0",
-   "level": "entity",
-   "title": "USD1 on Solana",
-   "label": "On Solana",
-   "history": [
-    {
-     "available": "2026-08-27",
-     "amount_usd": null,
-     "as_of": "2026-08-27",
-     "amount_qualifier": "listed by the issuer; no amount per chain",
-     "source_title": "KPMG examination report on the USD1 Reserve Report, July 2026",
      "grade": "attested"
     }
    ]
@@ -7031,6 +7172,64 @@
      "grade": "announced"
     }
    ]
+  },
+  {
+   "id": "f-usd1-on-aptos",
+   "payer": "usd1",
+   "payee": "aptos",
+   "type": "settles",
+   "status": "cash_moved",
+   "amount_usd": null,
+   "amount_qualifier": "listed by the issuer; no amount per chain",
+   "date": "2026-11-24",
+   "available": "2026-11-24",
+   "as_of": "2026-11-24",
+   "grade": "attested",
+   "definition": "The issuer lists this chain and publishes no separate amount for it.",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0",
+   "level": "entity",
+   "title": "USD1 on Aptos",
+   "label": "On Aptos",
+   "history": [
+    {
+     "available": "2026-11-24",
+     "amount_usd": null,
+     "as_of": "2026-11-24",
+     "amount_qualifier": "listed by the issuer; no amount per chain",
+     "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+     "grade": "attested"
+    }
+   ]
+  },
+  {
+   "id": "f-usd1-on-canton",
+   "payer": "usd1",
+   "payee": "canton",
+   "type": "settles",
+   "status": "cash_moved",
+   "amount_usd": null,
+   "amount_qualifier": "listed by the issuer; no amount per chain",
+   "date": "2026-11-24",
+   "available": "2026-11-24",
+   "as_of": "2026-11-24",
+   "grade": "attested",
+   "definition": "The issuer lists this chain and publishes no separate amount for it.",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0",
+   "level": "entity",
+   "title": "USD1 on Canton",
+   "label": "On Canton",
+   "history": [
+    {
+     "available": "2026-11-24",
+     "amount_usd": null,
+     "as_of": "2026-11-24",
+     "amount_qualifier": "listed by the issuer; no amount per chain",
+     "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+     "grade": "attested"
+    }
+   ]
   }
  ],
  "observations": [
@@ -7182,12 +7381,12 @@
    "source_title": "Explorer page, Aptos: BUIDL contract"
   },
   {
-   "id": "o-buidl-aptos-2026-12-20",
+   "id": "o-buidl-aptos-2026-12-21",
    "subject": "buidl",
    "metric": "supply_aptos",
    "chain": "aptos",
    "period_start": null,
-   "period_end": "2026-12-20",
+   "period_end": "2026-12-21",
    "value_usd": 59677456,
    "basis": "total supply",
    "method": "Public RPC (fullnode.mainnet.aptoslabs.com), read by the collector",
@@ -7196,9 +7395,9 @@
    "grade": "onchain",
    "accn": "Public RPC (fullnode.mainnet.aptoslabs.com), read by the collector",
    "form": null,
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
-   "definition": "Total supply. 59677455.910000 tokens at ledger version 8579143860, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-aptos.json, fetched 2026-12-20T06:56:54+00:00.",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
+   "definition": "Total supply. 59677455.910000 tokens at ledger version 8592377645, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-aptos.json, fetched 2026-12-21T07:44:22+00:00.",
    "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
    "source_title": "Explorer page, Aptos: BUIDL contract"
   },
@@ -7224,12 +7423,12 @@
    "source_title": "Explorer page, Arbitrum: BUIDL contract"
   },
   {
-   "id": "o-buidl-arbitrum-2026-12-20",
+   "id": "o-buidl-arbitrum-2026-12-21",
    "subject": "buidl",
    "metric": "supply_arbitrum",
    "chain": "arbitrum",
    "period_start": null,
-   "period_end": "2026-12-20",
+   "period_end": "2026-12-21",
    "value_usd": 12677029,
    "basis": "total supply",
    "method": "Public RPC (arb1.arbitrum.io), read by the collector",
@@ -7238,9 +7437,9 @@
    "grade": "onchain",
    "accn": "Public RPC (arb1.arbitrum.io), read by the collector",
    "form": null,
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
-   "definition": "Total supply. 12677029.380000 tokens at block 534996905, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-arbitrum.json, fetched 2026-12-20T06:56:51+00:00.",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
+   "definition": "Total supply. 12677029.380000 tokens at block 535298549, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-arbitrum.json, fetched 2026-12-21T07:44:19+00:00.",
    "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
    "source_title": "Explorer page, Arbitrum: BUIDL contract"
   },
@@ -7287,12 +7486,12 @@
    "source_title": "Explorer page, Avalanche C-Chain: BUIDL contract"
   },
   {
-   "id": "o-buidl-avalanche-2026-12-20",
+   "id": "o-buidl-avalanche-2026-12-21",
    "subject": "buidl",
    "metric": "supply_avalanche",
    "chain": "avalanche",
    "period_start": null,
-   "period_end": "2026-12-20",
+   "period_end": "2026-12-21",
    "value_usd": 319504867,
    "basis": "total supply",
    "method": "Public RPC (api.avax.network), read by the collector",
@@ -7301,9 +7500,9 @@
    "grade": "onchain",
    "accn": "Public RPC (api.avax.network), read by the collector",
    "form": null,
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
-   "definition": "Total supply. 319504867.480000 tokens at block 103608402, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-avalanche.json, fetched 2026-12-20T06:56:53+00:00.",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
+   "definition": "Total supply. 319504867.480000 tokens at block 103691577, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-avalanche.json, fetched 2026-12-21T07:44:21+00:00.",
    "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F",
    "source_title": "Explorer page, Avalanche C-Chain: BUIDL contract"
   },
@@ -7329,12 +7528,12 @@
    "source_title": "Blockscout, Ethereum: BUIDL contract"
   },
   {
-   "id": "o-buidl-ethereum-2026-12-20",
+   "id": "o-buidl-ethereum-2026-12-21",
    "subject": "buidl",
    "metric": "supply_ethereum",
    "chain": "ethereum",
    "period_start": null,
-   "period_end": "2026-12-20",
+   "period_end": "2026-12-21",
    "value_usd": 160568860,
    "basis": "total supply",
    "method": "Public RPC (ethereum-rpc.publicnode.com), read by the collector",
@@ -7343,9 +7542,9 @@
    "grade": "onchain",
    "accn": "Public RPC (ethereum-rpc.publicnode.com), read by the collector",
    "form": null,
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
-   "definition": "Total supply. 160568860.077549 tokens at block 26669937, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-ethereum-rpc.json, fetched 2026-12-20T06:56:50+00:00.",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
+   "definition": "Total supply. 160568860.077549 tokens at block 26677344, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-ethereum-rpc.json, fetched 2026-12-21T07:44:18+00:00.",
    "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc",
    "source_title": "Explorer page, Ethereum: BUIDL contract"
   },
@@ -7371,12 +7570,12 @@
    "source_title": "Explorer page, OP Mainnet: BUIDL contract"
   },
   {
-   "id": "o-buidl-optimism-2026-12-20",
+   "id": "o-buidl-optimism-2026-12-21",
    "subject": "buidl",
    "metric": "supply_optimism",
    "chain": "optimism",
    "period_start": null,
-   "period_end": "2026-12-20",
+   "period_end": "2026-12-21",
    "value_usd": 26673466,
    "basis": "total supply",
    "method": "Public RPC (mainnet.optimism.io), read by the collector",
@@ -7385,9 +7584,9 @@
    "grade": "onchain",
    "accn": "Public RPC (mainnet.optimism.io), read by the collector",
    "form": null,
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
-   "definition": "Total supply. 26673465.940000 tokens at block 161075517, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-optimism.json, fetched 2026-12-20T06:56:51+00:00.",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
+   "definition": "Total supply. 26673465.940000 tokens at block 161120141, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-optimism.json, fetched 2026-12-21T07:44:20+00:00.",
    "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
    "source_title": "Explorer page, OP Mainnet: BUIDL contract"
   },
@@ -7455,12 +7654,12 @@
    "source_title": "Explorer page, Polygon PoS: BUIDL contract"
   },
   {
-   "id": "o-buidl-polygon-2026-12-20",
+   "id": "o-buidl-polygon-2026-12-21",
    "subject": "buidl",
    "metric": "supply_polygon",
    "chain": "polygon",
    "period_start": null,
-   "period_end": "2026-12-20",
+   "period_end": "2026-12-21",
    "value_usd": 12831560,
    "basis": "total supply",
    "method": "Public RPC (polygon-bor-rpc.publicnode.com), read by the collector",
@@ -7469,9 +7668,9 @@
    "grade": "onchain",
    "accn": "Public RPC (polygon-bor-rpc.publicnode.com), read by the collector",
    "form": null,
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
-   "definition": "Total supply. 12831559.790000 tokens at block 99362858, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-polygon.json, fetched 2026-12-20T06:56:52+00:00.",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
+   "definition": "Total supply. 12831559.790000 tokens at block 99422357, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-polygon.json, fetched 2026-12-21T07:44:21+00:00.",
    "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99",
    "source_title": "Explorer page, Polygon PoS: BUIDL contract"
   },
@@ -7497,12 +7696,12 @@
    "source_title": "Explorer page, Solana: BUIDL contract"
   },
   {
-   "id": "o-buidl-solana-2026-12-20",
+   "id": "o-buidl-solana-2026-12-21",
    "subject": "buidl",
    "metric": "supply_solana",
    "chain": "solana",
    "period_start": null,
-   "period_end": "2026-12-20",
+   "period_end": "2026-12-21",
    "value_usd": 365859990,
    "basis": "total supply",
    "method": "Public RPC (api.mainnet-beta.solana.com), read by the collector",
@@ -7511,9 +7710,9 @@
    "grade": "onchain",
    "accn": "Public RPC (api.mainnet-beta.solana.com), read by the collector",
    "form": null,
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
-   "definition": "Total supply. 365859989.800000 tokens at slot 483709465, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-solana.json, fetched 2026-12-20T06:56:55+00:00.",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
+   "definition": "Total supply. 365859989.800000 tokens at slot 484122033, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-solana.json, fetched 2026-12-21T07:44:23+00:00.",
    "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
    "source_title": "Explorer page, Solana: BUIDL contract"
   },
@@ -7707,12 +7906,12 @@
    "source_title": "Explorer page, Ethereum: JLTXX contract"
   },
   {
-   "id": "o-jltxx-ethereum-2026-12-20",
+   "id": "o-jltxx-ethereum-2026-12-21",
    "subject": "jltxx",
    "metric": "supply_ethereum",
    "chain": "ethereum",
    "period_start": null,
-   "period_end": "2026-12-20",
+   "period_end": "2026-12-21",
    "value_usd": 29602173,
    "basis": "total supply (token count)",
    "method": "Public RPC (ethereum-rpc.publicnode.com), read by the collector",
@@ -7721,9 +7920,9 @@
    "grade": "onchain",
    "accn": "Public RPC (ethereum-rpc.publicnode.com), read by the collector",
    "form": null,
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
-   "definition": "Total supply (token count). 29602173.12 tokens at block 26669937. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/jltxx-ethereum.json, fetched 2026-12-20T06:56:57+00:00.",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
+   "definition": "Total supply (token count). 29602173.12 tokens at block 26677344. A token count; the value per token was not read. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/jltxx-ethereum.json, fetched 2026-12-21T07:44:25+00:00.",
    "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8",
    "source_title": "Explorer page, Ethereum: JLTXX contract"
   },
@@ -7749,12 +7948,12 @@
    "source_title": "Explorer page, Solana: JLTXX contract"
   },
   {
-   "id": "o-jltxx-solana-2026-12-20",
+   "id": "o-jltxx-solana-2026-12-21",
    "subject": "jltxx",
    "metric": "supply_solana",
    "chain": "solana",
    "period_start": null,
-   "period_end": "2026-12-20",
+   "period_end": "2026-12-21",
    "value_usd": 678962649,
    "basis": "total supply (token count)",
    "method": "Public RPC (api.mainnet-beta.solana.com), read by the collector",
@@ -7763,9 +7962,9 @@
    "grade": "onchain",
    "accn": "Public RPC (api.mainnet-beta.solana.com), read by the collector",
    "form": null,
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
-   "definition": "Total supply (token count). 678962648.65 tokens at slot 483709470. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/jltxx-solana.json, fetched 2026-12-20T06:56:56+00:00.",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
+   "definition": "Total supply (token count). 678962648.65 tokens at slot 484122038. A token count; the value per token was not read. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/jltxx-solana.json, fetched 2026-12-21T07:44:25+00:00.",
    "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
    "source_title": "Explorer page, Solana: JLTXX contract"
   },
@@ -7875,12 +8074,12 @@
    "source_title": "Explorer page, Solana: MONY contract"
   },
   {
-   "id": "o-mony-solana-2026-12-20",
+   "id": "o-mony-solana-2026-12-21",
    "subject": "mony",
    "metric": "supply_solana",
    "chain": "solana",
    "period_start": null,
-   "period_end": "2026-12-20",
+   "period_end": "2026-12-21",
    "value_usd": 6,
    "basis": "total supply (token count)",
    "method": "Public RPC (api.mainnet-beta.solana.com), read by the collector",
@@ -7889,9 +8088,9 @@
    "grade": "onchain",
    "accn": "Public RPC (api.mainnet-beta.solana.com), read by the collector",
    "form": null,
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
-   "definition": "Total supply (token count). 6.0000 tokens at slot 483709468. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/mony-solana.json, fetched 2026-12-20T06:56:55+00:00.",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
+   "definition": "Total supply (token count). 6.0000 tokens at slot 484122036. A token count; the value per token was not read. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/mony-solana.json, fetched 2026-12-21T07:44:24+00:00.",
    "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
    "source_title": "Explorer page, Solana: MONY contract"
   },
@@ -8421,12 +8620,12 @@
    "source_title": "XRPSCAN API, the XRP Ledger: RLUSD contract"
   },
   {
-   "id": "o-rlusd-xrpl-2026-12-20",
+   "id": "o-rlusd-xrpl-2026-12-21",
    "subject": "rlusd",
    "metric": "supply_xrpl",
    "chain": "xrpl",
    "period_start": null,
-   "period_end": "2026-12-20",
+   "period_end": "2026-12-21",
    "value_usd": 731016155,
    "basis": "total supply",
    "method": "XRPSCAN API",
@@ -8435,9 +8634,9 @@
    "grade": "onchain",
    "accn": "XRPSCAN API",
    "form": null,
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
-   "definition": "Total supply. 731016154.9915377 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/rlusd-xrpl.json, fetched 2026-12-20T06:56:49+00:00.",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
+   "definition": "Total supply. 731016154.6915462 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/rlusd-xrpl.json, fetched 2026-12-21T07:44:17+00:00.",
    "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations",
    "source_title": "XRPSCAN API, the XRP Ledger: RLUSD contract"
   },
@@ -8484,6 +8683,48 @@
    "source_title": "KPMG examination report on the USD1 Reserve Report, July 2026"
   },
   {
+   "id": "o-usd1-all-2026-10-13",
+   "subject": "usd1",
+   "metric": "outstanding",
+   "chain": "all",
+   "period_start": null,
+   "period_end": "2026-10-13",
+   "value_usd": 4195799063,
+   "basis": "redeemable tokens outstanding",
+   "method": "KPMG examination",
+   "derived": false,
+   "derivation": null,
+   "grade": "attested",
+   "accn": "KPMG examination",
+   "form": null,
+   "available": "2026-11-24",
+   "as_of": "2026-11-24",
+   "definition": "Redeemable tokens outstanding. At 11:59 PM UTC.",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026"
+  },
+  {
+   "id": "o-usd1-all-2026-10-31",
+   "subject": "usd1",
+   "metric": "outstanding",
+   "chain": "all",
+   "period_start": null,
+   "period_end": "2026-10-31",
+   "value_usd": 3846837649,
+   "basis": "redeemable tokens outstanding",
+   "method": "KPMG examination",
+   "derived": false,
+   "derivation": null,
+   "grade": "attested",
+   "accn": "KPMG examination",
+   "form": null,
+   "available": "2026-11-24",
+   "as_of": "2026-11-24",
+   "definition": "Redeemable tokens outstanding. At 11:59 PM UTC: 3,874,661,689 minted less 27,824,040 temporarily access-restricted tokens.",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026"
+  },
+  {
    "id": "o-usd1-bnb-2026-07-31",
    "subject": "usd1",
    "metric": "supply_bnb",
@@ -8503,6 +8744,27 @@
    "definition": "Redeemable tokens outstanding.",
    "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_July_2026.pdf?version=0",
    "source_title": "KPMG examination report on the USD1 Reserve Report, July 2026"
+  },
+  {
+   "id": "o-usd1-bnb-2026-10-31",
+   "subject": "usd1",
+   "metric": "supply_bnb",
+   "chain": "bnb",
+   "period_start": null,
+   "period_end": "2026-10-31",
+   "value_usd": 1164703240,
+   "basis": "redeemable tokens outstanding",
+   "method": "KPMG examination",
+   "derived": false,
+   "derivation": null,
+   "grade": "attested",
+   "accn": "KPMG examination",
+   "form": null,
+   "available": "2026-11-24",
+   "as_of": "2026-11-24",
+   "definition": "Redeemable tokens outstanding.",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026"
   },
   {
    "id": "o-usd1-ethereum-2026-07-31",
@@ -8526,6 +8788,27 @@
    "source_title": "KPMG examination report on the USD1 Reserve Report, July 2026"
   },
   {
+   "id": "o-usd1-ethereum-2026-10-31",
+   "subject": "usd1",
+   "metric": "supply_ethereum",
+   "chain": "ethereum",
+   "period_start": null,
+   "period_end": "2026-10-31",
+   "value_usd": 1267454030,
+   "basis": "redeemable tokens outstanding",
+   "method": "KPMG examination",
+   "derived": false,
+   "derivation": null,
+   "grade": "attested",
+   "accn": "KPMG examination",
+   "form": null,
+   "available": "2026-11-24",
+   "as_of": "2026-11-24",
+   "definition": "Redeemable tokens outstanding. After 27,824,040 temporarily access-restricted tokens.",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026"
+  },
+  {
    "id": "o-usd1-other-2026-07-31",
    "subject": "usd1",
    "metric": "supply_other",
@@ -8545,6 +8828,48 @@
    "definition": "Redeemable tokens outstanding. Tron, Solana, Aptos and Tempo combined.",
    "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_July_2026.pdf?version=0",
    "source_title": "KPMG examination report on the USD1 Reserve Report, July 2026"
+  },
+  {
+   "id": "o-usd1-other-2026-10-31",
+   "subject": "usd1",
+   "metric": "supply_other",
+   "chain": "other",
+   "period_start": null,
+   "period_end": "2026-10-31",
+   "value_usd": 29555536,
+   "basis": "redeemable tokens outstanding",
+   "method": "KPMG examination",
+   "derived": false,
+   "derivation": null,
+   "grade": "attested",
+   "accn": "KPMG examination",
+   "form": null,
+   "available": "2026-11-24",
+   "as_of": "2026-11-24",
+   "definition": "Redeemable tokens outstanding. The report's 'Other' column: Tron, Aptos, Tempo and Canton.",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026"
+  },
+  {
+   "id": "o-usd1-solana-2026-10-31",
+   "subject": "usd1",
+   "metric": "supply_solana",
+   "chain": "solana",
+   "period_start": null,
+   "period_end": "2026-10-31",
+   "value_usd": 1385124843,
+   "basis": "redeemable tokens outstanding",
+   "method": "KPMG examination",
+   "derived": false,
+   "derivation": null,
+   "grade": "attested",
+   "accn": "KPMG examination",
+   "form": null,
+   "available": "2026-11-24",
+   "as_of": "2026-11-24",
+   "definition": "Redeemable tokens outstanding.",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026"
   },
   {
    "id": "o-usdc-all-2026-09-04",
@@ -8587,6 +8912,48 @@
    "definition": "In circulation. USDC in circulation at 11:59 PM UTC: supply on approved chains of 75,866,964,179 less tokens allowed but not issued, access-denied tokens and pending burns.",
    "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20September%2026.pdf",
    "source_title": "Circle USDC examination report, September 2026"
+  },
+  {
+   "id": "o-usdc-all-2026-10-23",
+   "subject": "usdc",
+   "metric": "outstanding",
+   "chain": "all",
+   "period_start": null,
+   "period_end": "2026-10-23",
+   "value_usd": 71551284560,
+   "basis": "in circulation",
+   "method": "accountant's examination",
+   "derived": false,
+   "derivation": null,
+   "grade": "attested",
+   "accn": "accountant's examination",
+   "form": null,
+   "available": "2026-11-25",
+   "as_of": "2026-11-25",
+   "definition": "In circulation. USDC in circulation at 11:59 PM UTC.",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+   "source_title": "Circle USDC examination report, October 2026"
+  },
+  {
+   "id": "o-usdc-all-2026-10-30",
+   "subject": "usdc",
+   "metric": "outstanding",
+   "chain": "all",
+   "period_start": null,
+   "period_end": "2026-10-30",
+   "value_usd": 70453807800,
+   "basis": "in circulation",
+   "method": "accountant's examination",
+   "derived": false,
+   "derivation": null,
+   "grade": "attested",
+   "accn": "accountant's examination",
+   "form": null,
+   "available": "2026-11-25",
+   "as_of": "2026-11-25",
+   "definition": "In circulation. USDC in circulation at 11:59 PM UTC: supply on approved chains of 73,525,235,142 less tokens allowed but not issued, access-denied tokens and pending burns.",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+   "source_title": "Circle USDC examination report, October 2026"
   },
   {
    "id": "o-usdc-ethereum-2026-11-30",
@@ -8862,6 +9229,27 @@
    "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Jul 2026"
   },
   {
+   "id": "o-usdgo-all-2026-08-31",
+   "subject": "usdgo",
+   "metric": "outstanding",
+   "chain": "all",
+   "period_start": null,
+   "period_end": "2026-08-31",
+   "value_usd": 1244426424,
+   "basis": "redeemable tokens outstanding",
+   "method": "accountant's examination",
+   "derived": false,
+   "derivation": null,
+   "grade": "attested",
+   "accn": "accountant's examination",
+   "form": null,
+   "available": "2026-09-28",
+   "as_of": "2026-09-28",
+   "definition": "Redeemable tokens outstanding. At 11:59:59 PM UTC.",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026"
+  },
+  {
    "id": "o-usdgo-solana-2026-07-31",
    "subject": "usdgo",
    "metric": "supply_solana",
@@ -8881,6 +9269,27 @@
    "definition": "Redeemable tokens outstanding. All redeemable tokens are on Solana; the report also lists a Morph contract with a nil balance.",
    "source_url": "https://learn.anchorage.com/07.31.26_USDGO-Stablecoin-Attestation-Report-signed.pdf",
    "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Jul 2026"
+  },
+  {
+   "id": "o-usdgo-solana-2026-08-31",
+   "subject": "usdgo",
+   "metric": "supply_solana",
+   "chain": "solana",
+   "period_start": null,
+   "period_end": "2026-08-31",
+   "value_usd": 1244426424,
+   "basis": "redeemable tokens outstanding",
+   "method": "accountant's examination",
+   "derived": false,
+   "derivation": null,
+   "grade": "attested",
+   "accn": "accountant's examination",
+   "form": null,
+   "available": "2026-09-28",
+   "as_of": "2026-09-28",
+   "definition": "Redeemable tokens outstanding. All redeemable tokens are on Solana; the report also lists a Morph contract with a nil balance.",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026"
   },
   {
    "id": "o-usds-ethereum-2026-11-19",
@@ -9030,12 +9439,12 @@
    "source_title": "Tronscan API, Tron: USDT contract"
   },
   {
-   "id": "o-usdt-tron-2026-12-20",
+   "id": "o-usdt-tron-2026-12-21",
    "subject": "usdt",
    "metric": "supply_tron",
    "chain": "tron",
    "period_start": null,
-   "period_end": "2026-12-20",
+   "period_end": "2026-12-21",
    "value_usd": 91195324349,
    "basis": "total supply",
    "method": "Tronscan API",
@@ -9044,9 +9453,9 @@
    "grade": "onchain",
    "accn": "Tronscan API",
    "form": null,
-   "available": "2026-12-20",
-   "as_of": "2026-12-20",
-   "definition": "Total supply. 91195324348.561735 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/usdt-tron.json, fetched 2026-12-20T06:56:49+00:00.",
+   "available": "2026-12-21",
+   "as_of": "2026-12-21",
+   "definition": "Total supply. 91195324348.561735 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/usdt-tron.json, fetched 2026-12-21T07:44:16+00:00.",
    "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
    "source_title": "Tronscan API, Tron: USDT contract"
   },
@@ -9548,6 +9957,21 @@
    "grade": "filed",
    "source_title": "SEC Divisions of Corporation Finance, Investment Management and Trading and Markets, Statement on Tokenized Securities, 28 Jan 2026",
    "source_url": "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities"
+  },
+  {
+   "id": "e-d-kraken-backed-r2026-02-03",
+   "date": "2026-02-03",
+   "entities": [
+    "kraken",
+    "backed"
+   ],
+   "flow": "d-kraken-backed",
+   "level": "map",
+   "title": "Kraken closes its purchase of Backed",
+   "detail": "Kraken says that in January 2026 Payward closed the acquisition of Backed. No price is given.",
+   "grade": "announced",
+   "source_title": "Kraken blog, 2025 full-year financial highlights, 3 Feb 2026",
+   "source_url": "https://blog.kraken.com/news/kraken-2025-financials"
   },
   {
    "id": "e-d-ice-okx",
@@ -10195,6 +10619,81 @@
    "grade": "filed",
    "source_title": "ECB press release, Eurosystem brings central bank money to tokenised finance, 21 Sep 2026",
    "source_url": "https://ecb.europa.eu/press/pr/date/2026/html/ecb.pr260921~e754847a7b.en.html"
+  },
+  {
+   "id": "e-h-usdgo-buidl-r2026-09-28",
+   "date": "2026-09-28",
+   "entities": [
+    "usdgo",
+    "buidl"
+   ],
+   "flow": "h-usdgo-buidl",
+   "level": "map",
+   "title": "USDGO reserves in BUIDL: $462.5M at 31 Aug 2026",
+   "detail": "BUIDL at fair value of $462,545,429 out of $1,248,950,562 of reserves at 31 Aug 2026, held on Solana.",
+   "grade": "attested",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf"
+  },
+  {
+   "id": "e-h-usdgo-jltxx-r2026-09-28",
+   "date": "2026-09-28",
+   "entities": [
+    "usdgo",
+    "jltxx"
+   ],
+   "flow": "h-usdgo-jltxx",
+   "level": "map",
+   "title": "USDGO holds $674.3M of money fund CUSIP 46655R119 at 31 Aug 2026",
+   "detail": "The money market fund schedule lists CUSIP 46655R119 at $674,279,453 and CUSIP 38151N205 at $99,693,768, together $773,973,221, at 31 Aug 2026.",
+   "grade": "attested",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf"
+  },
+  {
+   "id": "e-m-usdgo-res-2026-08",
+   "date": "2026-09-28",
+   "entities": [
+    "usdgo"
+   ],
+   "flow": null,
+   "metric": "m-usdgo-res-2026-08",
+   "level": "entity",
+   "title": "USDGO reserve assets: $1.25B as of 2026-08-31",
+   "detail": "Reserve assets: $773,973,221 money market funds (CUSIPs 38151N205 and 46655R119), $462,545,429 BUIDL, $12,431,912 cash.",
+   "grade": "attested",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf"
+  },
+  {
+   "id": "e-o-usdgo-all-2026-08-31",
+   "date": "2026-09-28",
+   "entities": [
+    "usdgo"
+   ],
+   "flow": null,
+   "observation": "o-usdgo-all-2026-08-31",
+   "level": "map",
+   "title": "USDGO: $1.24B redeemable tokens outstanding at 2026-08-31 (+12% vs prior reading)",
+   "detail": "Redeemable tokens outstanding. At 11:59:59 PM UTC.",
+   "grade": "attested",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf"
+  },
+  {
+   "id": "e-o-usdgo-solana-2026-08-31",
+   "date": "2026-09-28",
+   "entities": [
+    "usdgo"
+   ],
+   "flow": null,
+   "observation": "o-usdgo-solana-2026-08-31",
+   "level": "entity",
+   "title": "USDGO on Solana: $1.24B redeemable tokens outstanding at 2026-08-31 (+12% vs prior reading)",
+   "detail": "Redeemable tokens outstanding. All redeemable tokens are on Solana; the report also lists a Morph contract with a nil balance.",
+   "grade": "attested",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf"
   },
   {
    "id": "e-fed-prop",
@@ -11232,6 +11731,21 @@
    "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY"
   },
   {
+   "id": "e-m-usd1-res-2026-10",
+   "date": "2026-11-24",
+   "entities": [
+    "usd1"
+   ],
+   "flow": null,
+   "metric": "m-usd1-res-2026-10",
+   "level": "entity",
+   "title": "USD1 reserve assets: $3.88B as of 2026-10-31",
+   "detail": "Redemption assets: $2,793,848,658 in a government money market fund (CUSIP 31607A703) and $1,081,267,410 in demand deposit accounts. No bank or fund manager is named.",
+   "grade": "attested",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0"
+  },
+  {
    "id": "e-o-mony-solana-2026-11-24",
    "date": "2026-11-24",
    "entities": [
@@ -11245,6 +11759,156 @@
    "grade": "onchain",
    "source_title": "Explorer page, Solana: MONY contract",
    "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY"
+  },
+  {
+   "id": "e-o-usd1-all-2026-10-13",
+   "date": "2026-11-24",
+   "entities": [
+    "usd1"
+   ],
+   "flow": null,
+   "observation": "o-usd1-all-2026-10-13",
+   "level": "entity",
+   "title": "USD1: $4.20B redeemable tokens outstanding at 2026-10-13 (+5% vs prior reading)",
+   "detail": "Redeemable tokens outstanding. At 11:59 PM UTC.",
+   "grade": "attested",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0"
+  },
+  {
+   "id": "e-o-usd1-all-2026-10-31",
+   "date": "2026-11-24",
+   "entities": [
+    "usd1"
+   ],
+   "flow": null,
+   "observation": "o-usd1-all-2026-10-31",
+   "level": "entity",
+   "title": "USD1: $3.85B redeemable tokens outstanding at 2026-10-31 (-8% vs prior reading)",
+   "detail": "Redeemable tokens outstanding. At 11:59 PM UTC: 3,874,661,689 minted less 27,824,040 temporarily access-restricted tokens.",
+   "grade": "attested",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0"
+  },
+  {
+   "id": "e-o-usd1-bnb-2026-10-31",
+   "date": "2026-11-24",
+   "entities": [
+    "usd1"
+   ],
+   "flow": null,
+   "observation": "o-usd1-bnb-2026-10-31",
+   "level": "entity",
+   "title": "USD1 on BNB Smart Chain: $1.16B redeemable tokens outstanding at 2026-10-31 (-17% vs prior reading)",
+   "detail": "Redeemable tokens outstanding.",
+   "grade": "attested",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0"
+  },
+  {
+   "id": "e-o-usd1-ethereum-2026-10-31",
+   "date": "2026-11-24",
+   "entities": [
+    "usd1"
+   ],
+   "flow": null,
+   "observation": "o-usd1-ethereum-2026-10-31",
+   "level": "entity",
+   "title": "USD1 on Ethereum: $1.27B redeemable tokens outstanding at 2026-10-31 (-18% vs prior reading)",
+   "detail": "Redeemable tokens outstanding. After 27,824,040 temporarily access-restricted tokens.",
+   "grade": "attested",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0"
+  },
+  {
+   "id": "e-o-usd1-other-2026-10-31",
+   "date": "2026-11-24",
+   "entities": [
+    "usd1"
+   ],
+   "flow": null,
+   "observation": "o-usd1-other-2026-10-31",
+   "level": "entity",
+   "title": "USD1 on other: $29.6M redeemable tokens outstanding at 2026-10-31 (-97% vs prior reading)",
+   "detail": "Redeemable tokens outstanding. The report's 'Other' column: Tron, Aptos, Tempo and Canton.",
+   "grade": "attested",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0"
+  },
+  {
+   "id": "e-o-usd1-solana-2026-10-31",
+   "date": "2026-11-24",
+   "entities": [
+    "usd1"
+   ],
+   "flow": null,
+   "observation": "o-usd1-solana-2026-10-31",
+   "level": "entity",
+   "title": "USD1 on Solana: $1.39B redeemable tokens outstanding at 2026-10-31",
+   "detail": "Redeemable tokens outstanding.",
+   "grade": "attested",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0"
+  },
+  {
+   "id": "e-h-usdc-crf-r2026-11-25",
+   "date": "2026-11-25",
+   "entities": [
+    "usdc",
+    "crf"
+   ],
+   "flow": "h-usdc-crf",
+   "level": "map",
+   "title": "USDC reserves in the Circle Reserve Fund: $58.97B at 30 Oct 2026",
+   "detail": "Total Circle Reserve Fund assets of $58,967,656,236 out of $70,531,865,375 of reserves at 30 Oct 2026.",
+   "grade": "attested",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf"
+  },
+  {
+   "id": "e-m-usdc-res-2026-10",
+   "date": "2026-11-25",
+   "entities": [
+    "usdc"
+   ],
+   "flow": null,
+   "metric": "m-usdc-res-2026-10",
+   "level": "entity",
+   "title": "USDC reserve assets: $70.53B as of 2026-10-30",
+   "detail": "Fair value of USDC reserve assets. Circle Reserve Fund $58.97B: $25.40B Treasuries, $32.44B Treasury repo, $1.00B cash and $0.12B net amounts due to the fund. Outside the fund $11.56B: $10.63B cash at regulated financial institutions, $1.89B Treasuries, less $0.96B net amounts owed by Circle. No bank is named.",
+   "grade": "attested",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf"
+  },
+  {
+   "id": "e-o-usdc-all-2026-10-23",
+   "date": "2026-11-25",
+   "entities": [
+    "usdc"
+   ],
+   "flow": null,
+   "observation": "o-usdc-all-2026-10-23",
+   "level": "entity",
+   "title": "USDC: $71.55B in circulation at 2026-10-23 (-3% vs prior reading)",
+   "detail": "In circulation. USDC in circulation at 11:59 PM UTC.",
+   "grade": "attested",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf"
+  },
+  {
+   "id": "e-o-usdc-all-2026-10-30",
+   "date": "2026-11-25",
+   "entities": [
+    "usdc"
+   ],
+   "flow": null,
+   "observation": "o-usdc-all-2026-10-30",
+   "level": "entity",
+   "title": "USDC: $70.45B in circulation at 2026-10-30 (-2% vs prior reading)",
+   "detail": "In circulation. USDC in circulation at 11:59 PM UTC: supply on approved chains of 73,525,235,142 less tokens allowed but not issued, access-denied tokens and pending burns.",
+   "grade": "attested",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf"
   },
   {
    "id": "e-o-buidl-aptos-2026-11-30",
@@ -11667,6 +12331,23 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126029354/primary_doc.xml"
   },
   {
+   "id": "e-nasdaq-latitude",
+   "date": "2026-12-10",
+   "entities": [
+    "nasdaq",
+    "bny",
+    "kraken",
+    "canton"
+   ],
+   "flow": null,
+   "level": "map",
+   "title": "Nasdaq plans a trading venue for issuer-sponsored tokenized equities",
+   "detail": "Nasdaq announced plans for Latitude ATS, a venue for issuer-sponsored tokenized equities (Nasdaq Equity Tokens), operated by its subsidiary LeveL Markets. Launch is expected in Q2 2027, subject to regulatory approval. BNY and Payward are expected to serve as initial settlement counterparties. The three completed a proof of concept in a test environment on the Canton Network.",
+   "grade": "announced",
+   "source_title": "Nasdaq press release, Nasdaq to Launch Issuer-Centric Venue for Tokenized Equities, 10 Dec 2026",
+   "source_url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities"
+  },
+  {
    "id": "e-fdic-final",
    "date": "2026-12-14",
    "entities": [
@@ -11693,6 +12374,65 @@
    "grade": "filed",
    "source_title": "OCC News Release 2026-115, 14 Dec 2026",
    "source_url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html"
+  },
+  {
+   "id": "e-sec-wt-etf",
+   "date": "2026-12-15",
+   "entities": [
+    "sec",
+    "wisdomtree"
+   ],
+   "flow": null,
+   "level": "map",
+   "title": "SEC staff gives no-action relief for WisdomTree's proposed tokenized ETF",
+   "detail": "Staff of the Division of Investment Management said it would not recommend enforcement action in connection with the proposed operation of the WisdomTree 500 Digital ETF as an exchange-traded fund whose shares can be represented by a digital token on a supported blockchain. It is a staff position based on the facts in WisdomTree's letter, not a rule or a Commission approval, and it has no legal force or effect. The provisions and conditions are in the letter.",
+   "grade": "filed",
+   "source_title": "SEC Division of Investment Management, staff no-action letter, WisdomTree Digital Management, Inc., 15 Dec 2026",
+   "source_url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526"
+  },
+  {
+   "id": "e-coinbase-ishares",
+   "date": "2026-12-16",
+   "entities": [
+    "coinbase",
+    "base"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Coinbase adds tokens referencing 11 iShares ETFs on Base",
+   "detail": "Coinbase says eligible customers can trade 11 tokens on Base that reference iShares ETFs, each backed by an underlying ETF share held in trust with a regulated custodian. The tokens are separate products and not shares of the ETFs. Coinbase Tokenized Stocks are issued by Coinbase Onchain SPV, Ltd and are only available in eligible jurisdictions. No amount outstanding is given.",
+   "grade": "announced",
+   "source_title": "Coinbase blog, The Next Phase of Growth for Coinbase Tokenized Stocks on Base, 16 Dec 2026",
+   "source_url": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base"
+  },
+  {
+   "id": "e-d-bullish-equiniti",
+   "date": "2026-12-17",
+   "entities": [
+    "bullish",
+    "equiniti"
+   ],
+   "flow": "d-bullish-equiniti",
+   "level": "map",
+   "title": "Bullish is buying Equiniti for $4.2B",
+   "detail": "Bullish agreed in May 2026 to acquire Equiniti in a $4.2 billion transaction. On 17 Dec 2026 it said it had received all of the regulatory approvals required to close and expects to complete the acquisition on 6 Jan 2027, subject to customary closing conditions. Not closed.",
+   "grade": "announced",
+   "source_title": "Bullish press release, 17 Dec 2026 (Form 6-K, exhibit 99.1)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001872195/000143774926040089/ex_1059479.htm"
+  },
+  {
+   "id": "e-payward-xpo",
+   "date": "2026-12-17",
+   "entities": [
+    "kraken"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Payward launches xPO, for private companies to raise capital with tokens",
+   "detail": "xPO tokens give economic exposure to private company shares without direct share ownership, voting or governance rights, and are issued by Payward Digital Solutions Ltd. The first three offerings are expected to launch in January 2027, and Payward is targeting over $1 billion in aggregate through the initial round of sales. Not available in the US or to US persons.",
+   "grade": "announced",
+   "source_title": "Payward press release, Payward Launches xPO, 17 Dec 2026",
+   "source_url": "https://www.payward.com/press-release/payward-launches-xpo"
   },
   {
    "id": "e-sec-bd-prop",
@@ -11829,181 +12569,181 @@
    "source_url": "https://eth.blockscout.com/api/v2/tokens/0xdAC17F958D2ee523a2206206994597C13D831ec7"
   },
   {
-   "id": "e-o-buidl-aptos-2026-12-20",
-   "date": "2026-12-20",
+   "id": "e-o-buidl-aptos-2026-12-21",
+   "date": "2026-12-21",
    "entities": [
     "buidl"
    ],
    "flow": null,
-   "observation": "o-buidl-aptos-2026-12-20",
+   "observation": "o-buidl-aptos-2026-12-21",
    "level": "entity",
-   "title": "BUIDL on Aptos: $59.7M total supply at 2026-12-20 (+0% vs prior reading)",
-   "detail": "Total supply. 59677455.910000 tokens at ledger version 8579143860, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-aptos.json, fetched 2026-12-20T06:56:54+00:00.",
+   "title": "BUIDL on Aptos: $59.7M total supply at 2026-12-21 (+0% vs prior reading)",
+   "detail": "Total supply. 59677455.910000 tokens at ledger version 8592377645, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-aptos.json, fetched 2026-12-21T07:44:22+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Aptos: BUIDL contract",
    "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet"
   },
   {
-   "id": "e-o-buidl-arbitrum-2026-12-20",
-   "date": "2026-12-20",
+   "id": "e-o-buidl-arbitrum-2026-12-21",
+   "date": "2026-12-21",
    "entities": [
     "buidl"
    ],
    "flow": null,
-   "observation": "o-buidl-arbitrum-2026-12-20",
+   "observation": "o-buidl-arbitrum-2026-12-21",
    "level": "entity",
-   "title": "BUIDL on Arbitrum One: $12.7M total supply at 2026-12-20 (+0% vs prior reading)",
-   "detail": "Total supply. 12677029.380000 tokens at block 534996905, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-arbitrum.json, fetched 2026-12-20T06:56:51+00:00.",
+   "title": "BUIDL on Arbitrum One: $12.7M total supply at 2026-12-21 (+0% vs prior reading)",
+   "detail": "Total supply. 12677029.380000 tokens at block 535298549, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-arbitrum.json, fetched 2026-12-21T07:44:19+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Arbitrum: BUIDL contract",
    "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872"
   },
   {
-   "id": "e-o-buidl-avalanche-2026-12-20",
-   "date": "2026-12-20",
+   "id": "e-o-buidl-avalanche-2026-12-21",
+   "date": "2026-12-21",
    "entities": [
     "buidl"
    ],
    "flow": null,
-   "observation": "o-buidl-avalanche-2026-12-20",
+   "observation": "o-buidl-avalanche-2026-12-21",
    "level": "entity",
-   "title": "BUIDL on Avalanche: $319.5M total supply at 2026-12-20 (-11% vs prior reading)",
-   "detail": "Total supply. 319504867.480000 tokens at block 103608402, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-avalanche.json, fetched 2026-12-20T06:56:53+00:00.",
+   "title": "BUIDL on Avalanche: $319.5M total supply at 2026-12-21 (-11% vs prior reading)",
+   "detail": "Total supply. 319504867.480000 tokens at block 103691577, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-avalanche.json, fetched 2026-12-21T07:44:21+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Avalanche C-Chain: BUIDL contract",
    "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F"
   },
   {
-   "id": "e-o-buidl-ethereum-2026-12-20",
-   "date": "2026-12-20",
+   "id": "e-o-buidl-ethereum-2026-12-21",
+   "date": "2026-12-21",
    "entities": [
     "buidl"
    ],
    "flow": null,
-   "observation": "o-buidl-ethereum-2026-12-20",
+   "observation": "o-buidl-ethereum-2026-12-21",
    "level": "entity",
-   "title": "BUIDL on Ethereum: $160.6M total supply at 2026-12-20 (-4% vs prior reading)",
-   "detail": "Total supply. 160568860.077549 tokens at block 26669937, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-ethereum-rpc.json, fetched 2026-12-20T06:56:50+00:00.",
+   "title": "BUIDL on Ethereum: $160.6M total supply at 2026-12-21 (-4% vs prior reading)",
+   "detail": "Total supply. 160568860.077549 tokens at block 26677344, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-ethereum-rpc.json, fetched 2026-12-21T07:44:18+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Ethereum: BUIDL contract",
    "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc"
   },
   {
-   "id": "e-o-buidl-optimism-2026-12-20",
-   "date": "2026-12-20",
+   "id": "e-o-buidl-optimism-2026-12-21",
+   "date": "2026-12-21",
    "entities": [
     "buidl"
    ],
    "flow": null,
-   "observation": "o-buidl-optimism-2026-12-20",
+   "observation": "o-buidl-optimism-2026-12-21",
    "level": "entity",
-   "title": "BUIDL on OP Mainnet: $26.7M total supply at 2026-12-20 (+0% vs prior reading)",
-   "detail": "Total supply. 26673465.940000 tokens at block 161075517, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-optimism.json, fetched 2026-12-20T06:56:51+00:00.",
+   "title": "BUIDL on OP Mainnet: $26.7M total supply at 2026-12-21 (+0% vs prior reading)",
+   "detail": "Total supply. 26673465.940000 tokens at block 161120141, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-optimism.json, fetched 2026-12-21T07:44:20+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, OP Mainnet: BUIDL contract",
    "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5"
   },
   {
-   "id": "e-o-buidl-polygon-2026-12-20",
-   "date": "2026-12-20",
+   "id": "e-o-buidl-polygon-2026-12-21",
+   "date": "2026-12-21",
    "entities": [
     "buidl"
    ],
    "flow": null,
-   "observation": "o-buidl-polygon-2026-12-20",
+   "observation": "o-buidl-polygon-2026-12-21",
    "level": "entity",
-   "title": "BUIDL on Polygon PoS: $12.8M total supply at 2026-12-20 (+44% vs prior reading)",
-   "detail": "Total supply. 12831559.790000 tokens at block 99362858, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-polygon.json, fetched 2026-12-20T06:56:52+00:00.",
+   "title": "BUIDL on Polygon PoS: $12.8M total supply at 2026-12-21 (+44% vs prior reading)",
+   "detail": "Total supply. 12831559.790000 tokens at block 99422357, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-polygon.json, fetched 2026-12-21T07:44:21+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Polygon PoS: BUIDL contract",
    "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99"
   },
   {
-   "id": "e-o-buidl-solana-2026-12-20",
-   "date": "2026-12-20",
+   "id": "e-o-buidl-solana-2026-12-21",
+   "date": "2026-12-21",
    "entities": [
     "buidl"
    ],
    "flow": null,
-   "observation": "o-buidl-solana-2026-12-20",
+   "observation": "o-buidl-solana-2026-12-21",
    "level": "entity",
-   "title": "BUIDL on Solana: $365.9M total supply at 2026-12-20 (-4% vs prior reading)",
-   "detail": "Total supply. 365859989.800000 tokens at slot 483709465, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/buidl-solana.json, fetched 2026-12-20T06:56:55+00:00.",
+   "title": "BUIDL on Solana: $365.9M total supply at 2026-12-21 (-4% vs prior reading)",
+   "detail": "Total supply. 365859989.800000 tokens at slot 484122033, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/buidl-solana.json, fetched 2026-12-21T07:44:23+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Solana: BUIDL contract",
    "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr"
   },
   {
-   "id": "e-o-jltxx-ethereum-2026-12-20",
-   "date": "2026-12-20",
+   "id": "e-o-jltxx-ethereum-2026-12-21",
+   "date": "2026-12-21",
    "entities": [
     "jltxx"
    ],
    "flow": null,
-   "observation": "o-jltxx-ethereum-2026-12-20",
+   "observation": "o-jltxx-ethereum-2026-12-21",
    "level": "entity",
-   "title": "JLTXX on Ethereum: $29.6M total supply (token count) at 2026-12-20 (+0% vs prior reading)",
-   "detail": "Total supply (token count). 29602173.12 tokens at block 26669937. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/jltxx-ethereum.json, fetched 2026-12-20T06:56:57+00:00.",
+   "title": "JLTXX on Ethereum: $29.6M total supply (token count) at 2026-12-21 (+0% vs prior reading)",
+   "detail": "Total supply (token count). 29602173.12 tokens at block 26677344. A token count; the value per token was not read. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/jltxx-ethereum.json, fetched 2026-12-21T07:44:25+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Ethereum: JLTXX contract",
    "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8"
   },
   {
-   "id": "e-o-jltxx-solana-2026-12-20",
-   "date": "2026-12-20",
+   "id": "e-o-jltxx-solana-2026-12-21",
+   "date": "2026-12-21",
    "entities": [
     "jltxx"
    ],
    "flow": null,
-   "observation": "o-jltxx-solana-2026-12-20",
+   "observation": "o-jltxx-solana-2026-12-21",
    "level": "entity",
-   "title": "JLTXX on Solana: $679.0M total supply (token count) at 2026-12-20 (+0% vs prior reading)",
-   "detail": "Total supply (token count). 678962648.65 tokens at slot 483709470. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/jltxx-solana.json, fetched 2026-12-20T06:56:56+00:00.",
+   "title": "JLTXX on Solana: $679.0M total supply (token count) at 2026-12-21 (+0% vs prior reading)",
+   "detail": "Total supply (token count). 678962648.65 tokens at slot 484122038. A token count; the value per token was not read. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/jltxx-solana.json, fetched 2026-12-21T07:44:25+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Solana: JLTXX contract",
    "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz"
   },
   {
-   "id": "e-o-mony-solana-2026-12-20",
-   "date": "2026-12-20",
+   "id": "e-o-mony-solana-2026-12-21",
+   "date": "2026-12-21",
    "entities": [
     "mony"
    ],
    "flow": null,
-   "observation": "o-mony-solana-2026-12-20",
+   "observation": "o-mony-solana-2026-12-21",
    "level": "entity",
-   "title": "MONY on Solana: $0.0M total supply (token count) at 2026-12-20 (+0% vs prior reading)",
-   "detail": "Total supply (token count). 6.0000 tokens at slot 483709468. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/mony-solana.json, fetched 2026-12-20T06:56:55+00:00.",
+   "title": "MONY on Solana: $0.0M total supply (token count) at 2026-12-21 (+0% vs prior reading)",
+   "detail": "Total supply (token count). 6.0000 tokens at slot 484122036. A token count; the value per token was not read. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/mony-solana.json, fetched 2026-12-21T07:44:24+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Solana: MONY contract",
    "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY"
   },
   {
-   "id": "e-o-rlusd-xrpl-2026-12-20",
-   "date": "2026-12-20",
+   "id": "e-o-rlusd-xrpl-2026-12-21",
+   "date": "2026-12-21",
    "entities": [
     "rlusd"
    ],
    "flow": null,
-   "observation": "o-rlusd-xrpl-2026-12-20",
+   "observation": "o-rlusd-xrpl-2026-12-21",
    "level": "entity",
-   "title": "RLUSD on XRP Ledger: $731.0M total supply at 2026-12-20 (+23% vs prior reading)",
-   "detail": "Total supply. 731016154.9915377 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/rlusd-xrpl.json, fetched 2026-12-20T06:56:49+00:00.",
+   "title": "RLUSD on XRP Ledger: $731.0M total supply at 2026-12-21 (+23% vs prior reading)",
+   "detail": "Total supply. 731016154.6915462 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/rlusd-xrpl.json, fetched 2026-12-21T07:44:17+00:00.",
    "grade": "onchain",
    "source_title": "XRPSCAN API, the XRP Ledger: RLUSD contract",
    "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations"
   },
   {
-   "id": "e-o-usdt-tron-2026-12-20",
-   "date": "2026-12-20",
+   "id": "e-o-usdt-tron-2026-12-21",
+   "date": "2026-12-21",
    "entities": [
     "usdt"
    ],
    "flow": null,
-   "observation": "o-usdt-tron-2026-12-20",
+   "observation": "o-usdt-tron-2026-12-21",
    "level": "entity",
-   "title": "USDT on Tron: $91.20B total supply at 2026-12-20 (-3% vs prior reading)",
-   "detail": "Total supply. 91195324348.561735 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit 3c410b9), snapshots/2026-12-20/usdt-tron.json, fetched 2026-12-20T06:56:49+00:00.",
+   "title": "USDT on Tron: $91.20B total supply at 2026-12-21 (-3% vs prior reading)",
+   "detail": "Total supply. 91195324348.561735 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit dd768cb), snapshots/2026-12-21/usdt-tron.json, fetched 2026-12-21T07:44:16+00:00.",
    "grade": "onchain",
    "source_title": "Tronscan API, Tron: USDT contract",
    "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1"
@@ -12291,6 +13031,48 @@
    "definition": "Net assets of the series (netAssetOfSeries) in Form N-MFP3: portfolio securities at amortized cost, cash and other assets, less liabilities. One share class.",
    "source_title": "JPMorgan Trust IV, Form N-MFP3 for 30 Nov 2026 (JPMorgan OnChain Liquidity-Token Money Market Fund)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126029354/primary_doc.xml"
+  },
+  {
+   "id": "m-usdc-res-2026-10",
+   "entity": "usdc",
+   "metric": "reserve_assets",
+   "value": 70531865375,
+   "unit": "usd",
+   "qualifier": "",
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "definition": "Fair value of USDC reserve assets. Circle Reserve Fund $58.97B: $25.40B Treasuries, $32.44B Treasury repo, $1.00B cash and $0.12B net amounts due to the fund. Outside the fund $11.56B: $10.63B cash at regulated financial institutions, $1.89B Treasuries, less $0.96B net amounts owed by Circle. No bank is named.",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf"
+  },
+  {
+   "id": "m-usd1-res-2026-10",
+   "entity": "usd1",
+   "metric": "reserve_assets",
+   "value": 3875116068,
+   "unit": "usd",
+   "qualifier": "",
+   "as_of": "2026-10-31",
+   "available": "2026-11-24",
+   "grade": "attested",
+   "definition": "Redemption assets: $2,793,848,658 in a government money market fund (CUSIP 31607A703) and $1,081,267,410 in demand deposit accounts. No bank or fund manager is named.",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0"
+  },
+  {
+   "id": "m-usdgo-res-2026-08",
+   "entity": "usdgo",
+   "metric": "reserve_assets",
+   "value": 1248950562,
+   "unit": "usd",
+   "qualifier": "",
+   "as_of": "2026-08-31",
+   "available": "2026-09-28",
+   "grade": "attested",
+   "definition": "Reserve assets: $773,973,221 money market funds (CUSIPs 38151N205 and 46655R119), $462,545,429 BUIDL, $12,431,912 cash.",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf"
   }
  ],
  "coverage": [],
@@ -12332,9 +13114,9 @@
    "check": "chains_sum_to_total",
    "subject": "usd1",
    "metric": "outstanding",
-   "period_end": "2026-07-31",
-   "computed": 3996528668,
-   "stated": 3996528668,
+   "period_end": "2026-10-31",
+   "computed": 3846837649,
+   "stated": 3846837649,
    "abs_diff": 0,
    "pass": true
   },
@@ -12352,9 +13134,9 @@
    "check": "chains_sum_to_total",
    "subject": "usdgo",
    "metric": "outstanding",
-   "period_end": "2026-07-31",
-   "computed": 1112640495,
-   "stated": 1112640495,
+   "period_end": "2026-08-31",
+   "computed": 1244426424,
+   "stated": 1244426424,
    "abs_diff": 0,
    "pass": true
   },
@@ -12451,6 +13233,36 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/crcl-20260930.htm"
   },
   {
+   "check": "reserves_cover_tokens",
+   "subject": "usdc",
+   "metric": "outstanding",
+   "period_end": "2026-10-30",
+   "computed": 70531865375,
+   "stated": 70453807800,
+   "abs_diff": 78057575,
+   "pass": true
+  },
+  {
+   "check": "reserves_cover_tokens",
+   "subject": "usd1",
+   "metric": "outstanding",
+   "period_end": "2026-10-31",
+   "computed": 3875116068,
+   "stated": 3846837649,
+   "abs_diff": 28278419,
+   "pass": true
+  },
+  {
+   "check": "reserves_cover_tokens",
+   "subject": "usdgo",
+   "metric": "outstanding",
+   "period_end": "2026-08-31",
+   "computed": 1248950562,
+   "stated": 1244426424,
+   "abs_diff": 4524138,
+   "pass": true
+  },
+  {
    "check": "backing_sums_to_reserves",
    "subject": "benji",
    "metric": "reserve_assets",
@@ -12522,11 +13334,31 @@
   },
   {
    "check": "backing_sums_to_reserves",
+   "subject": "usd1",
+   "metric": "reserve_assets",
+   "period_end": "2026-10-31",
+   "computed": 3875116068,
+   "stated": 3875116068,
+   "abs_diff": 0,
+   "pass": true
+  },
+  {
+   "check": "backing_sums_to_reserves",
    "subject": "usdc",
    "metric": "reserve_assets",
    "period_end": "2026-09-30",
    "computed": 73956687701,
    "stated": 73956687701,
+   "abs_diff": 0,
+   "pass": true
+  },
+  {
+   "check": "backing_sums_to_reserves",
+   "subject": "usdc",
+   "metric": "reserve_assets",
+   "period_end": "2026-10-30",
+   "computed": 70531865375,
+   "stated": 70531865375,
    "abs_diff": 0,
    "pass": true
   },
@@ -12547,6 +13379,16 @@
    "period_end": "2026-07-31",
    "computed": 1116301304,
    "stated": 1116301304,
+   "abs_diff": 0,
+   "pass": true
+  },
+  {
+   "check": "backing_sums_to_reserves",
+   "subject": "usdgo",
+   "metric": "reserve_assets",
+   "period_end": "2026-08-31",
+   "computed": 1248950562,
+   "stated": 1248950562,
    "abs_diff": 0,
    "pass": true
   },
@@ -12748,13 +13590,30 @@
     "entity jpmorgan"
    ],
    "note": "The player's name is now 'J.P. Morgan' (was 'J.P. Morgan (Kinexys)'). Kinexys, its blockchain unit, stays in the note; the bank appears in Project Agor\u00e1's testing as JPMorgan Chase Bank, N.A."
+  },
+  {
+   "date": "2026-12-21",
+   "rows": [
+    "d-kraken-backed",
+    "entity backed"
+   ],
+   "note": "The deal was shown as signed, not closed. Kraken's 3 Feb 2026 post says it closed in January 2026. A revision now carries the close, the note on Backed says so, and the entry leaves pending_close."
+  },
+  {
+   "date": "2026-12-21",
+   "rows": [
+    "h-usdc-crf",
+    "h-usdgo-buidl",
+    "h-usdgo-jltxx"
+   ],
+   "note": "Amounts updated from newer reports (USDC at 30 Oct 2026, USDGO at 31 Aug 2026). The earlier figures stay in each row's definition."
   }
  ],
  "runs": [
   {
-   "id": "run-2026-12-20",
-   "as_of": "2026-12-20",
-   "rows": 549
+   "id": "run-2026-12-21",
+   "as_of": "2026-12-21",
+   "rows": 600
   }
  ],
  "watchlist": [
@@ -12850,7 +13709,7 @@
   },
   {
    "topic": "Overlap between tokens",
-   "note": "USDtb and USDGO hold $710M of BUIDL as reserves. BUIDL is now read on seven of its eight chains, but its total is still partial (BNB Chain is not read), so the overlap is shown and not netted."
+   "note": "USDtb and USDGO hold $860M of BUIDL as reserves (USDGO $462.5M at 31 Aug 2026, USDtb $397.7M at 31 Jul 2026). BUIDL is now read on seven of its eight chains, but its total is still partial (BNB Chain is not read), so the overlap is shown and not netted."
   },
   {
    "topic": "Regimes not yet on the ledger",
@@ -12945,10 +13804,6 @@
    "status": "not_disclosed"
   },
   {
-   "topic": "Kraken's purchase of Backed",
-   "note": "Kraken agreed to buy Backed Finance AG on 2 Dec 2025. Payward's July 2026 page says 8 of the 15 largest tokenized stocks are issued by Payward, which suggests the deal closed, but no closing notice has been read. The deal stays 'signed, not closed' and is listed in pending_close."
-  },
-  {
    "topic": "Securitize's tokenized stocks' size",
    "note": "Securitize publishes no total for Securitize Stocks or for tokenized SECZ, so both are shown without a balance. Press put tokenized SECZ at about $295M at launch (CryptoBriefing, carried by KuCoin): press, never counted."
   },
@@ -12975,11 +13830,11 @@
   },
   {
    "topic": "Issuer reports and pages due since 15 Nov 2026",
-   "note": "The 20 Dec 2026 catch-up read the chains, SEC filings and regulators' documents, and Circle's transparency page, which gives USDC in circulation of $67.99 billion as of 17 Dec 2026. That figure is not counted: tokenized money counts only chain, attested or filed balances, and an issuer-stated total newer than the attested one would leave USDC counted at its Ethereum supply alone. It could not reach the other issuers' own pages or the accountants' report files, so these stay at their last read date: attestations for USDC, PYUSD, PAXG, USDG, USDT and XAUT (30 Sep 2026) and for USD1, USDGO and USDtb (31 Jul 2026); issuer pages for OUSG, USDY, USTB, YLDS and RLUSD (read 8 to 13 Nov 2026), USYC (27 Oct; Circle's USYC page refused the automated read with its own lockout page), bStocks (29 Jul) and Ondo Stocks (15 Aug). USTB is valued at Superstate's 12 Nov 2026 net asset value. The next run that can open these pages reads them."
+   "note": "On 21 Dec 2026 three newer reports were read: USDC (30 Oct 2026), USD1 (31 Oct 2026) and USDGO (31 Aug 2026). The issuers' own transparency pages could not be opened by the unattended run (each read waits for an approval nobody is there to give), so these stay at their last read date: attestations for PYUSD, PAXG, USDG, USDT and XAUT (30 Sep 2026) and USDtb (31 Jul 2026); issuer pages for OUSG, USDY, USTB, YLDS and RLUSD (read 8 to 13 Nov 2026), USYC (27 Oct), bStocks (29 Jul) and Ondo Stocks (15 Aug). A newer PYUSD report exists as a file on framerusercontent.com but could not be opened. No link to a USDtb report after July or a USDGO report after August was found. On 20 Dec 2026 Circle's transparency page gave USDC in circulation of $67.99 billion as of 17 Dec 2026; that is issuer-stated and not counted, because tokenized money counts only chain, attested or filed balances. USTB is valued at Superstate's 12 Nov 2026 net asset value."
   },
   {
    "topic": "Collector days missing or partial",
-   "note": "The collector took no snapshot on 3 Dec 2026. On 20 Dec 2026 its Ethereum explorer reads failed for USDT, USDC, PYUSD, MONY, RLUSD, USDe, USDS, BUIDL and USTB. The latest chain reading is 19 Dec 2026 for the first seven; BUIDL on Ethereum was also read through a public RPC on 20 Dec; USTB is valued by hand and was not updated (see the issuer pages gap). The other chains were read on 20 Dec. Readings within a month replace each other unless the value moves 10% or more, so history between month-ends is not kept."
+   "note": "The collector took no snapshot on 3 Dec 2026. On 20 and 21 Dec 2026 its Ethereum explorer reads failed for USDT, USDC, PYUSD, MONY, RLUSD, USDe, USDS, BUIDL and USTB, and the daily run could not open the same explorer pages on 21 Dec. The latest chain reading is 19 Dec 2026 for the first seven; BUIDL on Ethereum is also read through a public RPC and is current to 21 Dec; USTB is valued by hand and was not updated (see the issuer pages gap). The other chains were read on 21 Dec. Readings within a month replace each other unless the value moves 10% or more, so history between month-ends is not kept."
   },
   {
    "topic": "FYOXX's reserve split by class",
@@ -13013,6 +13868,18 @@
   {
    "topic": "OCC trust-bank charters for firms not on the map",
    "note": "OCC corporate decisions 1391 (Bastion Platforms Trust Company, conversion, 18 Sep 2026), 1392 (Catena Trust Bank, 18 Sep 2026), 1393 (Agora National Trust Bank, 18 Sep 2026) and 1395 (PAYO Digital Bank, 20 Nov 2026) approve national trust banks whose proposed activities involve stablecoins. None of the four firms is on the map and none of the decisions gives a token size, so none is drawn."
+  },
+  {
+   "topic": "Coinbase Tokenized Stocks' size",
+   "note": "Coinbase's 16 Dec 2026 post gives a cumulative trading volume and no amount outstanding, so the product is an event and not a token on the map."
+  },
+  {
+   "topic": "Bank tokenised deposits: Lloyds and Wells Fargo",
+   "note": "Lloyds (release of 7 Dec 2026) launched a wallet for tokenised deposits and tokenised money market funds, first for select clients, on a public blockchain it does not name. Wells Fargo (release of 4 Aug 2026) plans tokenized deposits on a proprietary platform. Neither release gives an amount and neither bank is on the map, so neither is drawn."
+  },
+  {
+   "topic": "SEC staff relief for Equiniti's tokenization programme",
+   "note": "Press (The Block, 18 Dec 2026) reports an SEC staff no-action letter for Equiniti and Bullish on converting shares to tokens. The letter itself was not found on sec.gov, so there is no row; the acquisition is on the map from Bullish's own release."
   }
  ],
  "pending_close": [
@@ -13024,11 +13891,11 @@
    "close_evidence": "Circle 8-K or 10-Q reporting completion"
   },
   {
-   "flow": "d-kraken-backed",
-   "signed": "2025-12-02",
-   "expected": "not stated",
-   "conditions": "not stated in Payward's release",
-   "close_evidence": "A Payward or Kraken release, or a Kraken SEC filing, reporting completion"
+   "flow": "d-bullish-equiniti",
+   "signed": "2026-05 (day not given)",
+   "expected": "2027-01-06",
+   "conditions": "customary closing conditions; Bullish says all required regulatory approvals are in",
+   "close_evidence": "Bullish 6-K or release reporting completion"
   }
  ],
  "backing": [
@@ -14136,13 +15003,234 @@
    "source_title": "JPMorgan Trust IV, Form N-MFP3 for 30 Nov 2026 (JPMorgan OnChain Liquidity-Token Money Market Fund)",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1659326/000207169126029354/primary_doc.xml",
    "definition": "Liabilities: $35.2M owed, as printed in the report at 2026-11-30. Held at: Not named in the filing."
+  },
+  {
+   "id": "b-usdc-8",
+   "token": "usdc",
+   "asset_type": "tbills",
+   "component": "US Treasury securities in the Circle Reserve Fund",
+   "amount_usd": 25400521275,
+   "held_at": "crf",
+   "held_label": "Circle Reserve Fund",
+   "counterpart": null,
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "reserve_metric": "m-usdc-res-2026-10",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+   "definition": "US Treasury securities in the Circle Reserve Fund: $25.40B, as printed in the report at 2026-10-30. Held at: Circle Reserve Fund."
+  },
+  {
+   "id": "b-usdc-9",
+   "token": "usdc",
+   "asset_type": "repo",
+   "component": "US Treasury repurchase agreements in the Circle Reserve Fund",
+   "amount_usd": 32442000000,
+   "held_at": "crf",
+   "held_label": "Circle Reserve Fund",
+   "counterpart": null,
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "reserve_metric": "m-usdc-res-2026-10",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+   "definition": "US Treasury repurchase agreements in the Circle Reserve Fund: $32.44B, as printed in the report at 2026-10-30. Held at: Circle Reserve Fund."
+  },
+  {
+   "id": "b-usdc-10",
+   "token": "usdc",
+   "asset_type": "deposits",
+   "component": "Cash held in the Circle Reserve Fund",
+   "amount_usd": 1003464665,
+   "held_at": "crf",
+   "held_label": "Circle Reserve Fund",
+   "counterpart": null,
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "reserve_metric": "m-usdc-res-2026-10",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+   "definition": "Cash held in the Circle Reserve Fund: $1.00B, as printed in the report at 2026-10-30. Held at: Circle Reserve Fund."
+  },
+  {
+   "id": "b-usdc-11",
+   "token": "usdc",
+   "asset_type": "other",
+   "component": "Net amounts due to the Circle Reserve Fund, timing and settlement",
+   "amount_usd": 121670296,
+   "held_at": "crf",
+   "held_label": "Circle Reserve Fund",
+   "counterpart": null,
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "reserve_metric": "m-usdc-res-2026-10",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+   "definition": "Net amounts due to the Circle Reserve Fund, timing and settlement: $121.7M, as printed in the report at 2026-10-30. Held at: Circle Reserve Fund."
+  },
+  {
+   "id": "b-usdc-12",
+   "token": "usdc",
+   "asset_type": "tbills",
+   "component": "US Treasury securities held outside the fund",
+   "amount_usd": 1888539014,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": null,
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "reserve_metric": "m-usdc-res-2026-10",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+   "definition": "US Treasury securities held outside the fund: $1.89B, as printed in the report at 2026-10-30. Held at: Not named in the report."
+  },
+  {
+   "id": "b-usdc-13",
+   "token": "usdc",
+   "asset_type": "deposits",
+   "component": "Cash held at regulated financial institutions",
+   "amount_usd": 10631263017,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": null,
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "reserve_metric": "m-usdc-res-2026-10",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+   "definition": "Cash held at regulated financial institutions: $10.63B, as printed in the report at 2026-10-30. Held at: Not named in the report."
+  },
+  {
+   "id": "b-usdc-14",
+   "token": "usdc",
+   "asset_type": "other",
+   "component": "Net amounts owed by Circle, timing and settlement",
+   "amount_usd": -955592892,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": null,
+   "as_of": "2026-10-30",
+   "available": "2026-11-25",
+   "grade": "attested",
+   "reserve_metric": "m-usdc-res-2026-10",
+   "source_title": "Circle USDC examination report, October 2026",
+   "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+   "definition": "Net amounts owed by Circle, timing and settlement: $955.6M owed, as printed in the report at 2026-10-30. Held at: Not named in the report."
+  },
+  {
+   "id": "b-usd1-3",
+   "token": "usd1",
+   "asset_type": "mmf",
+   "component": "Government money market fund (CUSIP 31607A703; the report gives no fund name)",
+   "amount_usd": 2793848658,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": null,
+   "as_of": "2026-10-31",
+   "available": "2026-11-24",
+   "grade": "attested",
+   "reserve_metric": "m-usd1-res-2026-10",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0",
+   "definition": "Government money market fund (CUSIP 31607A703; the report gives no fund name): $2.79B, as printed in the report at 2026-10-31. Held at: Not named in the report."
+  },
+  {
+   "id": "b-usd1-4",
+   "token": "usd1",
+   "asset_type": "deposits",
+   "component": "Demand deposit accounts at US commercial banks",
+   "amount_usd": 1081267410,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": null,
+   "as_of": "2026-10-31",
+   "available": "2026-11-24",
+   "grade": "attested",
+   "reserve_metric": "m-usd1-res-2026-10",
+   "source_title": "KPMG examination report on the USD1 Reserve Report, October 2026",
+   "source_url": "https://landing.bitgo.com/rs/552-OGK-141/images/USD1_Reserve_Attestation_Report_October_2026.pdf?version=0",
+   "definition": "Demand deposit accounts at US commercial banks: $1.08B, as printed in the report at 2026-10-31. Held at: Not named in the report."
+  },
+  {
+   "id": "b-usdgo-5",
+   "token": "usdgo",
+   "asset_type": "mmf",
+   "component": "Money market fund (CUSIP 38151N205; the report gives no fund name)",
+   "amount_usd": 99693768,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": null,
+   "as_of": "2026-08-31",
+   "available": "2026-09-28",
+   "grade": "attested",
+   "reserve_metric": "m-usdgo-res-2026-08",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf",
+   "definition": "Money market fund (CUSIP 38151N205; the report gives no fund name): $99.7M, as printed in the report at 2026-08-31. Held at: Not named in the report."
+  },
+  {
+   "id": "b-usdgo-6",
+   "token": "usdgo",
+   "asset_type": "token",
+   "component": "BUIDL, at fair value",
+   "amount_usd": 462545429,
+   "held_at": "anchorage",
+   "held_label": "Anchorage, self-custody",
+   "counterpart": "buidl",
+   "as_of": "2026-08-31",
+   "available": "2026-09-28",
+   "grade": "attested",
+   "reserve_metric": "m-usdgo-res-2026-08",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf",
+   "definition": "BUIDL, at fair value: $462.5M, as printed in the report at 2026-08-31. Held at: Anchorage, self-custody."
+  },
+  {
+   "id": "b-usdgo-7",
+   "token": "usdgo",
+   "asset_type": "deposits",
+   "component": "Cash at FDIC-insured banks",
+   "amount_usd": 12431912,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": null,
+   "as_of": "2026-08-31",
+   "available": "2026-09-28",
+   "grade": "attested",
+   "reserve_metric": "m-usdgo-res-2026-08",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf",
+   "definition": "Cash at FDIC-insured banks: $12.4M, as printed in the report at 2026-08-31. Held at: Not named in the report."
+  },
+  {
+   "id": "b-usdgo-8",
+   "token": "usdgo",
+   "asset_type": "token",
+   "component": "Money market fund (CUSIP 46655R119; the report gives no fund name)",
+   "amount_usd": 674279453,
+   "held_at": null,
+   "held_label": "Not named in the report",
+   "counterpart": "jltxx",
+   "as_of": "2026-08-31",
+   "available": "2026-09-28",
+   "grade": "attested",
+   "reserve_metric": "m-usdgo-res-2026-08",
+   "source_title": "Anchorage Digital Bank USDGO Reserve Report with accountant's report, 31 Aug 2026",
+   "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf",
+   "definition": "Money market fund (CUSIP 46655R119; the report gives no fund name): $674.3M, as printed in the report at 2026-08-31. Held at: Not named in the report."
   }
  ],
  "headline": {
-  "money": 271815517917,
+  "money": 268372559313,
   "assets_gross": 13733256684,
   "assets_stated": 5021935750,
-  "netting": 748747667,
+  "netting": 729617241,
   "stated_not_counted": {
    "money": 0,
    "assets": 0
@@ -14151,7 +15239,7 @@
    "money": 9223358039,
    "assets": 0
   },
-  "overlap_outside_count": 812384126,
+  "overlap_outside_count": 962500182,
   "by_instrument": {
    "benji": {
     "amount": 1379384575,
@@ -14174,7 +15262,7 @@
    "buidl": {
     "amount": 957793228,
     "grade": "onchain",
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "row": null,
     "partial": true,
     "chains": [
@@ -14219,7 +15307,7 @@
    "mony": {
     "amount": 53489545,
     "grade": "onchain",
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "row": null,
     "partial": true,
     "chains": [
@@ -14268,7 +15356,7 @@
    "rlusd": {
     "amount": 3044121357,
     "grade": "onchain",
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "row": null,
     "partial": true,
     "chains": [
@@ -14282,18 +15370,18 @@
     "counted": true
    },
    "usd1": {
-    "amount": 3996528668,
+    "amount": 3846837649,
     "grade": "attested",
-    "as_of": "2026-07-31",
+    "as_of": "2026-10-31",
     "row": "f-usd1-issued",
     "partial": false,
     "class": "money",
     "counted": true
    },
    "usdc": {
-    "amount": 73878861314,
+    "amount": 70453807800,
     "grade": "attested",
-    "as_of": "2026-09-30",
+    "as_of": "2026-10-30",
     "row": "f-usdc-issued",
     "partial": false,
     "class": "money",
@@ -14321,9 +15409,9 @@
     "counted": true
    },
    "usdgo": {
-    "amount": 1112640495,
+    "amount": 1244426424,
     "grade": "attested",
-    "as_of": "2026-07-31",
+    "as_of": "2026-08-31",
     "row": "f-usdgo-issued",
     "partial": false,
     "class": "money",
@@ -14424,28 +15512,28 @@
    "h-usdgo-buidl",
    "h-ousg-buidl"
   ],
-  "assets": 12984509017,
+  "assets": 13003639443,
   "as_of_range": [
    "2026-07-29",
-   "2026-12-20"
+   "2026-12-21"
   ]
  },
  "verification": {
-  "verified_at": "2026-12-20",
+  "verified_at": "2026-12-21",
   "method": "Each of the 30 cited sources was fetched with WebFetch on 14 Nov 2026 (long filings and Federal Register documents in several offset windows) and every number, date, name and definition sentence in the 104 rows was compared with what the source prints; the five explorer supplies and the two Ondo pages were compared with the live values, which matched the rows to the unit. Where a row states a fact that is not in its own cited source it is a finding even if another source on this ledger supports it, unless the row itself names that other source and I verified it there. Not checked: the full text of the Federal Reserve and FDIC proposals beyond their headers, the on-chain data behind any attestation, and the Business Wire release date, which appears only in the URL id (20260805) and not in the fetched text. Second pass, 14 Nov 2026 (60 new rows: reserve components, legal wrappers and five new players): Each of the 15 cited sources was fetched with WebFetch and every figure, name, date and held-at statement in the 60 rows was compared with the text as printed; PDF tables were re-added to their printed totals, and reports were fetched a second time to search for named custodians, banks and fund managers. Live sources matched the rows exactly on the day (Blockscout total_supply 533063044200 at 4 decimals = 53,306,304.42 MONY; Ondo OUSG as of 13 Nov 2026 and USDY as of 11 Nov 2026). Limits: PDFs were read as extracted text through a summarising fetcher, not as page images; the Business Wire copy of the ICE/OKX release carries its date only in the URL (20260305), which ICE's own copy on ir.theice.com confirms as 'Mar 05, 2026'; the BDO report covers one pooled reserve for all fiat-denominated Tether tokens with no per-token split, so the USDT rows are that pool; and status labels inside claims could be checked only against what the release says. Third pass, 14 Nov 2026 (14 rows from two SEC Form N-MFP3 filings): Fetched both cited N-MFP3 XML documents from sec.gov with WebFetch (the Franklin document in two parts, characters 0-100000 and 100000-167751, through its closing tag; the WisdomTree document whole) and compared every number, date and name in each row with the printed element values, then re-summed the four components of each fund. Filing dates and the presence of later N-MFP3 filings were checked against the two data.sec.gov submissions indexes. Values were read out by the fetch tool's extraction model over two differently worded passes per document, not from a raw byte copy. Fourth pass, 14 Nov 2026 (52 rows: RLUSD, USDe, USDS, PAXG, XAUT, USYC, JLTXX, USTB, SWEEP, DTCC, Mastercard and the FCA): Each of the 19 cited sources was fetched with WebFetch (plus the J.P. Morgan AM CUSIP snapshot cited inside h-usdgo-jltxx and the EDGAR filing index), and every figure, date, name and definition sentence in the 52 rows was compared with the text as printed; the 1,068,017-character N-CSRS was read in eleven 100,000-character windows plus targeted passes on the OnChain fund's statements and notes. Gold values (ounces x US$4,157.41) and the USTB value (on-chain shares x $676,987,663 / 60,015,423.56 = $11.2802280) were recomputed and match to the dollar, and live sources read on 14 Nov 2026 matched exactly (Blockscout XAUT 827,417.63, RLUSD 2,019,899,967.19, USDe 4,909,359,615.97, USDS 5,318,034,118.92, USTB 39,660,945.507784; XRPScan RLUSD 762,824,103.291486; Ripple $2,689.9M and $2,826.5M as of 11/12/2026; Circle $312,976,695.16; Superstate $676,987,663). Limits: text was read through a summarising fetcher, not page images; the Business Wire page prints no date (URL 20251210, matched by a MarketScreener/S&P Capital IQ copy dated 12/10/2025); Circle lists 'BNB', read as BNB Smart Chain; o-ustb-ethereum matches only with the unrounded NAV (at exactly $11.2802 it would be $447,383,398); two 'missing' findings name rows that do not exist and are not counted in rows_with_findings. Passes 5 to 9 (14 Nov 2026) checked batch three, tokenized equities, plus four rows left unchecked after pass 4: 33 rows, then the 14 rows changed after pass 5, the 4 changed after pass 6 and the Nasdaq order row after passes 7 and 8, each by a fresh agent that had not seen the work, against the cited page or its mirror of the company's own release. Two pass-5 findings (Ondo and bStocks amounts shown as None) came from the check file leaving out amounts; the pages state the counted figures. Passes 10 and 11 rechecked the Ondo Stocks and bStocks readings with their amounts included; one clause in the Ondo note that rested on another page was moved to a gap note. Passes 19 and 20 (20 Dec 2026) checked the rows added since 14 Nov by fresh agents: 26 rows from 11 SEC fund filings (Form N-MFP3 net assets, net-asset metrics and reserve components for BENJI, WTGXX, JLTXX and FYOXX; WebFetch summaries cross-checked by arithmetic), 7 regulatory rows (OCC decision PDFs were read as text extracted from the fetched bytes), and 47 on-chain readings, which were recomputed from the collector's saved raw explorer or RPC responses because explorer hosts cannot be reached from the checking environment. The two Robinhood stock-token readings were recomputed from the saved price tail only; the Cboe response bodies are not kept in the snapshot. Eight readings and one flow had findings (clauses from other documents, and a settlement tie the prospectus does not support); they were cut or removed, and the eight readings were confirmed again in pass 20. Not checked: the text past the first 100,000 characters of the long Federal Register and SEC pages that the checkers read in part.",
-  "rows_checked": 455,
+  "rows_checked": 513,
   "counts": {
    "flows": 70,
    "observations": 55,
    "metrics": 17,
    "events": 12,
-   "confirmed": 377,
-   "rows_with_findings": 58,
-   "findings": 70,
+   "confirmed": 426,
+   "rows_with_findings": 64,
+   "findings": 78,
    "backing": 52,
    "wrappers": 17,
    "chains_listed": 7,
-   "passes": 20
+   "passes": 22
   },
   "confirmed": [
    "b-benji-1",
@@ -14473,13 +15561,22 @@
    "b-pyusd-3",
    "b-usd1-1",
    "b-usd1-2",
+   "b-usd1-3",
+   "b-usd1-4",
    "b-usdc-1",
+   "b-usdc-10",
+   "b-usdc-11",
+   "b-usdc-12",
+   "b-usdc-13",
+   "b-usdc-14",
    "b-usdc-2",
    "b-usdc-3",
    "b-usdc-4",
    "b-usdc-5",
    "b-usdc-6",
    "b-usdc-7",
+   "b-usdc-8",
+   "b-usdc-9",
    "b-usdg-1",
    "b-usdg-2",
    "b-usdg-3",
@@ -14487,6 +15584,10 @@
    "b-usdgo-2",
    "b-usdgo-3",
    "b-usdgo-4",
+   "b-usdgo-5",
+   "b-usdgo-6",
+   "b-usdgo-7",
+   "b-usdgo-8",
    "b-usdt-1",
    "b-usdt-10",
    "b-usdt-11",
@@ -14513,6 +15614,7 @@
    "b-wtgxx-7",
    "b-wtgxx-8",
    "b-xaut-1",
+   "d-bullish-equiniti",
    "d-circle-tazapay",
    "d-ice-okx",
    "d-kraken-backed",
@@ -14520,6 +15622,8 @@
    "e-binance-bstocks",
    "e-bis-agora",
    "e-bis-agora-rvt",
+   "e-coinbase-ishares",
+   "e-d-kraken-backed-r2026-02-03",
    "e-dtcc-dts",
    "e-ecb-pontes",
    "e-fca-final",
@@ -14527,20 +15631,26 @@
    "e-fdic-prop",
    "e-fed-prop",
    "e-genius-law",
+   "e-h-usdc-crf-r2026-11-25",
+   "e-h-usdgo-buidl-r2026-09-28",
+   "e-h-usdgo-jltxx-r2026-09-28",
    "e-hk-licences",
    "e-hk-ordinance",
    "e-hood-chain",
    "e-jpmam-solana",
    "e-mica-end",
+   "e-nasdaq-latitude",
    "e-nyse-platform",
    "e-occ-ppsi",
    "e-occ-rule",
+   "e-payward-xpo",
    "e-sec-bd-prop",
    "e-sec-dtc",
    "e-sec-innovation",
    "e-sec-nasdaq",
    "e-sec-nyse",
    "e-sec-tokstatement",
+   "e-sec-wt-etf",
    "e-securitize-stocks",
    "e-secz",
    "ent-acred",
@@ -14570,6 +15680,8 @@
    "f-securitizestocks-on-solana",
    "f-secz-on-avalanche",
    "f-secz-on-solana",
+   "f-usd1-on-aptos",
+   "f-usd1-on-canton",
    "f-usd1-on-solana",
    "f-usd1-on-tempo",
    "f-usd1-on-tron",
@@ -14618,9 +15730,12 @@
    "m-rlusd-res",
    "m-tether-excess",
    "m-usd1-res",
+   "m-usd1-res-2026-10",
    "m-usdc-plat",
+   "m-usdc-res-2026-10",
    "m-usdg-res",
    "m-usdgo-res",
+   "m-usdgo-res-2026-08",
    "m-usdt-res",
    "m-usdtb-res",
    "m-usdy-port",
@@ -14635,28 +15750,35 @@
    "o-buidl-aptos-2026-11-15",
    "o-buidl-aptos-2026-11-30",
    "o-buidl-aptos-2026-12-20",
+   "o-buidl-aptos-2026-12-21",
    "o-buidl-arbitrum-2026-11-15",
    "o-buidl-arbitrum-2026-11-30",
    "o-buidl-arbitrum-2026-12-20",
+   "o-buidl-arbitrum-2026-12-21",
    "o-buidl-avalanche-2026-11-15",
    "o-buidl-avalanche-2026-11-30",
    "o-buidl-avalanche-2026-12-01",
    "o-buidl-avalanche-2026-12-20",
+   "o-buidl-avalanche-2026-12-21",
    "o-buidl-ethereum-2026-11-14",
    "o-buidl-ethereum-2026-11-15",
    "o-buidl-ethereum-2026-11-30",
    "o-buidl-ethereum-2026-12-20",
+   "o-buidl-ethereum-2026-12-21",
    "o-buidl-optimism-2026-11-15",
    "o-buidl-optimism-2026-11-30",
    "o-buidl-optimism-2026-12-20",
+   "o-buidl-optimism-2026-12-21",
    "o-buidl-polygon-2026-11-15",
    "o-buidl-polygon-2026-11-17",
    "o-buidl-polygon-2026-11-30",
    "o-buidl-polygon-2026-12-18",
    "o-buidl-polygon-2026-12-20",
+   "o-buidl-polygon-2026-12-21",
    "o-buidl-solana-2026-11-15",
    "o-buidl-solana-2026-11-30",
    "o-buidl-solana-2026-12-20",
+   "o-buidl-solana-2026-12-21",
    "o-fyoxx-all-2026-10-31",
    "o-fyoxx-all-2026-11-30",
    "o-hoodst-all-2026-11-15",
@@ -14670,9 +15792,11 @@
    "o-jltxx-ethereum-2026-11-15",
    "o-jltxx-ethereum-2026-11-30",
    "o-jltxx-ethereum-2026-12-20",
+   "o-jltxx-ethereum-2026-12-21",
    "o-jltxx-solana-2026-11-15",
    "o-jltxx-solana-2026-11-30",
    "o-jltxx-solana-2026-12-20",
+   "o-jltxx-solana-2026-12-21",
    "o-mony-ethereum-2026-11-14",
    "o-mony-ethereum-2026-11-30",
    "o-mony-ethereum-2026-12-19",
@@ -14681,6 +15805,7 @@
    "o-mony-solana-2026-11-24",
    "o-mony-solana-2026-11-30",
    "o-mony-solana-2026-12-20",
+   "o-mony-solana-2026-12-21",
    "o-ondostocks-all-2026-08-15",
    "o-ousg-all-2026-11-13",
    "o-paxg-all-2026-09-30",
@@ -14712,13 +15837,22 @@
    "o-rlusd-xrpl-2026-11-30",
    "o-rlusd-xrpl-2026-12-01",
    "o-rlusd-xrpl-2026-12-20",
+   "o-rlusd-xrpl-2026-12-21",
    "o-usd1-all-2026-07-15",
    "o-usd1-all-2026-07-31",
+   "o-usd1-all-2026-10-13",
+   "o-usd1-all-2026-10-31",
    "o-usd1-bnb-2026-07-31",
+   "o-usd1-bnb-2026-10-31",
    "o-usd1-ethereum-2026-07-31",
+   "o-usd1-ethereum-2026-10-31",
    "o-usd1-other-2026-07-31",
+   "o-usd1-other-2026-10-31",
+   "o-usd1-solana-2026-10-31",
    "o-usdc-all-2026-09-04",
    "o-usdc-all-2026-09-30",
+   "o-usdc-all-2026-10-23",
+   "o-usdc-all-2026-10-30",
    "o-usdc-ethereum-2026-11-14",
    "o-usdc-ethereum-2026-11-15",
    "o-usdc-ethereum-2026-11-30",
@@ -14736,6 +15870,8 @@
    "o-usdg-solana-2026-09-30",
    "o-usdg-xlayer-2026-09-30",
    "o-usdgo-all-2026-07-31",
+   "o-usdgo-all-2026-08-31",
+   "o-usdgo-solana-2026-08-31",
    "o-usds-ethereum-2026-11-14",
    "o-usds-ethereum-2026-11-15",
    "o-usds-ethereum-2026-11-19",
@@ -14750,6 +15886,7 @@
    "o-usdt-tron-2026-11-15",
    "o-usdt-tron-2026-11-30",
    "o-usdt-tron-2026-12-20",
+   "o-usdt-tron-2026-12-21",
    "o-usdtb-all-2026-07-31",
    "o-usdtb-ethereum-2026-07-31",
    "o-usdtb-solana-2026-07-31",
@@ -15345,6 +16482,70 @@
     "run": "run-2026-12-20",
     "source_url": "https://www.sec.gov/Archives/edgar/data/917286/000113322825007435/ftdf-efp16749_485bpos.htm",
     "note": "The definition text is supported (Fidelity Treasury Digital Fund, OnChain class FYOXX 'currently uses the Ethereum network as the public blockchain for secondary recording'; transfer agent keeps the official book-entry record). But the relationship 'settles' and status 'cash_moved' are not: the page says the blockchain record 'will not represent the official record of ownership' and describes no on-chain settlement or cash movement. Also the page shows prospectus/proposed effective date July 25, 2025, not a filing date (not stated). Last ~95k characters of the page were not read."
+   },
+   {
+    "row": "m-usdc-res-2026-10",
+    "severity": "unreadable",
+    "pass": 21,
+    "run": "run-2026-12-21",
+    "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+    "note": "Reader returned a summary, not full text, and the page was opened only once: every amount matches and sums to 70,531,865,375, but the labels were returned only as 'timing/settlement adjustment', so 'due to the fund' and 'owed by Circle' were not seen."
+   },
+   {
+    "row": "b-usdc-11",
+    "severity": "unreadable",
+    "pass": 21,
+    "run": "run-2026-12-21",
+    "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+    "note": "Reader returned a summary, not full text, and the page was opened only once: 121,670,296 at 30 Oct matches in the Circle Reserve Fund; returned label was 'timing/settlement adjustment', so the 'due to the fund' direction was not seen."
+   },
+   {
+    "row": "b-usdc-14",
+    "severity": "unreadable",
+    "pass": 21,
+    "run": "run-2026-12-21",
+    "source_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20October%2026.pdf",
+    "note": "Reader returned a summary, not full text, and the page was opened only once: -955,592,892 at 30 Oct matches outside the fund; returned label was 'timing/settlement adjustment', so 'owed by Circle' was not seen."
+   },
+   {
+    "row": "b-usdgo-8",
+    "severity": "finding",
+    "pass": 21,
+    "run": "run-2026-12-21",
+    "source_url": "https://learn.anchorage.com/08.31.26_USDGO_Stablecoin_Attestation_Report%20(FINAL)%20signed_9.28.26.pdf",
+    "note": "Amount (674,279,453), CUSIP 46655R119 and date match, but the name JLTXX is not in the cited report as read; the row attributes it to a J.P. Morgan product page that is not its source_url. Report says only: 'Money market fund, CUSIP 46655R119'."
+   },
+   {
+    "row": "e-nasdaq-latitude",
+    "severity": "unreadable",
+    "pass": 21,
+    "run": "run-2026-12-21",
+    "source_url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities",
+    "note": "Reader returned a summary, not full text, and the page was opened only once: venue, operator, Q2 2027 timing, regulatory condition, counterparties and Canton proof of concept match. Not seen: that Payward is Kraken's parent."
+   },
+   {
+    "row": "e-sec-wt-etf",
+    "severity": "unreadable",
+    "pass": 21,
+    "run": "run-2026-12-21",
+    "source_url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+    "note": "Reader returned a summary, not full text, and the page was opened only once: date, division, fund name, no-action position and staff-not-Commission status match. Not seen: 'represented by a digital token on a supported blockchain', 'exchange-traded fund' operation, 'no legal force or effect', 'provisions and conditions are in the letter'."
+   },
+   {
+    "row": "h-ousg-fyoxx",
+    "severity": "unreadable",
+    "pass": 21,
+    "run": "run-2026-12-21",
+    "source_url": "https://ondo.finance/ousg",
+    "note": "Not fetched: ondo.finance could not be opened in this run (approval needed)."
+   },
+   {
+    "row": "o-ustb-ethereum-2026-11-15",
+    "severity": "unreadable",
+    "pass": 21,
+    "run": "run-2026-12-21",
+    "source_url": "https://eth.blockscout.com/api/v2/tokens/0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
+    "note": "Not fetched: eth.blockscout.com could not be opened in this run (approval needed)."
    }
   ],
   "addressed": [
@@ -15470,6 +16671,15 @@
      "f-fyoxx-on-ethereum"
     ],
     "note": "Pass 19 found each of the eight new N-MFP3 readings carrying a clause from another document (the fund's summary prospectus, WisdomTree's fund page, Fidelity's fact sheet) that is not on the filing; the clauses were cut and pass 20 confirmed all eight against the filings. The same pass found that the prospectus does not support a 'settles' tie for FYOXX on Ethereum (it says the blockchain record is not the official record), so that row was removed and the fact is kept under the gap 'FYOXX's chain'. The older row o-mony-ethereum-2026-11-15 no longer exists: a later reading in the same month replaced it."
+   },
+   {
+    "date": "2026-12-21",
+    "rows": [
+     "b-usdgo-8",
+     "e-nasdaq-latitude",
+     "d-bullish-equiniti"
+    ],
+    "note": "Pass 1 of 21 Dec 2026: the USDGO report names no fund for CUSIP 46655R119, so the name JLTXX is cut from the reserve line (the match to J.P. Morgan's product page stays on h-usdgo-jltxx). The clause calling Payward Kraken's parent is not on Nasdaq's page and is cut. The Equiniti deal now carries the closing conditions Bullish states."
    }
   ],
   "pending": [
