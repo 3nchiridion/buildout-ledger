@@ -1,0 +1,532 @@
+{
+ "run": "2026-12-21T0438Z",
+ "date": "2026-12-21",
+ "batch": 30,
+ "rows_total": 302,
+ "rows_never_checked": 32,
+ "hole": {
+  "last_published_asof": "2026-12-21",
+  "days": 0,
+  "reads_started": 42,
+  "reads_not_back_to_last_run": []
+ },
+ "items": [
+  {
+   "check": "stale-metric",
+   "lane": "auto",
+   "subject": "amazon:backlog",
+   "detail": "Newest value is as of 2026-06-30 (174 days). Look for the next filed or announced figure."
+  },
+  {
+   "check": "stale-metric",
+   "lane": "auto",
+   "subject": "chatgpt:subscribers",
+   "detail": "Newest value is as of 2026-02-27 (297 days). Look for the next filed or announced figure."
+  },
+  {
+   "check": "stale-metric",
+   "lane": "auto",
+   "subject": "claude:coding_run_rate",
+   "detail": "Newest value is as of 2026-02-12 (312 days). Look for the next filed or announced figure."
+  },
+  {
+   "check": "stale-metric",
+   "lane": "auto",
+   "subject": "cursor:run_rate",
+   "detail": "Newest value is as of 2025-11-13 (403 days). Look for the next filed or announced figure."
+  },
+  {
+   "check": "stale-metric",
+   "lane": "auto",
+   "subject": "metaai:monthly_users",
+   "detail": "Newest value is as of 2025-10-29 (418 days). Look for the next filed or announced figure."
+  },
+  {
+   "check": "pending-close",
+   "lane": "derek",
+   "subject": "f-nvda-hf",
+   "detail": "Signed 2026-09-02, expected first half of 2027. Evidence of close: Nvidia 8-K or newsroom post announcing completion."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "OpenAI-Oracle contract value",
+   "detail": "The $300B figure is press-reported. Neither company has disclosed it. Oracle's filed backlog is the nearest primary evidence."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Who put what into OpenAI's $122B round",
+   "detail": "The round total and valuation are company-announced. The per-investor split, and the contingency on Amazon's share, are press-reported."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "OpenAI's November 2026 raise",
+   "detail": "Press-reported only. No investor names, so no flow is recorded."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Debt raised since the last quarterly filing",
+   "detail": "Bond sales by Microsoft and Oracle in early November 2026 are not in the ledger. SEC's filing index blocked automated fetches, so prospectuses could not be read. Microsoft has no debt row. Oracle's June-August 2026 debt proceeds were not found under the tag used."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Capex guidance",
+   "detail": "Taken from a tracker's summary of earnings calls. The releases themselves were not reachable."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Finance leases",
+   "detail": "All capex here is cash paid for property and equipment. Finance leases are excluded, which understates Microsoft's and Oracle's buildout."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "AI share of capex",
+   "detail": "Filings do not split AI from other capital spending. The figures are total capex."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Nvidia data-center revenue",
+   "detail": "The filing data API used here exposes total revenue only, not the data-center segment."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Definition wording",
+   "detail": "The plain-language definition on each filed figure is the builder's reading of the XBRL concept. The verifier checked the numbers against SEC, not this wording against the filing text."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Oracle debt, June-November 2025",
+   "detail": "SEC gives a six-month figure of $17.9B with no first-quarter split, so it appears in the debt flow's history but not as a quarterly observation."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Chip purchases from Nvidia",
+   "detail": "Nvidia does not name customers in its filings. Amazon, Oracle and Meta rows have no or partial dollar amounts, and there is no Microsoft, Google or CoreWeave row to Nvidia yet."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Who makes the other chips",
+   "detail": "Only Nvidia's tie to TSMC is recorded, from its 10-K. AMD, Broadcom and Apple foundry ties are not yet added."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "xAI money",
+   "detail": "Nvidia's part in xAI's $20B Series E is reported without amount or date, and SpaceX does not yet split out xAI spending, so xAI has no money rows."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Energy layer",
+   "detail": "No energy rows yet. Power deals come last, as planned."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Google's earlier Anthropic stake",
+   "detail": "Google's roughly $3B of earlier investment and a reported 14% stake are press-reported only and not recorded as a flow."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "CoreWeave Q4 2025 capex",
+   "detail": "Derived by subtracting an exact 10-Q figure from a 10-K figure rounded to millions, so it is accurate to about $1M."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Model releases not yet sourced",
+   "detail": "GPT-5.1, GPT-5.2, gpt-oss, Gemini 3.1 Pro and 3.6 Flash, Claude Sonnet 4.5, 4.6 and 5, Claude Haiku 4.5, Muse Spark 1.1 to 1.3, Muse Spark Open, and Qwen3.6 open-weight models are known but not yet in the ledger. They need the lab's own release post with a date."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Release prices",
+   "detail": "Prices are list prices per million input and output tokens from the lab's post or docs. Where a release row has no price, the post did not state one. Gemini 3.5 Flash's price is press-reported only, so it is left blank."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "OpenAI revenue",
+   "detail": "No company-stated revenue or run-rate figure since July 2025 was found in a primary source. OpenAI has filed a confidential S-1; nothing is public yet."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Perplexity",
+   "detail": "Perplexity publishes no revenue or user figures. Its two rows are press-reported from The Information via Fast Company."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Llama",
+   "detail": "Meta released no new Llama model in the window. Its new Muse models are closed, apart from Muse Spark Open, which is not yet sourced with a date."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Anthropic's per-supplier commitments",
+   "detail": "The SpaceX, Amazon, Google and Microsoft amounts come from the S-1. The builder read them through press quotes of the filing; the verifier confirms each against the filing text."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Mistral, DeepSeek and Qwen money",
+   "detail": "No funding, revenue or usage rows yet. Mistral's 2025 round led by ASML is not recorded."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Microsoft and CoreWeave",
+   "detail": "Other maps show Microsoft as a large CoreWeave customer. No primary source with a figure inside the window has been added yet, so the cross-check marks it missing."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Lambda, Crusoe, Fluidstack and Humain",
+   "detail": "Not yet on the map. Lambda's Microsoft deal and Crusoe's and Fluidstack's roles in Stargate and Anthropic's data centers need primary sources with figures."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Stargate UAE money",
+   "detail": "Stargate UAE is recorded as an event and a link. No party has published dollar figures for it."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Power deals without prices",
+   "detail": "Meta's nuclear agreements with Vistra, TerraPower and Oklo, and the memory deals with Samsung and SK hynix, state capacity, not dollars, so their lines carry no amount."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Nvidia, Microsoft and AMD in Anthropic's IPO placement",
+   "detail": "The amended S-1 says Google's $10B placement funds part of an earlier commitment. It does not say, in the sections read, whether Nvidia's $10B, Microsoft's $1B and AMD's $2.5B are new money or fund their 2025\u201326 commitments, so they are recorded in the placement event only, not as new lines."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Terafab",
+   "detail": "SpaceX's S-1 gives no dollar figures for Terafab. The $55B initial and $119B total figures come from a Texas filing reported by Reuters, so they are not on the map. No filing ties Anthropic to Terafab."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Energy deals before July 2025",
+   "detail": "Microsoft\u2013Constellation (Three Mile Island restart, Sep 2024), Microsoft\u2013Brookfield (10.5 GW, May 2024), Amazon\u2013Talen (1.92 GW, Jun 2025) and Meta\u2013Constellation (Clinton, Jun 2025) predate the window, so they are not on the map."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "xAI's turbines",
+   "detail": "Press reports put about 1.1 GW of Solaris Energy Infrastructure turbines behind xAI's Colossus 2 through a joint venture; no filing found that names xAI."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Anthropic's gas generators",
+   "detail": "The OnePWR deal (1.7 GW, about $3.4B) is reported by the FT only; recorded as an event, not a line, and OnePWR is not added as a player."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Google\u2013DTE and turbine makers",
+   "detail": "DTE's 1 GW contract for Google's Michigan campus and turbine orders at GE Vernova and Caterpillar lack a dated primary source naming the AI buyer."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Optics, networking and other Nvidia stakes",
+   "detail": "Nvidia's $2B each in Lumentum and Coherent (March 2026) and its Synopsys, Nokia and Cisco-adjacent stakes are not on the map yet; only press sources found so far for the optics deals."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Goldman Sachs and KKR",
+   "detail": "Named in Nvidia's $500B financing announcement; no dated deal of their own tying them to a map player was added, so they are named in the event only."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Labs and builders still missing",
+   "detail": "Safe Superintelligence, Reflection AI, Crusoe, Vantage, QTS and SoftBank's Intel and Ampere deals are not yet on the map."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Lancium",
+   "detail": "Nvidia's up-to-$3B stake rests on The Information's report; neither company has confirmed it. Graded reported."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "TSMC's customer dollars",
+   "detail": "TSMC reports its largest 2025 customer at 19% of revenue but does not name it; Nvidia has said it is TSMC's largest customer. No dollar line is drawn from Nvidia to TSMC until a filing names the figure."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "ASML's customer dollars",
+   "detail": "ASML's 2025 20-F says four customers each exceeded 10% of sales, together \u20ac20.0B, without naming them. Only SK hynix's disclosed \u20ac6.9B EUV order is drawn with a dollar figure."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Gemini 4 Hydrogen",
+   "detail": "Held off the map on 14 Nov 2026: Google's announcement page could not be reached and coverage found so far describes leaks only. Re-add when a Google page confirms it."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Gemini Neon and Hydrogen",
+   "detail": "Google's Helium and Titanium posts and OpenAI's GPT-6.3 Astra post name Gemini Neon (also written Gemini 4 Neon) and Gemini Hydrogen. No Google release post for either was among the items collected from 10 December, so neither has a release row. Helium's post compares itself with Hydrogen but gives no Hydrogen release date."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "OpenAI releases before 11 December 2026",
+   "detail": "The GPT-6.3 Astra post says its prices are unchanged from GPT-6.2 Astra, and OpenAI's Skydive post names GPT-6.1 Terra. No release post for either was in the collected items, which start with OpenAI's feed on 9 December, so neither has a release row."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Nvidia GTC Washington announcements",
+   "detail": "The collected Nvidia posts are session recaps. They mention the Kyber Galaxy orbital computing platform built with SpaceX, the Nemotron 4 family (Nemotron 4 Super due in early 2027), Nemotron 3.5 Decision (due 15 December) and DSX POD, without dollar or capacity figures. Nvidia's press releases were not reachable, so none is recorded."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Qwen3.8 and the Qwen4 family",
+   "detail": "Qwen4-35B-A3B is recorded from its Hugging Face repository only. Alibaba's own post on the Qwen4 family, and the Qwen3.8 models named as base models in other organizations' repositories, were not among the collected items."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Open-weight labs not on the map",
+   "detail": "Collected Hugging Face items include inclusionAI's LingSante-3.1-flash and LingSante-3.1-air-VL (MIT license tags) and a Tencent draft model for Qwen4-35B-A3B. Neither organization is on the map, so no release is recorded."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "SEC text of 10-K and 10-Q filings, 14 Nov to 20 Dec 2026",
+   "detail": "www.sec.gov/Archives returned an 'undeclared automated tool' block page on 20 Dec 2026, so the text of Broadcom's 10-K (16 Dec), Nvidia's 10-Q (9 Dec) and Oracle's 10-Q (15 Dec) was not read. Their XBRL figures are on the map; their notes are not. The status of Nvidia's pending Hugging Face acquisition could not be checked in the Nvidia 10-Q. The main 8-K documents of Amazon (4 Dec), Broadcom (9 D"
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Nvidia third-quarter fiscal 2027 results",
+   "detail": "Nvidia's 17 Nov 2026 8-K lists a results release (Exhibit 99.1), CFO commentary (99.2) and supplemental financial information (99.3). None was in the collector's snapshot or reachable, so no data-center revenue, guidance or capex statement is recorded. Total revenue for the quarter is on the map from XBRL."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Early-November 2026 bond and note offerings",
+   "detail": "SEC's filing index lists prospectus supplements, term sheets or 8-Ks for Oracle (424B2, 424B5 and FWP on 2 Nov, 8-K on 4 Nov), Microsoft (424B2 on 2 Nov, 8-K on 4 Nov), Alphabet (424B5 and FWP on 2 Nov, 424B2 on 4 Nov, 8-K on 5 Nov) and Meta (424B5 and FWP filings of 3 to 6 Nov, 8-Ks on 5 and 12 Nov). Their text was not readable, so no amounts or maturities are recorded. This is the early-November"
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "CoreWeave third-quarter 2026 results",
+   "detail": "The text of CoreWeave's 8-K of 10 Nov 2026 (results) and 10-Q of 12 Nov was not read. Its XBRL figures are on the map, with the 7 Dec prospectus supplement's revenue backlog and power figures."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Oracle's new contracts with Google and Meta",
+   "detail": "Oracle's 14 Dec 2026 release says $42 billion of new Cloud Infrastructure contracts were signed in the quarter with Google, Meta and several other customers, with no split by customer. It is recorded as an event, not as flows to Oracle."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Unrecorded purchase obligations in XBRL",
+   "detail": "Oracle ($62.196 billion at 30 Nov 2026, up from $34.15 billion at 31 Aug 2026), Broadcom ($130.471 billion at 1 Nov 2026) and Meta ($355.73 billion at 30 Sep 2026) tag unrecorded unconditional purchase obligations in XBRL. The concept is not on the map and the filing text that explains these amounts was not read, so none is recorded."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "FERC co-location decision, 17 Dec 2026",
+   "detail": "FERC's open-meeting notice for 17 December 2026 lists the docket on large loads co-located at generating facilities (AD24-11-002) and Constellation Energy Generation v. PJM (EL25-20-002). FERC's own order was not reached from primary channels, so no outcome is recorded."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Duane Arnold restart approval",
+   "detail": "The NRC's environmental finding for Duane Arnold (Federal Register, 14 Dec 2026) describes the exemption and three license amendments as under consideration. A grant of them was not found in a primary source, so the restart approval is not recorded."
+  },
+  {
+   "check": "gap",
+   "lane": "derek",
+   "subject": "Qwen4-Max",
+   "detail": "Alibaba's 19 Nov 2026 results release says it recently launched Qwen4-Max (2.4 trillion backbone parameters) but gives no launch date, and the lab's own release post was not reachable, so no release row is added."
+  }
+ ],
+ "auto_count": 5,
+ "derek_count": 55,
+ "misses": [],
+ "coverage_open": [
+  {
+   "id": "capex-guidance",
+   "status": "partial",
+   "lane": "auto"
+  },
+  {
+   "id": "cloud-revenue",
+   "status": "partial",
+   "lane": "derek"
+  },
+  {
+   "id": "fcf-buybacks",
+   "status": "collecting",
+   "lane": "derek"
+  },
+  {
+   "id": "debt-issuance",
+   "status": "collecting",
+   "lane": "derek"
+  },
+  {
+   "id": "off-balance-sheet",
+   "status": "collecting",
+   "lane": "derek"
+  },
+  {
+   "id": "spv-financing",
+   "status": "partial",
+   "lane": "derek"
+  },
+  {
+   "id": "circular-financing",
+   "status": "partial",
+   "lane": "derek"
+  },
+  {
+   "id": "frontier-compute-deals",
+   "status": "partial",
+   "lane": "derek"
+  },
+  {
+   "id": "nvidia-capital-allocation",
+   "status": "collecting",
+   "lane": "derek"
+  },
+  {
+   "id": "model-releases",
+   "status": "partial",
+   "lane": "auto"
+  },
+  {
+   "id": "token-prices",
+   "status": "partial",
+   "lane": "auto"
+  },
+  {
+   "id": "token-volume",
+   "status": "partial",
+   "lane": "auto"
+  },
+  {
+   "id": "adoption",
+   "status": "missing",
+   "lane": "derek"
+  },
+  {
+   "id": "gpu-rental-memory-prices",
+   "status": "missing",
+   "lane": "derek"
+  },
+  {
+   "id": "chip-inference-capacity",
+   "status": "missing",
+   "lane": "derek"
+  },
+  {
+   "id": "data-center-pipeline",
+   "status": "partial",
+   "lane": "derek"
+  },
+  {
+   "id": "state-policy",
+   "status": "missing",
+   "lane": "derek"
+  },
+  {
+   "id": "interconnection",
+   "status": "collecting",
+   "lane": "derek"
+  },
+  {
+   "id": "behind-the-meter",
+   "status": "partial",
+   "lane": "derek"
+  },
+  {
+   "id": "grid-equipment-prices",
+   "status": "missing",
+   "lane": "derek"
+  },
+  {
+   "id": "electricity-generation",
+   "status": "missing",
+   "lane": "derek"
+  },
+  {
+   "id": "macro-contribution",
+   "status": "missing",
+   "lane": "derek"
+  },
+  {
+   "id": "taiwan-supply",
+   "status": "partial",
+   "lane": "auto"
+  },
+  {
+   "id": "china-compute",
+   "status": "collecting",
+   "lane": "derek"
+  },
+  {
+   "id": "neocloud-finance",
+   "status": "partial",
+   "lane": "auto"
+  },
+  {
+   "id": "ai-rnd-automation",
+   "status": "missing",
+   "lane": "derek"
+  },
+  {
+   "id": "cyber",
+   "status": "missing",
+   "lane": "derek"
+  },
+  {
+   "id": "private-rounds",
+   "status": "collecting",
+   "lane": "auto"
+  }
+ ],
+ "entity_candidates": [
+  "Z.ai (Zhipu)",
+  "Moonshot AI",
+  "MiniMax",
+  "Xiaomi",
+  "StepFun",
+  "Tencent",
+  "Ant Group (InclusionAI)",
+  "Baidu",
+  "GDS Holdings",
+  "Reflection AI"
+ ]
+}
