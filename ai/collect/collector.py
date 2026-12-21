@@ -13,6 +13,9 @@ Reads:
   huggingface             new open-weight model repositories by lab (Hugging Face's public model API)
   federal_register        Federal Register documents by term and agency
   usaspending             federal awards to tracked recipients
+  press                   press leads: news articles (GDELT's public DOC API) whose headline names an entity on the map
+                          and a deal word; the article text is kept so a press-only (reported) row can cite it, and the
+                          daily run looks for a filing or company release that confirms it
 
 <run> is the UTC time of the run, YYYY-MM-DDTHHMMZ.
 Usage: python3 collector.py REGISTRY.json DECLARED.json XBRL.csv STATE.json OUT_DIR [--lookback DAYS]
@@ -34,7 +37,7 @@ TODAY = _NOW.date()
 STAMP = _NOW.strftime("%Y-%m-%dT%H%MZ")   # one folder per run, so two runs on one day never overwrite each other
 
 
-def http(url, body=None, headers=None, tries=3, backoff=2, sec=False):
+def http(url, body=None, headers=None, tries=3, backoff=2, sec=False, timeout=TIMEOUT):
     h = {"User-Agent": SEC_UA if sec else UA, "Accept": "application/json, application/xml, text/xml, text/html;q=0.9, */*;q=0.5"}
     if body is not None:
         h["Content-Type"] = "application/json"
@@ -44,7 +47,7 @@ def http(url, body=None, headers=None, tries=3, backoff=2, sec=False):
     for k in range(tries):
         req = urllib.request.Request(url, data=data, headers=h, method="POST" if data is not None else "GET")
         try:
-            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 out = {"status": r.status, "text": r.read().decode("utf-8", "replace")}
                 if sec:
                     time.sleep(0.15)  # SEC fair access: well under 10 requests a second
@@ -335,6 +338,84 @@ def huggingface(e, since, seen, write):
     return items
 
 
+def _press_names(declared, e):
+    """(entity id, name) pairs the press read matches in headlines: every company and investor on the map.
+    The registry's `names` replaces an entity's map name where it is a common word (an empty list skips the entity)."""
+    over = e.get("names") or {}
+    out = []
+    for x in declared.get("entities", []):
+        if x.get("kind") not in ("company", "investor") or x["id"] == "rounds":
+            continue
+        for n in (over[x["id"]] if x["id"] in over else [x["name"]]):
+            if len(n) >= 3:
+                out.append((x["id"], n))
+    return out
+
+
+def press(e, since, seen, write, declared=None, log=None):
+    """Press leads from GDELT's DOC API (public, keyless; it asks for no more than one request every five seconds).
+    One query per group of names, a deal word required; kept only when the headline itself names an entity on the map
+    and a deal word, so the daily run sees deals between players it already draws. A first run (or one after a gap)
+    reads the time since `since` in windows of `window_days`, so a backfill is not cut to the newest articles."""
+    names = _press_names(declared or {}, e)
+    words = [w.lower() for w in e["deal_words"]]
+    group = int(e.get("names_per_query", 6))
+    uniq = list(dict.fromkeys(n for _, n in names))
+    items, errors, tried = [], [], 0
+    step = dt.timedelta(days=int(e.get("window_days", 7)))
+    windows, w0 = [], since
+    while w0 <= TODAY:
+        windows.append((w0, min(w0 + step, TODAY + dt.timedelta(days=1)))); w0 += step
+    cap = int(e.get("max_items", 25)) * (1 if len(windows) == 1 else int(e.get("backfill_factor", 6)))
+    queries = [(k, w) for w in windows for k in range(0, len(uniq), group)]
+    for k, (ws, we) in queries:
+        chunk = uniq[k:k + group]
+        q = "(" + " OR ".join(f'"{n}"' if " " in n else n for n in chunk) + ") (" + " OR ".join(e["query_words"]) + ") sourcelang:english"
+        url = e["api"] + "?" + urllib.parse.urlencode({"query": q, "mode": "ArtList", "format": "json", "maxrecords": str(e.get("maxrecords", 75)),
+                                                     "sort": "DateDesc", "startdatetime": ws.strftime("%Y%m%d000000"),
+                                                     "enddatetime": we.strftime("%Y%m%d000000")})
+        if tried:
+            time.sleep(float(e.get("pause_seconds", 10)))
+        tried += 1
+        r = http(url, tries=1, timeout=60)
+        if r["status"] != 200:   # GDELT answers 429 when asked too often from one address: wait, then try once more
+            time.sleep(float(e.get("retry_seconds", 30)))
+            r = http(url, tries=1, timeout=60)
+        if r["status"] != 200:
+            errors.append(f"HTTP {r['status']} for names {chunk[0]}..{chunk[-1]}"); continue
+        try:
+            arts = json.loads(r["text"] or "{}").get("articles", [])
+        except json.JSONDecodeError:
+            errors.append(f"not JSON for names {chunk[0]}..: {(r['text'] or '')[:120]!r}"); continue
+        for a in arts:
+            title, link = (a.get("title") or "").strip(), (a.get("url") or "").strip()
+            key = f"press:{link}"
+            if not link or key in seen:
+                continue
+            t = " " + re.sub(r"[^a-z0-9$%.' ]+", " ", title.lower()) + " "
+            ents = sorted({i for i, n in names if re.search(r"(?<![a-z0-9])" + re.escape(n.lower()) + r"(?![a-z0-9])", t)})
+            if not ents or not any(re.search(r"(?<![a-z])" + re.escape(w), t) for w in words):
+                seen[key] = str(TODAY); continue   # off-topic: never shown
+            if len(items) >= cap:
+                continue                             # left unseen (a later run's window may bring it back)
+            seen[key] = str(TODAY)
+            day = (a.get("seendate") or "")[:8]
+            date = f"{day[:4]}-{day[4:6]}-{day[6:8]}" if len(day) == 8 else ""
+            page = http(link, tries=1, timeout=20)   # a publisher that hangs costs one short wait, not the run
+            body = to_text(page["text"], 25000) if page.get("status") == 200 else ""
+            it = {"id": key, "kind": "press_lead", "entities": ents, "grade": "reported", "title": title, "date": date,
+                  "url": link, "publisher": a.get("domain"), "page_ok": bool(body)}
+            slug = re.sub(r"[^a-z0-9]+", "-", title.lower())[:60].strip("-") or "item"
+            it["snapshot"] = write("press", f"{a.get('domain') or 'press'}-{slug}", {"item": it, "fetched_at": now(), "request": url,
+                                                                                    "page_text": body, "page_status": page.get("status")})
+            items.append(it)
+    if errors and tried and len(errors) == tried:
+        raise RuntimeError("; ".join(errors)[:400])
+    if errors and log is not None:
+        log.append(f"press: {len(errors)} of {tried} queries failed: " + "; ".join(errors)[:300])
+    return items
+
+
 def now():
     return dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 
@@ -381,6 +462,8 @@ def main(argv):
     except Exception as e:
         summary.append({"id": "xbrl", "ok": False, "error": f"{type(e).__name__}: {e}"[:400]})
     for e in reg["reads"]:
+        if e["kind"] == "press":
+            run(e["id"], lambda s, e=e: press(e, s, seen, write, declared, log)); continue
         fn = {"rss": rss, "federal_register": federal_register, "usaspending": usaspending, "huggingface": huggingface}[e["kind"]]
         run(e["id"], lambda s, e=e, fn=fn: fn(e, s, seen, write))
 

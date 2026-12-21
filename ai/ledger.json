@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "schema": {
   "grades": {
    "filed": "Regulatory filing (SEC XBRL)",
@@ -5332,6 +5332,34 @@
      "as_of": "2026-05-13",
      "amount_qualifier": "Series H, led by Thrive Capital and Andreessen Horowitz",
      "source_title": "DFJ Growth, Anduril raises $5B Series H, May 2026"
+    }
+   ]
+  },
+  {
+   "id": "f-nvda-pplx",
+   "payer": "nvidia",
+   "payee": "perplexity",
+   "type": "equity",
+   "status": "cash_moved",
+   "amount_usd": null,
+   "amount_qualifier": "round size and Nvidia's share not disclosed; the round closed at a $35 billion valuation",
+   "date": "2026-12-14",
+   "grade": "reported",
+   "level": "entity",
+   "title": "Nvidia backs Perplexity's round at a $35B valuation",
+   "label": "Equity",
+   "definition": "TechCrunch reports that Perplexity CEO Aravind Srinivas wrote in a LinkedIn post that Perplexity recently closed a funding round at a $35 billion valuation, with \"substantial backing from Nvidia\", and that he left out the size of the round. Perplexity previously raised $200 million at a $20 billion valuation in September 2025.",
+   "source_title": "TechCrunch, Perplexity raises at $35B valuation with participation from Nvidia, 14 Dec 2026",
+   "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "available": "2026-12-14",
+   "as_of": "2026-12-14",
+   "history": [
+    {
+     "available": "2026-12-14",
+     "amount_usd": null,
+     "as_of": "2026-12-14",
+     "amount_qualifier": "round size and Nvidia's share not disclosed; the round closed at a $35 billion valuation",
+     "source_title": "TechCrunch, Perplexity raises at $35B valuation with participation from Nvidia, 14 Dec 2026"
     }
    ]
   },
@@ -12629,6 +12657,21 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm"
   },
   {
+   "id": "e-f-nvda-pplx",
+   "date": "2026-12-14",
+   "entities": [
+    "nvidia",
+    "perplexity"
+   ],
+   "flow": "f-nvda-pplx",
+   "level": "entity",
+   "title": "Nvidia backs Perplexity's round at a $35B valuation",
+   "detail": "TechCrunch reports that Perplexity CEO Aravind Srinivas wrote in a LinkedIn post that Perplexity recently closed a funding round at a $35 billion valuation, with \"substantial backing from Nvidia\", and that he left out the size of the round. Perplexity previously raised $200 million at a $20 billion valuation in September 2025.",
+   "grade": "reported",
+   "source_title": "TechCrunch, Perplexity raises at $35B valuation with participation from Nvidia, 14 Dec 2026",
+   "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+  },
+  {
    "id": "e-nrc-duane-arnold-fonsi",
    "date": "2026-12-14",
    "entities": [
@@ -15198,9 +15241,9 @@
  ],
  "runs": [
   {
-   "id": "run-2026-12-20",
-   "as_of": "2026-12-20",
-   "rows": 690
+   "id": "run-2026-12-21",
+   "as_of": "2026-12-21",
+   "rows": 692
   }
  ],
  "watchlist": [
@@ -15495,9 +15538,9 @@
  ],
  "backtest": {
   "from": "2026-09-01",
-  "to": "2026-12-20",
+  "to": "2026-12-21",
   "rows_at_from": 483,
-  "rows_at_to": 637,
+  "rows_at_to": 639,
   "new_rows": [
    "e-amzn-conv-2030",
    "e-amzn-guide",
@@ -15528,6 +15571,7 @@
    "e-f-mu-anth-eq",
    "e-f-nvda-hf",
    "e-f-nvda-nscale",
+   "e-f-nvda-pplx",
    "e-f-tsmc-anth",
    "e-f-tsmc-oai",
    "e-ferc-large-load-filings-1116",
@@ -15615,6 +15659,7 @@
    "f-mu-anth-eq",
    "f-nvda-hf",
    "f-nvda-nscale",
+   "f-nvda-pplx",
    "f-tsmc-anth",
    "f-tsmc-oai",
    "m-anth-commit-2609",
@@ -15825,9 +15870,9 @@
   ]
  },
  "verification": {
-  "verified_at": "2026-12-20",
-  "method": "Each cited source_url was fetched independently with WebFetch (7 SEC XBRL companyconcept endpoints, 13 web pages); filed rows were matched fact-by-fact on start/end/val/accn/filed and derived rows recomputed from year-to-date facts, announced/reported rows were checked against verbatim quotes from the page; SEC and page content was extracted by the fetch tool's model, so completeness of the fact lists rests on that extraction. A second pass on 14 Nov 2026 checked the 62 rows added that day the same way. A third pass on 14 Nov 2026 sent 178 pending rows to four independent checkers, each fetching every source itself. A fourth pass on 14 Nov 2026 checked the 41 new or still-unchecked rows; a row whose source refuses automated fetching counts as corroborated only when two independent reports quoting it agree. A fifth pass on 20 Dec 2026 sent the 35 rows added from 14 Nov to 20 Dec to five fresh checkers, each fetching its sources itself; the 25 new XBRL facts were matched fact by fact against the data.sec.gov companyconcept API, and a second time by script. The checkers could not reach openai.com, blog.google, blogs.nvidia.com or huggingface.co, so the six rows that cite them were checked against the collector's saved copy of the page or repository metadata; the date of GPT-6.3 Astra comes from its feed item, and its 'weights not open' flag is not stated on the page, which describes API and product access only. One unsupported clause in e-mrvl-lumentum was removed and the row confirmed again. The Nebius remaining-performance-obligations metric (m-nbis-backlog-2609) was added after that pass; the checker's fetch tool cuts the exhibit off before the note, so it was confirmed against a saved copy of the page's full text. The three older rows still pending (r-oai-gpt56, m-amzn-backlog-2606, m-nbis-backlog-2606) could not be read by any checker.",
-  "rows_checked": 446,
+  "verified_at": "2026-12-21",
+  "method": "Each cited source_url was fetched independently with WebFetch (7 SEC XBRL companyconcept endpoints, 13 web pages); filed rows were matched fact-by-fact on start/end/val/accn/filed and derived rows recomputed from year-to-date facts, announced/reported rows were checked against verbatim quotes from the page; SEC and page content was extracted by the fetch tool's model, so completeness of the fact lists rests on that extraction. A second pass on 14 Nov 2026 checked the 62 rows added that day the same way. A third pass on 14 Nov 2026 sent 178 pending rows to four independent checkers, each fetching every source itself. A fourth pass on 14 Nov 2026 checked the 41 new or still-unchecked rows; a row whose source refuses automated fetching counts as corroborated only when two independent reports quoting it agree. A fifth pass on 20 Dec 2026 sent the 35 rows added from 14 Nov to 20 Dec to five fresh checkers, each fetching its sources itself; the 25 new XBRL facts were matched fact by fact against the data.sec.gov companyconcept API, and a second time by script. The checkers could not reach openai.com, blog.google, blogs.nvidia.com or huggingface.co, so the six rows that cite them were checked against the collector's saved copy of the page or repository metadata; the date of GPT-6.3 Astra comes from its feed item, and its 'weights not open' flag is not stated on the page, which describes API and product access only. One unsupported clause in e-mrvl-lumentum was removed and the row confirmed again. The Nebius remaining-performance-obligations metric (m-nbis-backlog-2609) was added after that pass; the checker's fetch tool cuts the exhibit off before the note, so it was confirmed against a saved copy of the page's full text. The three older rows still pending (r-oai-gpt56, m-amzn-backlog-2606, m-nbis-backlog-2606) could not be read by any checker. On 21 Dec 2026 a fresh checker confirmed the press-only row f-nvda-pplx (Nvidia's backing of Perplexity's round) against the cited TechCrunch page.",
+  "rows_checked": 447,
   "counts": {
    "observations": 8,
    "flows": 0,
@@ -16001,6 +16046,7 @@
    "f-nvda-lancium",
    "f-nvda-marvell",
    "f-nvda-nscale",
+   "f-nvda-pplx",
    "f-nvda-thinking",
    "f-nvda-tsmc",
    "f-nvda-xai",
@@ -16873,6 +16919,7 @@
    "f-nvda-nebius",
    "f-nvda-oai-equity",
    "f-nvda-oai-loi",
+   "f-nvda-pplx",
    "f-oai-orcl-cloud",
    "f-oai-sbenergy",
    "f-orcl-dte",

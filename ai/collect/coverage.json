@@ -31,7 +31,8 @@
     {"id": "china-compute", "what": "Chinese AI compute and US export controls", "status": "collecting", "lane": "derek", "sources": ["BIS rules (Federal Register)", "company filings"], "reads": ["fr-ai-infra"]},
     {"id": "neocloud-finance", "what": "Neocloud capacity, contracts and financing", "status": "partial", "lane": "auto", "sources": ["SEC filings of CoreWeave, Nebius, IREN, TeraWulf, Cipher", "company releases"], "reads": ["sec:*"]},
     {"id": "ai-rnd-automation", "what": "How much AI labs' own research is done by AI", "status": "missing", "lane": "derek", "sources": ["lab publications"], "reads": []},
-    {"id": "cyber", "what": "AI-found software vulnerabilities and cyber risk", "status": "missing", "lane": "derek", "sources": ["NVD CVE records", "lab publications"], "reads": [], "note": "Outside the map's five layers today; a scope decision."}
+    {"id": "cyber", "what": "AI-found software vulnerabilities and cyber risk", "status": "missing", "lane": "derek", "sources": ["NVD CVE records", "lab publications"], "reads": [], "note": "Outside the map's five layers today; a scope decision."},
+    {"id": "private-rounds", "what": "Stakes that players on the map take in private companies' funding rounds, and other deals that only the company's founders or the press announce", "status": "collecting", "lane": "auto", "sources": ["the company's own release or post", "press articles (leads; graded reported)", "later filings that confirm them"], "reads": ["press-deals"], "note": "Added 21 Dec 2026 after Nvidia's stake in Perplexity's round (announced by Perplexity's CEO on 14 Dec 2026) was missed: no read covered investee announcements or press. Press-only ties between players on the map merge on their own and are never counted."}
   ],
   "entity_candidates": [
     {"name": "Z.ai (Zhipu)", "layer": "models", "why": "Major open-weight lab (GLM)", "reads": ["hf-open-weights"]},
