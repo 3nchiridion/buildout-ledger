@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0001628280-26-077444",
+  "kind": "sec_filing",
+  "entities": [
+   "spacex"
+  ],
+  "grade": "filed",
+  "form": "8-K",
+  "accn": "0001628280-26-077444",
+  "filed": "2026-12-04",
+  "report_date": "2026-12-01",
+  "items_8k": "2.03",
+  "sec_name": "SPACE EXPLORATION TECHNOLOGIES CORP",
+  "description": "8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/",
+  "title": "SPACE EXPLORATION TECHNOLOGIES CORP 8-K filed 2026-12-04"
+ },
+ "fetched_at": "2026-12-21T04:57:12+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001181412.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+   "text": "0001181412false00011814122026-12-012026-12-04\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWASHINGTON, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\n\nDate of Report (Date of earliest event reported): December 1, 2026\n\nSpace Exploration Technologies Corp.\n\n(Exact name of registrant as specified in its charter)\n\nTexas\n001-43344\n01-0627671\n\n(State or other jurisdiction of\n\nincorporation)\n\n(Commission File Number)\n\n(I.R.S. Employer\n\nIdentification No.)\n\n1 Rocket Road\n\nStarbase, Texas 78521\n\n(Address of principal executive offices and zip code)\n\nRegistrant\u2019s telephone number, including area code: (310) 363-6000 \n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u00a8Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u00a8Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u00a8Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u00a8Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each classTrading Symbol(s)Name of each exchange on which registered\n\nClass A Common Stock, $0.001 par value\n\nSPCX\n\nThe Nasdaq Stock Market LLC\n\nNasdaq Texas, LLC\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7\u2009230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7\u2009240.12b-2 of this chapter).\n\nEmerging growth company \u00a8\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u00a8\n\nItem 2.03. Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant.\n\nAs previously announced on October 26, 2026, Space Exploration Technologies Corp. (the \"Company\") entered into a binding commitment letter to enter into a master finance lease with an entity managed by an affiliate of Apollo Global Management, Inc. (the \u201cLessor\u201d). On December 1, 2026, the Company entered into the definitive Master Equipment Lease Agreement (the \u201cMaster Lease\u201d) with the Lessor. Under the Master Lease and the individual leases to be entered into under it (each, a \u201cLease\u201d), the Lessor will acquire and lease to the Company certain graphics processing unit pods and related equipment (the \u201cEquipment\u201d) for use at data centers selected by the Company, which the Lessor will purchase for an aggregate purchase price of up to approximately $51.3 billion. \n\nUnder the Master Lease, the Equipment will be delivered in tranches, each of which will be subject to a separate schedule under the applicable Lease with a term of approximately five years from the applicable commencement date. Rent under each lease schedule is payable quarterly and generally consists of an amount equal to one-nineteenth of the financed cost of the applicable tranche, plus an interest component accruing at a weighted-average rate of approximately 8.28% over the term of the Leases. The Company expects the portion of rent attributable to the financed cost over their respective terms to total approximately $43.6 billion. Before each tranche of Equipment is acquired, the Company must make an initial rent payment equal to 15% of that tranche (approximately $7.7 billion in total, out of $51.3 billion, if all the Equipment is acquired). At the end of each Lease, the Company may buy the related Equipment for nominal consideration, once all amounts due have been paid. The Company may terminate a Lease early by paying the outstanding lease balance, accrued amounts and a make-whole amount. The Master Lease includes customary events of default.\n\nSIGNATURE\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\nSpace Exploration Technologies Corp.\n\nDate: December 4, 2026\nBy:/s/ Bret Johnsen\n\nName: Bret Johnsen\n\nTitle: Chief Financial Officer"
+  }
+ ]
+}

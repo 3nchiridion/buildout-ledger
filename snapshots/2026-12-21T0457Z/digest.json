@@ -1,0 +1,843 @@
+{
+ "run": "2026-12-21T0457Z",
+ "date": "2026-12-21",
+ "run_at": "2026-12-21T04:59:09+00:00",
+ "since": "2026-12-18",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 52,
+ "failed_reads": [],
+ "log": [
+  "xbrl_watch: amazon does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: broadcom does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: meta does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: nvidia does not report FinanceLeaseLiability",
+  "xbrl_watch: nvidia does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "press: 1 feed read(s) failed; read back to 2026-11-14: https://venturebeat.com/feed/ page 1: HTTP 429"
+ ],
+ "items": [
+  {
+   "id": "sec:0001628280-26-075973",
+   "kind": "sec_filing",
+   "entities": [
+    "anthropic"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001628280-26-075973",
+   "filed": "2026-11-25",
+   "report_date": "2026-11-19",
+   "items_8k": "1.01,3.02,3.03,5.03,7.01,8.01,9.01",
+   "sec_name": "Anthropic, PBC",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/",
+   "title": "Anthropic, PBC 8-K filed 2026-11-25",
+   "snapshot": "snapshots/2026-12-21T0457Z/sec/anthropic-000162828026075973.json"
+  },
+  {
+   "id": "sec:0001628280-26-074937",
+   "kind": "sec_filing",
+   "entities": [
+    "anthropic"
+   ],
+   "grade": "filed",
+   "form": "FWP",
+   "accn": "0001628280-26-074937",
+   "filed": "2026-11-19",
+   "report_date": "",
+   "items_8k": "",
+   "sec_name": "Anthropic, PBC",
+   "description": "FWP",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/",
+   "title": "Anthropic, PBC FWP filed 2026-11-19",
+   "snapshot": "snapshots/2026-12-21T0457Z/sec/anthropic-000162828026074937.json"
+  },
+  {
+   "id": "sec:0001628280-26-074628",
+   "kind": "sec_filing",
+   "entities": [
+    "anthropic"
+   ],
+   "grade": "filed",
+   "form": "FWP",
+   "accn": "0001628280-26-074628",
+   "filed": "2026-11-18",
+   "report_date": "",
+   "items_8k": "",
+   "sec_name": "Anthropic, PBC",
+   "description": "FWP",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074628/anthropicpbc-fwpjapanprospa.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074628/",
+   "title": "Anthropic, PBC FWP filed 2026-11-18",
+   "snapshot": "snapshots/2026-12-21T0457Z/sec/anthropic-000162828026074628.json"
+  },
+  {
+   "id": "sec:0001628280-26-074338",
+   "kind": "sec_filing",
+   "entities": [
+    "anthropic"
+   ],
+   "grade": "filed",
+   "form": "S-1/A",
+   "accn": "0001628280-26-074338",
+   "filed": "2026-11-17",
+   "report_date": "",
+   "items_8k": "",
+   "sec_name": "Anthropic, PBC",
+   "description": "S-1/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/",
+   "title": "Anthropic, PBC S-1/A filed 2026-11-17",
+   "snapshot": "snapshots/2026-12-21T0457Z/sec/anthropic-000162828026074338.json"
+  },
+  {
+   "id": "sec:0001628280-26-077534",
+   "kind": "sec_filing",
+   "entities": [
+    "spacex"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001628280-26-077534",
+   "filed": "2026-12-07",
+   "report_date": "2026-12-07",
+   "items_8k": "8.01",
+   "sec_name": "SPACE EXPLORATION TECHNOLOGIES CORP",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/",
+   "title": "SPACE EXPLORATION TECHNOLOGIES CORP 8-K filed 2026-12-07",
+   "snapshot": "snapshots/2026-12-21T0457Z/sec/spacex-000162828026077534.json"
+  },
+  {
+   "id": "sec:0001628280-26-077444",
+   "kind": "sec_filing",
+   "entities": [
+    "spacex"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001628280-26-077444",
+   "filed": "2026-12-04",
+   "report_date": "2026-12-01",
+   "items_8k": "2.03",
+   "sec_name": "SPACE EXPLORATION TECHNOLOGIES CORP",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/",
+   "title": "SPACE EXPLORATION TECHNOLOGIES CORP 8-K filed 2026-12-04",
+   "snapshot": "snapshots/2026-12-21T0457Z/sec/spacex-000162828026077444.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+   "kind": "press_lead",
+   "entities": [
+    "google"
+   ],
+   "grade": "reported",
+   "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+   "date": "2026-12-16",
+   "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=4",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-pow.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "kind": "press_lead",
+   "entities": [
+    "openai"
+   ],
+   "grade": "reported",
+   "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
+   "date": "2026-12-15",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=4",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-goodfire-one-of-openai-s-safety-auditors-raises-200m-at-2-1b.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "kind": "press_lead",
+   "entities": [
+    "nvidia",
+    "perplexity"
+   ],
+   "grade": "reported",
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "date": "2026-12-14",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=5",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-perplexity-raises-at-35b-valuation-with-participation-from-n.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "kind": "press_lead",
+   "entities": [
+    "spacex"
+   ],
+   "grade": "reported",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "date": "2026-12-11",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=7",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-c.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+   "kind": "press_lead",
+   "entities": [
+    "tesla"
+   ],
+   "grade": "reported",
+   "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+   "date": "2026-12-10",
+   "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=8",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxi.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "kind": "press_lead",
+   "entities": [
+    "palantir"
+   ],
+   "grade": "reported",
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "date": "2026-12-10",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=8",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "kind": "press_lead",
+   "entities": [
+    "amazon"
+   ],
+   "grade": "reported",
+   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "date": "2026-12-09",
+   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=9",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-codi.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+   "kind": "press_lead",
+   "entities": [
+    "google"
+   ],
+   "grade": "reported",
+   "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+   "date": "2026-12-09",
+   "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=9",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-sequoia-backed-astrocade-bets-ai-generated-games-can-hook-yo.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+   "kind": "press_lead",
+   "entities": [
+    "tesla"
+   ],
+   "grade": "reported",
+   "title": "Rivian\u2019s answer to Tesla FSD will unlock another $250M investment from Uber",
+   "date": "2026-12-09",
+   "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=9",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-rivian-s-answer-to-tesla-fsd-will-unlock-another-250m-invest.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "kind": "press_lead",
+   "entities": [
+    "spacex",
+    "tesla"
+   ],
+   "grade": "reported",
+   "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
+   "date": "2026-12-08",
+   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=9",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-elon-musk-s-tesla-spacex-mega-merger-was-never-going-to-add.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "kind": "press_lead",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "reported",
+   "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "date": "2026-12-07",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=11",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-nvidia-s-secret-deal-with-beijing-regulators-helped-chinese.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "kind": "press_lead",
+   "entities": [
+    "spacex",
+    "tesla"
+   ],
+   "grade": "reported",
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "date": "2026-12-07",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=11",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-tesla-spacex-call-off-merger-over-disagreements-on-valuation.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+   "kind": "press_lead",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "reported",
+   "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+   "date": "2026-12-03",
+   "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=13",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-trump-backs-congressional-investigation-into-nvidia-ceo-jens.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "kind": "press_lead",
+   "entities": [
+    "openai",
+    "spacex"
+   ],
+   "grade": "reported",
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "date": "2026-12-03",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=14",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-openai-reverses-cursor-cutoff-after-new-deal-with-spacex.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+   "kind": "press_lead",
+   "entities": [
+    "spacex"
+   ],
+   "grade": "reported",
+   "title": "India\u2019s Astrobase raises $75M to build SpaceX-style reusable rockets",
+   "date": "2026-11-30",
+   "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=18",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-india-s-astrobase-raises-75m-to-build-spacex-style-reusable.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+   "kind": "press_lead",
+   "entities": [
+    "amazon",
+    "meta"
+   ],
+   "grade": "reported",
+   "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+   "date": "2026-11-25",
+   "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=19",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-a.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+   "kind": "press_lead",
+   "entities": [
+    "anthropic"
+   ],
+   "grade": "reported",
+   "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+   "date": "2026-11-24",
+   "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=20",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
+   "kind": "press_lead",
+   "entities": [
+    "amazon",
+    "nvidia"
+   ],
+   "grade": "reported",
+   "title": "Amazon\u2019s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia",
+   "date": "2026-11-24",
+   "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=20",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-amazon-s-decart-acquisition-is-a-bet-on-using-software-to-na.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
+   "kind": "press_lead",
+   "entities": [
+    "anthropic"
+   ],
+   "grade": "reported",
+   "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
+   "date": "2026-11-23",
+   "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=21",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthr.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
+   "kind": "press_lead",
+   "entities": [
+    "anthropic"
+   ],
+   "grade": "reported",
+   "title": "Anthropic\u2019s 7 founders cashed out nearly $2B in record-breaking IPO",
+   "date": "2026-11-20",
+   "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=23",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-anthropic-s-7-founders-cashed-out-nearly-2b-in-record-breaki.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
+   "kind": "press_lead",
+   "entities": [
+    "anthropic"
+   ],
+   "grade": "reported",
+   "title": "Anthropic\u2019s IPO could deliver $156B to charity",
+   "date": "2026-11-19",
+   "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=23",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-anthropic-s-ipo-could-deliver-156b-to-charity.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
+   "kind": "press_lead",
+   "entities": [
+    "alibaba"
+   ],
+   "grade": "reported",
+   "title": "Former Alibaba exec\u2019s Everful raises $48.5M to connect retailers with Chinese factories",
+   "date": "2026-11-19",
+   "url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=23",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-former-alibaba-exec-s-everful-raises-48-5m-to-connect-retail.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
+   "kind": "press_lead",
+   "entities": [
+    "anthropic"
+   ],
+   "grade": "reported",
+   "title": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
+   "date": "2026-11-19",
+   "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=23",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-anthropic-hits-nasdaq-exchanges-at-111-33-above-ipo-price.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
+   "kind": "press_lead",
+   "entities": [
+    "anthropic"
+   ],
+   "grade": "reported",
+   "title": "Anthropic\u2019s IPO puts AI\u2019s circular financing boom to the test",
+   "date": "2026-11-19",
+   "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=23",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-anthropic-s-ipo-puts-ai-s-circular-financing-boom-to-the-tes.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
+   "kind": "press_lead",
+   "entities": [
+    "anthropic"
+   ],
+   "grade": "reported",
+   "title": "Anthropic prices IPO at $83 a share, above projected range",
+   "date": "2026-11-18",
+   "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=24",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-anthropic-prices-ipo-at-83-a-share-above-projected-range.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/18/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds/",
+   "kind": "press_lead",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "reported",
+   "title": "Nvidia clarifies when it will \u2014 and won\u2019t \u2014 keep financing neoclouds",
+   "date": "2026-11-18",
+   "url": "https://techcrunch.com/2026/11/18/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=25",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-nvidia-clarifies-when-it-will-and-won-t-keep-financing-neocl.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
+   "kind": "press_lead",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "reported",
+   "title": "Nvidia\u2019s startup stakes ballooned to $65B, but Huang\u2019s exit puts future  deals in doubt",
+   "date": "2026-11-18",
+   "url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=25",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-nvidia-s-startup-stakes-ballooned-to-65b-but-huang-s-exit-pu.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
+   "kind": "press_lead",
+   "entities": [
+    "amazon",
+    "anthropic",
+    "google"
+   ],
+   "grade": "reported",
+   "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
+   "date": "2026-11-17",
+   "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=25",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-amazon-and-google-will-together-own-nearly-30-of-anthropic-a.json"
+  },
+  {
+   "id": "press:https://techcrunch.com/2026/11/16/apple-reveals-new-mac-security-controls-as-ai-agents-raise-privacy-risks/",
+   "kind": "press_lead",
+   "entities": [
+    "apple"
+   ],
+   "grade": "reported",
+   "title": "Apple reveals new Mac security controls as AI agents raise privacy risks",
+   "date": "2026-11-16",
+   "url": "https://techcrunch.com/2026/11/16/apple-reveals-new-mac-security-controls-as-ai-agents-raise-privacy-risks/",
+   "publisher": "techcrunch.com",
+   "page_ok": true,
+   "feed": "https://techcrunch.com/feed/?paged=26",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/techcrunch.com-apple-reveals-new-mac-security-controls-as-ai-agents-raise-p.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/12/16/apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/",
+   "kind": "press_lead",
+   "entities": [
+    "apple",
+    "micron"
+   ],
+   "grade": "reported",
+   "title": "Apple inks $8.5B deal with Micron to buy its American-made memory chips",
+   "date": "2026-12-17",
+   "url": "https://siliconangle.com/2026/12/16/apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/?paged=2",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/siliconangle.com-apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-me.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+   "kind": "press_lead",
+   "entities": [
+    "nvidia",
+    "perplexity"
+   ],
+   "grade": "reported",
+   "title": "Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation",
+   "date": "2026-12-15",
+   "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/?paged=3",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/siliconangle.com-perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/12/11/data-center-cooling-startup-karman-industries-closes-320m-round-backed-by-google-microsoft/",
+   "kind": "press_lead",
+   "entities": [
+    "google",
+    "microsoft"
+   ],
+   "grade": "reported",
+   "title": "Data center cooling startup Karman Industries closes $320M round backed by Google, Microsoft",
+   "date": "2026-12-11",
+   "url": "https://siliconangle.com/2026/12/11/data-center-cooling-startup-karman-industries-closes-320m-round-backed-by-google-microsoft/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/?paged=3",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/siliconangle.com-data-center-cooling-startup-karman-industries-closes-320m-ro.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/",
+   "kind": "press_lead",
+   "entities": [
+    "microsoft"
+   ],
+   "grade": "reported",
+   "title": "Agentic security startup Runlayer gets $90M in funding from Iconiq, Khosla and Microsoft bigwigs",
+   "date": "2026-12-11",
+   "url": "https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/?paged=4",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/siliconangle.com-agentic-security-startup-runlayer-gets-90m-in-funding-from-i.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/12/09/google-inks-its-first-commercial-quantum-computer-deal-with-mit/",
+   "kind": "press_lead",
+   "entities": [
+    "google"
+   ],
+   "grade": "reported",
+   "title": "Google inks its first commercial quantum computer deal with MIT",
+   "date": "2026-12-10",
+   "url": "https://siliconangle.com/2026/12/09/google-inks-its-first-commercial-quantum-computer-deal-with-mit/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/?paged=4",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/siliconangle.com-google-inks-its-first-commercial-quantum-computer-deal-with.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
+   "kind": "press_lead",
+   "entities": [
+    "samsung"
+   ],
+   "grade": "reported",
+   "title": "Samsung to buy cooling tech firm Modexus Solutions for $14.5B in its largest-ever acquisition",
+   "date": "2026-12-09",
+   "url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/?paged=5",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/siliconangle.com-samsung-to-buy-cooling-tech-firm-modexus-solutions-for-14-5b.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+   "kind": "press_lead",
+   "entities": [
+    "amd"
+   ],
+   "grade": "reported",
+   "title": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
+   "date": "2026-12-08",
+   "url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/?paged=6",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/siliconangle.com-amd-buys-robot-testing-startup-robotec-ai-to-push-further-in.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/12/07/spacex-tesla-end-merger-talks-after-price-disagreements/",
+   "kind": "press_lead",
+   "entities": [
+    "spacex",
+    "tesla"
+   ],
+   "grade": "reported",
+   "title": "SpaceX, Tesla end merger talks after price disagreements, TSLA stock dives",
+   "date": "2026-12-07",
+   "url": "https://siliconangle.com/2026/12/07/spacex-tesla-end-merger-talks-after-price-disagreements/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/?paged=6",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/siliconangle.com-spacex-tesla-end-merger-talks-after-price-disagreements-tsla.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+   "kind": "press_lead",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "reported",
+   "title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips",
+   "date": "2026-12-07",
+   "url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/?paged=6",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/siliconangle.com-no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+   "kind": "press_lead",
+   "entities": [
+    "tsmc"
+   ],
+   "grade": "reported",
+   "title": "TSMC to invest $100B more in US chip infrastructure",
+   "date": "2026-12-05",
+   "url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/?paged=6",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/siliconangle.com-tsmc-to-invest-100b-more-in-us-chip-infrastructure.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/11/24/marlowe-raises-277m-to-build-inference-clusters-with-chips-from-nvidia-rivals/",
+   "kind": "press_lead",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "reported",
+   "title": "Marlowe raises $277M to build inference clusters with chips from Nvidia rivals",
+   "date": "2026-11-24",
+   "url": "https://siliconangle.com/2026/11/24/marlowe-raises-277m-to-build-inference-clusters-with-chips-from-nvidia-rivals/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/?paged=11",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/siliconangle.com-marlowe-raises-277m-to-build-inference-clusters-with-chips-f.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/11/24/congress-scrutinizes-jensen-huangs-return-as-megaspeed-restrictions-raise-questions/",
+   "kind": "press_lead",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "reported",
+   "title": "Congress scrutinizes Jensen Huang\u2019s return to Nvidia as Megaspeed restrictions raise questions",
+   "date": "2026-11-24",
+   "url": "https://siliconangle.com/2026/11/24/congress-scrutinizes-jensen-huangs-return-as-megaspeed-restrictions-raise-questions/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/?paged=12",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/siliconangle.com-congress-scrutinizes-jensen-huang-s-return-to-nvidia-as-mega.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/11/23/amazon-acquires-key-assets-of-ai-startup-decart-for-reported-7-5b/",
+   "kind": "press_lead",
+   "entities": [
+    "amazon"
+   ],
+   "grade": "reported",
+   "title": "Amazon acquires key assets of AI startup Decart for reported $7.5B",
+   "date": "2026-11-24",
+   "url": "https://siliconangle.com/2026/11/23/amazon-acquires-key-assets-of-ai-startup-decart-for-reported-7-5b/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/?paged=12",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/siliconangle.com-amazon-acquires-key-assets-of-ai-startup-decart-for-reported.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/11/18/after-anthropic-prices-ipo-higher-than-expected-shares-shoot-up-34-trading-debut/",
+   "kind": "press_lead",
+   "entities": [
+    "anthropic"
+   ],
+   "grade": "reported",
+   "title": "AI pop: After Anthropic prices IPO higher than expected, shares shoot up 17% in first day of trading",
+   "date": "2026-11-18",
+   "url": "https://siliconangle.com/2026/11/18/after-anthropic-prices-ipo-higher-than-expected-shares-shoot-up-34-trading-debut/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/?paged=14",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/siliconangle.com-ai-pop-after-anthropic-prices-ipo-higher-than-expected-share.json"
+  },
+  {
+   "id": "press:https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+   "kind": "press_lead",
+   "entities": [
+    "amazon"
+   ],
+   "grade": "reported",
+   "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+   "date": "2026-12-18",
+   "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+   "publisher": "cnbc.com",
+   "page_ok": true,
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/cnbc.com-amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveri.json"
+  },
+  {
+   "id": "press:https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+   "kind": "press_lead",
+   "entities": [
+    "spacex"
+   ],
+   "grade": "reported",
+   "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+   "date": "2026-12-17",
+   "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+   "publisher": "cnbc.com",
+   "page_ok": true,
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/cnbc.com-gop-military-oversight-chairman-sold-entire-spacex-stake-as.json"
+  },
+  {
+   "id": "press:https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+   "kind": "press_lead",
+   "entities": [
+    "openai"
+   ],
+   "grade": "reported",
+   "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+   "date": "2026-12-17",
+   "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+   "publisher": "cnbc.com",
+   "page_ok": true,
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "snapshot": "snapshots/2026-12-21T0457Z/press/cnbc.com-openai-eyes-retail-investors-in-new-job-posting-ahead-of-exp.json"
+  }
+ ]
+}

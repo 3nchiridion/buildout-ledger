@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0001628280-26-077534",
+  "kind": "sec_filing",
+  "entities": [
+   "spacex"
+  ],
+  "grade": "filed",
+  "form": "8-K",
+  "accn": "0001628280-26-077534",
+  "filed": "2026-12-07",
+  "report_date": "2026-12-07",
+  "items_8k": "8.01",
+  "sec_name": "SPACE EXPLORATION TECHNOLOGIES CORP",
+  "description": "8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/",
+  "title": "SPACE EXPLORATION TECHNOLOGIES CORP 8-K filed 2026-12-07"
+ },
+ "fetched_at": "2026-12-21T04:57:11+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001181412.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+   "text": "0001181412false00011814122026-12-072026-12-07\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWASHINGTON, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\n\nDate of Report (Date of earliest event reported): December 7, 2026\n\nSpace Exploration Technologies Corp.\n\n(Exact name of registrant as specified in its charter)\n\nTexas\n001-43344\n01-0627671\n\n(State or other jurisdiction of\n\nincorporation)\n\n(Commission File Number)\n\n(I.R.S. Employer\n\nIdentification No.)\n\n1 Rocket Road\n\nStarbase, Texas 78521\n\n(Address of principal executive offices and zip code)\n\nRegistrant\u2019s telephone number, including area code: (310) 363-6000 \n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n\u00a8Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n\u00a8Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n\u00a8Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n\u00a8Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each classTrading Symbol(s)Name of each exchange on which registered\n\nClass A Common Stock, $0.001 par value\n\nSPCX\n\nThe Nasdaq Stock Market LLC\n\nNasdaq Texas, LLC\n\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7\u2009230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7\u2009240.12b-2 of this chapter).\n\nEmerging growth company \u00a8\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u00a8\n\nItem 8.01 Other Events.\n\nWe previously disclosed that a special committee of our board of directors was evaluating a potential combination between SpaceX and Tesla. Following discussions, the parties were unable to reach agreement on price and other terms. Accordingly, the special committee has determined to discontinue its evaluation of a potential combination with Tesla, and the board of directors has dissolved the special committee. SpaceX will continue to focus on executing its stand-alone strategy and mission.\n\nForward-Looking Statements\n\nThis Current Report on Form 8-K contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including the company\u2019s future strategy, its views and intent with respect to any potential combination, and the impact of the termination of the evaluation of a business combination. Forward-looking statements are based on assumptions with respect to management\u2019s future and current expectations, involve certain risks and uncertainties, are not guarantees and apply only as of the date of this report, unless an earlier date is specified. These risks and uncertainties include the risks and uncertainties described in the \u201cRisk Factors\u201d section and other sections of our Quarterly Report on Form 10-Q for the quarter ended June 30, 2026 and our final prospectus filed with the Securities and Exchange Commission pursuant to Rule 424(b)(4), and in our other filings with the Securities and Exchange Commission. You should not place undue reliance on forward-looking statements. Except as required by law, we disclaim any intent to update or revise any forward-looking statements to reflect subsequent events or circumstances.\n\nSIGNATURE\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\nSpace Exploration Technologies Corp.\n\nDate: December 7, 2026\nBy:/s/ Bret Johnsen\n\nName: Bret Johnsen\n\nTitle: Chief Financial Officer"
+  }
+ ]
+}
