@@ -1,0 +1,38 @@
+{
+ "row": "event:e-msft-guide",
+ "query": "\"Microsoft\"",
+ "request": "https://efts.sec.gov/LATEST/search-index?q=%22Microsoft%22&forms=8-K%2C8-K%2FA%2C10-Q%2C10-K%2CS-1%2CS-1%2FA%2C424B2%2C6-K%2C20-F&dateRange=custom&startdt=2026-10-21&enddt=2026-12-22",
+ "fetched_at": "2026-12-22T03:24:11+00:00",
+ "hits": [
+  {
+   "form": "8-K/A",
+   "filed": "2026-11-13",
+   "filer": "Suncrete, Inc.  (RMIX)  (CIK 0002094433)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526460736/rmix-20261113.htm"
+  },
+  {
+   "form": "8-K/A",
+   "filed": "2026-11-10",
+   "filer": "Securitize Corp.  (SECZ)  (CIK 0002094496)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094496/000162828026072463/exhibit991-secz3q26earning.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-12",
+   "filer": "Nscale plc  (CIK 0002110365)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-19",
+   "filer": "SB Energy, Inc.  (SBE)  (CIK 0002133037)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1031-sx1a3.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-10",
+   "filer": "Anthropic, PBC  (ANT)  (CIK 0002130357)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+  }
+ ]
+}

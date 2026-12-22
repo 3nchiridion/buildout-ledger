@@ -1,0 +1,132 @@
+{
+ "run": "2026-12-22T0321Z",
+ "date": "2026-12-22",
+ "run_at": "2026-12-22T03:23:56+00:00",
+ "since": "2026-12-19",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 7,
+ "failed_reads": [],
+ "log": [
+  "xbrl_watch: amazon does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: broadcom does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: meta does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: nvidia does not report FinanceLeaseLiability",
+  "xbrl_watch: nvidia does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "press: 1 feed read(s) failed; read back to 2026-11-14: https://venturebeat.com/feed/ page 1: HTTP 429"
+ ],
+ "items": [
+  {
+   "id": "sec:0001140361-26-048913",
+   "kind": "sec_filing",
+   "entities": [
+    "vistra"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001140361-26-048913",
+   "filed": "2026-12-21",
+   "report_date": "2026-12-21",
+   "items_8k": "7.01,9.01",
+   "sec_name": "Vistra Corp.",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/",
+   "title": "Vistra Corp. 8-K filed 2026-12-21",
+   "snapshot": "snapshots/2026-12-22T0321Z/sec/vistra-000114036126048913.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/index/gpt-ada-physics",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "date": "2026-12-21",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-22T0321Z/rss/rss-openai-gpt-ada-helps-physicists-make-progress-on-decades-old-proble.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/index/next-generation-game-development",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "The next generation of game development",
+   "date": "2026-12-21",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-22T0321Z/rss/rss-openai-the-next-generation-of-game-development.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "date": "2026-12-21",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-22T0321Z/rss/rss-openai-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/index/introducing-gpt-6-2-cyber",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+   "date": "2026-12-21",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-22T0321Z/rss/rss-openai-introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybr.json"
+  },
+  {
+   "id": "rss:rss-google:https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "date": "2026-12-21",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-22T0321Z/rss/rss-google-70-of-our-most-helpful-tips-and-prompts-of-2026.json"
+  },
+  {
+   "id": "press:https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "kind": "press_lead",
+   "entities": [
+    "amazon"
+   ],
+   "grade": "reported",
+   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "date": "2026-12-22",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "publisher": "cnbc.com",
+   "page_ok": true,
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "snapshot": "snapshots/2026-12-22T0321Z/press/cnbc.com-amazon-strikes-ai-shopping-deal-with-instinct-ending-ban-on.json"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "row": "event:e-xai-spacex",
+ "query": "\"xAI\"",
+ "request": "https://efts.sec.gov/LATEST/search-index?q=%22xAI%22&forms=8-K%2C8-K%2FA%2C10-Q%2C10-K%2CS-1%2CS-1%2FA%2C424B2%2C6-K%2C20-F&dateRange=custom&startdt=2026-01-26&enddt=2026-12-22",
+ "fetched_at": "2026-12-22T03:24:21+00:00",
+ "hits": [
+  {
+   "form": "S-1/A",
+   "filed": "2026-06-03",
+   "filer": "SPACE EXPLORATION TECHNOLOGIES CORP  (SPCX)  (CIK 0001181412)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-06-01",
+   "filer": "SPACE EXPLORATION TECHNOLOGIES CORP  (SPCX)  (CIK 0001181412)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026039276/spaceexplorationtechnologi.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-06-02",
+   "filer": "FutureCorp Space Acquisition 1  (FTRA)  (CIK 0002131853)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131853/000121390026064137/ea0288862-03.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-01-30",
+   "filer": "Aeon Acquisition I Corp.  (CIK 0002082526)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2082526/000149315226004319/forms-1a.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-05-18",
+   "filer": "Aeon Acquisition I Corp.  (AESP)  (CIK 0002082526)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2082526/000149315226024251/forms-1a.htm"
+  }
+ ]
+}

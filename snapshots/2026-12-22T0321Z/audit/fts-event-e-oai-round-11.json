@@ -1,0 +1,38 @@
+{
+ "row": "event:e-oai-round-11",
+ "query": "\"OpenAI\"",
+ "request": "https://efts.sec.gov/LATEST/search-index?q=%22OpenAI%22&forms=8-K%2C8-K%2FA%2C10-Q%2C10-K%2CS-1%2CS-1%2FA%2C424B2%2C6-K%2C20-F&dateRange=custom&startdt=2026-10-30&enddt=2026-12-22",
+ "fetched_at": "2026-12-22T03:24:17+00:00",
+ "hits": [
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-19",
+   "filer": "SB Energy, Inc.  (SBE)  (CIK 0002133037)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-19",
+   "filer": "SB Energy, Inc.  (SBE)  (CIK 0002133037)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1031-sx1a3.htm"
+  },
+  {
+   "form": "8-K/A",
+   "filed": "2026-11-13",
+   "filer": "NIQ Global Intelligence plc  (NIQ)  (CIK 0002054696)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2054696/000205469626000030/niqreportsthirdquarter20.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-19",
+   "filer": "SB Energy, Inc.  (SBE)  (CIK 0002133037)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1029-sx1a3.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-19",
+   "filer": "SB Energy, Inc.  (SBE)  (CIK 0002133037)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1028-sx1a3.htm"
+  }
+ ]
+}

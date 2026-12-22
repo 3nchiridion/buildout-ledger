@@ -1,0 +1,38 @@
+{
+ "row": "event:e-amzn-guide",
+ "query": "\"Amazon\"",
+ "request": "https://efts.sec.gov/LATEST/search-index?q=%22Amazon%22&forms=8-K%2C8-K%2FA%2C10-Q%2C10-K%2CS-1%2CS-1%2FA%2C424B2%2C6-K%2C20-F&dateRange=custom&startdt=2026-10-22&enddt=2026-12-22",
+ "fetched_at": "2026-12-22T03:24:00+00:00",
+ "hits": [
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-02",
+   "filer": "Anthropic, PBC  (CIK 0002130357)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-17",
+   "filer": "Anthropic, PBC  (ANT)  (CIK 0002130357)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-10",
+   "filer": "Anthropic, PBC  (ANT)  (CIK 0002130357)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-10-30",
+   "filer": "Duke Holding Inc.  (CIK 0002079000)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079000/000121390026114238/ea0250353-10.htm"
+  },
+  {
+   "form": "8-K/A",
+   "filed": "2026-11-09",
+   "filer": "Fox Corp  (FOX, FOXA)  (CIK 0001754301)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1754301/000119312526452778/d85827dex991.htm"
+  }
+ ]
+}
