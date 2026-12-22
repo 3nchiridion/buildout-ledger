@@ -1,19 +1,19 @@
 {
- "verified_at": "2026-12-21",
+ "verified_at": "2026-12-22",
  "method": "Each of the 30 cited sources was fetched with WebFetch on 14 Nov 2026 (long filings and Federal Register documents in several offset windows) and every number, date, name and definition sentence in the 104 rows was compared with what the source prints; the five explorer supplies and the two Ondo pages were compared with the live values, which matched the rows to the unit. Where a row states a fact that is not in its own cited source it is a finding even if another source on this ledger supports it, unless the row itself names that other source and I verified it there. Not checked: the full text of the Federal Reserve and FDIC proposals beyond their headers, the on-chain data behind any attestation, and the Business Wire release date, which appears only in the URL id (20260805) and not in the fetched text. Second pass, 14 Nov 2026 (60 new rows: reserve components, legal wrappers and five new players): Each of the 15 cited sources was fetched with WebFetch and every figure, name, date and held-at statement in the 60 rows was compared with the text as printed; PDF tables were re-added to their printed totals, and reports were fetched a second time to search for named custodians, banks and fund managers. Live sources matched the rows exactly on the day (Blockscout total_supply 533063044200 at 4 decimals = 53,306,304.42 MONY; Ondo OUSG as of 13 Nov 2026 and USDY as of 11 Nov 2026). Limits: PDFs were read as extracted text through a summarising fetcher, not as page images; the Business Wire copy of the ICE/OKX release carries its date only in the URL (20260305), which ICE's own copy on ir.theice.com confirms as 'Mar 05, 2026'; the BDO report covers one pooled reserve for all fiat-denominated Tether tokens with no per-token split, so the USDT rows are that pool; and status labels inside claims could be checked only against what the release says. Third pass, 14 Nov 2026 (14 rows from two SEC Form N-MFP3 filings): Fetched both cited N-MFP3 XML documents from sec.gov with WebFetch (the Franklin document in two parts, characters 0-100000 and 100000-167751, through its closing tag; the WisdomTree document whole) and compared every number, date and name in each row with the printed element values, then re-summed the four components of each fund. Filing dates and the presence of later N-MFP3 filings were checked against the two data.sec.gov submissions indexes. Values were read out by the fetch tool's extraction model over two differently worded passes per document, not from a raw byte copy. Fourth pass, 14 Nov 2026 (52 rows: RLUSD, USDe, USDS, PAXG, XAUT, USYC, JLTXX, USTB, SWEEP, DTCC, Mastercard and the FCA): Each of the 19 cited sources was fetched with WebFetch (plus the J.P. Morgan AM CUSIP snapshot cited inside h-usdgo-jltxx and the EDGAR filing index), and every figure, date, name and definition sentence in the 52 rows was compared with the text as printed; the 1,068,017-character N-CSRS was read in eleven 100,000-character windows plus targeted passes on the OnChain fund's statements and notes. Gold values (ounces x US$4,157.41) and the USTB value (on-chain shares x $676,987,663 / 60,015,423.56 = $11.2802280) were recomputed and match to the dollar, and live sources read on 14 Nov 2026 matched exactly (Blockscout XAUT 827,417.63, RLUSD 2,019,899,967.19, USDe 4,909,359,615.97, USDS 5,318,034,118.92, USTB 39,660,945.507784; XRPScan RLUSD 762,824,103.291486; Ripple $2,689.9M and $2,826.5M as of 11/12/2026; Circle $312,976,695.16; Superstate $676,987,663). Limits: text was read through a summarising fetcher, not page images; the Business Wire page prints no date (URL 20251210, matched by a MarketScreener/S&P Capital IQ copy dated 12/10/2025); Circle lists 'BNB', read as BNB Smart Chain; o-ustb-ethereum matches only with the unrounded NAV (at exactly $11.2802 it would be $447,383,398); two 'missing' findings name rows that do not exist and are not counted in rows_with_findings. Passes 5 to 9 (14 Nov 2026) checked batch three, tokenized equities, plus four rows left unchecked after pass 4: 33 rows, then the 14 rows changed after pass 5, the 4 changed after pass 6 and the Nasdaq order row after passes 7 and 8, each by a fresh agent that had not seen the work, against the cited page or its mirror of the company's own release. Two pass-5 findings (Ondo and bStocks amounts shown as None) came from the check file leaving out amounts; the pages state the counted figures. Passes 10 and 11 rechecked the Ondo Stocks and bStocks readings with their amounts included; one clause in the Ondo note that rested on another page was moved to a gap note. Passes 19 and 20 (20 Dec 2026) checked the rows added since 14 Nov by fresh agents: 26 rows from 11 SEC fund filings (Form N-MFP3 net assets, net-asset metrics and reserve components for BENJI, WTGXX, JLTXX and FYOXX; WebFetch summaries cross-checked by arithmetic), 7 regulatory rows (OCC decision PDFs were read as text extracted from the fetched bytes), and 47 on-chain readings, which were recomputed from the collector's saved raw explorer or RPC responses because explorer hosts cannot be reached from the checking environment. The two Robinhood stock-token readings were recomputed from the saved price tail only; the Cboe response bodies are not kept in the snapshot. Eight readings and one flow had findings (clauses from other documents, and a settlement tie the prospectus does not support); they were cut or removed, and the eight readings were confirmed again in pass 20. Not checked: the text past the first 100,000 characters of the long Federal Register and SEC pages that the checkers read in part.",
- "rows_checked": 513,
+ "rows_checked": 527,
  "counts": {
   "flows": 70,
   "observations": 55,
   "metrics": 17,
   "events": 12,
   "confirmed": 426,
-  "rows_with_findings": 64,
-  "findings": 78,
+  "rows_with_findings": 76,
+  "findings": 92,
   "backing": 52,
   "wrappers": 17,
   "chains_listed": 7,
-  "passes": 22
+  "passes": 23
  },
  "confirmed": [
   "b-benji-1",
@@ -1026,6 +1026,118 @@
    "run": "run-2026-12-21",
    "source_url": "https://eth.blockscout.com/api/v2/tokens/0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
    "note": "Not fetched: eth.blockscout.com could not be opened in this run (approval needed)."
+  },
+  {
+   "row": "o-usdt-tron-2026-12-22",
+   "severity": "unreadable",
+   "pass": 23,
+   "run": "run-2026-12-22",
+   "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
+   "note": "WebFetch refused the cited URL (PROVENANCE_REQUIRED: permission request not answered); not retried, no mirror used. Current figure unverified. Offline: snapshot total_supply_with_decimals 91191538811584938, 6 decimals = 91,191,538,811.584938, matches row. Address check not possible: the registry's address_source is the ledger's own page ('Address already on the ledger ... checked by the verifier'), not an issuer page. Note the cited URL is an API endpoint, not the tronscan.org explorer page."
+  },
+  {
+   "row": "o-rlusd-xrpl-2026-12-22",
+   "severity": "unreadable",
+   "pass": 23,
+   "run": "run-2026-12-22",
+   "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations",
+   "note": "WebFetch refused the cited URL (PROVENANCE_REQUIRED: permission request not answered); not retried, no mirror used. Current figure unverified. Offline: snapshot obligations value 734209185.6415238 (currency hex 524C5553... = RLUSD), matches row. Address check not possible: address_source is the ledger's own page, not an issuer page."
+  },
+  {
+   "row": "o-buidl-ethereum-2026-12-22",
+   "severity": "unreadable",
+   "pass": 23,
+   "run": "run-2026-12-22",
+   "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc",
+   "note": "WebFetch refused the cited URL (PROVENANCE_REQUIRED: permission request not answered); not retried, no mirror used. Current explorer figure and token identity could not be read, so the onchain grade and the 1% check are unverified. Offline: raw snapshot (commit ba89918) recomputes to 160,617,407.337549 tokens (6 decimals) at block 26684557, matching the row and rounding to amount_usd. Issuer page for the address (PR Newswire Securitize release) was also refused, so the address is unchecked."
+  },
+  {
+   "row": "o-buidl-arbitrum-2026-12-22",
+   "severity": "unreadable",
+   "pass": 23,
+   "run": "run-2026-12-22",
+   "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
+   "note": "WebFetch refused the cited URL (PROVENANCE_REQUIRED: permission request not answered); not retried, no mirror used. Current explorer figure and token identity could not be read, so the onchain grade and the 1% check are unverified. Offline: raw snapshot (commit ba89918) recomputes to 12,680,862.4 tokens (6 decimals) at block 535606104, matching the row and rounding to amount_usd. Issuer page for the address (PR Newswire Securitize release) was also refused, so the address is unchecked."
+  },
+  {
+   "row": "o-buidl-optimism-2026-12-22",
+   "severity": "unreadable",
+   "pass": 23,
+   "run": "run-2026-12-22",
+   "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
+   "note": "WebFetch refused the cited URL (PROVENANCE_REQUIRED: permission request not answered); not retried, no mirror used. Current explorer figure and token identity could not be read, so the onchain grade and the 1% check are unverified. Offline: raw snapshot (commit ba89918) recomputes to 26,681,530.72 tokens (6 decimals) at block 161163558, matching the row and rounding to amount_usd. Issuer page for the address (PR Newswire Securitize release) was also refused, so the address is unchecked."
+  },
+  {
+   "row": "o-buidl-polygon-2026-12-22",
+   "severity": "unreadable",
+   "pass": 23,
+   "run": "run-2026-12-22",
+   "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99",
+   "note": "WebFetch refused the cited URL (PROVENANCE_REQUIRED: permission request not answered); not retried, no mirror used. Current explorer figure and token identity could not be read, so the onchain grade and the 1% check are unverified. Offline: raw snapshot (commit ba89918) recomputes to 12,835,755.8 tokens (6 decimals) at block 99480246, matching the row and rounding to amount_usd. Issuer page for the address (PR Newswire Securitize release) was also refused, so the address is unchecked."
+  },
+  {
+   "row": "o-buidl-avalanche-2026-12-22",
+   "severity": "unreadable",
+   "pass": 23,
+   "run": "run-2026-12-22",
+   "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F",
+   "note": "WebFetch refused the cited URL (PROVENANCE_REQUIRED: permission request not answered); not retried, no mirror used. Current explorer figure and token identity could not be read, so the onchain grade and the 1% check are unverified. Offline: raw snapshot (commit ba89918) recomputes to 319,609,351.33 tokens (6 decimals) at block 103780394, matching the row and rounding to amount_usd. Issuer page for the address (PR Newswire Securitize release) was also refused, so the address is unchecked."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-22",
+   "severity": "unreadable",
+   "pass": 23,
+   "run": "run-2026-12-22",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "WebFetch refused the cited URL (PROVENANCE_REQUIRED: permission request not answered); not retried, no mirror used. Current figure unverified. Offline: snapshot supply 59696971000000, 6 decimals = 59,696,971.0 at ledger version 8607058179 (header of the supply call), matches row. Issuer page (PR Newswire Securitize release) also refused; address unchecked."
+  },
+  {
+   "row": "o-buidl-solana-2026-12-22",
+   "severity": "unreadable",
+   "pass": 23,
+   "run": "run-2026-12-22",
+   "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+   "note": "WebFetch refused the cited URL (PROVENANCE_REQUIRED: permission request not answered); not retried, no mirror used. Current figure unverified. Offline: snapshot getTokenSupply amount 249563860830000, 6 decimals = 249,563,860.83 at slot 484523233, matches row. Issuer page (PR Newswire Solana release) also refused; address unchecked."
+  },
+  {
+   "row": "o-mony-solana-2026-12-22",
+   "severity": "finding",
+   "pass": 23,
+   "run": "run-2026-12-22",
+   "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
+   "note": "amount_usd is 6 but the row's own definition says 'A token count; the value per token was not read', so a token count is presented as a USD amount with no source for the per-token value. Otherwise unreadable: WebFetch refused the cited URL (PROVENANCE_REQUIRED: permission request not answered); not retried, no mirror used. Offline: snapshot amount 60000, 4 decimals = 6.0 at slot 484523235, matches the count. JPMAM issuer page also refused; address unchecked."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-22",
+   "severity": "finding",
+   "pass": 23,
+   "run": "run-2026-12-22",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "amount_usd 678962649 equals the token count, but the definition says 'the value per token was not read'; the USD amount is unsupported. Otherwise unreadable: WebFetch refused the cited URL (PROVENANCE_REQUIRED: permission request not answered); not retried, no mirror used. Offline: snapshot amount 67896264865, 2 decimals = 678,962,648.65 at slot 484523237, matches the count. JPMAM issuer page also refused; address unchecked."
+  },
+  {
+   "row": "o-jltxx-ethereum-2026-12-22",
+   "severity": "finding",
+   "pass": 23,
+   "run": "run-2026-12-22",
+   "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8",
+   "note": "amount_usd 29602173 equals the token count, but the definition says 'the value per token was not read'; the USD amount is unsupported. Otherwise unreadable: WebFetch refused the cited URL (PROVENANCE_REQUIRED: permission request not answered); not retried, no mirror used. Offline: snapshot totalSupply 2960217312, decimals() 2 = 29,602,173.12 at block 26684558, matches the count. JPMAM issuer page also refused; address unchecked."
+  },
+  {
+   "row": "h-ousg-fyoxx",
+   "severity": "unreadable",
+   "pass": 23,
+   "run": "run-2026-12-22",
+   "source_url": "https://ondo.finance/ousg",
+   "note": "WebFetch refused the cited URL (PROVENANCE_REQUIRED: permission request not answered); not retried, no mirror used. Could not check the $23,640,401 FYOXX holding, the 13 Nov 2026 date, or that the page is Ondo's own (announced grade). Nothing guessed."
+  },
+  {
+   "row": "o-ustb-ethereum-2026-11-15",
+   "severity": "finding",
+   "pass": 23,
+   "run": "run-2026-12-22",
+   "source_url": "https://eth.blockscout.com/api/v2/tokens/0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
+   "note": "The cited source can support at most the token count. The NAV of about $11.2802 comes from Superstate's 12 Nov page, which this row does not cite. The USD amount and the 'net asset value' clause have no support in the cited source. The snapshot's own response names the token 'Invesco Short Duration US Government Securities Fund' with an Invesco icon, while the row ties USTB to Superstate. This identity mismatch is unresolved. Explorer page: WebFetch refused the cited URL (PROVENANCE_REQUIRED: permission request not answered); not retried, no mirror used. Offline: raw 39770123805585, 6 decimals = 39,770,123.805585 (commit bb5e7a9), matches. 448,616,065 / that = 11.28023, consistent with 676,987,663 / 60,015,423.56 shares in readings.csv. The address_source is the ledger's own page, not an issuer page, so the address is unchecked. The row is a 15 Nov reading, so the 1% current-value check cannot apply."
   }
  ]
 }
