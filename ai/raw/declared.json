@@ -2164,7 +2164,20 @@
    "label": "GPU lease",
    "definition": "SpaceX signed a binding commitment letter for a master finance lease with an Apollo-managed lessor that will buy and lease GPU pods to SpaceX; principal payments are expected to total about $40 billion over schedules of about five to five and a quarter years starting in the first half of 2027.",
    "source_title": "SpaceX Form 8-K, 24 Oct 2026",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm"
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm",
+   "revisions": [
+    {
+     "date": "2026-12-01",
+     "amount_usd": 43600000000.0,
+     "amount_qualifier": "approximate; expected rent attributable to the financed cost over the lease terms; equipment purchase price up to about $51.3B",
+     "status": "contracted",
+     "grade": "filed",
+     "title": "SpaceX signs the Apollo GPU lease: about $43.6B financed on up to $51.3B of equipment",
+     "source_title": "SpaceX Form 8-K, 4 Dec 2026",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+     "note": "SpaceX signed the definitive Master Equipment Lease Agreement on 1 December 2026 with a lessor managed by an Apollo affiliate, which will buy GPU pods and related equipment for up to approximately $51.3 billion and lease them to SpaceX. SpaceX expects the rent attributable to the financed cost to total approximately $43.6 billion, plus interest at a weighted-average rate of approximately 8.28%, over terms of approximately five years per tranche. It pays 15% of each tranche up front, approximately $7.7 billion in total if all the equipment is acquired."
+    }
+   ]
   },
   {
    "id": "f-mgx-anth",
@@ -2317,7 +2330,19 @@
    "label": "Equity at IPO",
    "definition": "Anthropic's amended S-1 lists TSMC Partners, Ltd. among seven buyers of $26.0 billion of non-voting Class N common stock at the IPO price, issued immediately after the offering.",
    "source_title": "Anthropic Form S-1/A No. 2, 10 Nov 2026",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+   "revisions": [
+    {
+     "date": "2026-11-20",
+     "amount_qualifier": "placement closed at $83.00 a share; the 8-K does not split it by buyer, so the amount is still the one computed from the amended S-1",
+     "status": "cash_moved",
+     "grade": "filed",
+     "title": "TSMC's purchase of Anthropic stock closes with the IPO placement",
+     "source_title": "Anthropic Form 8-K, 25 Nov 2026",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+     "note": "On 20 November 2026 Anthropic completed the private placement of 313,253,007 Class N shares to seven purchasers, including TSMC Partners, Ltd., at the $83.00 IPO price, for aggregate proceeds of approximately $26.0 billion. The 8-K does not give each purchaser's shares."
+    }
+   ]
   },
   {
    "id": "f-tsmc-oai",
@@ -2351,7 +2376,19 @@
    "label": "Equity at IPO",
    "definition": "Anthropic's amended S-1 lists Broadcom among seven buyers of $26.0 billion of non-voting Class N common stock at the IPO price, issued immediately after the offering.",
    "source_title": "Anthropic Form S-1/A No. 2, 10 Nov 2026",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+   "revisions": [
+    {
+     "date": "2026-11-20",
+     "amount_qualifier": "placement closed at $83.00 a share; the 8-K does not split it by buyer, so the amount is still the one computed from the amended S-1",
+     "status": "cash_moved",
+     "grade": "filed",
+     "title": "Broadcom's purchase of Anthropic stock closes with the IPO placement",
+     "source_title": "Anthropic Form 8-K, 25 Nov 2026",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+     "note": "On 20 November 2026 Anthropic completed the private placement of 313,253,007 Class N shares to seven purchasers, including Broadcom, at the $83.00 IPO price, for aggregate proceeds of approximately $26.0 billion. The 8-K does not give each purchaser's shares."
+    }
+   ]
   },
   {
    "id": "f-mu-anth-eq",
@@ -2368,7 +2405,19 @@
    "label": "Equity at IPO",
    "definition": "Anthropic's amended S-1 lists Micron among seven buyers of $26.0 billion of non-voting Class N common stock at the IPO price, issued immediately after the offering.",
    "source_title": "Anthropic Form S-1/A No. 2, 10 Nov 2026",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+   "revisions": [
+    {
+     "date": "2026-11-20",
+     "amount_qualifier": "placement closed at $83.00 a share; the 8-K does not split it by buyer, so the amount is still the one computed from the amended S-1",
+     "status": "cash_moved",
+     "grade": "filed",
+     "title": "Micron's purchase of Anthropic stock closes with the IPO placement",
+     "source_title": "Anthropic Form 8-K, 25 Nov 2026",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+     "note": "On 20 November 2026 Anthropic completed the private placement of 313,253,007 Class N shares to seven purchasers, including Micron, at the $83.00 IPO price, for aggregate proceeds of approximately $26.0 billion. The 8-K does not give each purchaser's shares."
+    }
+   ]
   },
   {
    "id": "u-anth-tpu",
@@ -3748,6 +3797,74 @@
    "definition": "TechCrunch reports that Perplexity CEO Aravind Srinivas wrote in a LinkedIn post that Perplexity recently closed a funding round at a $35 billion valuation, with \"substantial backing from Nvidia\", and that he left out the size of the round. Perplexity previously raised $200 million at a $20 billion valuation in September 2025.",
    "source_title": "TechCrunch, Perplexity raises at $35B valuation with participation from Nvidia, 14 Dec 2026",
    "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+  },
+  {
+   "id": "o-amzn-anth",
+   "payer": "amazon",
+   "payee": "anthropic",
+   "type": "owns",
+   "status": "reported",
+   "amount_usd": null,
+   "amount_qualifier": "14.7% after the IPO; 23.8% if it converted all its notes",
+   "date": "2026-11-17",
+   "grade": "reported",
+   "level": "entity",
+   "title": "Amazon to own 14.7% of Anthropic after its IPO",
+   "label": "To own 14.7%",
+   "definition": "TechCrunch reports, from Anthropic's 17 November 2026 disclosure, that Amazon's total stake will be 14.7% after the IPO, in non-voting shares from converting part of its notes. Amazon kept billions of dollars of the notes; converting them all would take it to 23.8%.",
+   "source_title": "TechCrunch, Amazon and Google will together own nearly 30% of Anthropic after its IPO, 17 Nov 2026",
+   "source_url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/"
+  },
+  {
+   "id": "o-goog-anth",
+   "payer": "google",
+   "payee": "anthropic",
+   "type": "owns",
+   "status": "reported",
+   "amount_usd": null,
+   "amount_qualifier": "13.7% after the IPO, non-voting shares",
+   "date": "2026-11-17",
+   "grade": "reported",
+   "level": "entity",
+   "title": "Google to own 13.7% of Anthropic after its IPO",
+   "label": "To own 13.7%",
+   "definition": "TechCrunch reports, from Anthropic's 17 November 2026 disclosure, that Google will own 13.7% of Anthropic after the IPO, in non-voting shares from converting notes and from the private placement alongside the IPO, in which Google agreed to buy $10 billion.",
+   "source_title": "TechCrunch, Amazon and Google will together own nearly 30% of Anthropic after its IPO, 17 Nov 2026",
+   "source_url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/"
+  },
+  {
+   "id": "f-aapl-mu",
+   "payer": "apple",
+   "payee": "micron",
+   "type": "purchase_commitment",
+   "status": "contracted",
+   "amount_usd": 8500000000.0,
+   "amount_qualifier": "memory chips for Apple's cellular modems; production expected to begin in 2028",
+   "date": "2026-12-16",
+   "grade": "reported",
+   "level": "entity",
+   "title": "Apple signs an $8.5B deal for Micron's US-made memory chips",
+   "label": "Memory chips",
+   "definition": "SiliconANGLE reports that Apple signed an $8.5 billion deal for Micron to make specialized LPDDR5X memory chips for Apple's cellular modems at its Manassas, Virginia facility. Apple expects production to begin in 2028 and stretch beyond 2030.",
+   "source_title": "SiliconANGLE, Apple inks $8.5B deal with Micron to buy its American-made memory chips, 16 Dec 2026",
+   "source_url": "https://siliconangle.com/2026/12/16/apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/"
+  },
+  {
+   "id": "u-cursor-oai",
+   "payer": "cursor",
+   "payee": "openai",
+   "type": "uses",
+   "status": "reported",
+   "amount_usd": null,
+   "amount_qualifier": "no dollar amount given in the report",
+   "date": "2026-12-02",
+   "grade": "reported",
+   "level": "entity",
+   "title": "OpenAI models stay available in Cursor under a new deal with SpaceX",
+   "label": "Uses OpenAI models",
+   "definition": "TechCrunch reports that OpenAI dropped its plan, declared in August 2026, to cut off Cursor because SpaceX had bought it. OpenAI said a new agreement with SpaceX keeps its models available in Grok Build (formerly Cursor) and will expand access to Astra models to more developers and businesses.",
+   "source_title": "TechCrunch, OpenAI reverses Cursor cutoff after new deal with SpaceX, 2 Dec 2026",
+   "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
   }
  ],
  "events": [
@@ -4503,6 +4620,56 @@
    "grade": "filed",
    "source_title": "Tesla Form 8-K, Item 8.01, 7 Dec 2026",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+  },
+  {
+   "id": "e-anth-ipo-close",
+   "date": "2026-11-20",
+   "entities": [
+    "anthropic",
+    "google",
+    "nvidia",
+    "amd",
+    "broadcom",
+    "micron",
+    "microsoft",
+    "tsmc"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Anthropic closes its IPO and $26.0B placement: about $119.5B gross at $83.00 a share",
+   "detail": "Anthropic completed its IPO of 1,127,000,000 Class A shares at $83.00 a share: 1,103,351,354 sold by the company, including the underwriters' full 147,000,000-share option, and 23,648,646 sold by selling stockholders, whose proceeds do not go to Anthropic. Right after, it completed the private placement of 313,253,007 non-voting Class N shares at the same price to AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC Partners for approximately $26.0 billion. Aggregate gross proceeds of the IPO, including the selling stockholders' shares, and the placement were approximately $119.5 billion, before underwriting discounts and expenses.",
+   "grade": "filed",
+   "source_title": "Anthropic Form 8-K, 25 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm"
+  },
+  {
+   "id": "e-tsmc-us-100b",
+   "date": "2026-12-04",
+   "entities": [
+    "tsmc"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "TSMC reported to add $100B to its US investment plans",
+   "detail": "SiliconANGLE reports that TSMC announced plans to invest an additional $100 billion in its U.S. operations at the groundbreaking of its fifth U.S. fab, near Phoenix, on top of the $265 billion already committed. It cites Reuters that the site is set to host 12 fabs and a research hub.",
+   "grade": "reported",
+   "source_title": "SiliconANGLE, TSMC to invest $100B more in US chip infrastructure, 4 Dec 2026",
+   "source_url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/"
+  },
+  {
+   "id": "e-nvda-stakes-q3fy27",
+   "date": "2026-11-17",
+   "entities": [
+    "nvidia",
+    "openai"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Nvidia reported to hold $65.5B of private-company stakes and to have given $118B of guarantees",
+   "detail": "TechCrunch reports that Nvidia's stakes in private companies are worth $65.5 billion, up from the $22 billion reported in January, reflecting both new investments and markups of existing holdings. It invested $16 billion in equities in the past quarter and $58 billion in the past nine months of its fiscal year, in public and private companies. It reported $118 billion in guarantees, $105 billion of that the backstop for OpenAI's data center in Ohio.",
+   "grade": "reported",
+   "source_title": "TechCrunch, Nvidia's startup stakes ballooned to $65B, but Huang's exit puts future deals in doubt, 17 Nov 2026",
+   "source_url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/"
   }
  ],
  "ranges": [
@@ -4919,6 +5086,18 @@
   {
    "topic": "Qwen4-Max",
    "note": "Alibaba's 19 Nov 2026 results release says it recently launched Qwen4-Max (2.4 trillion backbone parameters) but gives no launch date, and the lab's own release post was not reachable, so no release row is added."
+  },
+  {
+   "topic": "Anthropic Form S-1/A No. 3, 17 Nov 2026",
+   "note": "The collector listed the filing but kept none of its text (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm). The post-IPO stakes of Amazon (14.7%) and Google (13.7%) are therefore recorded from press, and each placement buyer's share count at the $83.00 price is not confirmed."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 21 Dec 2026",
+   "note": "For Nebius's June 2026 backlog and Perplexity's two run-rate rows, SEC full-text search returned only other companies' filings: Nscale's S-1/A of 12 Nov 2026 (https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm) and filings by Stark Focus Group, SharonAI, Onfolio and Change Agents. Their text is not in the snapshots, so none of the three rows was upgraded."
+  },
+  {
+   "topic": "Stale metrics, 21 Dec 2026",
+   "note": "No newer figure for Amazon's backlog, ChatGPT subscribers, Claude Code's run-rate, Cursor's run-rate or Meta AI's monthly users is in the collector's snapshots."
   }
  ],
  "corrections": [
@@ -5099,6 +5278,7 @@
  ],
  "verification_addressed": [
   "e-amzn-conv-2030",
+  "e-anth-ipo-close",
   "e-anth-onepwr",
   "e-anth-s1",
   "e-anth-series-h",
@@ -5128,6 +5308,7 @@
   "e-mu-marcy-25b",
   "e-nrc-duane-arnold-fonsi",
   "e-nvda-genesis-1b",
+  "e-nvda-stakes-q3fy27",
   "e-oai-round-11",
   "e-orcl-abilene-done",
   "e-orcl-capex-fy27",
@@ -5136,7 +5317,9 @@
   "e-stargate-uae",
   "e-tsla-spacex-talks-end",
   "e-tsmc-texas-fab",
+  "e-tsmc-us-100b",
   "e-wulf-justified-notes",
+  "f-aapl-mu",
   "f-aep-bloom",
   "f-amd-anth-equity",
   "f-amzn-oai-equity",
@@ -5144,13 +5327,16 @@
   "f-anth-avgo",
   "f-anth-goog-tpu",
   "f-anth-plant",
+  "f-apollo-spacex",
   "f-asml-mistral",
+  "f-avgo-anth-eq",
   "f-goog-anth-equity",
   "f-goog-brookfield",
   "f-humain-amd",
   "f-hyperion-plant",
   "f-meta-nebius",
   "f-msft-nebius",
+  "f-mu-anth-eq",
   "f-nvda-anth-equity",
   "f-nvda-crwv",
   "f-nvda-crwv-eq",
@@ -5177,7 +5363,9 @@
   "m-crwv-backlog-2609",
   "m-mu-backlog-2612",
   "m-nbis-backlog-2609",
+  "o-amzn-anth",
   "o-blueowl-hyperion",
+  "o-goog-anth",
   "o-spacex-xai",
   "observations:nvidia/capex (quarter ending 2025-07-27)",
   "p-nemotron",
@@ -5201,6 +5389,7 @@
   "r-qw-4-35b",
   "r-xai-grok45",
   "u-cursor-grok",
+  "u-cursor-oai",
   "u-oai-g42"
  ],
  "verification_pending": [
