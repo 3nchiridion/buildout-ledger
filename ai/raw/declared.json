@@ -4670,6 +4670,22 @@
    "grade": "reported",
    "source_title": "TechCrunch, Nvidia's startup stakes ballooned to $65B, but Huang's exit puts future deals in doubt, 17 Nov 2026",
    "source_url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/"
+  },
+  {
+   "id": "e-vst-amzn-beaver-valley",
+   "date": "2026-12-21",
+   "entities": [
+    "vistra",
+    "amazon",
+    "xenergy"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Amazon signs a 20-year deal for power from Vistra's Beaver Valley nuclear plant and backs a potential 960 MW X-energy plant there",
+   "detail": "Vistra, Amazon and X-energy announced agreements covering the Beaver Valley nuclear plant site in Shippingport, Pennsylvania. Amazon signed a 20-year power purchase agreement for the plant's existing capacity of nearly 1,900 MW. Separately, Vistra and X-energy will pursue a potential 12-unit, 960 MW Xe-100 plant at the site under a joint development agreement, with Amazon supporting development through a funding agreement with Vistra. Upon a feasibility determination, Amazon would enter into a long-term purchase agreement for the new plant's power; a final investment decision is still ahead. The release gives no dollar amounts.",
+   "grade": "filed",
+   "source_title": "Vistra Form 8-K, Exhibit 99.1 (news release), 21 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm"
   }
  ],
  "ranges": [
@@ -5098,6 +5114,14 @@
   {
    "topic": "Stale metrics, 21 Dec 2026",
    "note": "No newer figure for Amazon's backlog, ChatGPT subscribers, Claude Code's run-rate, Cursor's run-rate or Meta AI's monthly users is in the collector's snapshots."
+  },
+  {
+   "topic": "GPT-Ada",
+   "note": "OpenAI's posts of 21 Dec 2026 on physics and game development call GPT-Ada the first model available through its OpenAI Voyager program, which gives select companies and research organizations earlier access. The program's own post, Introducing OpenAI Voyager, dated 21 Dec 2026, was not in the collected items, so GPT-Ada has no release row."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 22 Dec 2026",
+   "note": "For Amazon's and Microsoft's 2026 capex outlook, Anthropic's generator orders, OpenAI's November raise and SpaceX's purchase of xAI, SEC full-text search returned filings whose text is not in the snapshots, so none was upgraded. The likeliest to confirm a row are SpaceX's S-1/A of 3 Jun 2026 (https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm) for xAI and Anthropic's S-1/A No. 3 of 17 Nov 2026 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) for the generator orders."
   }
  ],
  "corrections": [
@@ -5318,6 +5342,7 @@
   "e-tsla-spacex-talks-end",
   "e-tsmc-texas-fab",
   "e-tsmc-us-100b",
+  "e-vst-amzn-beaver-valley",
   "e-wulf-justified-notes",
   "f-aapl-mu",
   "f-aep-bloom",
@@ -5385,6 +5410,7 @@
   "r-oai-gpt5",
   "r-oai-gpt56",
   "r-oai-gpt61-sol",
+  "r-oai-gpt62-cyber",
   "r-oai-gpt63-astra",
   "r-qw-4-35b",
   "r-xai-grok45",
@@ -6288,6 +6314,22 @@
    "grade": "announced",
    "source_title": "Qwen, Qwen/Qwen4-35B-A3B (Hugging Face repository)",
    "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "id": "r-oai-gpt62-cyber",
+   "entity": "chatgpt",
+   "lab": "openai",
+   "model": "GPT-6.2 Cyber",
+   "date": "2026-12-21",
+   "access": "limited",
+   "open_weights": false,
+   "price_in": null,
+   "price_out": null,
+   "material": false,
+   "note": "Cybersecurity model for finding exploits and patching the associated bugs, available to select Daybreak Red customers, including through Amazon Bedrock. The post states no price.",
+   "grade": "announced",
+   "source_title": "OpenAI, Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+   "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber"
   }
  ],
  "metrics": [
