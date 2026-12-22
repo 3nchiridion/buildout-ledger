@@ -1,0 +1,33 @@
+{
+ "id": "rlusd-ethereum",
+ "token": "rlusd",
+ "chain": "ethereum",
+ "kind": "blockscout_v2",
+ "address": "0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD",
+ "fetched_at": "2026-12-22T07:51:28+00:00",
+ "explorer_url": "https://eth.blockscout.com/token/0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD",
+ "address_source": {
+  "title": "Address already on the ledger (on-chain reading since 14 Nov 2026); checked by the verifier",
+  "url": "https://buildoutledger.com/tokenization/"
+ },
+ "value_rule": {
+  "type": "usd_per_token",
+  "usd": 1
+ },
+ "calls": [
+  {
+   "request": {
+    "url": "https://eth.blockscout.com/api/v2/tokens/0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD",
+    "method": "GET",
+    "body": null
+   },
+   "response": {
+    "status": 403,
+    "headers": {},
+    "text": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-fbT6k4WIOUVGP3VPRRI6OT&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"fbT6k4WIOUVGP3VPRRI6OT\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'Cvs_sAODNOdjf68b15QOT24oUmQ_s3OZTs82KSuqKtML1LZZ5cPqDNdz1SiKCht3TXeKuQxar-N6JXj7h_EuTOvxSegWY9qGEPEXkaBd823SvpxkhIhEcanLMjJi7wKl',cITimeS: '1797925888',cN: 'fbT6k4WIOUVGP3VPRRI6OT',cRay: 'a6dd8aa55ffa9a6b',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/api/v2/tokens/0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD?__cf_chl_tk=CjHRWDP8_-8wIToWTvxOEbCSn5BVRdlzevOX13OqjTkPg9SrzV9mOivEgwnxjwPAo9na4mDT7Qm585wF47cdGv6Mowd_DshGkhVSaIMn8pfGgIl66Z6bN39xmGqkxHZ2XOW0B1FWmN9VmABj9obtKcUkfRxCQonLqGc5sDGgdDYXhkcOKXmjQun6oU4-NLB1-HaN\",cvId: '3',cZone: 'eth.blockscout.com',fa:\"/api/v2/tokens/0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD?__cf_chl_f_tk=CjHRWDP8_-8wIToWTvxOEbCSn5BVRdlzevOX13OqjTkPg9SrzV9mOivEgwnxjwPAo9na4mDT7Qm585wF47cdGv6Mowd_DshGkhVSaIMn8pfGgIl66Z6bN39xmGqkxHZ2XOW0B1FWmN9VmABj9obtKcUkfRxCQonLqGc5sDGgdDYXhkcOKXmjQun6oU4-NLB1-HaN\",md: 'Ck0YxB2b-mXmbflNdR7-gAF7wPYRvEeUM78PIQBpQJEKJySoCtE4tKWsNHgEB1Z4HXxMNJ1RjA-wF7ohOrfTzFkQNb2El0-Bl4o71ABPDlyLjYHIVB15Sw0NdiftgRtpcbOs061jc5aL2kFlUbiQGpgzG2TiMOZZc7EZ65ljgvEAcQHvS2systGqtrQH3FX6JvlNN5N8NMj4FNML8LUyg-LVdkXio4ycE9HSLlvxfAdGIa8OC1WbALzrFqpiR9VMHjwRrgaZXnw15ENvkHTgYActjbMQZ53SeU97PxF0AN8MLeaKZLKPUcjBZIRUMmiIkskyHLbFTaxUX98ADIbmeac8rspHd_S5Zc2YAhwHMlKjqZZ_hjHfeZz5oYhMVPFAshFViw51t9Ux-0F4anunuLKtwE2YRqsdLTlrWK0hHawLYIOojjm0yGH24NxIvuKk6L9n5YAVRAXav6t19alE4AeTjlAWxYaiRvtgE1uGrJnSugwBCwYH4sv6QhBXDUclgX8CG1CI8BNBmjKiS60-0RuA7LglozMjF4b3QVmxlJXlTHB8tggiZLjs0X3oYmQNbrbCkwv0QvNV2tBhY0L9ZNeSN-HlULGBfL_wTI8Usny_qUFmBJOUllhC2XQdktu7C-LqiPb-mJ2RdE9pDmbRXWh8HbTlwiLHsGwG5amyfpMDaaTADzdvLbPwi0yeW3DXoUWYyQiG_uNS3ANUCRDY'"
+   }
+  }
+ ],
+ "ok": false,
+ "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+}
