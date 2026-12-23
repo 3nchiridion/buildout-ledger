@@ -1,0 +1,38 @@
+{
+ "row": "flow:f-amzn-oai-equity",
+ "query": "\"Amazon\" \"OpenAI\"",
+ "request": "https://efts.sec.gov/LATEST/search-index?q=%22Amazon%22+%22OpenAI%22&forms=8-K%2C8-K%2FA%2C10-Q%2C10-K%2CS-1%2CS-1%2FA%2C424B2%2C6-K%2C20-F&dateRange=custom&startdt=2026-03-24&enddt=2026-12-23",
+ "fetched_at": "2026-12-23T02:29:04+00:00",
+ "hits": [
+  {
+   "form": "S-1/A",
+   "filed": "2026-05-04",
+   "filer": "Cerebras Systems Inc.  (CBRS)  (CIK 0002021728)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026029503/cerebras-sx1amay2026.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-05-11",
+   "filer": "Cerebras Systems Inc.  (CBRS)  (CIK 0002021728)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026033143/cerebras-sx1a2.htm"
+  },
+  {
+   "form": "8-K/A",
+   "filed": "2026-10-28",
+   "filer": "ServiceNow, Inc.  (NOW)  (CIK 0001373715)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000095/erq3fy262.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-19",
+   "filer": "SB Energy, Inc.  (SBE)  (CIK 0002133037)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-09-21",
+   "filer": "SB Energy, Inc.  (SBE)  (CIK 0002133037)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026062846/sbenergy-sx1a2.htm"
+  }
+ ]
+}

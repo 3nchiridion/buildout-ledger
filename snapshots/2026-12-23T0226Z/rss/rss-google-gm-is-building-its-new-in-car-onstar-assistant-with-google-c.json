@@ -1,0 +1,21 @@
+{
+ "item": {
+  "id": "rss:rss-google:https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+  "kind": "newsroom",
+  "entities": [
+   "google",
+   "gemini",
+   "tpu"
+  ],
+  "grade": "announced",
+  "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+  "date": "2026-12-22",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+  "feed": "https://blog.google/rss/"
+ },
+ "fetched_at": "2026-12-23T02:27:15+00:00",
+ "request": "https://blog.google/rss/",
+ "summary": "GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle controls. Find out how.",
+ "page_text": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini\n\nDec 22, 2026\n\nGoogle Cloud and General Motors have teamed up to bring a new conversational assistant into the car.\n\nBuilt with Google Cloud\u2019s Automotive agent in Gemini for customer experience (GCX), GM\u2019s new OnStar AI Assistant uses Gemini frontier models to bring natural conversation to its customers and connect vehicle context with broad world knowledge.\n\nOnStar AI Assistant delivers intuitive, context-aware dialogue and deep world knowledge right from the driver's seat. GM\u2019s vehicle engineering and software teams integrated the assistant with vehicle systems so it can do more than answer questions. Drivers can effortlessly control climate and vehicle settings, discover new destinations, and manage entertainment designed to keep their hands on the wheel and eyes on the road.\n\nBecause it\u2019s built on hybrid AI architecture, conversations can continue whether the vehicle is online or traveling through connectivity dead zones. Additionally, prebuilt and pre-integrated agents within GCX enable GM to bring new capabilities to market for customers quickly.\n\nThe 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant, with more to come across GM\u2019s fleet of vehicles in 2027.\n\n Posted in:\n\n Related stories\n\n Gemini models\n\n Gemini Decision 2: A frontier decision model\n\n By\n\n Felix Yu\n\n & \n Sarah McCarthy\n\n Gemini models\n\n Accurate, robust transcription for real-world audio\n\n By\n\n Parisa Haghani\n\n & \n Anton Beckerman\n\n A message from our CEO\n\n Bringing the Gemini agent to businesses everywhere\n\n By\n\n Sundar Pichai\n\n Developer tools\n\n Join Google and Kaggle\u2019s new AI Evaluation Intensive\n\n By\n\n Anant Nawalgaria\n\n & \n Frank Guan",
+ "page_status": 200
+}

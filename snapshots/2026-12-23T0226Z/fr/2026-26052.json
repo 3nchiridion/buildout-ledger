@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-26052",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Fisheries of the Caribbean; Southeast Data, Assessment, and Review; Public Meeting",
+  "date": "2026-12-22",
+  "doc_type": "Notice",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26052/fisheries-of-the-caribbean-southeast-data-assessment-and-review-public-meeting",
+  "term": "data center"
+ },
+ "fetched_at": "2026-12-23T02:27:15+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=data+center&conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-20&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": "The Southeast Data Assessment and Review (SEDAR) 103 assessment process of Caribbean Alternate Assessment Methods will consist of a Development Workshop, a series of Assessment Webinars, and a Review Workshop. See SUPPLEMENTARY INFORMATION."
+}

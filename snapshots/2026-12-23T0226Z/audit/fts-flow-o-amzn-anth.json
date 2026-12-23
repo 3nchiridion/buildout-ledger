@@ -1,0 +1,26 @@
+{
+ "row": "flow:o-amzn-anth",
+ "query": "\"Amazon\" \"Anthropic\"",
+ "request": "https://efts.sec.gov/LATEST/search-index?q=%22Amazon%22+%22Anthropic%22&forms=8-K%2C8-K%2FA%2C10-Q%2C10-K%2CS-1%2CS-1%2FA%2C424B2%2C6-K%2C20-F&dateRange=custom&startdt=2026-11-10&enddt=2026-12-23",
+ "fetched_at": "2026-12-23T02:28:56+00:00",
+ "hits": [
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-17",
+   "filer": "Anthropic, PBC  (ANT)  (CIK 0002130357)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-10",
+   "filer": "Anthropic, PBC  (ANT)  (CIK 0002130357)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-12",
+   "filer": "Nscale plc  (CIK 0002110365)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"
+  }
+ ]
+}

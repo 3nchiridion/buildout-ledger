@@ -1,0 +1,21 @@
+{
+ "item": {
+  "id": "rss:rss-google:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+  "kind": "newsroom",
+  "entities": [
+   "google",
+   "gemini",
+   "tpu"
+  ],
+  "grade": "announced",
+  "title": "Bringing real-time security oversight to AI agents",
+  "date": "2026-12-22",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+  "feed": "https://blog.google/rss/"
+ },
+ "fetched_at": "2026-12-23T02:27:15+00:00",
+ "request": "https://blog.google/rss/",
+ "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+ "page_text": "Bringing real-time security oversight to AI agents\n\nDec 22, 2026\n\nToday, Google DeepMind shared an early assessment of its built-in security oversight agent \u2014 an active defense that inspects agent actions before they run. Pairing rule-based code and Google tools like Open Source Insights with selective AI reasoning, it cut successful prompt injections by nearly 3x alongside existing safeguards in Gray Swan AI testing on Gemini 3.8 Flash, and let nearly 99% of actions across Google\u2019s live internal workflows pass uninterrupted. Read the full post and white paper.\n\n Posted in:\n\n Related stories\n\n Google DeepMind\n\n How we got Gemini back to the frontier\n\n By\n\n News from Google Team\n\n AI\n\n Google\u2019s 2026 year in review: Research breakthroughs for the agentic era\n\n By\n\n James Manyika\n\n & \n Koray Kavukcuoglu\n\n & \n Demis Hassabis\n\n Google.org\n\n A new fund to help scientists validate AI-generated ideas\n\n By\n\n Leslie Yeh\n\n Google DeepMind\n\n Introducing EmbeddingGemma for Biomedicine\n\n By\n\n Pranav Palleti\n\n & \n Shanfeng Zhang",
+ "page_status": 200
+}

@@ -1,0 +1,21 @@
+{
+ "item": {
+  "id": "press:https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+  "kind": "press_lead",
+  "entities": [
+   "amazon",
+   "vistra"
+  ],
+  "grade": "reported",
+  "title": "Texas approves Amazon-Vistra nuclear co-location deal",
+  "date": "2026-12-22",
+  "url": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+  "publisher": "utilitydive.com",
+  "page_ok": false,
+  "feed": "https://www.utilitydive.com/feeds/news/"
+ },
+ "fetched_at": "2026-12-23T02:28:50+00:00",
+ "request": "https://www.utilitydive.com/feeds/news/",
+ "page_text": "",
+ "page_status": 403
+}

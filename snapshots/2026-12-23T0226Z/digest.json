@@ -1,0 +1,223 @@
+{
+ "run": "2026-12-23T0226Z",
+ "date": "2026-12-23",
+ "run_at": "2026-12-23T02:28:50+00:00",
+ "since": "2026-12-20",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 12,
+ "failed_reads": [],
+ "log": [
+  "xbrl_watch: amazon does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: broadcom does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: meta does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: nvidia does not report FinanceLeaseLiability",
+  "xbrl_watch: nvidia does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "press: 1 feed read(s) failed; read back to 2026-11-14: https://venturebeat.com/feed/ page 1: HTTP 429"
+ ],
+ "items": [
+  {
+   "id": "sec:0001193125-26-506878",
+   "kind": "sec_filing",
+   "entities": [
+    "blackstone"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001193125-26-506878",
+   "filed": "2026-12-22",
+   "report_date": "2026-12-22",
+   "items_8k": "7.01,9.01",
+   "sec_name": "Blackstone Inc.",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526506878/d329735d8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526506878/",
+   "title": "Blackstone Inc. 8-K filed 2026-12-22",
+   "snapshot": "snapshots/2026-12-23T0226Z/sec/blackstone-000119312526506878.json"
+  },
+  {
+   "id": "sec:0001868275-26-000134",
+   "kind": "sec_filing",
+   "entities": [
+    "constellation"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001868275-26-000134",
+   "filed": "2026-12-22",
+   "report_date": "2026-12-22",
+   "items_8k": "8.01",
+   "sec_name": "Constellation Energy Corp",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/",
+   "title": "Constellation Energy Corp 8-K filed 2026-12-22",
+   "snapshot": "snapshots/2026-12-23T0226Z/sec/constellation-000186827526000134.json"
+  },
+  {
+   "id": "sec:0001140361-26-049274",
+   "kind": "sec_filing",
+   "entities": [
+    "vistra"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001140361-26-049274",
+   "filed": "2026-12-22",
+   "report_date": "2026-12-22",
+   "items_8k": "8.01",
+   "sec_name": "Vistra Corp.",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/",
+   "title": "Vistra Corp. 8-K filed 2026-12-22",
+   "snapshot": "snapshots/2026-12-23T0226Z/sec/vistra-000114036126049274.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/index/chatgpt-financial-services-updates",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "date": "2026-12-22",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-23T0226Z/rss/rss-openai-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt.json"
+  },
+  {
+   "id": "rss:rss-google:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "How we got Gemini back to the frontier",
+   "date": "2026-12-22",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-23T0226Z/rss/rss-google-how-we-got-gemini-back-to-the-frontier.json"
+  },
+  {
+   "id": "rss:rss-google:https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+   "date": "2026-12-22",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-23T0226Z/rss/rss-google-gm-is-building-its-new-in-car-onstar-assistant-with-google-c.json"
+  },
+  {
+   "id": "rss:rss-google:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+   "kind": "newsroom",
+   "entities": [
+    "google",
+    "gemini",
+    "tpu"
+   ],
+   "grade": "announced",
+   "title": "Bringing real-time security oversight to AI agents",
+   "date": "2026-12-22",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+   "feed": "https://blog.google/rss/",
+   "snapshot": "snapshots/2026-12-23T0226Z/rss/rss-google-bringing-real-time-security-oversight-to-ai-agents.json"
+  },
+  {
+   "id": "fr:2026-26056",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Sea Ice Road and Trail Construction, Use, and Maintenance Activities Along the Beaufort Sea Coast in Alaska",
+   "date": "2026-12-22",
+   "doc_type": "Rule",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26056/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-sea",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-23T0226Z/fr/2026-26056.json"
+  },
+  {
+   "id": "fr:2026-26054",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Fisheries of the Gulf of America; Southeast Data, Assessment, and Review; Public Meeting",
+   "date": "2026-12-22",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26054/fisheries-of-the-gulf-of-america-southeast-data-assessment-and-review-public-meeting",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-23T0226Z/fr/2026-26054.json"
+  },
+  {
+   "id": "fr:2026-26052",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Fisheries of the Caribbean; Southeast Data, Assessment, and Review; Public Meeting",
+   "date": "2026-12-22",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26052/fisheries-of-the-caribbean-southeast-data-assessment-and-review-public-meeting",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-23T0226Z/fr/2026-26052.json"
+  },
+  {
+   "id": "fr:2026-26009",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Additions and Revisions to the Entity List",
+   "date": "2026-12-22",
+   "doc_type": "Rule",
+   "agencies": [
+    "Commerce Department",
+    "Industry and Security Bureau"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-23T0226Z/fr/2026-26009.json"
+  },
+  {
+   "id": "press:https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+   "kind": "press_lead",
+   "entities": [
+    "amazon",
+    "vistra"
+   ],
+   "grade": "reported",
+   "title": "Texas approves Amazon-Vistra nuclear co-location deal",
+   "date": "2026-12-22",
+   "url": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+   "publisher": "utilitydive.com",
+   "page_ok": false,
+   "feed": "https://www.utilitydive.com/feeds/news/",
+   "snapshot": "snapshots/2026-12-23T0226Z/press/utilitydive.com-texas-approves-amazon-vistra-nuclear-co-location-deal.json"
+  }
+ ]
+}
