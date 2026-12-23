@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "schema": {
   "grades": {
    "filed": "Regulatory filing (SEC XBRL)",
@@ -13221,6 +13221,34 @@
    "grade": "filed",
    "source_title": "Vistra Form 8-K, Exhibit 99.1 (news release), 21 Dec 2026",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm"
+  },
+  {
+   "id": "e-ceg-pjm-2930",
+   "date": "2026-12-22",
+   "entities": [
+    "constellation"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Constellation clears 18,625 MW in PJM's 2029-2030 capacity auction, 15,650 MW of it nuclear",
+   "detail": "Constellation learned the results of the PJM capacity auction for the 2029-2030 planning year on 22 December 2026. Each of its power plants located in the PJM market cleared. Its table lists cleared volumes at ownership of 15,650 MW nuclear and 2,975 MW fossil and other, 18,625 MW in all, at a price of $338. The results take effect 1 June 2029.",
+   "grade": "filed",
+   "source_title": "Constellation Energy Form 8-K, 22 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm"
+  },
+  {
+   "id": "e-vst-pjm-2930",
+   "date": "2026-12-22",
+   "entities": [
+    "vistra"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Vistra clears about 12,529 MW in PJM's 2029/2030 capacity auction at $337.83 per megawatt-day",
+   "detail": "Vistra received its results from the PJM capacity auction for planning year 2029/2030 on 22 December 2026. It cleared a total of approximately 12,529 megawatts at a weighted average clearing price of $337.83 per megawatt-day; the filing lists the same price for all seven zones in its table.",
+   "grade": "filed",
+   "source_title": "Vistra Form 8-K, 22 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm"
   }
  ],
  "ranges": [
@@ -15560,9 +15588,9 @@
  ],
  "runs": [
   {
-   "id": "run-2026-12-21",
-   "as_of": "2026-12-21",
-   "rows": 707
+   "id": "run-2026-12-22",
+   "as_of": "2026-12-22",
+   "rows": 709
   }
  ],
  "watchlist": [
@@ -15873,13 +15901,21 @@
   {
    "topic": "Press-only rows checked against SEC search, 22 Dec 2026",
    "note": "For Amazon's and Microsoft's 2026 capex outlook, Anthropic's generator orders, OpenAI's November raise and SpaceX's purchase of xAI, SEC full-text search returned filings whose text is not in the snapshots, so none was upgraded. The likeliest to confirm a row are SpaceX's S-1/A of 3 Jun 2026 (https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm) for xAI and Anthropic's S-1/A No. 3 of 17 Nov 2026 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) for the generator orders."
+  },
+  {
+   "topic": "Texas approval of an Amazon-Vistra nuclear co-location deal",
+   "note": "Utility Dive's headline of 22 Dec 2026 says Texas approved an Amazon-Vistra nuclear co-location deal (https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/). The publisher refused the collector (HTTP 403), and neither the news release in Vistra's 8-K of 21 Dec 2026 nor its 8-K of 22 Dec 2026 mentions a Texas approval, so nothing is recorded."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 23 Dec 2026",
+   "note": "For Nvidia's private stakes and guarantees, Amazon's and Google's stakes in Anthropic, Amazon's share of OpenAI's round and Anthropic's Broadcom orders, SEC full-text search returned filings whose text is not in the snapshots, so none was upgraded. The likeliest to confirm a row is Anthropic's S-1/A No. 3 of 17 Nov 2026 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm), for the two stakes and the Broadcom orders. No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
   }
  ],
  "backtest": {
   "from": "2026-09-01",
-  "to": "2026-12-21",
+  "to": "2026-12-22",
   "rows_at_from": 483,
-  "rows_at_to": 653,
+  "rows_at_to": 655,
   "new_rows": [
    "e-amzn-conv-2030",
    "e-amzn-guide",
@@ -15894,6 +15930,7 @@
    "e-baba-zhenwu-v900",
    "e-bis-entity-list-1125",
    "e-bis-remote-access-ifr",
+   "e-ceg-pjm-2930",
    "e-crwv-ddtl45",
    "e-crwv-offering-2612",
    "e-crwv-power-2609",
@@ -15996,6 +16033,7 @@
    "e-tsmc-texas-fab",
    "e-tsmc-us-100b",
    "e-vst-amzn-beaver-valley",
+   "e-vst-pjm-2930",
    "e-wulf-justified-notes",
    "f-aapl-mu",
    "f-aep-bloom",
@@ -17223,6 +17261,7 @@
    "e-baba-zhenwu-v900",
    "e-bis-entity-list-1125",
    "e-bis-remote-access-ifr",
+   "e-ceg-pjm-2930",
    "e-crwv-ddtl45",
    "e-crwv-offering-2612",
    "e-crwv-power-2609",
@@ -17253,6 +17292,7 @@
    "e-tsmc-texas-fab",
    "e-tsmc-us-100b",
    "e-vst-amzn-beaver-valley",
+   "e-vst-pjm-2930",
    "e-wulf-justified-notes",
    "f-aapl-mu",
    "f-aep-bloom",
