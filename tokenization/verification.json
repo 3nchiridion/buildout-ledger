@@ -1,19 +1,19 @@
 {
- "verified_at": "2026-12-23",
+ "verified_at": "2026-12-24",
  "method": "Each of the 30 cited sources was fetched with WebFetch on 14 Nov 2026 (long filings and Federal Register documents in several offset windows) and every number, date, name and definition sentence in the 104 rows was compared with what the source prints; the five explorer supplies and the two Ondo pages were compared with the live values, which matched the rows to the unit. Where a row states a fact that is not in its own cited source it is a finding even if another source on this ledger supports it, unless the row itself names that other source and I verified it there. Not checked: the full text of the Federal Reserve and FDIC proposals beyond their headers, the on-chain data behind any attestation, and the Business Wire release date, which appears only in the URL id (20260805) and not in the fetched text. Second pass, 14 Nov 2026 (60 new rows: reserve components, legal wrappers and five new players): Each of the 15 cited sources was fetched with WebFetch and every figure, name, date and held-at statement in the 60 rows was compared with the text as printed; PDF tables were re-added to their printed totals, and reports were fetched a second time to search for named custodians, banks and fund managers. Live sources matched the rows exactly on the day (Blockscout total_supply 533063044200 at 4 decimals = 53,306,304.42 MONY; Ondo OUSG as of 13 Nov 2026 and USDY as of 11 Nov 2026). Limits: PDFs were read as extracted text through a summarising fetcher, not as page images; the Business Wire copy of the ICE/OKX release carries its date only in the URL (20260305), which ICE's own copy on ir.theice.com confirms as 'Mar 05, 2026'; the BDO report covers one pooled reserve for all fiat-denominated Tether tokens with no per-token split, so the USDT rows are that pool; and status labels inside claims could be checked only against what the release says. Third pass, 14 Nov 2026 (14 rows from two SEC Form N-MFP3 filings): Fetched both cited N-MFP3 XML documents from sec.gov with WebFetch (the Franklin document in two parts, characters 0-100000 and 100000-167751, through its closing tag; the WisdomTree document whole) and compared every number, date and name in each row with the printed element values, then re-summed the four components of each fund. Filing dates and the presence of later N-MFP3 filings were checked against the two data.sec.gov submissions indexes. Values were read out by the fetch tool's extraction model over two differently worded passes per document, not from a raw byte copy. Fourth pass, 14 Nov 2026 (52 rows: RLUSD, USDe, USDS, PAXG, XAUT, USYC, JLTXX, USTB, SWEEP, DTCC, Mastercard and the FCA): Each of the 19 cited sources was fetched with WebFetch (plus the J.P. Morgan AM CUSIP snapshot cited inside h-usdgo-jltxx and the EDGAR filing index), and every figure, date, name and definition sentence in the 52 rows was compared with the text as printed; the 1,068,017-character N-CSRS was read in eleven 100,000-character windows plus targeted passes on the OnChain fund's statements and notes. Gold values (ounces x US$4,157.41) and the USTB value (on-chain shares x $676,987,663 / 60,015,423.56 = $11.2802280) were recomputed and match to the dollar, and live sources read on 14 Nov 2026 matched exactly (Blockscout XAUT 827,417.63, RLUSD 2,019,899,967.19, USDe 4,909,359,615.97, USDS 5,318,034,118.92, USTB 39,660,945.507784; XRPScan RLUSD 762,824,103.291486; Ripple $2,689.9M and $2,826.5M as of 11/12/2026; Circle $312,976,695.16; Superstate $676,987,663). Limits: text was read through a summarising fetcher, not page images; the Business Wire page prints no date (URL 20251210, matched by a MarketScreener/S&P Capital IQ copy dated 12/10/2025); Circle lists 'BNB', read as BNB Smart Chain; o-ustb-ethereum matches only with the unrounded NAV (at exactly $11.2802 it would be $447,383,398); two 'missing' findings name rows that do not exist and are not counted in rows_with_findings. Passes 5 to 9 (14 Nov 2026) checked batch three, tokenized equities, plus four rows left unchecked after pass 4: 33 rows, then the 14 rows changed after pass 5, the 4 changed after pass 6 and the Nasdaq order row after passes 7 and 8, each by a fresh agent that had not seen the work, against the cited page or its mirror of the company's own release. Two pass-5 findings (Ondo and bStocks amounts shown as None) came from the check file leaving out amounts; the pages state the counted figures. Passes 10 and 11 rechecked the Ondo Stocks and bStocks readings with their amounts included; one clause in the Ondo note that rested on another page was moved to a gap note. Passes 19 and 20 (20 Dec 2026) checked the rows added since 14 Nov by fresh agents: 26 rows from 11 SEC fund filings (Form N-MFP3 net assets, net-asset metrics and reserve components for BENJI, WTGXX, JLTXX and FYOXX; WebFetch summaries cross-checked by arithmetic), 7 regulatory rows (OCC decision PDFs were read as text extracted from the fetched bytes), and 47 on-chain readings, which were recomputed from the collector's saved raw explorer or RPC responses because explorer hosts cannot be reached from the checking environment. The two Robinhood stock-token readings were recomputed from the saved price tail only; the Cboe response bodies are not kept in the snapshot. Eight readings and one flow had findings (clauses from other documents, and a settlement tie the prospectus does not support); they were cut or removed, and the eight readings were confirmed again in pass 20. Not checked: the text past the first 100,000 characters of the long Federal Register and SEC pages that the checkers read in part.",
- "rows_checked": 543,
+ "rows_checked": 564,
  "counts": {
   "flows": 70,
   "observations": 55,
   "metrics": 17,
   "events": 12,
-  "confirmed": 426,
-  "rows_with_findings": 88,
-  "findings": 108,
+  "confirmed": 427,
+  "rows_with_findings": 101,
+  "findings": 128,
   "backing": 52,
   "wrappers": 17,
   "chains_listed": 7,
-  "passes": 24
+  "passes": 27
  },
  "confirmed": [
   "b-benji-1",
@@ -102,6 +102,7 @@
   "e-binance-bstocks",
   "e-bis-agora",
   "e-bis-agora-rvt",
+  "e-bridge-final",
   "e-coinbase-ishares",
   "e-d-kraken-backed-r2026-02-03",
   "e-dtcc-dts",
@@ -1266,6 +1267,166 @@
    "run": "run-2026-12-23",
    "source_url": "https://eth.blockscout.com/api/v2/tokens/0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
    "note": "Source could not be opened live (WebFetch refused all URLs). Snapshot bb5e7a9 recomputes total_supply 39770123805585, decimals 6 = 39,770,123.805585, matching; 448,616,065 / that = 11.28023 a share, consistent with 'about $11.2802'. Findings: (1) the per-share value comes from a Superstate page of 12 Nov that is not cited and is reused on 15 Nov. The cited source carries only supply, so the dollar amount is not supported by it. (2) The snapshot's name field reads 'Invesco Short Duration US Government Securities Fund', not a Superstate name, which conflicts with the issuer the definition assumes. (3) The cited URL is the Blockscout API, not the token page, and the address_source is the ledger itself. (4) A current explorer read cannot show a 15 Nov value."
+  },
+  {
+   "row": "h-ousg-fyoxx",
+   "severity": "unreadable",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://ondo.finance/ousg",
+   "note": "Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). OUSG portfolio listing, the $23,640,401 FYOXX figure and the 13 Nov 2026 date could not be checked."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-22",
+   "severity": "unreadable",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Issuer address page (Securitize/PR Newswire 13 Nov 2024 release) also could not be fetched, so the address check and the explorer-page identity/current-value check were not done. Raw snapshot ba89918 snapshots/2026-12-22/buidl-aptos.json recomputes: fungible_asset::supply 59696971000000 raw, 6 decimals = 59,696,971.000000 at ledger version 8607058179 (supply-call header), fetched 2026-12-22T07:51:35Z; matches row."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-24",
+   "severity": "unreadable",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Issuer address page (Securitize/PR Newswire 13 Nov 2024 release) also could not be fetched, so the address check and the explorer-page identity/current-value check were not done. Raw snapshot cd39fde snapshots/2026-12-24/buidl-aptos.json recomputes: 48708809280000 raw, 6 decimals = 48,708,809.28 at ledger version 8634307271, fetched 2026-12-24T07:46:44Z; matches row."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-22",
+   "severity": "finding",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "amount_usd 678962649 equals the token count, but the row itself says 'A token count; the value per token was not read', so a dollar amount is unsupported. Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Issuer address page (J.P. Morgan AM 22 Oct 2026 Solana release) also could not be fetched, so the address check and the explorer-page identity/current-value check were not done. Raw snapshot ba89918 snapshots/2026-12-22/jltxx-solana.json recomputes: getTokenSupply raw 67896264865, 2 decimals = 678,962,648.65 at slot 484523237; token count matches row."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-23",
+   "severity": "finding",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "amount_usd 579026614 equals the token count, but the row itself says 'A token count; the value per token was not read', so a dollar amount is unsupported. Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Issuer address page (J.P. Morgan AM 22 Oct 2026 Solana release) also could not be fetched, so the address check and the explorer-page identity/current-value check were not done. Raw snapshot 7dccb31 snapshots/2026-12-23/jltxx-solana.json recomputes: getTokenSupply raw 57902661360, 2 decimals = 579,026,613.60 at slot 484919592; token count matches row."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-24",
+   "severity": "finding",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "amount_usd 389122592 equals the token count, but the row itself says 'A token count; the value per token was not read', so a dollar amount is unsupported. Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Issuer address page (J.P. Morgan AM 22 Oct 2026 Solana release) also could not be fetched, so the address check and the explorer-page identity/current-value check were not done. Raw snapshot cd39fde snapshots/2026-12-24/jltxx-solana.json recomputes: getTokenSupply raw 38912259250, 2 decimals = 389,122,592.50 at slot 485320257; token count matches row."
+  },
+  {
+   "row": "o-ustb-ethereum-2026-11-15",
+   "severity": "finding",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://eth.blockscout.com/api/v2/tokens/0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
+   "note": "The net asset value (~$11.2802, 'derived from Superstate's page on 12 Nov 2026') is not in the cited source; that page is not cited and was not checked, so amount_usd 448,616,065 is unsupported by the cited source. Snapshot bb5e7a9 snapshots/2026-11-15/ustb-ethereum.json does show total_supply 39770123805585, decimals 6 = 39,770,123.805585 USTB (matches), and 448,616,065/39,770,123.805585 = 11.280228. Note the same snapshot names the token 'Invesco Short Duration US Government Securities Fund' (symbol USTB) and shows exchange_rate 11.28. Cited URL is a Blockscout API endpoint, not the explorer page. Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Current value not compared."
+  },
+  {
+   "row": "o-buidl-arbitrum-2026-12-24",
+   "severity": "unreadable",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
+   "note": "Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Issuer address page (Securitize/PR Newswire 13 Nov 2024 release) also could not be fetched, so the address check and the explorer-page identity/current-value check were not done. Raw snapshot cd39fde snapshots/2026-12-24/buidl-arbitrum.json recomputes: eth_call totalSupply 0xb8917015b70 = 12683424390000, decimals 6 = 12,683,424.39 at block 0x1ff61429 = 536220713; matches row."
+  },
+  {
+   "row": "o-buidl-avalanche-2026-12-24",
+   "severity": "unreadable",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F",
+   "note": "Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Issuer address page (Securitize/PR Newswire 13 Nov 2024 release) also could not be fetched, so the address check and the explorer-page identity/current-value check were not done. Raw snapshot cd39fde snapshots/2026-12-24/buidl-avalanche.json recomputes: totalSupply 319679178590000, decimals 6 = 319,679,178.59 at block 0x6324045 = 103956549; matches row."
+  },
+  {
+   "row": "o-buidl-ethereum-2026-12-24",
+   "severity": "unreadable",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc",
+   "note": "Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Issuer address page (Securitize/PR Newswire 13 Nov 2024 release) also could not be fetched, so the address check and the explorer-page identity/current-value check were not done. Raw snapshot cd39fde snapshots/2026-12-24/buidl-ethereum-rpc.json recomputes: totalSupply 160649856197549, decimals 6 = 160,649,856.197549 at block 0x1976452 = 26698834; matches row."
+  },
+  {
+   "row": "o-buidl-optimism-2026-12-24",
+   "severity": "unreadable",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
+   "note": "Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Issuer address page (Securitize/PR Newswire 13 Nov 2024 release) also could not be fetched, so the address check and the explorer-page identity/current-value check were not done. Raw snapshot cd39fde snapshots/2026-12-24/buidl-optimism.json recomputes: totalSupply 26686921190000, decimals 6 = 26,686,921.19 at block 0x99c7a14 = 161249812; matches row."
+  },
+  {
+   "row": "o-buidl-polygon-2026-12-24",
+   "severity": "unreadable",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99",
+   "note": "Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Issuer address page (Securitize/PR Newswire 13 Nov 2024 release) also could not be fetched, so the address check and the explorer-page identity/current-value check were not done. Raw snapshot cd39fde snapshots/2026-12-24/buidl-polygon.json recomputes: totalSupply 12838560120000, decimals 6 = 12,838,560.12 at block 0x5efb3f1 = 99595249; matches row."
+  },
+  {
+   "row": "o-buidl-solana-2026-12-24",
+   "severity": "unreadable",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+   "note": "Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Issuer address page (Securitize/PR Newswire 25 Mar 2025 Solana release) also could not be fetched, so the address check and the explorer-page identity/current-value check were not done. Raw snapshot cd39fde snapshots/2026-12-24/buidl-solana.json recomputes: getTokenSupply 249618382270000, 6 decimals = 249,618,382.27 at slot 485320253; matches row."
+  },
+  {
+   "row": "o-jltxx-ethereum-2026-12-24",
+   "severity": "finding",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8",
+   "note": "amount_usd 28511869 equals the token count, but the row itself says 'A token count; the value per token was not read', so a dollar amount is unsupported. Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Issuer address page (J.P. Morgan AM 13 May 2026 Ethereum release) also could not be fetched, so the address check and the explorer-page identity/current-value check were not done. Raw snapshot cd39fde snapshots/2026-12-24/jltxx-ethereum.json recomputes: totalSupply 2851186888, decimals 2 = 28,511,868.88 at block 26698834; token count matches row."
+  },
+  {
+   "row": "o-mony-solana-2026-12-24",
+   "severity": "finding",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
+   "note": "amount_usd 6 equals the token count, but the row itself says 'A token count; the value per token was not read', so a dollar amount is unsupported. Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Issuer address page (J.P. Morgan AM 22 Oct 2026 Solana release) also could not be fetched, so the address check and the explorer-page identity/current-value check were not done. Raw snapshot cd39fde snapshots/2026-12-24/mony-solana.json recomputes: getTokenSupply 60000, 4 decimals = 6.0000 at slot 485320255; token count matches row."
+  },
+  {
+   "row": "o-rlusd-xrpl-2026-12-24",
+   "severity": "unreadable",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations",
+   "note": "Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Current value and issuing-account identity not checked; cited URL is an XRPSCAN API endpoint, not the explorer page. Registry address_source is the ledger's own page (not an issuer page). Snapshot cd39fde snapshots/2026-12-24/rlusd-xrpl.json shows obligations value 694091949.7815378 for currency 524C5553440000... (hex 'RLUSD'); matches row."
+  },
+  {
+   "row": "o-usdt-tron-2026-12-24",
+   "severity": "unreadable",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
+   "note": "Live source page could not be fetched (WebFetch returned PROVENANCE_REQUIRED: permission request unanswered, request not sent). Current value not checked; cited URL is a Tronscan API endpoint, not the explorer page. Registry address_source is the ledger's own page (not an issuer page). Snapshot cd39fde snapshots/2026-12-24/usdt-tron.json parses raw 91178109622661687, 6 decimals = 91,178,109,622.661687; matches row."
+  },
+  {
+   "row": "d-circle-variational",
+   "severity": "finding",
+   "pass": 25,
+   "run": "run-2026-12-24",
+   "source_url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
+   "note": "Claim 'Circle commits $300M to Variational' with relationship equity, label Investment and amount $300M overstates: release says 'Circle is committing $300 million to the partnership, including a $100 million investment' in Series B; only $100M is stated as equity in Variational. Definition clauses (institutional platform, Omni 'will become Arc's flagship retail trading venue', settling 'in the coming weeks', 'customary closing conditions') are supported; page prints no release date (dateline only), as the row says. Business Wire carries the companies' joint release text (contacts press@variational.io and press@circle.com), so 'announced' grade is acceptable."
+  },
+  {
+   "row": "d-circle-variational",
+   "severity": "finding",
+   "pass": 26,
+   "run": "run-2026-12-24",
+   "source_url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
+   "note": "Most of it checks out. Business Wire carries the companies' own release text (issued by Variational Research and Circle, media contacts press@variational.io and press@circle.com), so 'announced' fits. The page says 'Circle is committing $300 million to the partnership' and 'a $100 million investment in Variational Research's Series B'. It also supports 'build an institutional trading platform together', 'Omni will become Arc's flagship retail trading venue', 'New accounts will begin settling trades on Arc in the coming weeks' and 'The transactions are subject to customary closing conditions'. No publication date appears on the page (only '(c) 2026 Business Wire'). The 2026-12-22 date comes from the URL id, as the definition says. The problem is 'status contracted' and the present-tense 'Circle invests $100M'. The page only says 'Circle is committing' and 'subject to customary closing conditions', and never says a definitive agreement was signed or the investment closed. Minor: the claim names the investee 'Variational', but the page says 'Variational Research's Series B' (the definition gets this right)."
+  },
+  {
+   "row": "d-circle-variational",
+   "severity": "finding",
+   "pass": 27,
+   "run": "run-2026-12-24",
+   "source_url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
+   "note": "Legal form 'equity' is not stated on the page. It says only \"a $100 million investment in Variational Research's Series B\" and never uses the word equity. Everything else matches the release: \"Circle is committing $300 million to the partnership\"; \"the companies will build an institutional trading platform together\"; \"Omni will become Arc's flagship retail trading venue\"; \"New accounts will begin settling trades on Arc in the coming weeks\"; \"subject to customary closing conditions\". The amount $100M and its qualifier inside the $300M are right. The page prints no date, so the date comes from the URL id 20261222, as the row says. 'Announced' grade: Business Wire carries the companies' own release text (datelined George Town, Cayman Islands; press contacts for Variational and Circle)."
   }
  ]
 }
