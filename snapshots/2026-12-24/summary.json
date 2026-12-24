@@ -1,0 +1,270 @@
+{
+ "date": "2026-12-24",
+ "finished_at": "2026-12-24T07:50:37+00:00",
+ "reads": [
+  {
+   "id": "usdt-ethereum",
+   "token": "usdt",
+   "chain": "ethereum",
+   "ok": false,
+   "fetched_at": "2026-12-24T07:46:35+00:00",
+   "value_usd": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "supply_text": null,
+   "at": null
+  },
+  {
+   "id": "usdc-ethereum",
+   "token": "usdc",
+   "chain": "ethereum",
+   "ok": false,
+   "fetched_at": "2026-12-24T07:46:36+00:00",
+   "value_usd": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "supply_text": null,
+   "at": null
+  },
+  {
+   "id": "pyusd-ethereum",
+   "token": "pyusd",
+   "chain": "ethereum",
+   "ok": false,
+   "fetched_at": "2026-12-24T07:46:36+00:00",
+   "value_usd": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "supply_text": null,
+   "at": null
+  },
+  {
+   "id": "buidl-ethereum",
+   "token": "buidl",
+   "chain": "ethereum",
+   "ok": false,
+   "fetched_at": "2026-12-24T07:46:36+00:00",
+   "value_usd": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "supply_text": null,
+   "at": null
+  },
+  {
+   "id": "mony-ethereum",
+   "token": "mony",
+   "chain": "ethereum",
+   "ok": false,
+   "fetched_at": "2026-12-24T07:46:37+00:00",
+   "value_usd": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "supply_text": null,
+   "at": null
+  },
+  {
+   "id": "rlusd-ethereum",
+   "token": "rlusd",
+   "chain": "ethereum",
+   "ok": false,
+   "fetched_at": "2026-12-24T07:46:37+00:00",
+   "value_usd": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "supply_text": null,
+   "at": null
+  },
+  {
+   "id": "usde-ethereum",
+   "token": "usde",
+   "chain": "ethereum",
+   "ok": false,
+   "fetched_at": "2026-12-24T07:46:39+00:00",
+   "value_usd": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "supply_text": null,
+   "at": null
+  },
+  {
+   "id": "usds-ethereum",
+   "token": "usds",
+   "chain": "ethereum",
+   "ok": false,
+   "fetched_at": "2026-12-24T07:46:39+00:00",
+   "value_usd": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "supply_text": null,
+   "at": null
+  },
+  {
+   "id": "ustb-ethereum",
+   "token": "ustb",
+   "chain": "ethereum",
+   "ok": false,
+   "fetched_at": "2026-12-24T07:46:40+00:00",
+   "value_usd": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "supply_text": null,
+   "at": null
+  },
+  {
+   "id": "usdt-tron",
+   "token": "usdt",
+   "chain": "tron",
+   "ok": true,
+   "fetched_at": "2026-12-24T07:46:40+00:00",
+   "value_usd": 91178109622.66,
+   "error": null,
+   "supply_text": "91178109622.661687",
+   "at": null
+  },
+  {
+   "id": "rlusd-xrpl",
+   "token": "rlusd",
+   "chain": "xrpl",
+   "ok": true,
+   "fetched_at": "2026-12-24T07:46:40+00:00",
+   "value_usd": 694091949.78,
+   "error": null,
+   "supply_text": "694091949.7815378",
+   "at": null
+  },
+  {
+   "id": "buidl-ethereum-rpc",
+   "token": "buidl",
+   "chain": "ethereum",
+   "ok": true,
+   "fetched_at": "2026-12-24T07:46:41+00:00",
+   "value_usd": 160649856.2,
+   "error": null,
+   "supply_text": "160649856.197549",
+   "at": {
+    "block": 26698834
+   }
+  },
+  {
+   "id": "buidl-arbitrum",
+   "token": "buidl",
+   "chain": "arbitrum",
+   "ok": true,
+   "fetched_at": "2026-12-24T07:46:41+00:00",
+   "value_usd": 12683424.39,
+   "error": null,
+   "supply_text": "12683424.390000",
+   "at": {
+    "block": 536220713
+   }
+  },
+  {
+   "id": "buidl-optimism",
+   "token": "buidl",
+   "chain": "optimism",
+   "ok": true,
+   "fetched_at": "2026-12-24T07:46:42+00:00",
+   "value_usd": 26686921.19,
+   "error": null,
+   "supply_text": "26686921.190000",
+   "at": {
+    "block": 161249812
+   }
+  },
+  {
+   "id": "buidl-polygon",
+   "token": "buidl",
+   "chain": "polygon",
+   "ok": true,
+   "fetched_at": "2026-12-24T07:46:43+00:00",
+   "value_usd": 12838560.12,
+   "error": null,
+   "supply_text": "12838560.120000",
+   "at": {
+    "block": 99595249
+   }
+  },
+  {
+   "id": "buidl-avalanche",
+   "token": "buidl",
+   "chain": "avalanche",
+   "ok": true,
+   "fetched_at": "2026-12-24T07:46:43+00:00",
+   "value_usd": 319679178.59,
+   "error": null,
+   "supply_text": "319679178.590000",
+   "at": {
+    "block": 103956549
+   }
+  },
+  {
+   "id": "buidl-aptos",
+   "token": "buidl",
+   "chain": "aptos",
+   "ok": true,
+   "fetched_at": "2026-12-24T07:46:44+00:00",
+   "value_usd": 48708809.28,
+   "error": null,
+   "supply_text": "48708809.280000",
+   "at": {
+    "ledger_version": "8634307271"
+   }
+  },
+  {
+   "id": "buidl-solana",
+   "token": "buidl",
+   "chain": "solana",
+   "ok": true,
+   "fetched_at": "2026-12-24T07:46:44+00:00",
+   "value_usd": 249618382.27,
+   "error": null,
+   "supply_text": "249618382.270000",
+   "at": {
+    "slot": 485320253
+   }
+  },
+  {
+   "id": "mony-solana",
+   "token": "mony",
+   "chain": "solana",
+   "ok": true,
+   "fetched_at": "2026-12-24T07:46:45+00:00",
+   "value_usd": null,
+   "error": null,
+   "supply_text": "6.0000",
+   "at": {
+    "slot": 485320255
+   }
+  },
+  {
+   "id": "jltxx-solana",
+   "token": "jltxx",
+   "chain": "solana",
+   "ok": true,
+   "fetched_at": "2026-12-24T07:46:45+00:00",
+   "value_usd": null,
+   "error": null,
+   "supply_text": "389122592.50",
+   "at": {
+    "slot": 485320257
+   }
+  },
+  {
+   "id": "jltxx-ethereum",
+   "token": "jltxx",
+   "chain": "ethereum",
+   "ok": true,
+   "fetched_at": "2026-12-24T07:46:46+00:00",
+   "value_usd": null,
+   "error": null,
+   "supply_text": "28511868.88",
+   "at": {
+    "block": 26698834
+   }
+  },
+  {
+   "id": "hoodst-robinhoodchain",
+   "token": "hoodst",
+   "chain": "robinhoodchain",
+   "ok": false,
+   "fetched_at": "2026-12-24T07:46:46+00:00",
+   "value_usd": null,
+   "error": "0 of 216 tokens priced ('JSONDecodeError: <!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\\n<!--[if IE 7')",
+   "supply_text": "0 of 216 tokens priced, $0.00",
+   "at": {
+    "block": 145488676
+   }
+  }
+ ]
+}
