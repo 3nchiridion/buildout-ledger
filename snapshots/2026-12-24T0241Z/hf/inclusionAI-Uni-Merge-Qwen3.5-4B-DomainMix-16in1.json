@@ -1,0 +1,143 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1 (image-text-to-text)",
+  "date": "2026-12-23",
+  "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-24T02:42:32+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b2b27ad2755b05c95c8fd46",
+  "id": "inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2026-12-23T08:53:43.000Z",
+  "likes": 1,
+  "private": false,
+  "sha": "e24165c95b3347c16bf63743bb72bd6e1a4eee40",
+  "downloads": 1,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "qwen3_5",
+   "image-text-to-text",
+   "merge",
+   "model-merging",
+   "uni-merge",
+   "unimerge",
+   "cads-flow",
+   "multimodal",
+   "4b",
+   "domain-mix-16in1",
+   "llm",
+   "mllm",
+   "vlm",
+   "ocr",
+   "document-parsing",
+   "gui",
+   "coding",
+   "math",
+   "reasoning",
+   "spatial-reasoning",
+   "medical",
+   "healthcare",
+   "ecommerce",
+   "multilingual",
+   "conversational",
+   "en",
+   "zh",
+   "base_model:McGill-NLP/AfriqueQwen3.5-4B-50Langs-Instruct-v1",
+   "base_model:merge:McGill-NLP/AfriqueQwen3.5-4B-50Langs-Instruct-v1",
+   "base_model:Qwen/Qwen3.5-4B",
+   "base_model:merge:Qwen/Qwen3.5-4B",
+   "base_model:TokenRhythm/NeoHorse-1-4B",
+   "base_model:merge:TokenRhythm/NeoHorse-1-4B",
+   "base_model:YijiaFan/CaPtain-4B",
+   "base_model:merge:YijiaFan/CaPtain-4B",
+   "base_model:adidukrembzuai/MedChain-R1-4B",
+   "base_model:merge:adidukrembzuai/MedChain-R1-4B",
+   "base_model:ccore/Qwen3.5-4B-3D-Coder",
+   "base_model:merge:ccore/Qwen3.5-4B-3D-Coder",
+   "base_model:charcot-ai/crs-4b",
+   "base_model:merge:charcot-ai/crs-4b",
+   "base_model:empero-ai/Qwen3.8-4B-Distill",
+   "base_model:merge:empero-ai/Qwen3.8-4B-Distill",
+   "base_model:h2oai/h2o-lightning-4b",
+   "base_model:merge:h2oai/h2o-lightning-4b",
+   "base_model:inclusionAI/ZoomGain-4B",
+   "base_model:merge:inclusionAI/ZoomGain-4B",
+   "base_model:lightonai/LightOnOCR-3-4B",
+   "base_model:merge:lightonai/LightOnOCR-3-4B",
+   "base_model:llamaindex/OCRia-1",
+   "base_model:merge:llamaindex/OCRia-1",
+   "base_model:maritaca-ai/S5-nano",
+   "base_model:merge:maritaca-ai/S5-nano",
+   "base_model:numind/NuExtract3",
+   "base_model:merge:numind/NuExtract3",
+   "base_model:occ-ai/OCC-4B",
+   "base_model:merge:occ-ai/OCC-4B",
+   "base_model:tencent/WeMM-Ecom-4B",
+   "base_model:merge:tencent/WeMM-Ecom-4B",
+   "base_model:tencent/WePocketModel1.0-4B",
+   "base_model:merge:tencent/WePocketModel1.0-4B",
+   "license:other",
+   "endpoints_compatible",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "createdAt": "2026-12-23T01:45:17.000Z",
+  "modelId": "inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "assets/overview.png"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "merges.txt"
+   },
+   {
+    "rfilename": "model-00001-of-00002.safetensors"
+   },
+   {
+    "rfilename": "model-00002-of-00002.safetensors"
+   },
+   {
+    "rfilename": "model.safetensors.index.json"
+   },
+   {
+    "rfilename": "preprocessor_config.json"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   },
+   {
+    "rfilename": "video_preprocessor_config.json"
+   },
+   {
+    "rfilename": "vocab.json"
+   }
+  ]
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1 (image-text-to-text)",
+  "date": "2026-12-23",
+  "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-24T02:42:32+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b2b27a0fb25a7f1357df7c6",
+  "id": "inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2026-12-23T08:53:39.000Z",
+  "likes": 2,
+  "private": false,
+  "sha": "b60667cfb38744b29d26aa1cb9ae0e505cb9bfad",
+  "downloads": 0,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "qwen3_5",
+   "image-text-to-text",
+   "merge",
+   "model-merging",
+   "uni-merge",
+   "unimerge",
+   "calibflow",
+   "multimodal",
+   "9b",
+   "domain-mix-16in1",
+   "llm",
+   "mllm",
+   "vlm",
+   "ocr",
+   "gui",
+   "gui-agent",
+   "coding",
+   "math",
+   "reasoning",
+   "spatial-reasoning",
+   "medical",
+   "healthcare",
+   "embodied-ai",
+   "ecommerce",
+   "translation",
+   "multilingual",
+   "conversational",
+   "en",
+   "zh",
+   "base_model:Alibaba-DAMO-Academy/RynnBrain1.1-9B",
+   "base_model:merge:Alibaba-DAMO-Academy/RynnBrain1.1-9B",
+   "base_model:Cloudflare/clairic-flash",
+   "base_model:merge:Cloudflare/clairic-flash",
+   "base_model:ConnorYU/Qwen3.5-9B-GRPO-ifeval-v0-think-step200",
+   "base_model:merge:ConnorYU/Qwen3.5-9B-GRPO-ifeval-v0-think-step200",
+   "base_model:FreedomIntelligence/HuatuoGPT-3-9B",
+   "base_model:merge:FreedomIntelligence/HuatuoGPT-3-9B",
+   "base_model:IndexTeam/Index-Translate-9B",
+   "base_model:merge:IndexTeam/Index-Translate-9B",
+   "base_model:McGill-NLP/AfriqueQwen3.5-9B-50Langs-Instruct-v1",
+   "base_model:merge:McGill-NLP/AfriqueQwen3.5-9B-50Langs-Instruct-v1",
+   "base_model:Qwen/Qwen3.5-9B",
+   "base_model:merge:Qwen/Qwen3.5-9B",
+   "base_model:Tesslate/OmniCoder-9B",
+   "base_model:merge:Tesslate/OmniCoder-9B",
+   "base_model:adidukrembzuai/MedChain-R1-9B",
+   "base_model:merge:adidukrembzuai/MedChain-R1-9B",
+   "base_model:empero-ai/Qwen3.8-9B-Distill",
+   "base_model:merge:empero-ai/Qwen3.8-9B-Distill",
+   "base_model:empero-ai/Qwythos-9B-v2",
+   "base_model:merge:empero-ai/Qwythos-9B-v2",
+   "base_model:inclusionAI/VISTA-9B",
+   "base_model:merge:inclusionAI/VISTA-9B",
+   "base_model:inclusionAI/ZoomGain-9B",
+   "base_model:merge:inclusionAI/ZoomGain-9B",
+   "base_model:microsoft/Sico-GUI-9B",
+   "base_model:merge:microsoft/Sico-GUI-9B",
+   "base_model:ornith-ai/Ornith-1.5-9B",
+   "base_model:merge:ornith-ai/Ornith-1.5-9B",
+   "base_model:tencent/UI-Mate-9B",
+   "base_model:merge:tencent/UI-Mate-9B",
+   "base_model:tencent/WeMM-Ecom-9B",
+   "base_model:merge:tencent/WeMM-Ecom-9B",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "createdAt": "2026-12-23T01:45:04.000Z",
+  "modelId": "inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "assets/overview.png"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "merges.txt"
+   },
+   {
+    "rfilename": "model-00001-of-00005.safetensors"
+   },
+   {
+    "rfilename": "model-00002-of-00005.safetensors"
+   },
+   {
+    "rfilename": "model-00003-of-00005.safetensors"
+   },
+   {
+    "rfilename": "model-00004-of-00005.safetensors"
+   },
+   {
+    "rfilename": "model-00005-of-00005.safetensors"
+   },
+   {
+    "rfilename": "model.safetensors.index.json"
+   },
+   {
+    "rfilename": "preprocessor_config.json"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   },
+   {
+    "rfilename": "video_preprocessor_config.json"
+   },
+   {
+    "rfilename": "vocab.json"
+   }
+  ]
+ }
+}

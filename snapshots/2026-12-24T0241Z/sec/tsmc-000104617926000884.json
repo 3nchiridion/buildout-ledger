@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0001046179-26-000884",
+  "kind": "sec_filing",
+  "entities": [
+   "tsmc"
+  ],
+  "grade": "filed",
+  "form": "6-K",
+  "accn": "0001046179-26-000884",
+  "filed": "2026-12-23",
+  "report_date": "2026-11-30",
+  "items_8k": "",
+  "sec_name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+  "description": "6-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/",
+  "title": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD 6-K filed 2026-12-23"
+ },
+ "fetched_at": "2026-12-24T02:41:40+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001046179.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm",
+   "text": "6-K\n1\ntsm-monthend6kx20261223.htm\n6-K\n\n1934 Act Registration No. 1-14700\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\n_____________________________\n\nFORM 6-K\n\n_____________________________\n\nREPORT OF FOREIGN PRIVATE ISSUER\n\nPURSUANT TO RULE 13a-16 OR 15d-16 UNDER\n\nTHE SECURITIES EXCHANGE ACT OF 1934\n\nFor the month of December 2026\n\n(Commission File Number: 001-14700)\n\n_____________________________\n\nTaiwan Semiconductor Manufacturing Company Limited\n\n(Translation of Registrant\u2019s Name Into English)\n\n_____________________________\n\nNo. 8, Li-Hsin Road 6\n\nHsinchu Science Park\n\nHsinchu 300-096, Taiwan\nRepublic of China\n\n(Address of Principal Executive Offices)\n\n_____________________________\n\nIndicate by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F.\n\nForm 20-F x Form 40-F o\n\nIndicate by check mark if the registrant is submitting the Form 6-K in papers as permitted by Regulation S-T Rule 101(b)(1):o\n\nIndicate by check mark if the registrant is submitting the Form 6-K in papers as permitted by Regulation S-T Rule 101(b)(7):o\n\nSIGNATURES\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized.\n\nTaiwan Semiconductor Manufacturing Company Limited\n\nDate: December 23, 2026\nBy/s/ Wendell Huang \n\nWendell Huang\n\nSenior Vice President and Chief Financial Officer\n\nTaiwan Semiconductor Manufacturing Company Limited\n\n(\"TSMC\"; NYSE: TSM)\n\nThis is to report 1) the changes in the shareholdings of TSMC board of directors, executive officers and shareholders who own more than 10% of total outstanding common shares of TSMC; 2) the changes in the pledge of TSMC common shares by TSMC board of directors, executive officers and shareholders who own more than 10% of total outstanding common shares of TSMC; 3) the acquisition and disposition of assets by TSMC and its subsidiaries; 4) the capital appropriations approved by TSMC board of directors; 5) the unsecured bonds issued by TSMC and its subsidiaries and 6) the cancellation of TSMC common shares for the month of November 2026.\n\n1.The changes in the shareholdings of TSMC board of directors, executive officers and shareholders who own more than 10% of total outstanding common shares of TSMC:\n\nTitleNameNumber of shares held as ofChanges\n\n10/31/202611/30/2026\n\nVice PresidentL.C. Lu299,891304,8915,000 \n\nVice PresidentLipen Yuan9,00010,0001,000 \n\nNote: Shareholdings include shares held by the related parties.\n\n2.The changes in the pledge of TSMC common shares by TSMC board of directors, executive officers and shareholders who own more than 10% of total outstanding common shares of TSMC: None.\n\n3.The acquisition and disposition of assets by TSMC and its subsidiaries:\n(1) Machinery equipment: NT$865 million of disposition.\n(2) Equity investment: US$15 million of acquisition.\n\n4.The capital appropriations approved by TSMC board of directors: \n(1) Machinery equipment for advanced technology capacity: US$19,442 million.\n(2) Machinery equipment for advanced packaging, mature and/or specialty technology capacity: \n US$4,626 million.\n(3) Machinery equipment for R&D capital investments and sustaining capital expenditures: \n US$6,051 million.\n(4) Real estate and capitalized leased assets: US$10,807 million.\n\n5.The unsecured bonds issued by TSMC and its subsidiaries: \n\nIssuanceTrancheIssuance PeriodTotal Amount\n(in billions)Coupon Rate Repayment and Interest Payment\n\n115-4ANovember 2026 ~ November 2031NT$12.42.30%Bullet repayment; interest payable annually\n\nBNovember 2026 ~ November 2036NT$2.42.42%\n\n6.The cancellation of TSMC common shares: \nThe TSMC board of directors approved the cancellation of 5,097 TSMC common shares of reclaimed employee restricted stock awards and the associated paid-in capital reduction of NT$50,970 and set November 10, 2026 as the record date for the paid-in capital reduction."
+  }
+ ]
+}

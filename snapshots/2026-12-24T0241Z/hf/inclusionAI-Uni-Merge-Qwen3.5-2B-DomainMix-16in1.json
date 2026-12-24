@@ -1,0 +1,138 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1 (image-text-to-text)",
+  "date": "2026-12-23",
+  "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-24T02:42:32+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b2b27b7de0f4ed00b8690ef",
+  "id": "inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2026-12-23T08:53:47.000Z",
+  "likes": 1,
+  "private": false,
+  "sha": "7deadefe3d04e62e341c283ad616281d6dd7bcbd",
+  "downloads": 2,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "qwen3_5",
+   "image-text-to-text",
+   "merge",
+   "model-merging",
+   "uni-merge",
+   "unimerge",
+   "modulefit",
+   "multimodal",
+   "2b",
+   "domain-mix-16in1",
+   "llm",
+   "mllm",
+   "vlm",
+   "ocr",
+   "document-parsing",
+   "gui",
+   "sql",
+   "math",
+   "reasoning",
+   "medical",
+   "healthcare",
+   "embodied-ai",
+   "ecommerce",
+   "translation",
+   "multilingual",
+   "conversational",
+   "en",
+   "zh",
+   "base_model:Alibaba-DAMO-Academy/RynnBrain1.1-2B",
+   "base_model:merge:Alibaba-DAMO-Academy/RynnBrain1.1-2B",
+   "base_model:AlioLeuchtmann/qwen-3.5-sql-27B-Distill-2B",
+   "base_model:merge:AlioLeuchtmann/qwen-3.5-sql-27B-Distill-2B",
+   "base_model:AminiTech/Soma-1X-lite",
+   "base_model:merge:AminiTech/Soma-1X-lite",
+   "base_model:IndexTeam/Index-Translate-2B",
+   "base_model:merge:IndexTeam/Index-Translate-2B",
+   "base_model:OpenMed/Qwen3.5-2B-MedVL",
+   "base_model:merge:OpenMed/Qwen3.5-2B-MedVL",
+   "base_model:OpenMed/Qwen3.5-2B-WSP-Clinical",
+   "base_model:merge:OpenMed/Qwen3.5-2B-WSP-Clinical",
+   "base_model:Qwen/Qwen3.5-2B",
+   "base_model:merge:Qwen/Qwen3.5-2B",
+   "base_model:allenai/tmax-2b",
+   "base_model:merge:allenai/tmax-2b",
+   "base_model:empero-ai/Qwen3.8-2B-Distill",
+   "base_model:merge:empero-ai/Qwen3.8-2B-Distill",
+   "base_model:infly/Infinity-Parser2-Flash",
+   "base_model:merge:infly/Infinity-Parser2-Flash",
+   "base_model:moganai/MoganOCR-TR",
+   "base_model:merge:moganai/MoganOCR-TR",
+   "base_model:occ-ai/Qwen3.5-2B-Unloop",
+   "base_model:merge:occ-ai/Qwen3.5-2B-Unloop",
+   "base_model:qvac/TranslatePsy-AfriSLM-2B",
+   "base_model:merge:qvac/TranslatePsy-AfriSLM-2B",
+   "base_model:tencent/WeMM-Ecom-2B",
+   "base_model:merge:tencent/WeMM-Ecom-2B",
+   "base_model:tencent/WePocketModel1.0-2B",
+   "base_model:merge:tencent/WePocketModel1.0-2B",
+   "base_model:trl-lab/qwen3.5-2b-grpo-sqale",
+   "base_model:merge:trl-lab/qwen3.5-2b-grpo-sqale",
+   "base_model:typhoon-ai/typhoon-ocr2-2b",
+   "base_model:merge:typhoon-ai/typhoon-ocr2-2b",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "createdAt": "2026-12-23T01:45:27.000Z",
+  "modelId": "inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "assets/overview.png"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "merges.txt"
+   },
+   {
+    "rfilename": "model.safetensors"
+   },
+   {
+    "rfilename": "preprocessor_config.json"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   },
+   {
+    "rfilename": "video_preprocessor_config.json"
+   },
+   {
+    "rfilename": "vocab.json"
+   }
+  ]
+ }
+}

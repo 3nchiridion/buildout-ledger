@@ -1,0 +1,227 @@
+{
+ "run": "2026-12-24T0241Z",
+ "date": "2026-12-24",
+ "run_at": "2026-12-24T02:44:00+00:00",
+ "since": "2026-12-21",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 14,
+ "failed_reads": [],
+ "log": [
+  "xbrl_watch: amazon does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: broadcom does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: meta does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: nvidia does not report FinanceLeaseLiability",
+  "xbrl_watch: nvidia does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "press: 1 feed read(s) failed; read back to 2026-11-14: https://venturebeat.com/feed/ page 1: HTTP 429"
+ ],
+ "items": [
+  {
+   "id": "sec:0001046179-26-000884",
+   "kind": "sec_filing",
+   "entities": [
+    "tsmc"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001046179-26-000884",
+   "filed": "2026-12-23",
+   "report_date": "2026-11-30",
+   "items_8k": "",
+   "sec_name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "description": "6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/",
+   "title": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD 6-K filed 2026-12-23",
+   "snapshot": "snapshots/2026-12-24T0241Z/sec/tsmc-000104617926000884.json"
+  },
+  {
+   "id": "rss:rss-openai:https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "kind": "newsroom",
+   "entities": [
+    "openai",
+    "chatgpt"
+   ],
+   "grade": "announced",
+   "title": "A Sonnet for Another Machine",
+   "date": "2026-12-23",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "feed": "https://openai.com/news/rss.xml",
+   "snapshot": "snapshots/2026-12-24T0241Z/rss/rss-openai-a-sonnet-for-another-machine.json"
+  },
+  {
+   "id": "fr:2026-26222",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Venture Global CP2 LNG Expansion Project on Monkey Island in Cameron Parish, Louisiana",
+   "date": "2026-12-23",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26222/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-24T0241Z/fr/2026-26222.json"
+  },
+  {
+   "id": "fr:2026-26189",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Petro Marine Services Ketchikan Fuel Terminals Improvement Project in Ketchikan, Alaska",
+   "date": "2026-12-23",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26189/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-24T0241Z/fr/2026-26189.json"
+  },
+  {
+   "id": "fr:2026-26214",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-12-23",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26214/combined-notice-of-filings-1",
+   "term": "large load interconnection",
+   "snapshot": "snapshots/2026-12-24T0241Z/fr/2026-26214.json"
+  },
+  {
+   "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1 (image-text-to-text)",
+   "date": "2026-12-23",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-24T0241Z/hf/inclusionAI-Uni-Merge-Qwen3.5-2B-DomainMix-16in1.json"
+  },
+  {
+   "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1 (image-text-to-text)",
+   "date": "2026-12-23",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-24T0241Z/hf/inclusionAI-Uni-Merge-Qwen3.5-4B-DomainMix-16in1.json"
+  },
+  {
+   "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1 (image-text-to-text)",
+   "date": "2026-12-23",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-24T0241Z/hf/inclusionAI-Uni-Merge-Qwen3.5-9B-DomainMix-16in1.json"
+  },
+  {
+   "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-2B-General-10in1",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Uni-Merge-Qwen3.5-2B-General-10in1 (image-text-to-text)",
+   "date": "2026-12-22",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-2B-General-10in1",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-24T0241Z/hf/inclusionAI-Uni-Merge-Qwen3.5-2B-General-10in1.json"
+  },
+  {
+   "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1 (image-text-to-text)",
+   "date": "2026-12-22",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-24T0241Z/hf/inclusionAI-Uni-Merge-Qwen3.5-4B-General-10in1.json"
+  },
+  {
+   "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1 (image-text-to-text)",
+   "date": "2026-12-22",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-24T0241Z/hf/inclusionAI-Uni-Merge-Qwen3.5-9B-General-10in1.json"
+  },
+  {
+   "id": "hf:inclusionAI/Agent-Venus-35BA3B",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Agent-Venus-35BA3B (image-text-to-text)",
+   "date": "2026-12-22",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-24T0241Z/hf/inclusionAI-Agent-Venus-35BA3B.json"
+  },
+  {
+   "id": "hf:inclusionAI/Agent-Venus-125BA6B",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Agent-Venus-125BA6B (image-text-to-text)",
+   "date": "2026-12-22",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-24T0241Z/hf/inclusionAI-Agent-Venus-125BA6B.json"
+  },
+  {
+   "id": "press:https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "kind": "press_lead",
+   "entities": [
+    "nvidia"
+   ],
+   "grade": "reported",
+   "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
+   "date": "2026-12-23",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "publisher": "cnbc.com",
+   "page_ok": true,
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "snapshot": "snapshots/2026-12-24T0241Z/press/cnbc.com-nvidia-s-70-billion-investment-spree-in-2026-deepens-ai-comp.json"
+  }
+ ]
+}
