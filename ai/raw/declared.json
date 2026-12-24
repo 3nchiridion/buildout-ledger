@@ -3865,6 +3865,23 @@
    "definition": "TechCrunch reports that OpenAI dropped its plan, declared in August 2026, to cut off Cursor because SpaceX had bought it. OpenAI said a new agreement with SpaceX keeps its models available in Grok Build (formerly Cursor) and will expand access to Astra models to more developers and businesses.",
    "source_title": "TechCrunch, OpenAI reverses Cursor cutoff after new deal with SpaceX, 2 Dec 2026",
    "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+  },
+  {
+   "id": "f-nvda-meta-eq",
+   "payer": "nvidia",
+   "payee": "meta",
+   "type": "equity",
+   "status": "announced",
+   "amount_usd": 3000000000.0,
+   "amount_qualifier": "planned investment in Meta's equity offering; the report does not say it has been made",
+   "date": "2026-12-23",
+   "grade": "reported",
+   "level": "entity",
+   "title": "Nvidia plans to invest $3B in Meta's equity offering",
+   "label": "Planned equity",
+   "definition": "CNBC reports that Nvidia said in October that it planned to invest $3 billion in Meta's equity offering. The row is dated by the article, which gives no day for the statement.",
+   "source_title": "CNBC, Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker, 23 Dec 2026",
+   "source_url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
   }
  ],
  "events": [
@@ -4714,6 +4731,48 @@
    "grade": "filed",
    "source_title": "Constellation Energy Form 8-K, 22 Dec 2026",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm"
+  },
+  {
+   "id": "e-tsmc-approp-nov26",
+   "date": "2026-12-23",
+   "entities": [
+    "tsmc"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "TSMC reports about $40.9B of capital appropriations approved by its board in November",
+   "detail": "TSMC's monthly report for November 2026 lists capital appropriations approved by its board of directors: US$19,442 million for advanced technology capacity equipment; US$4,626 million for advanced packaging, mature and/or specialty technology capacity equipment; US$6,051 million for R&D capital investments and sustaining capital expenditures equipment; and US$10,807 million for real estate and capitalized leased assets. The four add up to US$40,926 million (our sum). It also lists two tranches of unsecured bonds: NT$12.4 billion due November 2031 at 2.30% and NT$2.4 billion due November 2036 at 2.42%.",
+   "grade": "filed",
+   "source_title": "TSMC Form 6-K, monthly report for November 2026, 23 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm"
+  },
+  {
+   "id": "e-nvda-invest-2026",
+   "date": "2026-12-23",
+   "entities": [
+    "nvidia"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Nvidia reported to have invested at least $70B in 2026 and joined 148 funding rounds",
+   "detail": "CNBC reports that Nvidia has invested at least $70 billion in 2026, primarily into companies involved in the AI boom. Citing a filing from Dec. 9, it says Nvidia made $58 billion in purchases of equity securities in the first nine months of its 2027 financial year, up from just under $5 billion in the same period of 2025. Nvidia has been involved in 148 funding rounds for companies in 2026, up from 97 in 2025, according to Dealroom. Nvidia declined to comment.",
+   "grade": "reported",
+   "source_title": "CNBC, Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker, 23 Dec 2026",
+   "source_url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+  },
+  {
+   "id": "e-nvda-sp-aa-minus",
+   "date": "2026-12-22",
+   "entities": [
+    "nvidia"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "S&P reported to cut Nvidia's credit rating one notch to AA-",
+   "detail": "CNBC reports that S&P Global Ratings lowered Nvidia's long-term credit rating by one notch, to AA- from AA, on Tuesday (22 December 2026, from the article's date). S&P said it could lower the rating further if Nvidia employed a \"more aggressive financial policy, including material shareholder returns or credit support for its partners or customers.\"",
+   "grade": "reported",
+   "source_title": "CNBC, Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker, 23 Dec 2026",
+   "source_url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
   }
  ],
  "ranges": [
@@ -5158,6 +5217,14 @@
   {
    "topic": "Press-only rows checked against SEC search, 23 Dec 2026",
    "note": "For Nvidia's private stakes and guarantees, Amazon's and Google's stakes in Anthropic, Amazon's share of OpenAI's round and Anthropic's Broadcom orders, SEC full-text search returned filings whose text is not in the snapshots, so none was upgraded. The likeliest to confirm a row is Anthropic's S-1/A No. 3 of 17 Nov 2026 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm), for the two stakes and the Broadcom orders. No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
+  },
+  {
+   "topic": "Nvidia's planned investment in Meta's equity offering",
+   "note": "Recorded from CNBC's article of 23 Dec 2026, which says Nvidia stated the plan in October. No Nvidia or Meta document stating the $3 billion is in the collector's snapshots. Meta's 8-K of 23 Nov 2026 (https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm) says Meta does not expect to launch its at-the-market program until after its Class C stock dividend is paid; it does not mention Nvidia."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 24 Dec 2026",
+   "note": "For Google's stake in Anthropic and Broadcom's work on Google's TPUs, SEC full-text search returned Anthropic's S-1/A filings of 2, 10 and 17 Nov 2026, among others, whose text is not in the snapshots, so neither row was upgraded. The likeliest to confirm them is S-1/A No. 3 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm). No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
   }
  ],
  "corrections": [
@@ -5369,6 +5436,8 @@
   "e-mu-marcy-25b",
   "e-nrc-duane-arnold-fonsi",
   "e-nvda-genesis-1b",
+  "e-nvda-invest-2026",
+  "e-nvda-sp-aa-minus",
   "e-nvda-stakes-q3fy27",
   "e-oai-round-11",
   "e-orcl-abilene-done",
@@ -5377,6 +5446,7 @@
   "e-orcl-q2fy27-rpo",
   "e-stargate-uae",
   "e-tsla-spacex-talks-end",
+  "e-tsmc-approp-nov26",
   "e-tsmc-texas-fab",
   "e-tsmc-us-100b",
   "e-vst-amzn-beaver-valley",
@@ -5404,6 +5474,7 @@
   "f-nvda-crwv",
   "f-nvda-crwv-eq",
   "f-nvda-hf",
+  "f-nvda-meta-eq",
   "f-nvda-mistral",
   "f-nvda-nebius",
   "f-nvda-oai-equity",
