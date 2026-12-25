@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The AI Stack: where it gets narrow</title>
+<meta name="description" content="The points everyone building AI has to wait for: how many can supply each one, how long a replacement takes, and who keeps the profit. Every fact is sourced.">
+<link rel="canonical" href="https://buildoutledger.com/stack/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Buildout Ledger">
+<meta property="og:title" content="The AI Stack: where it gets narrow">
+<meta property="og:description" content="The points everyone building AI has to wait for: how many can supply each one, how long a replacement takes, and who keeps the profit.">
+<meta property="og:url" content="https://buildoutledger.com/stack/">
+<meta property="og:image" content="https://buildoutledger.com/og-stack.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The AI stack drawn as a column that narrows where few suppliers can deliver.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F5F1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Same system as the home page and the AI map: ink on paper, layers as pale tints, colour kept for money. */
+:root{
+  color-scheme: light;
+  --paper:#F6F5F1; --paper-2:#EFEDE7; --card:#FFFFFF; --line:#DEDBD3; --line-2:#C8C4BA;
+  --ink:#16171B; --ink-2:#3B3E46; --muted:#6C717D; --dim:#9AA0AA;
+  --equity:#1F5BD6; --commit:#E0561C; --warn:#A86A12;
+  --t-applications:#FBE7EE; --t-models:#E6EDFB; --t-infrastructure:#E2F2E9; --t-chips:#FCEEDC; --t-energy:#F7F0D3; --t-physical:#EDEBE6;
+  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --cols:132px minmax(190px,1fr) 188px 128px 138px;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:15px/1.5 var(--sans);-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+a{color:inherit;text-underline-offset:3px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+:focus-visible{outline:2px solid var(--equity);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1360px;margin:0 auto;padding:22px 32px 40px}
+.kicker{font:500 11px var(--mono);color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+nav{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;color:var(--muted);padding-bottom:26px}
+nav a{text-decoration:none} nav a:hover{text-decoration:underline} nav b{color:var(--ink);font-weight:600}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px 48px;align-items:end}
+h1{font:700 clamp(34px,4.6vw,56px)/1.02 var(--sans);letter-spacing:-.03em;margin:10px 0 0;text-wrap:balance}
+.lede{color:var(--ink-2);font-size:16px;max-width:58ch;margin:0;text-wrap:pretty}
+.finds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 32px;margin:30px 0 34px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.finds b{display:block;font:600 30px/1.1 var(--mono);letter-spacing:-.02em;font-variant-numeric:tabular-nums;min-height:33px}
+.finds p{margin:6px 0 0;color:var(--ink-2);font-size:14px;max-width:44ch;text-wrap:pretty}
+
+.main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:32px;align-items:start}
+.cols,.row{display:grid;grid-template-columns:var(--cols);column-gap:18px}
+.cols{position:sticky;top:0;z-index:3;background:var(--paper);padding:10px 0 8px;border-bottom:1px solid var(--line-2);font-size:11.5px;line-height:1.25;color:var(--muted);align-items:end}
+.cols>div:first-child{text-align:center}
+.ax{position:relative;height:14px;margin-top:4px;font:10px var(--mono);color:var(--dim)}
+.ax span{position:absolute;transform:translateX(-50%)} .ax span:first-child{transform:none} .ax span:last-child{transform:translateX(-100%)}
+.neck{position:relative;align-self:stretch;min-height:100%}
+.neck svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.neck span{position:absolute;top:50%;transform:translateY(-50%);font:600 12px var(--mono);color:var(--ink)}
+.lay{display:grid;grid-template-columns:var(--cols);column-gap:18px;height:34px}
+.lay .kicker{align-self:end;padding-bottom:5px;grid-column:2 / -1;color:var(--ink-2)}
+.row{width:100%;min-height:62px;align-items:center;position:relative}
+.row>.cell{border-top:1px solid var(--line);align-self:stretch;display:flex;flex-direction:column;justify-content:center;padding:8px 0;min-width:0}
+.row:hover .nm{text-decoration:underline;text-underline-offset:3px}
+.row[aria-expanded="true"]>.cell{background:var(--card);box-shadow:0 0 0 100vmax var(--card);clip-path:inset(0 -18px 0 0)}
+.row[aria-expanded="true"]>.cell.nmc{clip-path:inset(0 -18px 0 -9px)}
+.nm{font-weight:600;line-height:1.25;letter-spacing:-.005em}
+.who{color:var(--muted);font-size:12.5px;line-height:1.35;margin-top:2px}
+.yr{position:relative;height:14px}
+.yr i,.mg i.z{position:absolute;top:-4px;bottom:-4px;width:1px;background:var(--line)}
+.yr .b{position:absolute;top:2px;height:10px;border-radius:2px;background:var(--ink);min-width:4px}
+.yr .b.inference{background:repeating-linear-gradient(135deg,var(--ink) 0 2px,transparent 2px 5px);box-shadow:inset 0 0 0 1.2px var(--ink)}
+.yr .b.open{border-radius:2px 0 0 2px;-webkit-mask:linear-gradient(90deg,#000 35%,transparent);mask:linear-gradient(90deg,#000 35%,transparent)}
+.lb{font-size:12px;color:var(--ink-2);margin-top:3px;line-height:1.3}
+.none{color:var(--muted);font-size:12px;line-height:1.3}
+.mo b{font:600 13px var(--mono);font-variant-numeric:tabular-nums}
+.mo .bar{height:6px;border-radius:1px;background:var(--commit);margin-top:4px;min-width:2px}
+.mg{position:relative;height:14px}
+.mg i.z{background:var(--line-2)}
+.mg .d{position:absolute;top:1px;width:12px;height:12px;border-radius:50%;background:var(--ink);transform:translateX(-50%);box-shadow:0 0 0 1.5px var(--paper)}
+.mg .d.other{background:var(--paper);box-shadow:inset 0 0 0 2px var(--ink)}
+.ph{display:none}
+
+.panel{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px 22px}
+.panel h2{font:700 25px/1.1 var(--sans);letter-spacing:-.02em;margin:6px 0 8px;text-wrap:balance}
+.panel h3{font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:20px 0 4px}
+.panel .what{margin:0;color:var(--ink-2)}
+.hold{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.hold a,.hold span{border:1px solid var(--line-2);border-radius:999px;padding:3px 10px;font-size:12.5px;text-decoration:none}
+.hold a:hover{border-color:var(--ink)} .hold span{color:var(--muted);border-style:dashed}
+.fact{padding:8px 0;border-top:1px solid var(--paper-2)} .fact:first-of-type{border-top:0}
+.fact p{margin:0;font-size:14px;line-height:1.42}
+.fact .m{display:flex;flex-wrap:wrap;gap:3px 8px;align-items:center;margin-top:4px;font-size:11.5px;color:var(--muted)}
+.fact .m time{font-family:var(--mono);font-size:11px}
+.chip{font:600 10px var(--mono);letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--line-2);border-radius:999px;padding:1px 7px;color:var(--ink-2)}
+.chip.firm{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.chip.press{border-style:dotted;border-color:var(--warn);color:var(--warn)}
+.chip.inf{border-style:dashed;border-color:var(--ink-2)}
+.read{border:1px dashed var(--line-2);border-radius:10px;padding:12px 14px;margin-top:20px;font-size:14px}
+.read p{margin:8px 0 0} .read b{font-weight:600}
+.def{color:var(--ink-2);font-size:13px;margin:4px 0 0}
+
+section.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 48px;margin-top:44px;padding-top:24px;border-top:1px solid var(--line)}
+section.more h2,.branch h2{font:700 22px/1.15 var(--sans);letter-spacing:-.02em;margin:0 0 8px}
+.branch{margin-top:34px} .branch p{margin:0 0 6px;color:var(--ink-2);max-width:62ch}
+.item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:2px 12px;padding:10px 0;border-top:1px solid var(--line)}
+.item time{font:500 12px var(--mono);color:var(--muted);padding-top:2px}
+.item p{margin:0;font-size:14px} .item .m{grid-column:2;font-size:11.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:3px 8px;align-items:center}
+.item b{font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--ink-2);margin:14px 0 0;align-items:center}
+.key i{display:inline-block;vertical-align:-1px;margin-right:6px}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 32px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line)}
+.how p{margin:6px 0 0;color:var(--ink-2);font-size:13.5px}
+footer{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;margin-top:30px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+footer a{color:var(--ink-2)}
+.load{color:var(--dim);padding:20px 0}
+
+@media (max-width:1180px){
+  .main{grid-template-columns:minmax(0,1fr)}
+  .panel{position:static;max-height:none;margin:0 0 10px}
+  .slot{display:grid;grid-template-columns:var(--cols);column-gap:18px} .slot .panel{grid-column:2 / -1}
+}
+@media (min-width:1181px){ .row[aria-expanded="true"]{z-index:1} }
+@media (max-width:820px){
+  :root{--cols:74px minmax(0,1fr)}
+  .wrap{padding:16px 18px 30px}
+  nav{padding-bottom:18px} nav .here{display:none}
+  .hero{grid-template-columns:1fr;gap:12px}
+  .finds{grid-template-columns:1fr;gap:16px;margin:22px 0 24px}
+  .finds div{display:grid;grid-template-columns:122px minmax(0,1fr);gap:12px;align-items:start} .finds b{font-size:20px;line-height:1.35;min-height:0;white-space:nowrap} .finds p{margin:2px 0 0}
+  .cols{position:static;font-size:11.5px} .cols>div:nth-child(n+3){display:none} .cols>div:first-child{text-align:left}
+  .cols,.row,.lay,.slot{column-gap:14px}
+  .row>.cell.d{display:none}
+  .row{min-height:76px}
+  .row[aria-expanded="true"]>.cell,.row[aria-expanded="true"]>.cell.nmc{background:none;box-shadow:none;clip-path:none}
+  .ph{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:12.5px;color:var(--ink-2);margin-top:5px;align-items:center}
+  .ph .yr{width:84px;height:8px;flex:none} .ph .yr i{display:none} .ph .yr .b{top:0;height:8px} .ph .yr::before{content:"";position:absolute;inset:3.5px 0 auto;height:1px;background:var(--line-2)}
+  .neck span{font-size:11.5px}
+  .slot .panel{grid-column:1 / -1;padding:16px 16px 18px}
+  .slot .neck{display:none}
+  section.more{grid-template-columns:1fr;gap:30px}
+  .how{grid-template-columns:1fr}
+  .item{grid-template-columns:82px minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Site"><a href="/"><b>The Buildout Ledger</b></a><a href="/ai/">AI map</a><a href="/tokenization/">Tokenization map</a><span class="here">The AI stack</span></nav>
+  <section class="hero">
+    <div><div class="kicker">The AI stack</div><h1>Where the AI stack gets narrow.</h1></div>
+    <p class="lede">The AI map shows who pays whom. This page shows who everyone has to wait for: the points where few can supply, everything above depends on them, and a replacement takes years.</p>
+  </section>
+  <section class="finds" id="finds" aria-label="What the page finds"><div><b></b><p class="load">Loading…</p></div></section>
+
+  <div class="main">
+    <div>
+      <div class="cols" aria-hidden="true">
+        <div>How many can supply it</div><div>Control point</div>
+        <div>Years to replace it<div class="ax"><span style="left:0">0</span><span style="left:20%">2</span><span style="left:50%">5</span><span style="left:100%">10</span></div></div>
+        <div>Purchase commitments on the AI map</div>
+        <div>Operating margin of the holders<div class="ax"><span style="left:0">−10%</span><span style="left:40%">30</span><span style="left:70%">60</span><span style="left:100%">90%</span></div></div>
+      </div>
+      <div id="stack"></div>
+      <div class="key">
+        <span><i style="width:18px;height:9px;border-radius:2px;background:var(--ink)"></i>sourced range</span>
+        <span><i style="width:18px;height:9px;border-radius:2px;background:repeating-linear-gradient(135deg,var(--ink) 0 2px,transparent 2px 5px);box-shadow:inset 0 0 0 1.2px var(--ink)"></i>our inference</span>
+        <span><i style="width:11px;height:11px;border-radius:50%;background:var(--ink)"></i>operating margin</span>
+        <span><i style="width:11px;height:11px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--ink)"></i>a different profit measure</span>
+        <span><i style="width:18px;height:0;border-top:2px dashed var(--ink);vertical-align:3px"></i>a permission, not a supplier</span>
+      </div>
+      <div class="branch"><h2>The branch: machines that move</h2><p>Robots and self-driving cars use the same chips and models, and then need two things that software never does. Both are counted by country.</p><div id="branch"></div></div>
+    </div>
+    <aside class="panel" id="panel" aria-live="polite"><p class="load">Loading…</p></aside>
+  </div>
+
+  <section class="more">
+    <div><h2>Dates that could move a point</h2><div id="dates"></div></div>
+    <div><h2>Looked narrow, left off</h2><div id="left"></div></div>
+  </section>
+
+  <section class="how">
+    <div><div class="kicker">What counts</div><p>A point is on the page when everything above it needs it, a handful or fewer can supply it, and it can be refused. A long wait alone isn’t enough. The column’s width is that count. Where a government or a grid operator decides, the outline is dashed.</p></div>
+    <div><div class="kicker">How it lines up with the AI map</div><p>The layers are the map’s own five, so a company sits in one place on every page. Materials and machines sit with the chips they go into. Money is read live from the map, and a holder’s contracts count at one point only, in the holder’s own layer. The map’s <a href="/ai/#tower">Tower</a> asks who falls when the money stops. This page asks who stops when a supplier does.</p></div>
+    <div><div class="kicker">Sources and credit</div><p>Filings, regulators and the companies’ own pages come first. Press and analyst estimates are labelled. Anything marked inference is this site’s reading. The question comes from <a href="https://research.socialcapital.com/p/the-ai-stack" rel="noopener" target="_blank">Chamath Palihapitiya’s piece for Social Capital</a> (May 2026). The points, facts and readings here are this site’s own.</p></div>
+  </section>
+  <footer><span>The Buildout Ledger, by Derek. <span id="asof"></span></span><span><a href="https://github.com/3nchiridion/buildout-ledger/issues/new?template=correction.yml">Send a correction</a> · <a href="/stack/stack.json">Data</a> · <a href="https://github.com/3nchiridion/buildout-ledger">Code on GitHub</a></span></footer>
+</div>
+
+<script>
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const day = d => { const [y, m, dd] = String(d).slice(0, 10).split('-'); return `${dd ? +dd + ' ' : ''}${m ? MON[+m - 1] + ' ' : ''}${y}`; };
+const money = v => v >= 1e12 ? `$${(v / 1e12).toFixed(2)}T` : v >= 1e9 ? `$${(v / 1e9).toFixed(v >= 1e11 ? 0 : 1)}B` : `$${(v / 1e6).toFixed(0)}M`;
+const FIRM = new Set(['filed', 'government']);
+const chip = g => `<span class="chip ${FIRM.has(g) ? 'firm' : g === 'reported' ? 'press' : ''}">${esc(g === 'reported' ? 'press' : g)}</span>`;
+const LAYERS = [['applications', 'Applications'], ['models', 'Models'], ['infrastructure', 'Infrastructure'], ['chips', 'Chips'], ['energy', 'Energy']];
+const DIR = {loosening: 'looser', tightening: 'tighter', holding: 'not moving', mixed: 'both ways'};
+const YMAX = 10, W = n => Math.min(n, 6) * 15.5;                       // the column is drawn to scale: one unit of width per supplier
+const pct = m => Math.max(0, Math.min(100, m + 10));                   // margin axis runs from -10% to 90%
+let S, sel = null;
+
+// The AI map's own rows: signed or stated purchase commitments, press-only rows left out, as on the map itself.
+function moneyFrom(L){
+  const by = {}, layer = {}, ents = {}; let total = 0, infra = 0;
+  for (const e of L.entities) ents[e.id] = e;
+  for (const f of L.flows) if (f.type === 'purchase_commitment'){
+    const b = by[f.payee] = by[f.payee] || {sum: 0, rows: 0}; b.rows++;
+    if (f.grade !== 'reported' && f.amount_usd){ b.sum += f.amount_usd; total += f.amount_usd; if ((ents[f.payee] || {}).layer === 'infrastructure') infra += f.amount_usd; }
+  }
+  for (const p of S.points){
+    const on = p.holders.filter(h => h.entity && ents[h.entity]);
+    const here = on.filter(h => ents[h.entity].layer === p.layer);
+    p.onMap = on.length; p.rows = here.reduce((t, h) => t + ((by[h.entity] || {}).rows || 0), 0); p.usd = here.reduce((t, h) => t + ((by[h.entity] || {}).sum || 0), 0);
+  }
+  S.money = {total, infra, as_of: L.as_of};
+}
+
+const neck = (a, w, b, tint, cls, n) => {
+  const t = (a + w) / 2, u = (w + b) / 2, L = x => (50 - x / 2).toFixed(2), R = x => (50 + x / 2).toFixed(2);
+  const left = `${L(t)},0 C${L(t)},22 ${L(w)},22 ${L(w)},42 L${L(w)},58 C${L(w)},78 ${L(u)},78 ${L(u)},100`, right = `${R(t)},0 C${R(t)},22 ${R(w)},22 ${R(w)},42 L${R(w)},58 C${R(w)},78 ${R(u)},78 ${R(u)},100`;
+  const back = `${R(u)},100 C${R(u)},78 ${R(w)},78 ${R(w)},58 L${R(w)},42 C${R(w)},22 ${R(t)},22 ${R(t)},0`;
+  const st = `fill="none" stroke="var(--ink)" stroke-width="1.5" vector-effect="non-scaling-stroke"${cls ? ' stroke-dasharray="4 3"' : ''}`;
+  return `<div class="neck"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M${left} L${back} Z" fill="var(--t-${tint})" stroke="var(--t-${tint})" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M${left}" ${st}/><path d="M${right}" ${st}/></svg>${n ? `<span style="left:${n > 2 ? '50%;transform:translate(-50%,-50%)' : `calc(${(50 + w / 2).toFixed(1)}% + 6px)`}">${n}</span>` : ''}</div>`;
+};
+const yearsBar = y => {
+  if (y.basis === 'none') return '';
+  const lo = y.low / YMAX * 100, hi = y.high == null ? 100 : y.high / YMAX * 100;
+  return `<div class="yr"><i style="left:0"></i><i style="left:20%"></i><i style="left:50%"></i><i style="left:100%"></i><span class="b ${y.basis} ${y.high == null ? 'open' : ''}" style="left:${lo}%;width:${Math.max(hi - lo, 2)}%"></span></div>`;
+};
+const marg = p => p.margins.map(id => S.margins[id]);
+const same = m => m.measure === 'operating margin';
+const range = ms => { const v = ms.map(m => Math.round(m.value)).sort((a, b) => a - b), f = x => (x < 0 ? '−' : '') + Math.abs(x) + '%'; return v.length > 1 && v[0] !== v[v.length - 1] ? `${f(v[0])} to ${f(v[v.length - 1])}` : f(v[0]); };
+const moneyText = p => p.usd ? money(p.usd) : !p.onMap ? 'Not on the map' : p.rows ? `${p.rows} on the map, no amount counted` : 'None recorded';
+
+function rowHTML(p, a, b){
+  const y = p.years, ms = marg(p), mx = Math.max(...S.points.map(q => q.usd || 0), 1);
+  const names = p.holders.map(h => h.name).join(', ');
+  return `<button class="row" id="r-${p.id}" data-p="${p.id}" aria-expanded="false">
+    ${neck(a, W(p.count.n), b, p.layer, p.kind === 'permission', p.count.n)}
+    <span class="cell nmc"><span class="nm">${esc(p.name)}</span><span class="who">${p.count.n} ${esc(p.count.unit)}: ${esc(names)}</span>
+      <span class="ph">${yearsBar(y)}<span>${y.basis === 'none' ? 'No sourced time to replace' : esc(y.label)}</span>${ms.length ? `<span>${range(ms)} ${ms.every(same) ? 'margin' : ms.length === 1 ? esc(ms[0].measure) : 'profit margin'}</span>` : ''}</span></span>
+    <span class="cell d">${y.basis === 'none' ? '<span class="none">No source gives a time</span>' : yearsBar(y) + `<span class="lb">${esc(y.label)}</span>`}</span>
+    <span class="cell d mo">${p.usd ? `<b>${money(p.usd)}</b><span class="bar" style="width:${(p.usd / mx * 100).toFixed(1)}%"></span>` : `<span class="none">${S.money ? moneyText(p) : ''}</span>`}</span>
+    <span class="cell d">${ms.length ? `<span class="mg"><i class="z" style="left:10%"></i>${ms.map(m => `<span class="d ${same(m) ? '' : 'other'}" style="left:${pct(m.value)}%" title="${esc(m.holder)} ${m.value}% ${esc(m.measure)}"></span>`).join('')}</span><span class="lb">${range(ms)}</span>` : '<span class="none">Not a company</span>'}</span>
+  </button>`;
+}
+function draw(){
+  const list = []; for (const [id, name] of LAYERS){ list.push({lay: id, name}); S.points.filter(p => p.layer === id).forEach(p => list.push({p})); }
+  const render = (list, el) => {
+    // a layer's label sits on the column too, so the outline runs unbroken from top to bottom
+    const w = list.map(x => x.p ? W(x.p.count.n) : null);
+    for (let i = 0; i < w.length; i++) if (w[i] == null) w[i] = i ? (w[i - 1] + w[i + 1]) / 2 : w[i + 1];
+    el.innerHTML = list.map((x, i) => { const a = w[i - 1] ?? w[i], b = w[i + 1] ?? w[i];
+      return x.p ? rowHTML(x.p, a, b) : `<div class="lay">${neck(a, w[i], b, x.lay, false, 0)}<div class="kicker">${esc(x.name)}</div></div>`; }).join('');
+  };
+  render(list, $('#stack')); render(S.points.filter(p => p.layer === 'physical').map(p => ({p})), $('#branch'));
+  document.querySelectorAll('.row').forEach(r => { const p = S.points.find(q => q.id === r.dataset.p); if (!p.margins.length && p.kind !== 'permission') r.querySelector('.cell.d:last-child .none').textContent = 'No comparable figure'; });
+}
+const src = f => `<div class="m">${chip(f.grade)}<a href="${esc(f.source_url)}" rel="noopener" target="_blank">${esc(f.publisher)}</a>${f.as_of ? `<time datetime="${esc(f.as_of)}">as of ${day(f.as_of)}</time>` : ''}</div>`;
+const fact = id => { const f = S.facts[id]; return `<div class="fact"><p>${esc(f.claim)}</p>${src(f)}</div>`; };
+function panelHTML(p){
+  const sec = (k, t, extra = '') => (p.facts[k] || []).length || extra ? `<h3>${t}</h3>${extra}${(p.facts[k] || []).map(fact).join('')}` : '';
+  const layer = p.layer === 'physical' ? 'Machines that move' : (LAYERS.find(l => l[0] === p.layer) || [])[1];
+  const ms = marg(p);
+  return `<div class="kicker">${layer}</div><h2>${esc(p.name)}</h2><p class="what">${esc(p.what)}</p>
+    <div class="hold">${p.holders.map(h => h.entity ? `<a href="/ai/#${encodeURIComponent(h.entity)}" title="Open on the AI map">${esc(h.name)} ↗</a>` : `<span>${esc(h.name)}</span>`).join('')}</div>
+    ${sec('share', 'Who holds it')}${sec('depends', 'Who depends on it')}
+    ${sec('time', 'Time to replace', `<p class="def"><b>${esc(p.years.basis === 'none' ? 'No source gives a time.' : p.years.label + '.')}</b> ${esc(p.years.note)}${p.years.basis === 'inference' ? ' <span class="chip inf">inference</span>' : ''}</p>`)}
+    ${sec('direction', 'Which way it’s moving: ' + DIR[p.direction])}${sec('past', 'It has happened before')}
+    ${ms.length ? `<h3>What the holders keep</h3>${ms.map(m => `<div class="fact"><p>${esc(m.holder)}: ${m.value < 0 ? 'a loss of ' + Math.abs(m.value) : m.value}% ${esc(m.measure)}${m.scope ? ', ' + esc(m.scope) : ''}.</p>${src(m)}</div>`).join('')}` : ''}
+    <div class="read"><span class="chip inf">inference</span><p><b>Their best move:</b> ${esc(p.reading.holder)}</p><p><b>Everyone else’s:</b> ${esc(p.reading.dependents)}</p></div>
+    <h3>Weak spot</h3><p class="def">${esc(p.weak)}</p>`;
+}
+const wide = matchMedia('(min-width:1181px)');
+function select(id, scroll){
+  const p = S.points.find(q => q.id === id); if (!p) return;
+  const panel = $('#panel'), old = $('.slot'), again = sel === id && !wide.matches;
+  document.querySelectorAll('.row[aria-expanded="true"]').forEach(r => r.setAttribute('aria-expanded', 'false'));
+  if (again){ sel = null; panel.hidden = true; $('.main').append(panel); if (old) old.remove(); history.replaceState(null, '', location.pathname); return; }
+  sel = id; panel.hidden = false; panel.innerHTML = panelHTML(p); panel.scrollTop = 0;
+  const r = $('#r-' + id); r.setAttribute('aria-expanded', 'true');
+  if (wide.matches){ $('.main').append(panel); if (old) old.remove(); }
+  else { const top0 = r.getBoundingClientRect().top, s = document.createElement('div'); s.className = 'slot';                        // on small screens the details open under the row, and the column runs on beside them
+    const n = r.nextElementSibling, w = W(p.count.n), nb = n && n.dataset.p ? W(S.points.find(q => q.id === n.dataset.p).count.n) : w, e = (w + nb) / 2;
+    s.innerHTML = neck(e, e, e, p.layer, p.kind === 'permission', 0); s.append(panel); r.after(s); if (old) old.remove();
+    if (!scroll) scrollBy(0, r.getBoundingClientRect().top - top0); }
+  if (scroll) r.scrollIntoView({block: wide.matches ? 'center' : 'start'});
+}
+function finds(){
+  const M = S.money, off = S.points.filter(p => !p.onMap).length, m = id => S.margins[id];
+  const mem = S.points.find(p => p.id === 'memory').margins.map(m), euv = m(S.points.find(p => p.id === 'euv').margins[0]);
+  const cells = [];
+  if (M) cells.push([`${Math.floor(M.infra / M.total * 100)}%`, `of the ${money(M.total)} in priced purchase commitments on the AI map goes to rented computing, the widest point here. Chip, material and turbine makers mostly state no amounts.`],
+                    [`${off} of ${S.points.length}`, `control points have no holder on the AI map at all. Following the money doesn’t lead to them.`]);
+  cells.push([range(mem), `is the operating margin of the three memory makers. The only maker of EUV machines earns ${Math.round(euv.value)}%. Selling something scarce pays better than being the only seller.`]);
+  $('#finds').innerHTML = cells.map(([b, t]) => `<div><b>${b}</b><p>${t}</p></div>`).join('');
+}
+function lists(){
+  $('#dates').innerHTML = S.dates.map(d => { const f = S.facts[d.fact], p = S.points.find(q => q.id === d.point); return `<div class="item"><time datetime="${esc(d.date)}">${esc(d.when || day(d.date))}</time><p>${esc(d.text)}</p><div class="m">${chip(f.grade)}<a href="${esc(f.source_url)}" rel="noopener" target="_blank">${esc(f.publisher)}</a><a href="#${p.id}">${esc(p.name)}</a></div></div>`; }).join('');
+  $('#left').innerHTML = S.left_off.map(l => `<div class="item" style="grid-template-columns:minmax(0,1fr)"><p><b>${esc(l.name)}.</b> ${esc(l.why)}</p>${l.fact ? `<div class="m" style="grid-column:1">${chip(S.facts[l.fact].grade)}<a href="${esc(S.facts[l.fact].source_url)}" rel="noopener" target="_blank">${esc(S.facts[l.fact].publisher)}</a></div>` : ''}</div>`).join('');
+  $('#asof').textContent = `Stack facts as of ${day(S.as_of)}${S.money ? ', money as of ' + day(S.money.as_of) : ''}.`;
+}
+const get = u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+Promise.all([get('/stack/stack.json'), get('/ai/ledger.json').catch(() => null)]).then(([s, L]) => {
+  S = s; if (L) moneyFrom(L); else S.points.forEach(p => { p.usd = 0; p.onMap = p.holders.filter(h => h.entity).length; });
+  finds(); draw(); lists();
+  document.addEventListener('click', e => { const r = e.target.closest('.row'); if (r){ select(r.dataset.p); if (sel) history.replaceState(null, '', '#' + sel); } });
+  addEventListener('hashchange', () => { sel = null; select(location.hash.slice(1), true); });
+  wide.addEventListener('change', () => { const id = sel; if (id){ sel = null; select(id); } else if (wide.matches) select('foundry'); else $('#panel').hidden = true; });
+  const h = location.hash.slice(1);
+  if (S.points.some(p => p.id === h)) select(h, true); else if (wide.matches) select('foundry'); else $('#panel').hidden = true;
+}).catch(() => { $('#stack').innerHTML = '<p class="load">The stack data could not be loaded. Please reload the page.</p>'; $('#finds').innerHTML = ''; $('#panel').hidden = true; });
+</script>
+</body>
+</html>

@@ -1,0 +1,2551 @@
+{
+ "schema_version": 1,
+ "as_of": "2026-12-25",
+ "schema": {
+  "grades": {
+   "filed": "A regulatory filing, court document or published rule",
+   "government": "Government or intergovernmental statistics and statements",
+   "announced": "The company's own page, release or call",
+   "reported": "Press; shown and labelled",
+   "estimate": "An analyst or research firm’s count"
+  },
+  "count": "How many can supply the point today at the level AI needs. For permissions, how many decide.",
+  "years": "low and high are years; high null means open-ended; basis none means no source gives a time",
+  "inference": "years with basis inference, direction and reading are this site’s own reading"
+ },
+ "credit": {
+  "title": "Deep Dive: Where Value Accrues in the AI Stack",
+  "author": "Chamath Palihapitiya, Social Capital",
+  "date": "2026-05-01",
+  "url": "https://research.socialcapital.com/p/the-ai-stack",
+  "note": "Prompted the question. No text, chart or figure is taken from it."
+ },
+ "points": [
+  {
+   "id": "distribution",
+   "layer": "applications",
+   "name": "The phone and its defaults",
+   "kind": "supplier",
+   "count": {
+    "n": 2,
+    "unit": "platform owners"
+   },
+   "holders": [
+    {
+     "name": "Apple",
+     "entity": "apple"
+    },
+    {
+     "name": "Google",
+     "entity": "google"
+    }
+   ],
+   "what": "Most people reach software through a phone run by one of two companies, which set the defaults and the store rules.",
+   "years": {
+    "low": null,
+    "high": null,
+    "basis": "none",
+    "label": "No source",
+    "note": "Nobody publishes how long a third phone platform would take. Courts have moved this point faster than rivals have."
+   },
+   "direction": "loosening",
+   "facts": {
+    "share": [
+     "dis-1",
+     "dis-13"
+    ],
+    "depends": [
+     "dis-2"
+    ],
+    "direction": [
+     "dis-6",
+     "dis-15"
+    ],
+    "past": [
+     "dis-4"
+    ]
+   },
+   "margins": [
+    "pr-aaplsvc"
+   ],
+   "reading": {
+    "holder": "Sell the default to one model maker at a time, and keep the right to switch.",
+    "dependents": "Bid for the default, and build a direct habit in case the bid is lost."
+   },
+   "weak": "The count of two leaves out China. The $20 billion is for 2022, and no newer court figure was found."
+  },
+  {
+   "id": "models",
+   "layer": "models",
+   "name": "Frontier models",
+   "kind": "supplier",
+   "count": {
+    "n": 4,
+    "unit": "companies"
+   },
+   "holders": [
+    {
+     "name": "OpenAI",
+     "entity": "openai"
+    },
+    {
+     "name": "Google",
+     "entity": "google"
+    },
+    {
+     "name": "Anthropic",
+     "entity": "anthropic"
+    },
+    {
+     "name": "Meta",
+     "entity": "meta"
+    }
+   ],
+   "what": "The best general models. Everything sold as an AI product runs on one of them, or on a free model a few months behind.",
+   "years": {
+    "low": 0.3,
+    "high": 0.9,
+    "basis": "sourced",
+    "label": "4 to 11 months",
+    "note": "How long free-to-download models take to match the best closed ones. It is the time to match today’s ability, not to build a new lab."
+   },
+   "direction": "loosening",
+   "facts": {
+    "share": [
+     "mod-2"
+    ],
+    "depends": [
+     "mod-18"
+    ],
+    "time": [
+     "mod-4",
+     "mod-5"
+    ],
+    "direction": [
+     "mod-6",
+     "mod-14"
+    ],
+    "past": [
+     "mod-20"
+    ]
+   },
+   "margins": [
+    "pr-anth"
+   ],
+   "reading": {
+    "holder": "Release faster than the followers can copy, and move into the products above.",
+    "dependents": "Keep two or three models wired in, so that no one of them can set the price."
+   },
+   "weak": "There is no agreed measure of the frontier. Arena records which answers people prefer, and the count of four changes with the cut-off."
+  },
+  {
+   "id": "compute",
+   "layer": "infrastructure",
+   "name": "Rented computing",
+   "kind": "supplier",
+   "count": {
+    "n": 6,
+    "unit": "companies"
+   },
+   "holders": [
+    {
+     "name": "Amazon",
+     "entity": "amazon"
+    },
+    {
+     "name": "Microsoft",
+     "entity": "microsoft"
+    },
+    {
+     "name": "Google",
+     "entity": "google"
+    },
+    {
+     "name": "Oracle",
+     "entity": "oracle"
+    },
+    {
+     "name": "CoreWeave",
+     "entity": "coreweave"
+    },
+    {
+     "name": "SpaceX",
+     "entity": "spacex"
+    }
+   ],
+   "what": "Data centers full of AI chips, rented by the labs. The widest point on this page, and the one that most of the recorded money goes to.",
+   "years": {
+    "low": 1,
+    "high": 3,
+    "basis": "inference",
+    "label": "1 to 3 years",
+    "note": "Our reading of how fast the largest labs added suppliers or their own sites. No source states it."
+   },
+   "direction": "loosening",
+   "facts": {
+    "share": [
+     "cl2"
+    ],
+    "depends": [
+     "cl5"
+    ],
+    "direction": [
+     "cl8",
+     "cl10",
+     "cl9"
+    ],
+    "past": [
+     "cl13"
+    ]
+   },
+   "margins": [
+    "pr-aws",
+    "pr-gcp",
+    "pr-orcl",
+    "pr-crwv"
+   ],
+   "reading": {
+    "holder": "Lock tenants in with long contracts and stakes in the labs before more capacity opens.",
+    "dependents": "Split the work over several clouds, and make each one bid."
+   },
+   "weak": "The count of six is ours, from filings. Nobody publishes shares for rented AI computing on its own."
+  },
+  {
+   "id": "export",
+   "layer": "chips",
+   "name": "Export licences for advanced chips",
+   "kind": "permission",
+   "count": {
+    "n": 1,
+    "unit": "government"
+   },
+   "holders": [
+    {
+     "name": "US Commerce Department (BIS)",
+     "entity": null
+    }
+   ],
+   "what": "The US decides which countries may buy or rent the best chips. No supplier can fill in for a licence.",
+   "years": {
+    "low": 0,
+    "high": 0.25,
+    "basis": "sourced",
+    "label": "Weeks to months",
+    "note": "A rule can’t be out-built, only changed. Two past cut-offs lasted 40 days and about three months."
+   },
+   "direction": "tightening",
+   "facts": {
+    "share": [
+     "x1"
+    ],
+    "depends": [
+     "x6"
+    ],
+    "direction": [
+     "x10",
+     "x3"
+    ],
+    "past": [
+     "x17",
+     "x18"
+    ]
+   },
+   "margins": [],
+   "reading": {
+    "holder": "Threaten more than it uses, because every cut-off pays a rival to build around it.",
+    "dependents": "Stockpile, reroute through third countries, and fund home-grown chips."
+   },
+   "weak": "China holds a matching lever on gallium, germanium and rare earths. See the dates below."
+  },
+  {
+   "id": "accelerators",
+   "layer": "chips",
+   "name": "Nvidia’s chips and the software habit",
+   "kind": "supplier",
+   "count": {
+    "n": 2,
+    "unit": "designers above 10%"
+   },
+   "holders": [
+    {
+     "name": "Nvidia",
+     "entity": "nvidia"
+    },
+    {
+     "name": "Google (TPU)",
+     "entity": "google"
+    }
+   ],
+   "what": "The chips that train and run models, and CUDA, the Nvidia software that most AI code was first written for.",
+   "years": {
+    "low": null,
+    "high": null,
+    "basis": "none",
+    "label": "No source",
+    "note": "The chips have rivals already. No source says how long the software habit takes to break."
+   },
+   "direction": "loosening",
+   "facts": {
+    "share": [
+     "n1",
+     "n2"
+    ],
+    "depends": [
+     "n6"
+    ],
+    "direction": [
+     "n4",
+     "n9"
+    ],
+    "past": [
+     "n12",
+     "n13"
+    ]
+   },
+   "margins": [
+    "pr-nvda"
+   ],
+   "reading": {
+    "holder": "Fund customers and keep the software one step ahead, so that switching never quite pays.",
+    "dependents": "Port the few models that matter most to a second chip, and use it to bargain."
+   },
+   "weak": "The 63% is an estimate weighted by chip performance. It is not a share of units or revenue."
+  },
+  {
+   "id": "memory",
+   "layer": "chips",
+   "name": "High-bandwidth memory",
+   "kind": "supplier",
+   "count": {
+    "n": 3,
+    "unit": "makers"
+   },
+   "holders": [
+    {
+     "name": "SK hynix",
+     "entity": "skhynix"
+    },
+    {
+     "name": "Samsung",
+     "entity": "samsung"
+    },
+    {
+     "name": "Micron",
+     "entity": "micron"
+    }
+   ],
+   "what": "Stacked memory that sits beside every leading AI chip. Without it the chip can’t be fed fast enough to be worth buying.",
+   "years": {
+    "low": 3.7,
+    "high": 5.2,
+    "basis": "inference",
+    "label": "About 4 to 5 years",
+    "note": "Micron’s Idaho plant from the start of construction to first wafers, plus 18 months of customer testing. The dates are sourced and the sum is ours."
+   },
+   "direction": "tightening",
+   "facts": {
+    "share": [
+     "h2",
+     "h1"
+    ],
+    "depends": [
+     "h4"
+    ],
+    "time": [
+     "h10",
+     "h11"
+    ],
+    "direction": [
+     "h6",
+     "h8"
+    ],
+    "past": [
+     "h16",
+     "h17"
+    ]
+   },
+   "margins": [
+    "pr-mu",
+    "pr-skh",
+    "pr-sec"
+   ],
+   "reading": {
+    "holder": "Sell years ahead at agreed prices, and add capacity slowly enough that nobody has to discount.",
+    "dependents": "Prepay for supply, and help the third maker qualify."
+   },
+   "weak": "The shares come from one tracker. The margins are for whole companies or chip divisions, not for this memory alone."
+  },
+  {
+   "id": "design",
+   "layer": "chips",
+   "name": "Chip design software",
+   "kind": "supplier",
+   "count": {
+    "n": 3,
+    "unit": "companies"
+   },
+   "holders": [
+    {
+     "name": "Synopsys",
+     "entity": null
+    },
+    {
+     "name": "Cadence",
+     "entity": null
+    },
+    {
+     "name": "Siemens EDA",
+     "entity": null
+    }
+   ],
+   "what": "The programs used to lay out and check a chip before it is made. An advanced chip can’t be finished without them.",
+   "years": {
+    "low": null,
+    "high": null,
+    "basis": "none",
+    "label": "No source",
+    "note": "The nearest evidence is that market shares have barely moved in ten years."
+   },
+   "direction": "holding",
+   "facts": {
+    "share": [
+     "e2",
+     "e1"
+    ],
+    "depends": [
+     "e4"
+    ],
+    "direction": [
+     "e8"
+    ],
+    "past": [
+     "e9",
+     "e10"
+    ]
+   },
+   "margins": [
+    "pr-snps",
+    "pr-cdns"
+   ],
+   "reading": {
+    "holder": "Stay cheap next to the cost of a failed chip, so that nobody is tempted to replace it.",
+    "dependents": "Accept it, except in China, where a second supply is now policy."
+   },
+   "weak": "The share is one research firm’s estimate. No chip designer’s filing was found that names losing these tools as a risk."
+  },
+  {
+   "id": "foundry",
+   "layer": "chips",
+   "name": "Leading-edge chip making",
+   "kind": "supplier",
+   "count": {
+    "n": 1,
+    "unit": "maker at volume"
+   },
+   "holders": [
+    {
+     "name": "TSMC",
+     "entity": "tsmc"
+    }
+   ],
+   "what": "The factories that turn a design into the newest chips for outside customers, and the packaging that joins them to memory.",
+   "years": {
+    "low": 3,
+    "high": 7,
+    "basis": "sourced",
+    "label": "3 to 7 years",
+    "note": "TSMC’s own figures: two to three years to build and one to two to ramp up, or five to seven counting the technology."
+   },
+   "direction": "mixed",
+   "facts": {
+    "share": [
+     "f1"
+    ],
+    "depends": [
+     "f4"
+    ],
+    "time": [
+     "f8",
+     "f9",
+     "f12"
+    ],
+    "direction": [
+     "f18",
+     "f13"
+    ],
+    "past": [
+     "f19",
+     "f20"
+    ]
+   },
+   "margins": [
+    "pr-tsmc"
+   ],
+   "reading": {
+    "holder": "Raise prices gently and build where customers’ governments ask, so that none of them funds a rival in earnest.",
+    "dependents": "Give Samsung or Intel one real order each, to keep a second source alive."
+   },
+   "weak": "The count of one is our reading. No open source gives TSMC’s share of the newest chips or of advanced packaging alone."
+  },
+  {
+   "id": "euv",
+   "layer": "chips",
+   "name": "EUV lithography machines",
+   "kind": "supplier",
+   "count": {
+    "n": 1,
+    "unit": "maker"
+   },
+   "holders": [
+    {
+     "name": "ASML",
+     "entity": "asml"
+    }
+   ],
+   "what": "The machines that print the finest lines on advanced chips. One Dutch company makes them, with mirrors from one German supplier.",
+   "years": {
+    "low": 4,
+    "high": null,
+    "basis": "inference",
+    "label": "4 years or more",
+    "note": "Press reports put first working chips from a Chinese prototype between 2028 and 2030. A machine on sale would come later."
+   },
+   "direction": "tightening",
+   "facts": {
+    "share": [
+     "euv-only",
+     "euv-zeiss-20f"
+    ],
+    "depends": [
+     "euv-micron"
+    ],
+    "time": [
+     "euv-china"
+    ],
+    "direction": [
+     "euv-short",
+     "euv-30"
+    ],
+    "past": [
+     "euv-past-nikon09"
+    ]
+   },
+   "margins": [
+    "pr-asml"
+   ],
+   "reading": {
+    "holder": "Expand on its own schedule. There is nobody to lose the order to.",
+    "dependents": "Buy early, share the development cost, and stretch older machines."
+   },
+   "weak": "No source gives a date for a rival machine on sale. The current wording on Zeiss was only found second-hand, so the older filing is cited."
+  },
+  {
+   "id": "resist",
+   "layer": "chips",
+   "name": "EUV photoresist",
+   "kind": "supplier",
+   "count": {
+    "n": 4,
+    "unit": "main makers"
+   },
+   "holders": [
+    {
+     "name": "Tokyo Ohka Kogyo",
+     "entity": null
+    },
+    {
+     "name": "JSR",
+     "entity": null
+    },
+    {
+     "name": "Shin-Etsu Chemical",
+     "entity": null
+    },
+    {
+     "name": "Fujifilm",
+     "entity": null
+    }
+   ],
+   "what": "The light-sensitive coating that takes the pattern. No single firm controls it, but the main makers are all Japanese.",
+   "years": {
+    "low": 3,
+    "high": null,
+    "basis": "sourced",
+    "label": "3 years or more",
+    "note": "A South Korean maker took about three years to reach small volumes at Samsung, by press reports."
+   },
+   "direction": "loosening",
+   "facts": {
+    "share": [
+     "pr-tok-share"
+    ],
+    "depends": [
+     "pr-micron-sole"
+    ],
+    "time": [
+     "pr-dongjin"
+    ],
+    "direction": [
+     "pr-jsr-korea",
+     "pr-lam"
+    ],
+    "past": [
+     "pr-2019-start",
+     "pr-korea-dep"
+    ]
+   },
+   "margins": [
+    "pr-tok"
+   ],
+   "reading": {
+    "holder": "Follow customers abroad with new plants before a government pays someone else to.",
+    "dependents": "Qualify a second maker on layers where a failure is cheap."
+   },
+   "weak": "The four names are the ones usually given, not an official count. No official figure for Japan’s share of EUV resist was found."
+  },
+  {
+   "id": "film",
+   "layer": "chips",
+   "name": "Build-up film",
+   "kind": "supplier",
+   "count": {
+    "n": 2,
+    "unit": "makers"
+   },
+   "holders": [
+    {
+     "name": "Ajinomoto",
+     "entity": null
+    },
+    {
+     "name": "Sekisui Chemical",
+     "entity": null
+    }
+   ],
+   "what": "The insulating film between the wiring layers of the board under an AI chip. The leading maker is a food company.",
+   "years": {
+    "low": 2,
+    "high": 6,
+    "basis": "sourced",
+    "label": "2 to 6 years",
+    "note": "From the rival’s own sales plan at the short end to the leader’s next plant, due in 2032, at the long end."
+   },
+   "direction": "tightening",
+   "facts": {
+    "share": [
+     "abf-share-nov26",
+     "abf-sekisui-only"
+    ],
+    "depends": [
+     "abf-dep-unimicron"
+    ],
+    "time": [
+     "abf-time-gifu",
+     "abf-sekisui-plan"
+    ],
+    "past": [
+     "abf-past-marvell"
+    ]
+   },
+   "margins": [
+    "pr-aji"
+   ],
+   "reading": {
+    "holder": "Hold the price low enough that nobody bothers. The film is a tiny part of what a chip costs.",
+    "dependents": "Pay for the second maker’s testing before the shortage."
+   },
+   "weak": "The 95% has no independent count. No customer filing was found that names the film."
+  },
+  {
+   "id": "glass",
+   "layer": "chips",
+   "name": "Low-expansion glass cloth",
+   "kind": "supplier",
+   "count": {
+    "n": 1,
+    "unit": "maker at volume"
+   },
+   "holders": [
+    {
+     "name": "Nittobo",
+     "entity": null
+    }
+   ],
+   "what": "Woven glass that stops the board under a large chip from warping as it heats up.",
+   "years": {
+    "low": 2,
+    "high": null,
+    "basis": "sourced",
+    "label": "2 years or more",
+    "note": "The leader’s own extra capacity, approved in August 2025 and due in July 2027. A rival also has to pass customers’ testing."
+   },
+   "direction": "mixed",
+   "facts": {
+    "share": [
+     "tg-share90"
+    ],
+    "depends": [
+     "tg-dep-unimicron"
+    ],
+    "time": [
+     "tg-meti"
+    ],
+    "direction": [
+     "tg-catchup",
+     "tg-asahi-time"
+    ]
+   },
+   "margins": [
+    "pr-nit"
+   ],
+   "reading": {
+    "holder": "Triple output now, while customers will sign for it and before rivals pass testing.",
+    "dependents": "Pay for a rival’s testing, and redesign boards to need less of it."
+   },
+   "weak": "The share rests on press reports. Another report gives Nittobo and PPG over 80% together. No earlier shortage of this glass was found with a source."
+  },
+  {
+   "id": "quartz",
+   "layer": "chips",
+   "name": "High-purity quartz",
+   "kind": "supplier",
+   "count": {
+    "n": 2,
+    "unit": "companies"
+   },
+   "holders": [
+    {
+     "name": "Sibelco",
+     "entity": null
+    },
+    {
+     "name": "The Quartz Corp",
+     "entity": null
+    }
+   ],
+   "what": "Crucibles made of it hold the molten silicon that every wafer is cut from. The purest known source is one district in North Carolina.",
+   "years": {
+    "low": 3,
+    "high": null,
+    "basis": "inference",
+    "label": "3 years or more",
+    "note": "Sibelco’s own expansions ran two to three years each. A new rival would also need a deposit that pure, and customers’ approval."
+   },
+   "direction": "mixed",
+   "facts": {
+    "share": [
+     "hpq-usgs-two"
+    ],
+    "depends": [
+     "hpq-usgs-nosub"
+    ],
+    "time": [
+     "hpq-sibelco-time"
+    ],
+    "direction": [
+     "hpq-tqc-close",
+     "hpq-chips-loi"
+    ],
+    "past": [
+     "hpq-helene-sib",
+     "hpq-helene-gw"
+    ]
+   },
+   "margins": [],
+   "reading": {
+    "holder": "Keep stock and stay dull. The worst outcome is becoming a government’s project.",
+    "dependents": "Hold months of stock. It is cheap, and it worked in 2024."
+   },
+   "weak": "The plant closure points to slack today, not a shortage. No current world share was found, and the popular 70% to 90% figures could not be traced to an origin."
+  },
+  {
+   "id": "grid",
+   "layer": "energy",
+   "name": "A grid connection",
+   "kind": "permission",
+   "count": {
+    "n": 1,
+    "unit": "operator per site"
+   },
+   "holders": [
+    {
+     "name": "PJM and five other regional operators",
+     "entity": null
+    },
+    {
+     "name": "the local utility",
+     "entity": null
+    }
+   ],
+   "what": "Permission to plug in. A data center can choose its state, but once it has a site there is one queue to join.",
+   "years": {
+    "low": 3,
+    "high": 5,
+    "basis": "sourced",
+    "label": "3 to 5 years",
+    "note": "For power plants joining the grid. Nobody counts the wait for data centers nationally."
+   },
+   "direction": "tightening",
+   "facts": {
+    "share": [
+     "gr1"
+    ],
+    "depends": [
+     "gr14"
+    ],
+    "time": [
+     "gr5"
+    ],
+    "direction": [
+     "gr9",
+     "gr3"
+    ],
+    "past": [
+     "gr15",
+     "gr16"
+    ]
+   },
+   "margins": [],
+   "reading": {
+    "holder": "Ration by rule, and push the cost of new lines onto whoever asked for them.",
+    "dependents": "Bring your own power, which moves the queue to the turbine makers."
+   },
+   "weak": "The 61 months covers power plants and storage, not data centers. The November proposals were read in a law firm’s summary."
+  },
+  {
+   "id": "turbines",
+   "layer": "energy",
+   "name": "Large gas turbines",
+   "kind": "supplier",
+   "count": {
+    "n": 3,
+    "unit": "main makers"
+   },
+   "holders": [
+    {
+     "name": "GE Vernova",
+     "entity": null
+    },
+    {
+     "name": "Siemens Energy",
+     "entity": null
+    },
+    {
+     "name": "Mitsubishi Heavy",
+     "entity": null
+    }
+   ],
+   "what": "The machines behind most new on-site and grid power for data centers. Whoever can’t wait for the grid ends up in this queue.",
+   "years": {
+    "low": 3,
+    "high": 7,
+    "basis": "sourced",
+    "label": "3 to 7 years",
+    "note": "The wait for a machine from today’s makers. No source gives the time for a new maker to enter."
+   },
+   "direction": "mixed",
+   "facts": {
+    "share": [
+     "gt1",
+     "gt5"
+    ],
+    "time": [
+     "gt2",
+     "gt15"
+    ],
+    "direction": [
+     "gt12",
+     "gt19"
+    ],
+    "past": [
+     "gt16"
+    ]
+   },
+   "margins": [
+    "pr-gev",
+    "pr-ser"
+   ],
+   "reading": {
+    "holder": "Expand inside existing plants only. They remember 2003.",
+    "dependents": "Pay to reserve a slot early, and sell it on if plans change."
+   },
+   "weak": "No current market share with an open source was found. The backlogs count different machine sizes, so they are not shares."
+  },
+  {
+   "id": "magnets",
+   "layer": "physical",
+   "name": "Rare-earth magnets",
+   "kind": "supplier",
+   "count": {
+    "n": 1,
+    "unit": "country"
+   },
+   "holders": [
+    {
+     "name": "China",
+     "entity": null
+    }
+   ],
+   "what": "The strong magnets inside electric motors, which every robot joint and electric car needs.",
+   "years": {
+    "low": 2,
+    "high": 10,
+    "basis": "sourced",
+    "label": "2 to 10 years",
+    "note": "One plant took under 20 months. Japan took ten years to cut its reliance on China from about 90% to under 60%."
+   },
+   "direction": "loosening",
+   "facts": {
+    "share": [
+     "mg1"
+    ],
+    "depends": [
+     "mg5"
+    ],
+    "time": [
+     "mg12",
+     "mg14"
+    ],
+    "direction": [
+     "mg18",
+     "mg7"
+    ],
+    "past": [
+     "mg15",
+     "mg17"
+    ]
+   },
+   "margins": [],
+   "reading": {
+    "holder": "Pause and resume the controls. A cut-off that lasts pays for its own replacement.",
+    "dependents": "Accept a guaranteed price floor for home supply, as the US did."
+   },
+   "weak": "The count is by country, not by company. The two dates measure different things: one plant, and a whole country’s supply."
+  },
+  {
+   "id": "batteries",
+   "layer": "physical",
+   "name": "Battery cells",
+   "kind": "supplier",
+   "count": {
+    "n": 1,
+    "unit": "country"
+   },
+   "holders": [
+    {
+     "name": "China",
+     "entity": null
+    }
+   ],
+   "what": "What a robot or a car runs on, and more and more of what a data center uses for backup.",
+   "years": {
+    "low": 5,
+    "high": null,
+    "basis": "sourced",
+    "label": "5 years or more",
+    "note": "The International Energy Agency says most plants take more than five years after opening to get close to full output."
+   },
+   "direction": "mixed",
+   "facts": {
+    "share": [
+     "bt1",
+     "bt2"
+    ],
+    "depends": [
+     "bt4"
+    ],
+    "time": [
+     "bt6"
+    ],
+    "direction": [
+     "bt7"
+    ],
+    "past": [
+     "bt10"
+    ]
+   },
+   "margins": [
+    "pr-catl"
+   ],
+   "reading": {
+    "holder": "Keep cells cheap, and keep the cathode step at home.",
+    "dependents": "Build cell plants behind tariffs, and treat the cathode as the real gap."
+   },
+   "weak": "The link to AI is indirect. No filing from an AI lab or cloud naming battery cells as a risk was found."
+  }
+ ],
+ "facts": {
+  "dis-1": {
+   "id": "dis-1",
+   "claim": "Apple had more than 2.5 billion active devices in January 2026.",
+   "grade": "announced",
+   "as_of": "2026-01-29",
+   "source_title": "Apple reports first quarter results",
+   "publisher": "Apple",
+   "source_url": "https://www.apple.com/newsroom/2026/01/apple-reports-first-quarter-results/",
+   "source_date": "2026-01-29"
+  },
+  "dis-13": {
+   "id": "dis-13",
+   "claim": "Apple's new Siri, in beta since September 2026, runs on Apple models built with Google's Gemini.",
+   "grade": "announced",
+   "as_of": "2026-09-14",
+   "source_title": "Siri AI: a profoundly more capable and personal assistant is here",
+   "publisher": "Apple",
+   "source_url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+   "source_date": "2026-09-14"
+  },
+  "dis-2": {
+   "id": "dis-2",
+   "claim": "Duolingo took 62% of its 2025 revenue through Apple's App Store and about 20% through Google Play.",
+   "grade": "filed",
+   "as_of": "2025-12-31",
+   "source_title": "Annual report for 2025",
+   "publisher": "Duolingo / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026025737/duolingodecember312025an.htm",
+   "source_date": null
+  },
+  "dis-6": {
+   "id": "dis-6",
+   "claim": "A US court barred Google from exclusive distribution deals in September 2025, and the Gemini app is covered.",
+   "grade": "government",
+   "as_of": "2025-09-02",
+   "source_title": "Department of Justice Wins Significant Remedies Against Google",
+   "publisher": "US Department of Justice",
+   "source_url": "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google",
+   "source_date": "2025-09-02"
+  },
+  "dis-15": {
+   "id": "dis-15",
+   "claim": "The European Commission ordered Google in July 2026 to open Android features to rival AI assistants.",
+   "grade": "government",
+   "as_of": "2026-07-16",
+   "source_title": "Commission provides guidance to Google for AI interoperability on Android and sharing of Google Search data",
+   "publisher": "European Commission",
+   "source_url": "https://digital-markets-act.ec.europa.eu/commission-provides-guidance-google-ai-interoperability-android-and-sharing-google-search-data-under-2026-07-16_en",
+   "source_date": "2026-07-16"
+  },
+  "dis-4": {
+   "id": "dis-4",
+   "claim": "Google paid Apple $20 billion in 2022 for search, and the trial court found the money helped keep Apple from building its own.",
+   "grade": "filed",
+   "as_of": "2022-12-31",
+   "source_title": "Final response brief and opening brief on cross-appeal, US v. Google, No. 26-5023",
+   "publisher": "US Department of Justice (D.C. Circuit filing)",
+   "source_url": "https://www.justice.gov/atr/media/1454586/dl",
+   "source_date": "2026-10-21"
+  },
+  "mod-2": {
+   "id": "mod-2",
+   "claim": "On 24 December 2026 the top 15 text models on the Arena leaderboard came from four companies.",
+   "grade": "estimate",
+   "as_of": "2026-12-24",
+   "source_title": "Text Arena leaderboard",
+   "publisher": "Arena",
+   "source_url": "https://arena.ai/es/leaderboard/text",
+   "source_date": "2026-12-24"
+  },
+  "mod-18": {
+   "id": "mod-18",
+   "claim": "Salesforce tells investors that the outside models behind its AI products may stop being available at a reasonable price.",
+   "grade": "filed",
+   "as_of": "2026-01-31",
+   "source_title": "Form 10-K, fiscal year ended 31 January 2026",
+   "publisher": "Salesforce / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm",
+   "source_date": null
+  },
+  "mod-4": {
+   "id": "mod-4",
+   "claim": "The best open models have trailed the best closed ones by about four months since January 2026.",
+   "grade": "estimate",
+   "as_of": "2026-05-29",
+   "source_title": "Open-weight vs closed models: ECI gap",
+   "publisher": "Epoch AI",
+   "source_url": "https://epoch.ai/data-insights/open-closed-eci-gap",
+   "source_date": "2026-05-29"
+  },
+  "mod-5": {
+   "id": "mod-5",
+   "claim": "Models small enough for a laptop have matched the frontier about 11 months later.",
+   "grade": "estimate",
+   "as_of": "2026-12-22",
+   "source_title": "Laptop-sized open models: ECI gap",
+   "publisher": "Epoch AI",
+   "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "source_date": "2026-12-22"
+  },
+  "mod-6": {
+   "id": "mod-6",
+   "claim": "The price of a fixed level of ability has fallen about 13 times a year since 2023.",
+   "grade": "estimate",
+   "as_of": "2026-09-22",
+   "source_title": "The Plunging Price of Thought",
+   "publisher": "Epoch AI",
+   "source_url": "https://epoch.ai/publications/the-plunging-price-of-thought",
+   "source_date": "2026-09-22"
+  },
+  "mod-14": {
+   "id": "mod-14",
+   "claim": "On the routing service OpenRouter, open models carried 78% of tokens in late November 2026, but closed models still took nearly three quarters of the money.",
+   "grade": "announced",
+   "as_of": "2026-11-30",
+   "source_title": "State of AI 2026",
+   "publisher": "OpenRouter",
+   "source_url": "https://openrouter.ai/state-of-ai/2026",
+   "source_date": null
+  },
+  "mod-20": {
+   "id": "mod-20",
+   "claim": "Open models nearly caught up once before: the gap was 0.5% in August 2024, then reopened to 3.3% by March 2026.",
+   "grade": "estimate",
+   "as_of": "2026-03-31",
+   "source_title": "AI Index Report 2026, Chapter 2: Technical Performance",
+   "publisher": "Stanford HAI",
+   "source_url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf",
+   "source_date": "2026-04-13"
+  },
+  "cl2": {
+   "id": "cl2",
+   "claim": "Amazon, Microsoft and Google are the three largest sellers in a cloud infrastructure market worth $167.7 billion in the third quarter of 2026. That is all cloud infrastructure, not AI alone.",
+   "grade": "estimate",
+   "as_of": "2026-09-30",
+   "source_title": "Cloud Infrastructure Services Market, Q3 2026 Update",
+   "publisher": "TechInsights / Synergy Research Group",
+   "source_url": "https://www.techinsights.com/node/61958",
+   "source_date": "2026-10-30"
+  },
+  "cl5": {
+   "id": "cl5",
+   "claim": "Anthropic tells investors that relying on a small number of cloud providers, some of them also its investors, is a risk.",
+   "grade": "filed",
+   "as_of": "2026-11-17",
+   "source_title": "Anthropic Form S-1/A, Amendment No. 3",
+   "publisher": "Anthropic / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "source_date": "2026-11-17"
+  },
+  "cl8": {
+   "id": "cl8",
+   "claim": "OpenAI has been free to sell its products on any cloud since April 2026, though they still reach Microsoft’s first.",
+   "grade": "announced",
+   "as_of": "2026-04-27",
+   "source_title": "The next phase of the Microsoft-OpenAI partnership",
+   "publisher": "Microsoft",
+   "source_url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+   "source_date": "2026-04-27"
+  },
+  "cl10": {
+   "id": "cl10",
+   "claim": "CoreWeave's two largest customers were 24% and 30% of revenue in the third quarter of 2026.",
+   "grade": "filed",
+   "as_of": "2026-09-30",
+   "source_title": "CoreWeave Q3 2026 Form 10-Q",
+   "publisher": "CoreWeave",
+   "source_url": "https://s205.q4cdn.com/133937190/files/doc_financials/2026/q3/CoreWeave-Inc-10-Q-Q3-2026.pdf",
+   "source_date": "2026-11-10"
+  },
+  "cl9": {
+   "id": "cl9",
+   "claim": "One customer, Microsoft, was about 67% of CoreWeave’s revenue in 2025.",
+   "grade": "filed",
+   "as_of": "2025-12-31",
+   "source_title": "CoreWeave FY2025 Form 10-K",
+   "publisher": "CoreWeave",
+   "source_url": "https://s205.q4cdn.com/133937190/files/doc_financials/2025/q4/CoreWeave-Inc-FY25-10-K-7.pdf",
+   "source_date": "2026-03-02"
+  },
+  "cl13": {
+   "id": "cl13",
+   "claim": "Microsoft gave up its exclusive hold on OpenAI’s computing in January 2025, and kept only a right of first refusal.",
+   "grade": "reported",
+   "as_of": "2025-01-21",
+   "source_title": "Microsoft is no longer OpenAI's exclusive cloud provider",
+   "publisher": "TechCrunch",
+   "source_url": "https://techcrunch.com/2025/01/21/microsoft-is-no-longer-openais-exclusive-cloud-provider",
+   "source_date": "2025-01-21"
+  },
+  "x1": {
+   "id": "x1",
+   "claim": "Since 19 November 2026 a licence is also needed to ship advanced chips to an overseas data center that rents large amounts of computing to companies based in China and other restricted countries.",
+   "grade": "filed",
+   "as_of": "2026-11-19",
+   "source_title": "Addressing Remote Access to Advanced Semiconductors, 91 FR, doc. 2026-23529",
+   "publisher": "BIS, Federal Register",
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+   "source_date": "2026-11-19"
+  },
+  "x6": {
+   "id": "x6",
+   "claim": "One licence demand in April 2025 cost Nvidia a $4.5 billion charge on chips built for China.",
+   "grade": "filed",
+   "as_of": "2026-01-25",
+   "source_title": "Nvidia Form 10-K, fiscal year ended 25 Jan 2026",
+   "publisher": "Nvidia / SEC",
+   "source_url": "https://sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+   "source_date": "2026-02-25"
+  },
+  "x10": {
+   "id": "x10",
+   "claim": "Nvidia said in November 2026 that it no longer ships its licensed older chips to China.",
+   "grade": "announced",
+   "as_of": "2026-11-17",
+   "source_title": "Nvidia Q3 fiscal 2027 earnings call transcript",
+   "publisher": "Nvidia",
+   "source_url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf",
+   "source_date": "2026-11-17"
+  },
+  "x3": {
+   "id": "x3",
+   "claim": "The same rule requires a licence for advanced chips going to Indonesia, Malaysia, Singapore, Thailand and Brazil.",
+   "grade": "filed",
+   "as_of": "2026-11-19",
+   "source_title": "Addressing Remote Access to Advanced Semiconductors, 91 FR, doc. 2026-23529",
+   "publisher": "BIS, Federal Register",
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+   "source_date": "2026-11-19"
+  },
+  "x17": {
+   "id": "x17",
+   "claim": "The US cut the Chinese phone maker ZTE off in April 2018. By 9 May ZTE said its main operations had stopped.",
+   "grade": "filed",
+   "as_of": "2018-05-09",
+   "source_title": "ZTE inside information announcement",
+   "publisher": "ZTE / Hong Kong Exchange",
+   "source_url": "https://www.hkexnews.hk/listedco/listconews/sehk/2018/0509/LTN20180509719.pdf",
+   "source_date": "2018-05-09"
+  },
+  "x18": {
+   "id": "x18",
+   "claim": "The ban ended on 13 July 2018, once ZTE had paid.",
+   "grade": "government",
+   "as_of": "2018-07-13",
+   "source_title": "Commerce Department lifts ban after ZTE deposits final tranche",
+   "publisher": "US Department of Commerce",
+   "source_url": "https://2017-2021.commerce.gov/news/press-releases/2018/07/commerce-department-lifts-ban-after-zte-deposits-final-tranche-14.html",
+   "source_date": "2018-07-13"
+  },
+  "n1": {
+   "id": "n1",
+   "claim": "Epoch AI estimates that Nvidia designed 63% of the AI computing power shipped in the second quarter of 2026, and Google 25%.",
+   "grade": "estimate",
+   "as_of": "2026-06-30",
+   "source_title": "AI chip market share by designer",
+   "publisher": "Epoch AI",
+   "source_url": "https://epoch.ai/graphs/ai-chip-market-share-by-designer",
+   "source_date": "2026-12-23"
+  },
+  "n2": {
+   "id": "n2",
+   "claim": "Nvidia counts more than 7.5 million developers on CUDA and its other software tools.",
+   "grade": "filed",
+   "as_of": "2026-01-25",
+   "source_title": "Nvidia Form 10-K, fiscal year ended 25 Jan 2026",
+   "publisher": "Nvidia / SEC",
+   "source_url": "https://sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+   "source_date": "2026-02-25"
+  },
+  "n6": {
+   "id": "n6",
+   "claim": "The need runs both ways: one direct customer was 22% of Nvidia’s revenue in fiscal 2026, and another was 14%.",
+   "grade": "filed",
+   "as_of": "2026-01-25",
+   "source_title": "Nvidia Form 10-K, fiscal year ended 25 Jan 2026",
+   "publisher": "Nvidia / SEC",
+   "source_url": "https://sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+   "source_date": "2026-02-25"
+  },
+  "n4": {
+   "id": "n4",
+   "claim": "Anthropic’s prospectus says its models run on four chip families from Amazon, Google, Nvidia and AMD.",
+   "grade": "filed",
+   "as_of": "2026-11-17",
+   "source_title": "Anthropic Form S-1/A no. 3",
+   "publisher": "Anthropic / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "source_date": "2026-11-17"
+  },
+  "n9": {
+   "id": "n9",
+   "claim": "Google now sells whole TPU systems for use in other companies’ data centers.",
+   "grade": "announced",
+   "as_of": "2026-10-28",
+   "source_title": "Alphabet Q3 2026 earnings call transcript",
+   "publisher": "Alphabet",
+   "source_url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+   "source_date": "2026-10-28"
+  },
+  "n12": {
+   "id": "n12",
+   "claim": "Microsoft Windows held more than 95% of its market, protected by the mass of programs written for it.",
+   "grade": "filed",
+   "as_of": "2001",
+   "source_title": "United States v. Microsoft, 253 F.3d 34 (D.C. Cir. 2001), excerpt",
+   "publisher": "US Court of Appeals, D.C. Circuit (copy hosted by Berkeley Law)",
+   "source_url": "https://www.law.berkeley.edu/wp-content/uploads/2015/04/US-v-Microsoft-2001-excerpt.pdf",
+   "source_date": null
+  },
+  "n13": {
+   "id": "n13",
+   "claim": "By the time the court order ended in 2011, the Justice Department said Microsoft no longer dominated computing as it had.",
+   "grade": "government",
+   "as_of": "2011-05-12",
+   "source_title": "Microsoft antitrust final judgment expires May 12",
+   "publisher": "US Department of Justice",
+   "source_url": "https://www.justice.gov/opa/pr/microsoft-antitrust-final-judgment-expires-may-12",
+   "source_date": "2011-05-11"
+  },
+  "h2": {
+   "id": "h2",
+   "claim": "Counterpoint counted Samsung at 35% of high-bandwidth memory revenue in the third quarter of 2026 and Micron at 21%.",
+   "grade": "estimate",
+   "as_of": "2026-09-30",
+   "source_title": "HBM share, Q3 2026",
+   "publisher": "Counterpoint Research",
+   "source_url": "https://counterpointresearch.com/cn/insights/hbm-share-q3-2026",
+   "source_date": "2026-12-11"
+  },
+  "h1": {
+   "id": "h1",
+   "claim": "SK hynix led with 44%, down from 56% a year earlier.",
+   "grade": "estimate",
+   "as_of": "2026-09-30",
+   "source_title": "Gap between SK, Samsung in HBM market share narrows",
+   "publisher": "The Korea Times, citing Counterpoint Research",
+   "source_url": "https://koreatimes.co.kr/business/tech-science/20261213/gap-between-sk-samsung-in-hbm-market-share-narrows-to-single-digits",
+   "source_date": "2026-12-13"
+  },
+  "h4": {
+   "id": "h4",
+   "claim": "Nvidia’s annual report names the same three makers as its memory suppliers.",
+   "grade": "filed",
+   "as_of": "2026-01-25",
+   "source_title": "Nvidia Form 10-K, fiscal year ended 25 Jan 2026",
+   "publisher": "Nvidia / SEC",
+   "source_url": "https://sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+   "source_date": "2026-02-25"
+  },
+  "h10": {
+   "id": "h10",
+   "claim": "Micron started building its Idaho fab in October 2023.",
+   "grade": "announced",
+   "as_of": "2023-10-05",
+   "source_title": "Micron initiates construction on leading-edge memory fab",
+   "publisher": "Micron",
+   "source_url": "https://investors.micron.com/news/press-release/2023/Micron-Initiates-Construction-on-Leading-Edge-Memory-Manufacturing-Fab-10-05-2023/default.aspx",
+   "source_date": "2023-10-05"
+  },
+  "h11": {
+   "id": "h11",
+   "claim": "That fab is due to produce its first wafers in mid-2027.",
+   "grade": "announced",
+   "as_of": "2026-12-17",
+   "source_title": "Micron Q1 fiscal 2027 prepared remarks",
+   "publisher": "Micron",
+   "source_url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+   "source_date": null
+  },
+  "h6": {
+   "id": "h6",
+   "claim": "Micron says all its high-bandwidth memory for 2027 is sold, with price and volume agreed.",
+   "grade": "announced",
+   "as_of": "2026-12-03",
+   "source_title": "Micron Q1 fiscal 2027 prepared remarks",
+   "publisher": "Micron",
+   "source_url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+   "source_date": null
+  },
+  "h8": {
+   "id": "h8",
+   "claim": "SK hynix has long-term agreements with 14 major customers, covering more than half of its 2027 and 2028 capacity.",
+   "grade": "announced",
+   "as_of": "2026-10-28",
+   "source_title": "SK hynix third-quarter 2026 results",
+   "publisher": "SK hynix",
+   "source_url": "https://news.skhynix.com/en/q3-2026-business-results/",
+   "source_date": "2026-10-28"
+  },
+  "h16": {
+   "id": "h16",
+   "claim": "A fire in September 2013 stopped an SK hynix plant that made more than 10% of the world’s DRAM wafers.",
+   "grade": "estimate",
+   "as_of": "2013-09-05",
+   "source_title": "SK Hynix Wuxi fire",
+   "publisher": "TrendForce",
+   "source_url": "https://www.trendforce.com/presscenter/news/20130905-7799.html",
+   "source_date": "2013-09-05"
+  },
+  "h17": {
+   "id": "h17",
+   "claim": "Prices of ordinary memory chips rose nearly 20% in the three months after it.",
+   "grade": "estimate",
+   "as_of": "2013-12-12",
+   "source_title": "Wuxi recovery and DRAM prices",
+   "publisher": "TrendForce",
+   "source_url": "https://trendforce.com/presscenter/news/20131212-7964.html",
+   "source_date": "2013-12-12"
+  },
+  "e2": {
+   "id": "e2",
+   "claim": "SemiAnalysis estimates that the three together hold over 85% of the market.",
+   "grade": "estimate",
+   "as_of": "2026-05-21",
+   "source_title": "EDA Market Primer",
+   "publisher": "SemiAnalysis",
+   "source_url": "https://newsletter.semianalysis.com/p/eda-market-primer",
+   "source_date": "2026-05-21"
+  },
+  "e1": {
+   "id": "e1",
+   "claim": "Cadence’s annual report names Synopsys and Siemens among its key competitors.",
+   "grade": "filed",
+   "as_of": "2025-12-31",
+   "source_title": "Cadence annual report to shareholders (Form 10-K), fiscal 2025",
+   "publisher": "Cadence / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/813672/000119312526124276/d934634dars.pdf",
+   "source_date": null
+  },
+  "e4": {
+   "id": "e4",
+   "claim": "Astera Labs, which makes connection chips for AI servers, says it works with outside design software companies to lay out its chips.",
+   "grade": "filed",
+   "as_of": "2025-12-31",
+   "source_title": "Astera Labs Form 10-K, fiscal 2025",
+   "publisher": "Astera Labs",
+   "source_url": "https://ir.asteralabs.com/static-files/b90a6b29-9d69-43a6-9f57-790ff76eb34c",
+   "source_date": null
+  },
+  "e8": {
+   "id": "e8",
+   "claim": "Synopsys tells investors that China is seeking an independent design software industry.",
+   "grade": "filed",
+   "as_of": "2026-10-31",
+   "source_title": "Synopsys Form 10-K, fiscal year ended 31 Oct 2026",
+   "publisher": "Synopsys / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
+   "source_date": null
+  },
+  "e9": {
+   "id": "e9",
+   "claim": "On 23 May 2025 the US told Cadence it needed a licence to sell design software to China.",
+   "grade": "filed",
+   "as_of": "2025-05-23",
+   "source_title": "Cadence Form 8-K",
+   "publisher": "Cadence / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/813672/000081367225000079/cdns-20250523.htm",
+   "source_date": "2025-05-29"
+  },
+  "e10": {
+   "id": "e10",
+   "claim": "The requirement was withdrawn on 2 July 2025, 40 days later.",
+   "grade": "filed",
+   "as_of": "2025-07-02",
+   "source_title": "Cadence Form 8-K",
+   "publisher": "Cadence / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/813672/000081367225000093/cdns-20250702.htm",
+   "source_date": "2025-07-03"
+  },
+  "f1": {
+   "id": "f1",
+   "claim": "TrendForce counted TSMC at 74% of contract chipmaking revenue in the third quarter of 2026. That covers all chip generations, not only the newest.",
+   "grade": "estimate",
+   "as_of": "2026-09-30",
+   "source_title": "Top ten foundry revenue, 3Q26",
+   "publisher": "TrendForce",
+   "source_url": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+   "source_date": "2026-12-10"
+  },
+  "f4": {
+   "id": "f4",
+   "claim": "Broadcom, which designs custom AI chips, says the vast majority of its wafers came from TSMC in fiscal 2026.",
+   "grade": "filed",
+   "as_of": "2026-11-01",
+   "source_title": "Broadcom Form 10-K, fiscal year ended 1 Nov 2026",
+   "publisher": "Broadcom",
+   "source_url": "https://investors.broadcom.com/static-files/eb060c5e-fb54-4e4f-b7eb-635123acbd29",
+   "source_date": null
+  },
+  "f8": {
+   "id": "f8",
+   "claim": "TSMC’s chief executive says a new fab takes two to three years to build.",
+   "grade": "announced",
+   "as_of": "2026-04-16",
+   "source_title": "TSMC 1Q26 earnings call transcript",
+   "publisher": "TSMC",
+   "source_url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-04/3cef85204275f94fd111485cfdf4adb3c0263c45/TSMC%201Q26%20Transcript.pdf",
+   "source_date": "2026-04-16"
+  },
+  "f9": {
+   "id": "f9",
+   "claim": "He adds one to two more years to bring it up to volume.",
+   "grade": "announced",
+   "as_of": "2026-04-16",
+   "source_title": "TSMC 1Q26 earnings call transcript",
+   "publisher": "TSMC",
+   "source_url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-04/3cef85204275f94fd111485cfdf4adb3c0263c45/TSMC%201Q26%20Transcript.pdf",
+   "source_date": "2026-04-16"
+  },
+  "f12": {
+   "id": "f12",
+   "claim": "Its first Arizona fab reached volume production in the fourth quarter of 2024, about four and a half years after it was announced.",
+   "grade": "announced",
+   "as_of": "2025-12-31",
+   "source_title": "TSMC 2025 Annual Report, chapter 2",
+   "publisher": "TSMC",
+   "source_url": "https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch2.pdf",
+   "source_date": null
+  },
+  "f18": {
+   "id": "f18",
+   "claim": "TSMC said in October 2026 that demand is well above supply, with a small shortage in the stage that includes packaging.",
+   "grade": "announced",
+   "as_of": "2026-10-15",
+   "source_title": "TSMC 3Q26 earnings call transcript",
+   "publisher": "TSMC",
+   "source_url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+   "source_date": "2026-10-15"
+  },
+  "f13": {
+   "id": "f13",
+   "claim": "Samsung reports more orders for its newest chips, and expects its Texas plant to add supply in 2027.",
+   "grade": "announced",
+   "as_of": "2026-09-30",
+   "source_title": "Samsung Electronics third quarter 2026 results",
+   "publisher": "Samsung Electronics",
+   "source_url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+   "source_date": "2026-10-29"
+  },
+  "f19": {
+   "id": "f19",
+   "claim": "The Taiwan earthquake of September 1999 scrapped an estimated 28,000 TSMC wafers.",
+   "grade": "announced",
+   "as_of": "1999-09-28",
+   "source_title": "TSMC wafer process equipment recovered steadily",
+   "publisher": "TSMC",
+   "source_url": "https://pr.tsmc.com/english/news/2176",
+   "source_date": "1999-09-28"
+  },
+  "f20": {
+   "id": "f20",
+   "claim": "Nine days later more than 90% of normal wafer movement was back, though output stayed lower for a while.",
+   "grade": "announced",
+   "as_of": "1999-09-30",
+   "source_title": "TSMC recovering progress ahead of schedule",
+   "publisher": "TSMC",
+   "source_url": "https://pr.tsmc.com/english/news/2178",
+   "source_date": "1999-09-30"
+  },
+  "euv-only": {
+   "id": "euv-only",
+   "claim": "ASML states that it is the world’s only maker of EUV lithography machines.",
+   "grade": "filed",
+   "as_of": "2025-12-31",
+   "source_title": "2025 Annual Report, strategic report section (also in the SEC-filed 20-F exhibit)",
+   "publisher": "ASML",
+   "source_url": "https://ourbrand.asml.com/m/8ab959d4926657b/original/asml-2025-annual-report-strategic-report-section.pdf",
+   "source_date": "2026-02-25"
+  },
+  "euv-zeiss-20f": {
+   "id": "euv-zeiss-20f",
+   "claim": "Its 2014 filing named Carl Zeiss as its only supplier of lenses, mirrors and other key optics.",
+   "grade": "filed",
+   "as_of": "2014-12-31",
+   "source_title": "ASML Form 20-F, fiscal 2014",
+   "publisher": "ASML / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/937966/000119312515042676/d737660d20f.htm",
+   "source_date": null
+  },
+  "euv-micron": {
+   "id": "euv-micron",
+   "claim": "Micron tells investors that it sometimes depends on a single supplier for key equipment, and names lithography tools.",
+   "grade": "filed",
+   "as_of": "2026-09-03",
+   "source_title": "Micron Technology Form 10-K, fiscal year ended September 3, 2026",
+   "publisher": "Micron Technology / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000037/a202610karscopy.pdf",
+   "source_date": null
+  },
+  "euv-china": {
+   "id": "euv-china",
+   "claim": "Reuters reported in December 2025 that a Chinese prototype works but has made no working chips. The state target is 2028, and people close to it said 2030.",
+   "grade": "reported",
+   "as_of": "2025-12-18",
+   "source_title": "How China built its 'Manhattan Project' to rival the West in AI chips",
+   "publisher": "Reuters via bdnews24",
+   "source_url": "https://bdnews24.com/the-long-read/5925414cddce",
+   "source_date": "2025-12-18"
+  },
+  "euv-short": {
+   "id": "euv-short",
+   "claim": "ASML says its planned output for 2027 and 2028 will not fully meet demand.",
+   "grade": "filed",
+   "as_of": "2026-10-14",
+   "source_title": "ASML Q3 2026 results press release (Form 6-K)",
+   "publisher": "ASML / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+   "source_date": "2026-10-14"
+  },
+  "euv-30": {
+   "id": "euv-30",
+   "claim": "It plans 30% more capacity for its standard machine in 2027.",
+   "grade": "filed",
+   "as_of": "2026-06-30",
+   "source_title": "Statutory Interim Report 2026",
+   "publisher": "ASML",
+   "source_url": "https://investor.asml.com/static-files/ac9c2486-9fbd-43ba-90ea-87a731488396",
+   "source_date": null
+  },
+  "euv-past-nikon09": {
+   "id": "euv-past-nikon09",
+   "claim": "Nikon, then a rival, held back from building pre-production EUV machines in 2009 because the light sources and masks were not ready.",
+   "grade": "announced",
+   "as_of": "2009-03-31",
+   "source_title": "Nikon Annual Report 2009 (year ended March 31, 2009)",
+   "publisher": "Nikon",
+   "source_url": "https://www.nikon.com/content/dam/web-assets/nikoncom/company/local/global/en/ir/management/nikon-report/pdf/2009/09annual_e.pdf",
+   "source_date": null
+  },
+  "pr-tok-share": {
+   "id": "pr-tok-share",
+   "claim": "Tokyo Ohka Kogyo says it was the largest supplier in 2025, with 29.3% of shipments.",
+   "grade": "announced",
+   "as_of": "2025-12-31",
+   "source_title": "What is TOK",
+   "publisher": "Tokyo Ohka Kogyo",
+   "source_url": "https://www.tok.co.jp/eng/who-we-are/glance",
+   "source_date": null
+  },
+  "pr-micron-sole": {
+   "id": "pr-micron-sole",
+   "claim": "Micron says only a few suppliers can deliver certain materials, and names photoresists among those whose supply can be disrupted.",
+   "grade": "filed",
+   "as_of": "2026-09-03",
+   "source_title": "Micron Technology Form 10-K, fiscal year ended September 3, 2026",
+   "publisher": "Micron Technology / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000037/a202610karscopy.pdf",
+   "source_date": null
+  },
+  "pr-dongjin": {
+   "id": "pr-dongjin",
+   "claim": "South Korea’s Dongjin reportedly got its resist onto one Samsung line in late 2022, about three years after Japan’s controls.",
+   "grade": "reported",
+   "as_of": "2022-12-02",
+   "source_title": "Dongjin Semichem EUV photoresist applied to Samsung mass production line",
+   "publisher": "ETNews",
+   "source_url": "https://english.etnews.com/20221202200001",
+   "source_date": "2022-12-02"
+  },
+  "pr-jsr-korea": {
+   "id": "pr-jsr-korea",
+   "claim": "JSR opened a resist plant in South Korea in September 2026, with volume output planned for early 2027.",
+   "grade": "reported",
+   "as_of": "2026-11-20",
+   "source_title": "JSR opens its resist plant in South Korea (Japanese)",
+   "publisher": "Mynavi TECH+",
+   "source_url": "https://news.mynavi.jp/techplus/article/20261120-5361555/",
+   "source_date": null
+  },
+  "pr-lam": {
+   "id": "pr-lam",
+   "claim": "Lam Research, a US company, said in January 2025 that a leading memory maker had chosen its dry resist for its most advanced memory.",
+   "grade": "announced",
+   "as_of": "2025-01-29",
+   "source_title": "Breakthrough EUV Dry Photoresist Technology from Lam Research Adopted by Leading Memory Manufacturer (press release, republished)",
+   "publisher": "Lam Research",
+   "source_url": "https://hermistonherald.com/?p=23348",
+   "source_date": "2025-01-29"
+  },
+  "pr-2019-start": {
+   "id": "pr-2019-start",
+   "claim": "Japan put resist exports to South Korea under case-by-case licences in July 2019.",
+   "grade": "reported",
+   "as_of": "2019-07-04",
+   "source_title": "Additional restrictions on exports of controlled items to the Republic of Korea",
+   "publisher": "Baker McKenzie",
+   "source_url": "https://sanctionsnews.bakermckenzie.com/additional-restrictions-added-to-metis-licensing-policies-and-procedures-on-exports-of-controlled-items-to-the-republic-of-korea",
+   "source_date": "2019-07-10"
+  },
+  "pr-korea-dep": {
+   "id": "pr-korea-dep",
+   "claim": "Japan’s share of South Korea’s resist imports went from 88.3% in 2019 to only 77.4% in 2022.",
+   "grade": "reported",
+   "as_of": "2022-12-31",
+   "source_title": "Resolving Supply Uncertainty of Photoresists with 70% Dependency Rate",
+   "publisher": "Asia Business Daily (KITA data)",
+   "source_url": "https://view.asiae.co.kr/en/article/2023031708333150828",
+   "source_date": "2023-03-17"
+  },
+  "abf-share-nov26": {
+   "id": "abf-share-nov26",
+   "claim": "Ajinomoto says it holds more than 95% of the world market. That is the seller’s own figure.",
+   "grade": "announced",
+   "as_of": "2026-11-30",
+   "source_title": "Ajinomoto Co., Inc. (2802) first presentation, as of November 2026",
+   "publisher": "Ajinomoto Co., Inc.",
+   "source_url": "https://www.ajinomoto.co.jp/company/en/ir/library/first_presentation/main/0/teaserItems1/00/file/First%20presentation_E_202303.pdf",
+   "source_date": null
+  },
+  "abf-sekisui-only": {
+   "id": "abf-sekisui-only",
+   "claim": "Sekisui Chemical calls its film the only alternative in mass production.",
+   "grade": "announced",
+   "as_of": "2025-09-30",
+   "source_title": "Thermosetting Interlayer Insulating Film",
+   "publisher": "Sekisui Chemical",
+   "source_url": "https://www.sekisuichemical-hppc.com/en/products/detail/217/",
+   "source_date": "2025-09-30"
+  },
+  "abf-dep-unimicron": {
+   "id": "abf-dep-unimicron",
+   "claim": "The chairman of the board maker Unimicron said in October 2026 that glass cloth and build-up film were in especially tight supply.",
+   "grade": "reported",
+   "as_of": "2026-10-20",
+   "source_title": "Unimicron Warns of IC Substrate Crunch, Up to 30-Month Equipment Lead Times",
+   "publisher": "TrendForce (citing Wealth Magazine)",
+   "source_url": "https://trendforce.com/news/2026/10/20/news-unimicron-warns-of-ic-substrate-crunch-up-to-30-month-equipment-lead-times-2",
+   "source_date": "2026-10-20"
+  },
+  "abf-time-gifu": {
+   "id": "abf-time-gifu",
+   "claim": "Ajinomoto bought land for a third film plant in May 2026 and plans to run it in 2032.",
+   "grade": "announced",
+   "as_of": "2026-06-30",
+   "source_title": "Electronic Materials Business Briefing, June 30, 2026",
+   "publisher": "Ajinomoto Co., Inc.",
+   "source_url": "https://www.ajinomoto.co.jp/company/en/ir/event/business_briefing/main/011117/teaserItems1/01/linkList/03/link/20260630_presentation_E.pdf",
+   "source_date": "2026-06-30"
+  },
+  "abf-sekisui-plan": {
+   "id": "abf-sekisui-plan",
+   "claim": "Sekisui plans to market its film fully from the second half of its 2026 to 2028 plan.",
+   "grade": "announced",
+   "as_of": "2026-05-21",
+   "source_title": "Presentation of the FY2026-2028 Medium-term Management Plan",
+   "publisher": "Sekisui Chemical",
+   "source_url": "https://www.sekisuichemical.com/ir/pdf/event/20260521kge.pdf",
+   "source_date": "2026-05-21"
+  },
+  "abf-past-marvell": {
+   "id": "abf-past-marvell",
+   "claim": "Marvell says shortages of complex chip boards, packaging and factory capacity lengthened lead times and left demand unmet in 2022. It doesn’t name the film.",
+   "grade": "filed",
+   "as_of": "2022-10-31",
+   "source_title": "Marvell Technology Form 10-K, fiscal year ended January 31, 2026",
+   "publisher": "Marvell / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+   "source_date": null
+  },
+  "tg-share90": {
+   "id": "tg-share90",
+   "claim": "Nikkei puts Nittobo at roughly 90% of the market.",
+   "grade": "reported",
+   "as_of": "2026-02-04",
+   "source_title": "Nittobo Reportedly Plans 2028 Next-Gen T-Glass",
+   "publisher": "TrendForce (citing Nikkei)",
+   "source_url": "https://www.trendforce.com/news/2026/02/04/news-nittobo-reportedly-plans-2028-next-gen-t-glass-customers-may-include-nvidia-apple-and-others/",
+   "source_date": "2026-02-04"
+  },
+  "tg-dep-unimicron": {
+   "id": "tg-dep-unimicron",
+   "claim": "The board maker Unimicron warned in October 2026 that critical materials could be 20% short in 2027. Its chairman named this glass first among those in tight supply.",
+   "grade": "reported",
+   "as_of": "2026-10-20",
+   "source_title": "Unimicron Warns of IC Substrate Crunch",
+   "publisher": "TrendForce (citing Wealth Magazine)",
+   "source_url": "https://trendforce.com/news/2026/10/20/news-unimicron-warns-of-ic-substrate-crunch-up-to-30-month-equipment-lead-times-2",
+   "source_date": "2026-10-20"
+  },
+  "tg-meti": {
+   "id": "tg-meti",
+   "claim": "Japan’s economy ministry is helping to pay for more Nittobo capacity in Fukushima, due to supply from July 2027.",
+   "grade": "government",
+   "as_of": "2025-08-07",
+   "source_title": "Certified supply assurance plan No. 27, semiconductors (Nitto Boseki)",
+   "publisher": "METI, Japan",
+   "source_url": "https://www.meti.go.jp/policy/economy/economic_security/semicon/nintei_anpohandoutai_keikaku_27.pdf",
+   "source_date": null
+  },
+  "tg-catchup": {
+   "id": "tg-catchup",
+   "claim": "Nittobo itself expects rivals at home and abroad to catch up on the technology.",
+   "grade": "filed",
+   "as_of": "2026-03-31",
+   "source_title": "Annual Securities Report, 165th fiscal year (April 2025 to March 2026)",
+   "publisher": "Nitto Boseki / EDINET",
+   "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDBM.pdf",
+   "source_date": "2026-06-18"
+  },
+  "tg-asahi-time": {
+   "id": "tg-asahi-time",
+   "claim": "Asahi Kasei has customers testing its version, with no commercial date set.",
+   "grade": "announced",
+   "as_of": "2026-04-15",
+   "source_title": "Summary of Management Briefing, April 15, 2026",
+   "publisher": "Asahi Kasei",
+   "source_url": "https://www.asahi-kasei.com/content/dam/asahi-kasei/us/en/ir/library/initiative/pdf/260415summary.pdf",
+   "source_date": "2026-04-15"
+  },
+  "hpq-usgs-two": {
+   "id": "hpq-usgs-two",
+   "claim": "Two companies produced high-purity quartz in the United States in 2025, both around Spruce Pine, North Carolina.",
+   "grade": "government",
+   "as_of": "2025-12-31",
+   "source_title": "Mineral Commodity Summaries 2026: Quartz (High-Purity and Industrial Cultured Crystal)",
+   "publisher": "U.S. Geological Survey",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-quartz.pdf",
+   "source_date": null
+  },
+  "hpq-usgs-nosub": {
+   "id": "hpq-usgs-nosub",
+   "claim": "The US Geological Survey says there is no economic substitute in most uses.",
+   "grade": "government",
+   "as_of": "2025-12-31",
+   "source_title": "Mineral Commodity Summaries 2026: Quartz (High-Purity and Industrial Cultured Crystal)",
+   "publisher": "U.S. Geological Survey",
+   "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-quartz.pdf",
+   "source_date": null
+  },
+  "hpq-sibelco-time": {
+   "id": "hpq-sibelco-time",
+   "claim": "Sibelco’s first expansion there was announced in April 2023 for completion in 2025.",
+   "grade": "announced",
+   "as_of": "2023-12-31",
+   "source_title": "Sibelco provides an update on the expansion of its Spruce Pine (USA) high purity quartz operations",
+   "publisher": "Sibelco",
+   "source_url": "https://sibelco.com/en/news/sibelco-provides-an-update-on-the-expansion-of-its-spruce-pine-usa-high-purity-quartz-operations",
+   "source_date": null
+  },
+  "hpq-tqc-close": {
+   "id": "hpq-tqc-close",
+   "claim": "The Quartz Corp said in June 2026 it was closing one of its Spruce Pine plants indefinitely, citing losses in renewable energy.",
+   "grade": "announced",
+   "as_of": "2026-06-30",
+   "source_title": "Restructuring U.S.",
+   "publisher": "The Quartz Corp",
+   "source_url": "https://www.thequartzcorp.com/articles/restructuring-us",
+   "source_date": "2026-06-30"
+  },
+  "hpq-chips-loi": {
+   "id": "hpq-chips-loi",
+   "claim": "The US signed a letter of intent in October 2026 for up to $56 million to Sibelco for purer quartz.",
+   "grade": "government",
+   "as_of": "2026-10-22",
+   "source_title": "Department of Commerce Announces Letters of Intent with 4 Companies for $389 Million in R&D",
+   "publisher": "NIST / US Department of Commerce",
+   "source_url": "https://nist.gov/news-events/news/2026/10/department-commerce-announces-letters-intent-4-companies-389-million-rd",
+   "source_date": "2026-10-22"
+  },
+  "hpq-helene-sib": {
+   "id": "hpq-helene-sib",
+   "claim": "Hurricane Helene stopped Spruce Pine in late September 2024. Sibelco was shipping again by 10 October.",
+   "grade": "announced",
+   "as_of": "2024-10-10",
+   "source_title": "Sibelco Restarts Production and Customer Shipments at Spruce Pine Following Hurricane Helene",
+   "publisher": "Sibelco",
+   "source_url": "https://www.sibelco.com/en/news/sibelco-restarts-production-and-customer-shipments-at-spruce-pine-following-hurricane-helene",
+   "source_date": "2024-10-10"
+  },
+  "hpq-helene-gw": {
+   "id": "hpq-helene-gw",
+   "claim": "The wafer maker GlobalWafers said its suppliers held enough stock to ride it out.",
+   "grade": "reported",
+   "as_of": "2024-10-04",
+   "source_title": "Chip firms monitoring quartz supply",
+   "publisher": "Taipei Times",
+   "source_url": "https://taipeitimes.com/News/biz/archives/2024/10/04/2003824745",
+   "source_date": "2024-10-04"
+  },
+  "gr1": {
+   "id": "gr1",
+   "claim": "The federal energy regulator said in June 2026 that it alone sets the terms for large users on interstate lines. States keep retail service.",
+   "grade": "filed",
+   "as_of": "2026-06-18",
+   "source_title": "Order Instituting Proceeding, PJM, Docket EL26-67-000",
+   "publisher": "Federal Energy Regulatory Commission (copy hosted by PJM)",
+   "source_url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260618-el26-67-000.pdf",
+   "source_date": "2026-06-18"
+  },
+  "gr14": {
+   "id": "gr14",
+   "claim": "Dominion, which serves the data centers of Loudoun County, Virginia, had more than 48 GW of data centers at some stage of contracting and connected 744 MW in 2025.",
+   "grade": "filed",
+   "as_of": "2025-12-31",
+   "source_title": "Dominion Energy 2025 Annual Report",
+   "publisher": "Dominion Energy",
+   "source_url": "https://s2.q4cdn.com/510812146/files/doc_downloads/2026/03/17/Dominion-Energy-2025-Annual-Report.pdf",
+   "source_date": "2026-03-17"
+  },
+  "gr5": {
+   "id": "gr5",
+   "claim": "The typical US power plant finished in 2025 took 61 months from its request to operation.",
+   "grade": "government",
+   "as_of": "2025-12-31",
+   "source_title": "Queued Up: 2026 Edition",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "source_url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "source_date": null
+  },
+  "gr9": {
+   "id": "gr9",
+   "claim": "The auction for 2029/30 at PJM, the largest US grid operator, fell 16,313 MW short of its reliability target on 22 December 2026. The one before was 6,831 MW short.",
+   "grade": "announced",
+   "as_of": "2026-12-22",
+   "source_title": "2029/2030 Base Residual Auction Report",
+   "publisher": "PJM",
+   "source_url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf",
+   "source_date": "2026-12-22"
+  },
+  "gr3": {
+   "id": "gr3",
+   "claim": "The six operators proposed new rules for large users in November 2026. None is approved yet.",
+   "grade": "reported",
+   "as_of": "2026-11-19",
+   "source_title": "RTOs/ISOs Answer FERC's Large-Load Orders",
+   "publisher": "Holland & Knight",
+   "source_url": "https://www.hklaw.com/en/insights/publications/2026/11/rtos-isos-answer-fercs-large-load-orders",
+   "source_date": "2026-11-24"
+  },
+  "gr15": {
+   "id": "gr15",
+   "claim": "Dominion told developers in Loudoun County, Virginia, in July 2022 that some new data centers could wait until 2026.",
+   "grade": "reported",
+   "as_of": "2022-07-29",
+   "source_title": "Data Center Alley's Power Utility Warns It May Not Be Able To Serve New Projects",
+   "publisher": "Bisnow",
+   "source_url": "https://www.bisnow.com/news/national/data-center/data-center-alleys-power-utility-warns-it-may-not-be-able-to-serve-new-projects-114094",
+   "source_date": "2022-07-29"
+  },
+  "gr16": {
+   "id": "gr16",
+   "claim": "Ireland now makes a new data center bring power or storage equal to its full demand.",
+   "grade": "government",
+   "as_of": "2025-12-12",
+   "source_title": "The CRU Publishes its Decision on New Electricity Connection Policy for Data Centres",
+   "publisher": "Commission for Regulation of Utilities (Ireland)",
+   "source_url": "https://www.cru.ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/",
+   "source_date": "2025-12-12"
+  },
+  "gt1": {
+   "id": "gt1",
+   "claim": "GE Vernova had 122 GW under contract at the end of September 2026: 64 GW of orders and 58 GW of reserved slots.",
+   "grade": "filed",
+   "as_of": "2026-09-30",
+   "source_title": "GE Vernova Q3 2026 press release (Form 8-K exhibit)",
+   "publisher": "GE Vernova / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gevpressrelease3q26.htm",
+   "source_date": "2026-10-28"
+  },
+  "gt5": {
+   "id": "gt5",
+   "claim": "Siemens Energy had 104 GW: 65 GW of orders and 39 GW of reserved slots.",
+   "grade": "announced",
+   "as_of": "2026-09-30",
+   "source_title": "Q4 FY2026 analyst presentation, slides 11 and 35",
+   "publisher": "Siemens Energy",
+   "source_url": "https://assets.siemens-energy.com/dam/991522b0-f8bd-4c08-bc2a-b4ff00538589/2026-11-11_Q4_Analyst_presentation_final_-pdf_Original%20file.pdf",
+   "source_date": "2026-11-11"
+  },
+  "gt2": {
+   "id": "gt2",
+   "claim": "GE Vernova said in December 2026 that it is selling slots for 2030 and 2031, and some for 2032.",
+   "grade": "announced",
+   "as_of": "2026-12-03",
+   "source_title": "Goldman Sachs Industrials and Materials Conference 2026 transcript",
+   "publisher": "GE Vernova",
+   "source_url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+   "source_date": "2026-12-03"
+  },
+  "gt15": {
+   "id": "gt15",
+   "claim": "The US Department of Energy said in November 2025 that waits had gone from two or three years to as many as seven.",
+   "grade": "government",
+   "as_of": "2025-11-21",
+   "source_title": "DOE Seeks Input on Gas Turbine Manufacturing to Increase Domestic Energy Production",
+   "publisher": "US Department of Energy",
+   "source_url": "https://www.energy.gov/node/4855339",
+   "source_date": "2025-11-21"
+  },
+  "gt12": {
+   "id": "gt12",
+   "claim": "South Korea’s Doosan took a US data center order in March 2026 for seven large turbines, delivered from May 2029.",
+   "grade": "reported",
+   "as_of": "2026-03-09",
+   "source_title": "Doosan Enerbility Secures Another Large-Scale Turbine Order with U.S. Client",
+   "publisher": "Turbomachinery International",
+   "source_url": "https://www.turbomachinerymag.com/view/doosan-enerbility-secures-another-large-scale-turbine-order-with-u-s-client",
+   "source_date": "2026-03-09"
+  },
+  "gt19": {
+   "id": "gt19",
+   "claim": "Data centers are under 10% of Siemens Energy’s total order backlog.",
+   "grade": "reported",
+   "as_of": "2026-09-30",
+   "source_title": "Elevated demand for gas turbines could persist through 2035: Siemens Energy",
+   "publisher": "Utility Dive",
+   "source_url": "https://www.utilitydive.com/news/elevated-demand-for-gas-turbines-could-persist-through-2035-siemens-energy/874839/",
+   "source_date": "2026-11-17"
+  },
+  "gt16": {
+   "id": "gt16",
+   "claim": "After the last US power boom peaked in 2002, General Electric’s sales of large turbines fell from 362 that year to 208 in 2003.",
+   "grade": "filed",
+   "as_of": "2003-12-31",
+   "source_title": "General Electric FY2003 Form 10-K, Exhibit 13 (annual report)",
+   "publisher": "General Electric / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0000040545/000004054504000013/ex13.htm",
+   "source_date": null
+  },
+  "mg1": {
+   "id": "mg1",
+   "claim": "China made 94% of the world’s sintered permanent magnets in 2024, up from about 50% in 2005.",
+   "grade": "government",
+   "as_of": "2024-12-31",
+   "source_title": "Rare Earth Elements: executive summary",
+   "publisher": "International Energy Agency",
+   "source_url": "https://iea.org/reports/rare-earth-elements/executive-summary",
+   "source_date": "2026-04-08"
+  },
+  "mg5": {
+   "id": "mg5",
+   "claim": "MP Materials tells investors that demand increasingly comes from humanoid robots and other physical AI.",
+   "grade": "filed",
+   "as_of": "2025-12-31",
+   "source_title": "MP Materials 2025 Form 10-K",
+   "publisher": "MP Materials",
+   "source_url": "https://s25.q4cdn.com/570172628/files/doc_financials/2025/q4/MP-Materials-2025-10K-FINAL.pdf",
+   "source_date": "2026-02-26"
+  },
+  "mg12": {
+   "id": "mg12",
+   "claim": "A new plant in South Carolina went from bare field to production in under 20 months.",
+   "grade": "announced",
+   "as_of": "2026-07-15",
+   "source_title": "eVAC Magnetics Holds Opening Ceremony for Sumter Facility",
+   "publisher": "Vacuumschmelze",
+   "source_url": "https://vacuumschmelze.com/Newsroom/evac-magnetics-holds-opening-ceremony-for-sumter-south-carolina-rare-earth-magnet-manufacturing-facility-n2902",
+   "source_date": "2026-07-16"
+  },
+  "mg14": {
+   "id": "mg14",
+   "claim": "The International Energy Agency puts the cost of spreading magnet supply beyond China at about $60 billion over ten years.",
+   "grade": "government",
+   "as_of": "2026-07-16",
+   "source_title": "Global Critical Minerals Outlook 2026: executive summary",
+   "publisher": "International Energy Agency",
+   "source_url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary",
+   "source_date": "2026-07-16"
+  },
+  "mg18": {
+   "id": "mg18",
+   "claim": "The top country’s share of rare-earth refining fell from over 90% in 2023 to 85% in 2025.",
+   "grade": "government",
+   "as_of": "2025-12-31",
+   "source_title": "Supply concentration, export restrictions and declining investment put critical mineral security at risk",
+   "publisher": "International Energy Agency",
+   "source_url": "https://www.iea.org/news/supply-concentration-export-restrictions-and-declining-investment-put-critical-mineral-security-at-risk",
+   "source_date": "2026-07-16"
+  },
+  "mg7": {
+   "id": "mg7",
+   "claim": "China’s wider export controls are paused only until 10 January 2027.",
+   "grade": "reported",
+   "as_of": "2026-11-09",
+   "source_title": "China extends rare earth export suspension to January 2027",
+   "publisher": "S&P Global",
+   "source_url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
+   "source_date": "2026-11-09"
+  },
+  "mg15": {
+   "id": "mg15",
+   "claim": "China was reported to have stopped shipments to Japan in September 2010. US import prices went from $5,589 a tonne that January to $158,389 by September 2011.",
+   "grade": "government",
+   "as_of": "2011-09-30",
+   "source_title": "China's Rare Earth Industry and Export Regime (CRS R42510)",
+   "publisher": "Congressional Research Service",
+   "source_url": "https://www.everycrsreport.com/files/20120430_R42510_8fd3ac7bf5d6848b68e3db7be4788c0364105741.html",
+   "source_date": "2012-04-30"
+  },
+  "mg17": {
+   "id": "mg17",
+   "claim": "Japan’s share of rare earths bought from China went from about 90% in 2010 to under 60% by 2020.",
+   "grade": "reported",
+   "as_of": "2020-12-31",
+   "source_title": "Lessons from Japan's rare earth shock",
+   "publisher": "East Asia Forum",
+   "source_url": "https://eastasiaforum.org/2026/03/19/lessons-from-japans-the-rare-earth-shock/",
+   "source_date": "2026-03-19"
+  },
+  "bt1": {
+   "id": "bt1",
+   "claim": "China made over 80% of the world’s battery cells in 2025.",
+   "grade": "government",
+   "as_of": "2025-12-31",
+   "source_title": "Global EV Outlook 2026: Electric vehicle batteries",
+   "publisher": "International Energy Agency",
+   "source_url": "https://iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+   "source_date": "2026-05-20"
+  },
+  "bt2": {
+   "id": "bt2",
+   "claim": "The cathode material for the cheap cells used in most storage is still made almost entirely in China.",
+   "grade": "government",
+   "as_of": "2025-12-31",
+   "source_title": "Global EV Outlook 2026: Electric vehicle batteries",
+   "publisher": "International Energy Agency",
+   "source_url": "https://iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+   "source_date": "2026-05-20"
+  },
+  "bt4": {
+   "id": "bt4",
+   "claim": "Tesla tells investors it relies on suppliers such as Panasonic and China’s CATL for cells.",
+   "grade": "filed",
+   "as_of": "2025-12-31",
+   "source_title": "Tesla 2025 Form 10-K",
+   "publisher": "Tesla",
+   "source_url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf",
+   "source_date": null
+  },
+  "bt6": {
+   "id": "bt6",
+   "claim": "Most battery plants can take more than five years after opening to get close to full output.",
+   "grade": "government",
+   "as_of": "2026-05-20",
+   "source_title": "Global EV Outlook 2026: Electric vehicle batteries",
+   "publisher": "International Energy Agency",
+   "source_url": "https://iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+   "source_date": "2026-05-20"
+  },
+  "bt7": {
+   "id": "bt7",
+   "claim": "LG opened a cell plant in Lansing, Michigan, in August 2026.",
+   "grade": "reported",
+   "as_of": "2026-08-18",
+   "source_title": "LG Energy Solution begins LFP and NMC BESS and EV cell production at Michigan factory",
+   "publisher": "Energy-Storage.news",
+   "source_url": "https://energy-storage.news/lg-energy-solution-begins-lfp-and-nmc-bess-and-ev-cell-production-at-michigan-factory",
+   "source_date": "2026-08-19"
+  },
+  "bt10": {
+   "id": "bt10",
+   "claim": "Northvolt, Sweden’s attempt at a European cell maker, went bankrupt in March 2025.",
+   "grade": "announced",
+   "as_of": "2025-03-12",
+   "source_title": "Northvolt files for bankruptcy in Sweden",
+   "publisher": "Northvolt",
+   "source_url": "https://northvolt.com/articles/northvolt-files-for-bankruptcy-in-sweden/",
+   "source_date": "2025-03-12"
+  },
+  "x13": {
+   "id": "x13",
+   "claim": "The pause on China’s ban on selling gallium and germanium to the US ends, unless it is extended again.",
+   "grade": "reported",
+   "as_of": "2026-11-24",
+   "source_title": "China extends pause on US minerals ban to January 2027",
+   "publisher": "S&P Global Energy",
+   "source_url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/112426-china-extends-pause-on-us-minerals-ban-to-january-2027",
+   "source_date": "2026-11-24"
+  },
+  "dis-8": {
+   "id": "dis-8",
+   "claim": "Google’s search appeal is due to be argued, including whether a ban on paying for defaults should be looked at again.",
+   "grade": "reported",
+   "as_of": "2026-12-05",
+   "source_title": "Google antitrust appeal 2027",
+   "publisher": "eCorpIT, citing the court's calendar",
+   "source_url": "https://ecorpit.com/google-search-antitrust-appeal-2027-seo-ads/",
+   "source_date": "2026-12-05"
+  },
+  "f12b": {
+   "id": "f12b",
+   "claim": "TSMC’s second Arizona fab starts volume production in the third quarter.",
+   "grade": "announced",
+   "as_of": "2026-10-15",
+   "source_title": "TSMC 3Q26 earnings call transcript",
+   "publisher": "TSMC",
+   "source_url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+   "source_date": "2026-10-15"
+  },
+  "mg10": {
+   "id": "mg10",
+   "claim": "A second US plant from MP Materials starts up, for about 7,000 tonnes of magnets a year.",
+   "grade": "filed",
+   "as_of": "2025-12-31",
+   "source_title": "MP Materials 2025 Form 10-K (tonnages); wording of quote from Manufacturing Dive, 2 Mar 2026",
+   "publisher": "MP Materials",
+   "source_url": "https://s25.q4cdn.com/570172628/files/doc_financials/2025/q4/MP-Materials-2025-10K-FINAL.pdf",
+   "source_date": "2026-02-26"
+  },
+  "tr5": {
+   "id": "tr5",
+   "claim": "The wait is long, but buyers can look abroad: the US imported 82% of those it bought in 2019.",
+   "grade": "government",
+   "as_of": "2019-12-31",
+   "source_title": "Large Power Transformer Resilience: Report to Congress",
+   "publisher": "US Department of Energy, citing the Commerce Department",
+   "source_url": "https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%207-10-24.pdf",
+   "source_date": "2024-07-10"
+  },
+  "dat-9": {
+   "id": "dat-9",
+   "claim": "The owners are too many to refuse together. One case covered 482,460 works, and its $1.5 billion settlement was over pirated copies, not the right to train.",
+   "grade": "filed",
+   "as_of": "2026-07-20",
+   "source_title": "Order Granting Final Approval of Class Action Settlement, No. 3:24-cv-05417-AMO",
+   "publisher": "US District Court, N.D. California",
+   "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0_5.pdf",
+   "source_date": "2026-07-20"
+  },
+  "mcp-1": {
+   "id": "mcp-1",
+   "claim": "ChatGPT, Gemini and Copilot use one standard, MCP. It was given to a Linux Foundation fund in December 2025, so no one company controls it.",
+   "grade": "announced",
+   "as_of": "2025-12-09",
+   "source_title": "Donating the Model Context Protocol and establishing the Agentic AI Foundation",
+   "publisher": "Anthropic",
+   "source_url": "https://anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+   "source_date": "2025-12-09"
+  }
+ },
+ "margins": {
+  "pr-aaplsvc": {
+   "holder": "Apple Services",
+   "measure": "gross margin",
+   "scope": "",
+   "value": 76.0,
+   "id": "pr-aaplsvc",
+   "grade": "filed",
+   "as_of": "2026-09-26",
+   "source_title": "Apple fourth quarter fiscal 2026 results (8-K)",
+   "publisher": "Apple / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+   "source_date": "2026-11-02"
+  },
+  "pr-anth": {
+   "holder": "Anthropic",
+   "measure": "operating margin",
+   "scope": "first nine months of 2026",
+   "value": -3.8,
+   "id": "pr-anth",
+   "grade": "filed",
+   "as_of": "2026-09-30",
+   "source_title": "Final prospectus (424B4)",
+   "publisher": "Anthropic / SEC",
+   "source_url": "https://sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm?amp=&amp=",
+   "source_date": "2026-11-18"
+  },
+  "pr-aws": {
+   "holder": "Amazon Web Services",
+   "measure": "operating margin",
+   "scope": "",
+   "value": 38.7,
+   "id": "pr-aws",
+   "grade": "filed",
+   "as_of": "2026-09-30",
+   "source_title": "Amazon.com Announces Third Quarter Results (8-K)",
+   "publisher": "Amazon / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000038/amzn-20260930xex991.htm",
+   "source_date": "2026-10-29"
+  },
+  "pr-gcp": {
+   "holder": "Google Cloud",
+   "measure": "operating margin",
+   "scope": "",
+   "value": 36.2,
+   "id": "pr-gcp",
+   "grade": "filed",
+   "as_of": "2026-09-30",
+   "source_title": "Alphabet Announces Third Quarter 2026 Results (8-K)",
+   "publisher": "Alphabet / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm",
+   "source_date": "2026-10-28"
+  },
+  "pr-orcl": {
+   "holder": "Oracle",
+   "measure": "operating margin",
+   "scope": "whole company",
+   "value": 33.6,
+   "id": "pr-orcl",
+   "grade": "filed",
+   "as_of": "2026-11-30",
+   "source_title": "Form 10-Q for the quarter ended 30 November 2026",
+   "publisher": "Oracle / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+   "source_date": null
+  },
+  "pr-crwv": {
+   "holder": "CoreWeave",
+   "measure": "operating margin",
+   "scope": "",
+   "value": 5.7,
+   "id": "pr-crwv",
+   "grade": "filed",
+   "as_of": "2026-09-30",
+   "source_title": "Form 10-Q for the quarter ended 30 September 2026",
+   "publisher": "CoreWeave / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+   "source_date": "2026-11-10"
+  },
+  "pr-nvda": {
+   "holder": "Nvidia",
+   "measure": "operating margin",
+   "scope": "",
+   "value": 66.9,
+   "id": "pr-nvda",
+   "grade": "filed",
+   "as_of": "2026-10-25",
+   "source_title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 (8-K)",
+   "publisher": "NVIDIA / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm",
+   "source_date": "2026-11-17"
+  },
+  "pr-mu": {
+   "holder": "Micron",
+   "measure": "operating margin",
+   "scope": "whole company",
+   "value": 82.9,
+   "id": "pr-mu",
+   "grade": "filed",
+   "as_of": "2026-12-03",
+   "source_title": "Micron results for the first quarter of fiscal 2027 (8-K)",
+   "publisher": "Micron / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+   "source_date": "2026-12-17"
+  },
+  "pr-skh": {
+   "holder": "SK hynix",
+   "measure": "operating margin",
+   "scope": "whole company",
+   "value": 79.7,
+   "id": "pr-skh",
+   "grade": "announced",
+   "as_of": "2026-09-30",
+   "source_title": "SK hynix Announces 3Q26 Financial Results",
+   "publisher": "SK hynix",
+   "source_url": "https://news.skhynix.com/en/q3-2026-business-results/",
+   "source_date": "2026-10-28"
+  },
+  "pr-sec": {
+   "holder": "Samsung chips",
+   "measure": "operating margin",
+   "scope": "whole chip division",
+   "value": 72.4,
+   "id": "pr-sec",
+   "grade": "announced",
+   "as_of": "2026-09-30",
+   "source_title": "Samsung Electronics Announces Third Quarter 2026 Results",
+   "publisher": "Samsung Electronics",
+   "source_url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+   "source_date": "2026-10-29"
+  },
+  "pr-snps": {
+   "holder": "Synopsys",
+   "measure": "operating margin",
+   "scope": "",
+   "value": 13.3,
+   "id": "pr-snps",
+   "grade": "filed",
+   "as_of": "2026-10-31",
+   "source_title": "Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026 (8-K)",
+   "publisher": "Synopsys / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm",
+   "source_date": "2026-12-08"
+  },
+  "pr-cdns": {
+   "holder": "Cadence",
+   "measure": "operating margin",
+   "scope": "",
+   "value": 26.2,
+   "id": "pr-cdns",
+   "grade": "filed",
+   "as_of": "2026-09-30",
+   "source_title": "Cadence Reports Third Quarter 2026 Financial Results (8-K)",
+   "publisher": "Cadence / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm",
+   "source_date": "2026-10-26"
+  },
+  "pr-tsmc": {
+   "holder": "TSMC",
+   "measure": "operating margin",
+   "scope": "",
+   "value": 58.7,
+   "id": "pr-tsmc",
+   "grade": "filed",
+   "as_of": "2026-09-30",
+   "source_title": "TSMC Reports Third Quarter EPS of NT$29.43 (6-K)",
+   "publisher": "TSMC / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm",
+   "source_date": "2026-10-15"
+  },
+  "pr-asml": {
+   "holder": "ASML",
+   "measure": "operating margin",
+   "scope": "",
+   "value": 44.4,
+   "id": "pr-asml",
+   "grade": "filed",
+   "as_of": "2026-09-27",
+   "source_title": "Q3 2026 results presentation (6-K)",
+   "publisher": "ASML / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/a2026_10x14xpresentation.htm",
+   "source_date": "2026-10-14"
+  },
+  "pr-tok": {
+   "holder": "Tokyo Ohka Kogyo",
+   "measure": "operating margin",
+   "scope": "first nine months of 2026",
+   "value": 21.2,
+   "id": "pr-tok",
+   "grade": "announced",
+   "as_of": "2026-09-30",
+   "source_title": "Consolidated Financial Results for the Third Quarter, fiscal year ending December 2026",
+   "publisher": "Tokyo Ohka Kogyo",
+   "source_url": "https://www.tok.co.jp/application/files/6717/9428/3461/q3_2612_en.pdf",
+   "source_date": "2026-11-10"
+  },
+  "pr-aji": {
+   "holder": "Ajinomoto electronic materials",
+   "measure": "business profit margin",
+   "scope": "a measure the company defines, April to September 2026",
+   "value": 58.5,
+   "id": "pr-aji",
+   "grade": "announced",
+   "as_of": "2026-09-30",
+   "source_title": "FY2026 second quarter consolidated results data",
+   "publisher": "Ajinomoto",
+   "source_url": "https://www.ajinomoto.co.jp/company/en/ir/event/presentation/main/011111116/teaserItems1/01/linkList/01/link/FY26-2Q_Results_E.pdf",
+   "source_date": "2026-11-09"
+  },
+  "pr-nit": {
+   "holder": "Nittobo electronic materials",
+   "measure": "operating margin",
+   "scope": "on all segment sales, April to September 2026",
+   "value": 39.0,
+   "id": "pr-nit",
+   "grade": "filed",
+   "as_of": "2026-09-30",
+   "source_title": "Interim results, fiscal year ending March 2027",
+   "publisher": "Nittobo / Tokyo Stock Exchange",
+   "source_url": "https://www2.jpx.co.jp/disc/31100/140120261104564750.pdf",
+   "source_date": "2026-11-05"
+  },
+  "pr-gev": {
+   "holder": "GE Vernova Power",
+   "measure": "EBITDA margin",
+   "scope": "before depreciation",
+   "value": 21.4,
+   "id": "pr-gev",
+   "grade": "filed",
+   "as_of": "2026-09-30",
+   "source_title": "GE Vernova Reports Third Quarter 2026 Financial Results (8-K)",
+   "publisher": "GE Vernova / SEC",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gevpressrelease3q26.htm",
+   "source_date": "2026-10-28"
+  },
+  "pr-ser": {
+   "holder": "Siemens Energy Gas Services",
+   "measure": "profit margin before special items",
+   "scope": "",
+   "value": 16.0,
+   "id": "pr-ser",
+   "grade": "announced",
+   "as_of": "2026-09-30",
+   "source_title": "Earnings Release Q4 FY 2026",
+   "publisher": "Siemens Energy",
+   "source_url": "https://assets.siemens-energy.com/dam/23e549e5-fb37-4db4-99d3-b4ff00539ccb/ER_Q4_26_EN_final-pdf_Original%20file.pdf",
+   "source_date": "2026-11-11"
+  },
+  "pr-catl": {
+   "holder": "CATL",
+   "measure": "operating margin",
+   "scope": "",
+   "value": 15.3,
+   "id": "pr-catl",
+   "grade": "filed",
+   "as_of": "2026-09-30",
+   "source_title": "2026 third quarter report",
+   "publisher": "CATL / Shenzhen Stock Exchange (cninfo)",
+   "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225613175.PDF",
+   "source_date": "2026-10-20"
+  }
+ },
+ "dates": [
+  {
+   "date": "2027-01-10",
+   "when": null,
+   "text": "The pause on China’s wider rare-earth export controls ends, unless it is extended again.",
+   "point": "magnets",
+   "fact": "mg7"
+  },
+  {
+   "date": "2027-01-19",
+   "when": null,
+   "text": "Comments close on the US rule that covers renting chips abroad.",
+   "point": "export",
+   "fact": "x3"
+  },
+  {
+   "date": "2027-01-27",
+   "when": null,
+   "text": "The pause on China’s ban on selling gallium and germanium to the US ends, unless it is extended again.",
+   "point": "export",
+   "fact": "x13"
+  },
+  {
+   "date": "2027-01-28",
+   "when": null,
+   "text": "Google’s search appeal is due to be argued, including whether a ban on paying for defaults should be looked at again.",
+   "point": "distribution",
+   "fact": "dis-8"
+  },
+  {
+   "date": "2027-07",
+   "when": null,
+   "text": "Nittobo starts supply from its larger Fukushima plant.",
+   "point": "glass",
+   "fact": "tg-meti"
+  },
+  {
+   "date": "2027-07",
+   "when": "Mid 2027",
+   "text": "Micron’s first Idaho fab makes its first wafers, around the middle of the year.",
+   "point": "memory",
+   "fact": "h11"
+  },
+  {
+   "date": "2027-09",
+   "when": "Q3 2027",
+   "text": "TSMC’s second Arizona fab starts volume production in the third quarter.",
+   "point": "foundry",
+   "fact": "f12b"
+  },
+  {
+   "date": "2028",
+   "when": null,
+   "text": "A second US plant from MP Materials starts up, for about 7,000 tonnes of magnets a year.",
+   "point": "magnets",
+   "fact": "mg10"
+  }
+ ],
+ "left_off": [
+  {
+   "name": "Large transformers",
+   "why": "The wait is long, but buyers can look abroad: the US imported 82% of those it bought in 2019.",
+   "fact": "tr5"
+  },
+  {
+   "name": "Training data",
+   "why": "The owners are too many to refuse together. One case covered 482,460 works, and its $1.5 billion settlement was over pirated copies, not the right to train.",
+   "fact": "dat-9"
+  },
+  {
+   "name": "Agent connections",
+   "why": "ChatGPT, Gemini and Copilot use one standard, MCP. It was given to a Linux Foundation fund in December 2025, so no one company controls it.",
+   "fact": "mcp-1"
+  },
+  {
+   "name": "Robot joints",
+   "why": "Precision gears and roller screws may be narrow. No sourced share, count or lead time was found, so they wait.",
+   "fact": null
+  }
+ ]
+}
