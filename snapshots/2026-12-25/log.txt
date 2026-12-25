@@ -1,0 +1,22 @@
+2026-12-25T07:58:09+00:00 FAIL usdt-ethereum: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-25T07:58:10+00:00 FAIL usdc-ethereum: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-25T07:58:10+00:00 FAIL pyusd-ethereum: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-25T07:58:11+00:00 FAIL buidl-ethereum: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-25T07:58:11+00:00 FAIL mony-ethereum: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-25T07:58:11+00:00 FAIL rlusd-ethereum: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-25T07:58:12+00:00 FAIL usde-ethereum: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-25T07:58:12+00:00 FAIL usds-ethereum: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-25T07:58:13+00:00 FAIL ustb-ethereum: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-25T07:58:13+00:00 OK   usdt-tron: 91178109622.661687
+2026-12-25T07:58:14+00:00 OK   rlusd-xrpl: 692701028.2415254
+2026-12-25T07:58:14+00:00 OK   buidl-ethereum-rpc: 158979493.617549
+2026-12-25T07:58:15+00:00 OK   buidl-arbitrum: 12684714.310000
+2026-12-25T07:58:15+00:00 OK   buidl-optimism: 26689635.200000
+2026-12-25T07:58:16+00:00 OK   buidl-polygon: 12839971.340000
+2026-12-25T07:58:17+00:00 OK   buidl-avalanche: 319714318.050000
+2026-12-25T07:58:17+00:00 OK   buidl-aptos: 48714163.250000
+2026-12-25T07:58:18+00:00 OK   buidl-solana: 249645818.830000
+2026-12-25T07:58:19+00:00 OK   mony-solana: 6.0000
+2026-12-25T07:58:19+00:00 OK   jltxx-solana: 389295810.81
+2026-12-25T07:58:19+00:00 OK   jltxx-ethereum: 28524560.96
+2026-12-25T07:58:20+00:00 FAIL hoodst-robinhoodchain: 0 of 216 tokens priced; supplies kept in the snapshot
