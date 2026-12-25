@@ -1,12 +1,13 @@
 # The Buildout Ledger
 
-Interactive maps of who is building what, where every line is a sourced row. Free, no ads.
+Interactive maps of who is building what, where every line is a sourced row, and a page on where the AI stack gets narrow. Free, no ads.
 
 | Page | Address | Folder |
 |---|---|---|
 | Home: both maps and their latest structural shifts | [buildoutledger.com](https://buildoutledger.com) | `index.html` (reads both ledgers in the browser) |
 | The AI Buildout Ledger | [buildoutledger.com/ai](https://buildoutledger.com/ai/) | `ai/` (moved from the root on 15 Nov 2026; old links forward) |
 | The Tokenization Buildout Ledger | [buildoutledger.com/tokenization](https://buildoutledger.com/tokenization/) | `tokenization/` |
+| The AI stack: where it gets narrow | [buildoutledger.com/stack](https://buildoutledger.com/stack/) | `stack/` (reads its own facts and the AI ledger) |
 
 ## The AI Buildout Ledger
 
@@ -75,6 +76,26 @@ A scheduled agent run follows `RUNBOOK.md` each day. Every reading comes from a 
 | `tokenization/page_patch.py.txt`, `tokenization/bs_view.js.txt` | How the page is derived from the AI map's page, and the balance sheet, role and time views |
 | `tokenization/RUNBOOK.md` | The daily run, step by step |
 | `tokenization/tools/` | The run's helpers: what is due, adding a reading, packing rows for the verifier, merging its results, logging the gate, and the share card |
+
+## The AI stack
+
+The points everyone building AI has to wait for: **[buildoutledger.com/stack](https://buildoutledger.com/stack/)**
+
+- **What counts:** everything above the point needs it, a handful or fewer can supply it, and it can be refused. A long wait alone is not enough.
+- **The column:** its width is the number that can supply the point today. A dashed outline means a government or grid operator decides.
+- **Years to replace:** solid where a source states the range, hatched where it is this site's inference, blank where no source gives a time.
+- **Money:** read live from `ai/ledger.json`, with the map's own rule (press-only rows are not counted). A holder's contracts count at one point only, in the holder's own layer.
+- **Layers:** the AI map's five, plus a branch for machines that move (robots and cars).
+- **Grades:** as on the maps, plus `government` for government and intergovernmental statistics.
+
+| Path | What it is |
+|---|---|
+| `stack/index.html` | The page |
+| `stack/stack.json` | The control points, every fact with its source, grade and date, the margins, the dates to watch and what was left off |
+| `stack/verification.json` | Results of the second read of each source |
+| `og-stack.png` | Share card |
+
+The facts are not on a schedule yet. The dates list on the page shows what goes out of date first.
 
 ## Corrections
 

@@ -1,0 +1,580 @@
+{
+ "verified_at": "2026-12-25",
+ "method": "Each claim was checked against its cited page by a separate agent that did not write it. \"corrected\" means the wording, source or figure was changed to what the page supports. Sixteen claims were opened in a second pass by the builder because the first pass ran out of page reads. Pages were read through a fetch tool, and long filings were read in part, so the check covers the cited sentence and not the whole document.",
+ "results": [
+  {
+   "id": "dis-1",
+   "result": "ok"
+  },
+  {
+   "id": "dis-13",
+   "result": "ok"
+  },
+  {
+   "id": "dis-2",
+   "result": "ok"
+  },
+  {
+   "id": "dis-6",
+   "result": "corrected"
+  },
+  {
+   "id": "dis-15",
+   "result": "ok"
+  },
+  {
+   "id": "dis-4",
+   "result": "ok"
+  },
+  {
+   "id": "mod-2",
+   "result": "ok"
+  },
+  {
+   "id": "mod-18",
+   "result": "ok"
+  },
+  {
+   "id": "mod-4",
+   "result": "ok"
+  },
+  {
+   "id": "mod-5",
+   "result": "ok"
+  },
+  {
+   "id": "mod-6",
+   "result": "ok"
+  },
+  {
+   "id": "mod-14",
+   "result": "ok"
+  },
+  {
+   "id": "mod-20",
+   "result": "ok"
+  },
+  {
+   "id": "cl2",
+   "result": "corrected"
+  },
+  {
+   "id": "cl5",
+   "result": "ok"
+  },
+  {
+   "id": "cl8",
+   "result": "corrected"
+  },
+  {
+   "id": "cl10",
+   "result": "ok"
+  },
+  {
+   "id": "cl9",
+   "result": "ok"
+  },
+  {
+   "id": "cl13",
+   "result": "corrected"
+  },
+  {
+   "id": "x1",
+   "result": "corrected"
+  },
+  {
+   "id": "x6",
+   "result": "corrected"
+  },
+  {
+   "id": "x10",
+   "result": "ok"
+  },
+  {
+   "id": "x3",
+   "result": "corrected"
+  },
+  {
+   "id": "x17",
+   "result": "ok"
+  },
+  {
+   "id": "x18",
+   "result": "ok"
+  },
+  {
+   "id": "n1",
+   "result": "ok"
+  },
+  {
+   "id": "n2",
+   "result": "ok"
+  },
+  {
+   "id": "n6",
+   "result": "ok"
+  },
+  {
+   "id": "n4",
+   "result": "ok"
+  },
+  {
+   "id": "n9",
+   "result": "ok"
+  },
+  {
+   "id": "n12",
+   "result": "ok"
+  },
+  {
+   "id": "n13",
+   "result": "ok"
+  },
+  {
+   "id": "h2",
+   "result": "ok"
+  },
+  {
+   "id": "h1",
+   "result": "ok"
+  },
+  {
+   "id": "h4",
+   "result": "ok"
+  },
+  {
+   "id": "h10",
+   "result": "corrected"
+  },
+  {
+   "id": "h11",
+   "result": "ok"
+  },
+  {
+   "id": "h6",
+   "result": "ok"
+  },
+  {
+   "id": "h8",
+   "result": "ok",
+   "note": "Source changed to the company’s own release and read again."
+  },
+  {
+   "id": "h16",
+   "result": "ok"
+  },
+  {
+   "id": "h17",
+   "result": "corrected"
+  },
+  {
+   "id": "e2",
+   "result": "ok"
+  },
+  {
+   "id": "e1",
+   "result": "corrected"
+  },
+  {
+   "id": "e4",
+   "result": "ok"
+  },
+  {
+   "id": "e8",
+   "result": "ok"
+  },
+  {
+   "id": "e9",
+   "result": "ok"
+  },
+  {
+   "id": "e10",
+   "result": "ok"
+  },
+  {
+   "id": "f1",
+   "result": "ok"
+  },
+  {
+   "id": "f4",
+   "result": "ok"
+  },
+  {
+   "id": "f8",
+   "result": "ok"
+  },
+  {
+   "id": "f9",
+   "result": "ok"
+  },
+  {
+   "id": "f12",
+   "result": "ok"
+  },
+  {
+   "id": "f18",
+   "result": "corrected"
+  },
+  {
+   "id": "f13",
+   "result": "ok"
+  },
+  {
+   "id": "f19",
+   "result": "ok"
+  },
+  {
+   "id": "f20",
+   "result": "corrected"
+  },
+  {
+   "id": "euv-only",
+   "result": "ok"
+  },
+  {
+   "id": "euv-zeiss-20f",
+   "result": "ok"
+  },
+  {
+   "id": "euv-micron",
+   "result": "ok"
+  },
+  {
+   "id": "euv-china",
+   "result": "ok"
+  },
+  {
+   "id": "euv-short",
+   "result": "ok"
+  },
+  {
+   "id": "euv-30",
+   "result": "ok"
+  },
+  {
+   "id": "euv-past-nikon09",
+   "result": "corrected"
+  },
+  {
+   "id": "pr-tok-share",
+   "result": "ok"
+  },
+  {
+   "id": "pr-micron-sole",
+   "result": "corrected"
+  },
+  {
+   "id": "pr-dongjin",
+   "result": "ok"
+  },
+  {
+   "id": "pr-jsr-korea",
+   "result": "corrected",
+   "note": "Source changed to a newer report and read again."
+  },
+  {
+   "id": "pr-lam",
+   "result": "corrected"
+  },
+  {
+   "id": "pr-2019-start",
+   "result": "ok"
+  },
+  {
+   "id": "pr-korea-dep",
+   "result": "ok"
+  },
+  {
+   "id": "abf-share-nov26",
+   "result": "ok"
+  },
+  {
+   "id": "abf-sekisui-only",
+   "result": "ok"
+  },
+  {
+   "id": "abf-dep-unimicron",
+   "result": "corrected"
+  },
+  {
+   "id": "abf-time-gifu",
+   "result": "ok"
+  },
+  {
+   "id": "abf-sekisui-plan",
+   "result": "ok"
+  },
+  {
+   "id": "abf-past-marvell",
+   "result": "corrected"
+  },
+  {
+   "id": "tg-share90",
+   "result": "ok"
+  },
+  {
+   "id": "tg-dep-unimicron",
+   "result": "corrected"
+  },
+  {
+   "id": "tg-meti",
+   "result": "ok"
+  },
+  {
+   "id": "tg-catchup",
+   "result": "ok"
+  },
+  {
+   "id": "tg-asahi-time",
+   "result": "ok"
+  },
+  {
+   "id": "hpq-usgs-two",
+   "result": "ok"
+  },
+  {
+   "id": "hpq-usgs-nosub",
+   "result": "ok"
+  },
+  {
+   "id": "hpq-sibelco-time",
+   "result": "ok"
+  },
+  {
+   "id": "hpq-tqc-close",
+   "result": "corrected"
+  },
+  {
+   "id": "hpq-chips-loi",
+   "result": "ok"
+  },
+  {
+   "id": "hpq-helene-sib",
+   "result": "ok"
+  },
+  {
+   "id": "hpq-helene-gw",
+   "result": "ok"
+  },
+  {
+   "id": "gr1",
+   "result": "ok"
+  },
+  {
+   "id": "gr14",
+   "result": "corrected"
+  },
+  {
+   "id": "gr5",
+   "result": "ok"
+  },
+  {
+   "id": "gr9",
+   "result": "ok"
+  },
+  {
+   "id": "gr3",
+   "result": "corrected"
+  },
+  {
+   "id": "gr15",
+   "result": "ok"
+  },
+  {
+   "id": "gr16",
+   "result": "ok"
+  },
+  {
+   "id": "gt1",
+   "result": "ok"
+  },
+  {
+   "id": "gt5",
+   "result": "ok"
+  },
+  {
+   "id": "gt2",
+   "result": "ok"
+  },
+  {
+   "id": "gt15",
+   "result": "ok"
+  },
+  {
+   "id": "gt12",
+   "result": "ok"
+  },
+  {
+   "id": "gt19",
+   "result": "corrected"
+  },
+  {
+   "id": "gt16",
+   "result": "corrected"
+  },
+  {
+   "id": "mg1",
+   "result": "ok"
+  },
+  {
+   "id": "mg5",
+   "result": "ok"
+  },
+  {
+   "id": "mg12",
+   "result": "ok"
+  },
+  {
+   "id": "mg14",
+   "result": "ok"
+  },
+  {
+   "id": "mg18",
+   "result": "ok"
+  },
+  {
+   "id": "mg7",
+   "result": "ok"
+  },
+  {
+   "id": "mg15",
+   "result": "corrected"
+  },
+  {
+   "id": "mg17",
+   "result": "ok"
+  },
+  {
+   "id": "bt1",
+   "result": "ok"
+  },
+  {
+   "id": "bt2",
+   "result": "ok"
+  },
+  {
+   "id": "bt4",
+   "result": "ok"
+  },
+  {
+   "id": "bt6",
+   "result": "ok"
+  },
+  {
+   "id": "bt7",
+   "result": "ok"
+  },
+  {
+   "id": "bt10",
+   "result": "ok"
+  },
+  {
+   "id": "x13",
+   "result": "ok"
+  },
+  {
+   "id": "dis-8",
+   "result": "corrected"
+  },
+  {
+   "id": "f12b",
+   "result": "ok"
+  },
+  {
+   "id": "mg10",
+   "result": "ok"
+  },
+  {
+   "id": "tr5",
+   "result": "corrected"
+  },
+  {
+   "id": "dat-9",
+   "result": "corrected"
+  },
+  {
+   "id": "mcp-1",
+   "result": "corrected"
+  },
+  {
+   "id": "pr-aaplsvc",
+   "result": "ok"
+  },
+  {
+   "id": "pr-anth",
+   "result": "ok"
+  },
+  {
+   "id": "pr-aws",
+   "result": "ok"
+  },
+  {
+   "id": "pr-gcp",
+   "result": "ok"
+  },
+  {
+   "id": "pr-orcl",
+   "result": "ok"
+  },
+  {
+   "id": "pr-crwv",
+   "result": "ok"
+  },
+  {
+   "id": "pr-nvda",
+   "result": "ok"
+  },
+  {
+   "id": "pr-mu",
+   "result": "ok"
+  },
+  {
+   "id": "pr-skh",
+   "result": "ok"
+  },
+  {
+   "id": "pr-sec",
+   "result": "ok"
+  },
+  {
+   "id": "pr-snps",
+   "result": "ok"
+  },
+  {
+   "id": "pr-cdns",
+   "result": "ok"
+  },
+  {
+   "id": "pr-tsmc",
+   "result": "ok"
+  },
+  {
+   "id": "pr-asml",
+   "result": "ok"
+  },
+  {
+   "id": "pr-tok",
+   "result": "ok"
+  },
+  {
+   "id": "pr-aji",
+   "result": "ok"
+  },
+  {
+   "id": "pr-nit",
+   "result": "corrected"
+  },
+  {
+   "id": "pr-gev",
+   "result": "ok"
+  },
+  {
+   "id": "pr-ser",
+   "result": "ok"
+  },
+  {
+   "id": "pr-catl",
+   "result": "ok"
+  }
+ ]
+}

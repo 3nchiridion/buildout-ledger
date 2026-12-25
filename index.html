@@ -8,11 +8,11 @@
   if ((location.hash && location.hash.length > 1) || (location.search && location.search.length > 1)) location.replace('/ai/' + location.search + location.hash);
 </script>
 <title>The Buildout Ledger</title>
-<meta name="description" content="Two maps of what is being built: the money committed to AI, and the money and assets moving on chain. Every line is a sourced row, updated daily.">
+<meta name="description" content="Two maps of what is being built, the money committed to AI and the assets moving on chain, and a page on where the AI stack gets narrow. Every line is sourced.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Buildout Ledger">
 <meta property="og:title" content="The Buildout Ledger">
-<meta property="og:description" content="Two maps of what is being built: the money committed to AI, and the money and assets moving on chain. Every line is a sourced row, updated daily.">
+<meta property="og:description" content="Two maps of what is being built, the money committed to AI and the assets moving on chain, and a page on where the AI stack gets narrow. Every line is sourced.">
 <meta property="og:url" content="https://buildoutledger.com/">
 <meta property="og:image" content="https://buildoutledger.com/og-home.png">
 <meta property="og:image:width" content="1200">
@@ -149,6 +149,9 @@ h1{font:700 clamp(34px,4.6vw,56px)/1.02 var(--sans);letter-spacing:-.03em;margin
 .doors{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
 .door{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px 18px;display:flex;flex-direction:column;min-width:0}
 .door:hover{border-color:var(--line-2)}
+.door.wide{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px 36px;align-items:center}
+.door.wide svg{display:block;width:100%;height:auto}
+.door.wide text{font:500 11px var(--mono);fill:var(--muted)}
 .door h2{font:700 25px/1.1 var(--sans);letter-spacing:-.02em;margin:8px 0 6px}
 .door h2 a{text-decoration:none}
 .door h2 a:hover{text-decoration:underline}
@@ -187,7 +190,7 @@ footer a{color:var(--ink-2)}
   .hero{grid-template-columns:1fr;gap:14px;padding-bottom:22px}
   .doors{grid-template-columns:1fr}
   .how{grid-template-columns:1fr 1fr}
-  .door{padding:18px 18px 14px}
+  .door{padding:18px 18px 14px} .door.wide{grid-template-columns:1fr}
   .fig b{font-size:26px}
 }
 @media (max-width:520px){ .how{grid-template-columns:1fr} .item{grid-template-columns:64px minmax(0,1fr)} }
@@ -200,7 +203,7 @@ footer a{color:var(--ink-2)}
       <div class="kicker">The Buildout Ledger</div>
       <h1>Who is paying to build what, read from the sources.</h1>
     </div>
-    <p class="lede">Two maps of the buildout: <b>the money committed to AI</b>, and <b>the money and assets now moving on chain</b>. Every line is a sourced row with a grade and a date. Both maps update every day.</p>
+    <p class="lede">Two maps of the buildout: <b>the money committed to AI</b>, and <b>the money and assets now moving on chain</b>. Every line is a sourced row with a grade and a date. Both maps update every day. A third page asks <b>where the AI stack gets narrow</b>.</p>
   </section>
 
   <main class="doors">
@@ -219,6 +222,15 @@ footer a{color:var(--ink-2)}
       <div class="body"><div class="skeleton">Loading the latest ledger…</div></div>
       <a class="go" href="/tokenization/">Open the tokenization map <span>→</span></a>
       <div class="news"><h3 class="kicker">Latest structural shifts</h3><div class="list"></div></div>
+    </article>
+    <article class="door wide" id="stack">
+      <div>
+        <div class="kicker">Page three · The AI stack</div>
+        <h2><a href="/stack/">Where the AI stack gets narrow</a></h2>
+        <p class="what">Who everyone building AI has to wait for: how many can supply each point, how long a replacement takes, and who keeps the profit.</p>
+        <a class="go" href="/stack/">Open the AI stack <span>→</span></a>
+      </div>
+      <div class="body"></div>
     </article>
   </main>
 
@@ -285,10 +297,27 @@ function tok(L){
   news($('#tok .list'), L, '/tokenization/');
 }
 
+// The stack: the page's column laid on its side, ground on the left. One unit of height per supplier; dashed where a permission decides.
+function stk(S){
+  const T = {applications: '#FBE7EE', models: '#E6EDFB', infrastructure: '#E2F2E9', chips: '#FCEEDC', energy: '#F7F0D3'}, ps = S.points.filter(p => T[p.layer]).reverse();
+  const n = ps.length, sw = 640 / n, u = 19, cy = 66, hh = ps.map(p => Math.min(p.count.n, 6) * u / 2);
+  const edge = (i, s) => { const h = hh[i], a = ((hh[i - 1] ?? h) + h) / 2, b = ((hh[i + 1] ?? h) + h) / 2, x = i * sw, y = v => (cy + s * v).toFixed(1);
+    return [`${x},${y(a)}`, `C${x + sw * .22},${y(a)} ${x + sw * .22},${y(h)} ${x + sw * .42},${y(h)} L${x + sw * .58},${y(h)} C${x + sw * .78},${y(h)} ${x + sw * .78},${y(b)} ${x + sw},${y(b)}`]; };
+  const back = (i) => { const h = hh[i], a = ((hh[i - 1] ?? h) + h) / 2, b = ((hh[i + 1] ?? h) + h) / 2, x = i * sw, y = v => (cy + v).toFixed(1);
+    return `L${x + sw},${y(b)} C${x + sw * .78},${y(b)} ${x + sw * .78},${y(h)} ${x + sw * .58},${y(h)} L${x + sw * .42},${y(h)} C${x + sw * .22},${y(h)} ${x + sw * .22},${y(a)} ${x},${y(a)} Z`; };
+  const seg = ps.map((p, i) => { const [m, c] = edge(i, -1), [m2, c2] = edge(i, 1), st = `fill="none" stroke="#16171B" stroke-width="1.4"${p.kind === 'permission' ? ' stroke-dasharray="4 3"' : ''}`;
+    return `<a href="/stack/#${p.id}"><title>${esc(p.name)}: ${p.count.n} ${esc(p.count.unit)}</title><path d="M${m} ${c} ${back(i)}" fill="${T[p.layer]}" stroke="${T[p.layer]}"/><path d="M${m} ${c}" ${st}/><path d="M${m2} ${c2}" ${st}/></a>`; }).join('');
+  const at = (ls, t) => { const ix = ps.map((p, i) => ls.includes(p.layer) ? i : -1).filter(i => i >= 0); return ix.length ? `<text x="${(ix[0] + ix[ix.length - 1] + 1) / 2 * sw}" y="146" text-anchor="middle">${t}</text>` : ''; };
+  const lab = at(['energy'], 'energy') + at(['chips'], 'chips and what they are made from') + at(['infrastructure', 'models', 'applications'], 'clouds to apps');
+  const one = S.points.filter(p => p.count.n === 1).length;
+  $('#stack .body').innerHTML = `<svg viewBox="0 0 640 152" role="img" aria-label="The AI stack drawn as a band that thins where few can supply">${seg}${lab}</svg><div class="mini">${S.points.length} control points · ${one} with a single holder · as of ${day(S.as_of)}</div>`;
+}
+
 const load = (url, fn, sel) => fetch(url, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(fn)
   .catch(() => { $(sel + ' .body').innerHTML = '<div class="skeleton">The ledger could not be loaded. The map itself is one click away.</div>'; $(sel + ' .list').innerHTML = ''; });
 load('/ai/ledger.json', ai, '#ai');
 load('/tokenization/ledger.json', tok, '#tok');
+fetch('/stack/stack.json', {cache: 'no-cache'}).then(r => r.json()).then(stk).catch(() => { $('#stack .body').innerHTML = ''; });
 </script>
 </body>
 </html>
