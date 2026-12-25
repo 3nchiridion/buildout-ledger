@@ -1,0 +1,14 @@
+{
+ "row": "event:e-nvda-sp-aa-minus",
+ "query": "\"Nvidia\"",
+ "request": "https://efts.sec.gov/LATEST/search-index?q=%22Nvidia%22&forms=8-K%2C8-K%2FA%2C10-Q%2C10-K%2CS-1%2CS-1%2FA%2C424B2%2C6-K%2C20-F&dateRange=custom&startdt=2026-12-15&enddt=2026-12-25",
+ "fetched_at": "2026-12-25T02:39:39+00:00",
+ "hits": [
+  {
+   "form": "S-1/A",
+   "filed": "2026-12-22",
+   "filer": "AZIO AI HOLDINGS, INC.  (AZIO)  (CIK 0001563568)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926040591/adom20261221c_s1a.htm"
+  }
+ ]
+}

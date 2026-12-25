@@ -1,0 +1,20 @@
+{
+ "row": "flow:f-meta-entergy",
+ "query": "\"Meta\" \"Entergy\"",
+ "request": "https://efts.sec.gov/LATEST/search-index?q=%22Meta%22+%22Entergy%22&forms=8-K%2C8-K%2FA%2C10-Q%2C10-K%2CS-1%2CS-1%2FA%2C424B2%2C6-K%2C20-F&dateRange=custom&startdt=2025-08-13&enddt=2026-12-25",
+ "fetched_at": "2026-12-25T02:39:49+00:00",
+ "hits": [
+  {
+   "form": "S-1/A",
+   "filed": "2026-06-05",
+   "filer": "ERock, Inc.  (EROC)  (CIK 0002110029)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526258942/d12401ds1a.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-06-01",
+   "filer": "ERock, Inc.  (EROC)  (CIK 0002110029)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526249668/d12401ds1a.htm"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "row": "flow:f-meta-goog-tpu",
+ "query": "\"Meta\" \"Google\"",
+ "request": "https://efts.sec.gov/LATEST/search-index?q=%22Meta%22+%22Google%22&forms=8-K%2C8-K%2FA%2C10-Q%2C10-K%2CS-1%2CS-1%2FA%2C424B2%2C6-K%2C20-F&dateRange=custom&startdt=2026-02-19&enddt=2026-12-25",
+ "fetched_at": "2026-12-25T02:39:53+00:00",
+ "hits": [
+  {
+   "form": "S-1/A",
+   "filed": "2026-12-07",
+   "filer": "Cashlin  (CIK 0002155673)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009332/cashlin_s1a1.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-02-19",
+   "filer": "Swarmer, Inc  (SWMR)  (CIK 0002092574)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2092574/000110465926017547/tm2529424-9_s1a.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-12-23",
+   "filer": "Cashlin  (CIK 0002155673)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009746/cashlin_s1a2.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-05-04",
+   "filer": "Fervo Energy Co  (FRVO)  (CIK 0001853868)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026029515/fervoenergy-sx1a.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-05-08",
+   "filer": "Fervo Energy Co  (FRVO)  (CIK 0001853868)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026032540/fervoenergy-sx1a2.htm"
+  }
+ ]
+}

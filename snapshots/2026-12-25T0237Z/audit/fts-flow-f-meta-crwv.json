@@ -1,0 +1,38 @@
+{
+ "row": "flow:f-meta-crwv",
+ "query": "\"Meta\" \"CoreWeave\"",
+ "request": "https://efts.sec.gov/LATEST/search-index?q=%22Meta%22+%22CoreWeave%22&forms=8-K%2C8-K%2FA%2C10-Q%2C10-K%2CS-1%2CS-1%2FA%2C424B2%2C6-K%2C20-F&dateRange=custom&startdt=2025-09-23&enddt=2026-12-25",
+ "fetched_at": "2026-12-25T02:39:48+00:00",
+ "hits": [
+  {
+   "form": "S-1/A",
+   "filed": "2026-11-12",
+   "filer": "Nscale plc  (CIK 0002110365)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-05-14",
+   "filer": "QumulusAI, Inc.  (QMLS)  (CIK 0002084026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084026/000143774926017093/quma20260513_s1a.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-05-01",
+   "filer": "QumulusAI, Inc.  (QMLS)  (CIK 0002084026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084026/000143774926014458/quma20260428_s1a.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-05-04",
+   "filer": "Cerebras Systems Inc.  (CBRS)  (CIK 0002021728)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026029503/cerebras-sx1amay2026.htm"
+  },
+  {
+   "form": "S-1/A",
+   "filed": "2026-05-11",
+   "filer": "Cerebras Systems Inc.  (CBRS)  (CIK 0002021728)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026033143/cerebras-sx1a2.htm"
+  }
+ ]
+}

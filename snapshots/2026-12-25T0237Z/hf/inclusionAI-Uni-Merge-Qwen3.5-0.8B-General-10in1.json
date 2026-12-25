@@ -1,0 +1,120 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1 (image-text-to-text)",
+  "date": "2026-12-24",
+  "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-25T02:38:14+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b2d338a5412ff5253250cb4",
+  "id": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2026-12-24T23:02:57.000Z",
+  "likes": 1,
+  "private": false,
+  "sha": "4df456b0cbe78625789f118fd21a593d075641af",
+  "downloads": 0,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "qwen3_5",
+   "image-text-to-text",
+   "arxiv:2612.38977",
+   "merge",
+   "model-merging",
+   "uni-merge",
+   "unimerge",
+   "calibflow",
+   "multimodal",
+   "0.8b",
+   "edge",
+   "general-10in1",
+   "llm",
+   "mllm",
+   "vlm",
+   "ocr",
+   "gui",
+   "coding",
+   "math",
+   "reasoning",
+   "spatial-reasoning",
+   "conversational",
+   "en",
+   "zh",
+   "multilingual",
+   "base_model:ATH-MaaS/OvisOCR3",
+   "base_model:merge:ATH-MaaS/OvisOCR3",
+   "base_model:Hcompany/Holo-3.1-0.8B",
+   "base_model:merge:Hcompany/Holo-3.1-0.8B",
+   "base_model:OmniJev/OneJev1.6-0.8B",
+   "base_model:merge:OmniJev/OneJev1.6-0.8B",
+   "base_model:Qwen/Qwen3.5-0.8B",
+   "base_model:merge:Qwen/Qwen3.5-0.8B",
+   "base_model:apodex/Apodex-1.0-0.8B-SFT",
+   "base_model:merge:apodex/Apodex-1.0-0.8B-SFT",
+   "base_model:internlm/Sage-Decision-1.5-0.8B",
+   "base_model:merge:internlm/Sage-Decision-1.5-0.8B",
+   "base_model:occ-ai/Qwen3.5-0.8B-Unloop",
+   "base_model:merge:occ-ai/Qwen3.5-0.8B-Unloop",
+   "base_model:qvac/BotPsy-0.8B",
+   "base_model:merge:qvac/BotPsy-0.8B",
+   "base_model:qvac/VisionPsy2-850M",
+   "base_model:merge:qvac/VisionPsy2-850M",
+   "base_model:rahul7star/Qwen3.5-0.8B-Coder-Calude-Full",
+   "base_model:merge:rahul7star/Qwen3.5-0.8B-Coder-Calude-Full",
+   "base_model:rilixai/Qwen3.5-0.8B-Beaker-math-all-fixes",
+   "base_model:merge:rilixai/Qwen3.5-0.8B-Beaker-math-all-fixes",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "createdAt": "2026-12-24T15:00:26.000Z",
+  "modelId": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "merges.txt"
+   },
+   {
+    "rfilename": "model.safetensors"
+   },
+   {
+    "rfilename": "preprocessor_config.json"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   },
+   {
+    "rfilename": "video_preprocessor_config.json"
+   },
+   {
+    "rfilename": "vocab.json"
+   }
+  ]
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "run": "2026-12-25T0237Z",
+ "date": "2026-12-25",
+ "run_at": "2026-12-25T02:39:37+00:00",
+ "since": "2026-12-22",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 8,
+ "failed_reads": [],
+ "log": [
+  "xbrl_watch: amazon does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: broadcom does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: meta does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: nvidia does not report FinanceLeaseLiability",
+  "xbrl_watch: nvidia does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "press: 1 feed read(s) failed; read back to 2026-11-14: https://venturebeat.com/feed/ page 1: HTTP 429"
+ ],
+ "items": [
+  {
+   "id": "fr:2026-26291",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Magnuson-Stevens Act Provisions; General Provisions for Domestic Fisheries; Application for Exempted Fishing Permits",
+   "date": "2026-12-28",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26291/magnuson-stevens-act-provisions-general-provisions-for-domestic-fisheries-application-for-exempted",
+   "term": "data center",
+   "snapshot": "snapshots/2026-12-25T0237Z/fr/2026-26291.json"
+  },
+  {
+   "id": "fr:2026-26305",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Evaluation of the Louisiana Coastal Management Program; Notice of Public Meeting; Request for Comments",
+   "date": "2026-12-28",
+   "doc_type": "Notice",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26305/evaluation-of-the-louisiana-coastal-management-program-notice-of-public-meeting-request-for-comments",
+   "term": "Loan Programs Office",
+   "snapshot": "snapshots/2026-12-25T0237Z/fr/2026-26305.json"
+  },
+  {
+   "id": "fr:2026-26313",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-12-28",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26313/combined-notice-of-filings-1",
+   "term": "interconnection queue",
+   "snapshot": "snapshots/2026-12-25T0237Z/fr/2026-26313.json"
+  },
+  {
+   "id": "usa:CONT_AWD_70SBUR27F00000016_7003_70RTAC26A00000001_7001",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "PALANTIR TECHNOLOGIES INC.",
+   "amount_usd": 28755983.45,
+   "award_group": "contracts",
+   "agency": "Department of Homeland Security",
+   "date": "2026-12-22",
+   "title": "Department of Homeland Security contract to PALANTIR TECHNOLOGIES INC.: $28,755,983",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70SBUR27F00000016_7003_70RTAC26A00000001_7001",
+   "snapshot": "snapshots/2026-12-25T0237Z/usa/CONT_AWD_70SBUR27F00000016_7003_70RTAC26A00000001_7001.json"
+  },
+  {
+   "id": "usa:CONT_AWD_693JJ427F00002N_6953_47QTCA24D004L_4732",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "PALANTIR TECHNOLOGIES INC.",
+   "amount_usd": 14599876.4,
+   "award_group": "contracts",
+   "agency": "Department of Transportation",
+   "date": "2026-10-09",
+   "title": "Department of Transportation contract to PALANTIR TECHNOLOGIES INC.: $14,599,876",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_693JJ427F00002N_6953_47QTCA24D004L_4732",
+   "snapshot": "snapshots/2026-12-25T0237Z/usa/CONT_AWD_693JJ427F00002N_6953_47QTCA24D004L_4732.json"
+  },
+  {
+   "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1 (image-text-to-text)",
+   "date": "2026-12-24",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-25T0237Z/hf/inclusionAI-Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1.json"
+  },
+  {
+   "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1 (image-text-to-text)",
+   "date": "2026-12-24",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-25T0237Z/hf/inclusionAI-Uni-Merge-Qwen3.5-0.8B-General-10in1.json"
+  },
+  {
+   "id": "hf:tencent/Hy4.1-flash",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "tencent",
+   "grade": "announced",
+   "title": "tencent/Hy4.1-flash (image-text-to-text)",
+   "date": "2026-12-22",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "request": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-25T0237Z/hf/tencent-Hy4.1-flash.json"
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1 (image-text-to-text)",
+  "date": "2026-12-24",
+  "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-25T02:38:14+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b2da2a334182e51fae243d5",
+  "id": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2026-12-24T23:02:41.000Z",
+  "likes": 0,
+  "private": false,
+  "sha": "84cb468ffbc4b56b883f104847d26b6cfde0b67f",
+  "downloads": 0,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "qwen3_5",
+   "image-text-to-text",
+   "arxiv:2612.38977",
+   "merge",
+   "model-merging",
+   "uni-merge",
+   "unimerge",
+   "modulefit",
+   "multimodal",
+   "0.8b",
+   "domain-mix-16in1",
+   "llm",
+   "mllm",
+   "vlm",
+   "ocr",
+   "gui",
+   "coding",
+   "math",
+   "reasoning",
+   "medical",
+   "ecommerce",
+   "embodied",
+   "multilingual",
+   "conversational",
+   "en",
+   "zh",
+   "fr",
+   "th",
+   "base_model:ATH-MaaS/OvisOCR3",
+   "base_model:merge:ATH-MaaS/OvisOCR3",
+   "base_model:Hcompany/Holo-3.1-0.8B",
+   "base_model:merge:Hcompany/Holo-3.1-0.8B",
+   "base_model:OmniJev/OneJev1.6-0.8B",
+   "base_model:merge:OmniJev/OneJev1.6-0.8B",
+   "base_model:OpenMed/Qwen3.5-0.8B-WSP-Clinical-Direct",
+   "base_model:merge:OpenMed/Qwen3.5-0.8B-WSP-Clinical-Direct",
+   "base_model:Qwen/Qwen3.5-0.8B",
+   "base_model:merge:Qwen/Qwen3.5-0.8B",
+   "base_model:THUSI-Lab/GameScaling-0.8B-S3",
+   "base_model:merge:THUSI-Lab/GameScaling-0.8B-S3",
+   "base_model:apodex/Apodex-1.0-0.8B-SFT",
+   "base_model:merge:apodex/Apodex-1.0-0.8B-SFT",
+   "base_model:internlm/Sage-Decision-1.5-0.8B",
+   "base_model:merge:internlm/Sage-Decision-1.5-0.8B",
+   "base_model:kurakurai/Luth-2-0.8B",
+   "base_model:merge:kurakurai/Luth-2-0.8B",
+   "base_model:occ-ai/Qwen3.5-0.8B-Unloop",
+   "base_model:merge:occ-ai/Qwen3.5-0.8B-Unloop",
+   "base_model:qvac/BotPsy-0.8B",
+   "base_model:merge:qvac/BotPsy-0.8B",
+   "base_model:qvac/TranslatePsy-AfriSLM-0.8B",
+   "base_model:merge:qvac/TranslatePsy-AfriSLM-0.8B",
+   "base_model:qvac/VisionPsy2-850M",
+   "base_model:merge:qvac/VisionPsy2-850M",
+   "base_model:rahul7star/Qwen3.5-0.8B-Coder-Calude-Full",
+   "base_model:merge:rahul7star/Qwen3.5-0.8B-Coder-Calude-Full",
+   "base_model:rilixai/Qwen3.5-0.8B-Beaker-math-all-fixes",
+   "base_model:merge:rilixai/Qwen3.5-0.8B-Beaker-math-all-fixes",
+   "base_model:tencent/WeMM-Ecom-0.8B",
+   "base_model:merge:tencent/WeMM-Ecom-0.8B",
+   "base_model:typhoon-ai/typhoon-ocr2-0.8b",
+   "base_model:merge:typhoon-ai/typhoon-ocr2-0.8b",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "createdAt": "2026-12-24T22:54:27.000Z",
+  "modelId": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "merges.txt"
+   },
+   {
+    "rfilename": "model.safetensors"
+   },
+   {
+    "rfilename": "preprocessor_config.json"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   },
+   {
+    "rfilename": "video_preprocessor_config.json"
+   },
+   {
+    "rfilename": "vocab.json"
+   }
+  ]
+ }
+}

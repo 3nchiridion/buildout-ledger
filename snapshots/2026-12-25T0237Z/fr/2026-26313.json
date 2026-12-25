@@ -1,0 +1,20 @@
+{
+ "item": {
+  "id": "fr:2026-26313",
+  "kind": "federal_register",
+  "entities": [],
+  "grade": "filed",
+  "title": "Combined Notice of Filings #1",
+  "date": "2026-12-28",
+  "doc_type": "Notice",
+  "agencies": [
+   "Energy Department",
+   "Federal Energy Regulatory Commission"
+  ],
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26313/combined-notice-of-filings-1",
+  "term": "interconnection queue"
+ },
+ "fetched_at": "2026-12-25T02:37:50+00:00",
+ "request": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=interconnection+queue&conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-22&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=commerce-department&conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=publication_date&fields%5B%5D=agencies",
+ "abstract": null
+}

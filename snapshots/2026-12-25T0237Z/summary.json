@@ -1,0 +1,362 @@
+{
+ "run": "2026-12-25T0237Z",
+ "date": "2026-12-25",
+ "run_at": "2026-12-25T02:39:37+00:00",
+ "since": "2026-12-22",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 8,
+ "failed_reads": [],
+ "log": [
+  "xbrl_watch: amazon does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: broadcom does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: meta does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: nvidia does not report FinanceLeaseLiability",
+  "xbrl_watch: nvidia does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "press: 1 feed read(s) failed; read back to 2026-11-14: https://venturebeat.com/feed/ page 1: HTTP 429"
+ ],
+ "reads": [
+  {
+   "id": "sec:aep",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:alibaba",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:amazon",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:amd",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:anthropic",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:apollo",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:apple",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:asml",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:blackrock",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:blackstone",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:bloom",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:blueowl",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:broadcom",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:brookfield",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:cerebras",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:cipher",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:constellation",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:coreweave",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:dte",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:entergy",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:google",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:intel",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:iren",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:marvell",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:meta",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:micron",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:microsoft",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:nebius",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:nextera",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:nscale",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:nvidia",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:oklo",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:oracle",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:palantir",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:spacex",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:terawulf",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:tesla",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:tsmc",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "sec:vistra",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "xbrl",
+   "ok": true,
+   "new": 0,
+   "errors": []
+  },
+  {
+   "id": "rss-openai",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "rss-nvidia",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "rss-google",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "rss-microsoft",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "fr-ai-infra",
+   "ok": true,
+   "new": 3,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "usa-awards-tracked",
+   "ok": true,
+   "new": 2,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "hf-open-weights",
+   "ok": true,
+   "new": 3,
+   "since": "2026-12-22",
+   "first_run": false
+  },
+  {
+   "id": "press-deals",
+   "ok": true,
+   "new": 0,
+   "since": "2026-12-22",
+   "first_run": false
+  }
+ ]
+}
