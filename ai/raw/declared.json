@@ -5225,6 +5225,10 @@
   {
    "topic": "Press-only rows checked against SEC search, 24 Dec 2026",
    "note": "For Google's stake in Anthropic and Broadcom's work on Google's TPUs, SEC full-text search returned Anthropic's S-1/A filings of 2, 10 and 17 Nov 2026, among others, whose text is not in the snapshots, so neither row was upgraded. The likeliest to confirm them is S-1/A No. 3 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm). No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 25 Dec 2026",
+   "note": "For Meta's and Nvidia's CoreWeave orders of September 2025, Meta's part in Entergy's gas plants, Meta's Google TPU rental, Nvidia's 2026 investment total and S&P's cut to Nvidia's rating, SEC full-text search returned only other companies' S-1/A filings: Nscale, Cerebras, QumulusAI, SharonAI, ERock, Fervo Energy, Swarmer, Cashlin and AZIO AI. Their text is not in the snapshots, so none of the six rows was upgraded in this run. The two CoreWeave rows cite press accounts of a CoreWeave SEC filing; that filing is not in the snapshots either. No newer figure for the five stale metrics the audit lists was in the snapshots."
   }
  ],
  "corrections": [
