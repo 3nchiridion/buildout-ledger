@@ -1,0 +1,53 @@
+{
+ "run": "2026-12-26T0222Z",
+ "date": "2026-12-26",
+ "run_at": "2026-12-26T02:24:27+00:00",
+ "since": "2026-12-23",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 2,
+ "failed_reads": [],
+ "log": [
+  "xbrl_watch: amazon does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: broadcom does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: meta does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: nvidia does not report FinanceLeaseLiability",
+  "xbrl_watch: nvidia does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "press: 1 feed read(s) failed; read back to 2026-11-14: https://venturebeat.com/feed/ page 1: HTTP 429"
+ ],
+ "items": [
+  {
+   "id": "hf:inclusionAI/Ling-3.3-flash",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Ling-3.3-flash (image-text-to-text)",
+   "date": "2026-12-24",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-26T0222Z/hf/inclusionAI-Ling-3.3-flash.json"
+  },
+  {
+   "id": "hf:inclusionAI/Ling-3.3-flash-dspark",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Ling-3.3-flash-dspark (image-text-to-text)",
+   "date": "2026-12-24",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash-dspark",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-26T0222Z/hf/inclusionAI-Ling-3.3-flash-dspark.json"
+  }
+ ]
+}

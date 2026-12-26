@@ -1,0 +1,65 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/Ling-3.3-flash-dspark",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/Ling-3.3-flash-dspark (image-text-to-text)",
+  "date": "2026-12-24",
+  "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash-dspark",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-26T02:23:06+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b2cb8fad21710cfb2b0d023",
+  "id": "inclusionAI/Ling-3.3-flash-dspark",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2026-12-25T15:51:20.000Z",
+  "likes": 11,
+  "private": false,
+  "sha": "209b980dcb8f20f130dabf04f279fdb4ecfe6f0c",
+  "downloads": 20,
+  "tags": [
+   "sglang",
+   "safetensors",
+   "bailing_moe_v3_vl",
+   "speculative-decoding",
+   "dspark",
+   "draft-model",
+   "image-text-to-text",
+   "custom_code",
+   "en",
+   "zh",
+   "base_model:inclusionAI/Ling-3.3-flash",
+   "base_model:quantized:inclusionAI/Ling-3.3-flash",
+   "license:mit",
+   "fp8",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "sglang",
+  "createdAt": "2026-12-24T06:17:30.000Z",
+  "modelId": "inclusionAI/Ling-3.3-flash-dspark",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "draft_model.safetensors"
+   },
+   {
+    "rfilename": "draft_model.safetensors.index.json"
+   }
+  ]
+ }
+}

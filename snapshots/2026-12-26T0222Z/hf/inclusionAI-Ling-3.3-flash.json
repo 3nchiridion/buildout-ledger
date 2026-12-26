@@ -1,0 +1,257 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/Ling-3.3-flash",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/Ling-3.3-flash (image-text-to-text)",
+  "date": "2026-12-24",
+  "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-26T02:23:06+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b2cbc019703f4dfc08ae064",
+  "id": "inclusionAI/Ling-3.3-flash",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2026-12-25T16:51:22.000Z",
+  "likes": 219,
+  "private": false,
+  "sha": "dc830a57e4d00d675978946b7a48f33115a6af6c",
+  "downloads": 0,
+  "tags": [
+   "safetensors",
+   "bailing_moe_v3_vl",
+   "image-text-to-text",
+   "conversational",
+   "custom_code",
+   "en",
+   "zh",
+   "license:mit",
+   "fp8",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "createdAt": "2026-12-24T06:30:25.000Z",
+  "modelId": "inclusionAI/Ling-3.3-flash",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "bailingmm_utils.py"
+   },
+   {
+    "rfilename": "bailingmm_utils_video.py"
+   },
+   {
+    "rfilename": "chat_format.py"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "configuration_bailing_moe_v3_3.py"
+   },
+   {
+    "rfilename": "generation_config.json"
+   },
+   {
+    "rfilename": "image_processing_bailingmm2.py"
+   },
+   {
+    "rfilename": "model-00001-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00002-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00003-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00004-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00005-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00006-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00007-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00008-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00009-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00010-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00011-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00012-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00013-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00014-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00015-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00016-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00017-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00018-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00019-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00020-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00021-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00022-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00023-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00024-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00025-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00026-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00027-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00028-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00029-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00030-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00031-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00032-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00033-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00034-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00035-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00036-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00037-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00038-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00039-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00040-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00041-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00042-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00043-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00044-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00045-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00046-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00047-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00048-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00049-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00050-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00051-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00052-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model-00053-of-00053.safetensors"
+   },
+   {
+    "rfilename": "model.safetensors.index.json"
+   },
+   {
+    "rfilename": "modeling_bailing_moe_v3_3.py"
+   },
+   {
+    "rfilename": "preprocessor_config.json"
+   },
+   {
+    "rfilename": "processing_bailingmm2.py"
+   },
+   {
+    "rfilename": "special_tokens_map.json"
+   },
+   {
+    "rfilename": "tokenization_bailing.py"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   }
+  ]
+ }
+}
