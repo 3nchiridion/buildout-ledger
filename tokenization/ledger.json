@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "profile": "tokenization",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-26",
  "window_start": "2025-01-01",
  "schema": {
   "grades": {
@@ -4021,18 +4021,18 @@
    "payee": "aptos",
    "type": "settles",
    "status": "cash_moved",
-   "amount_usd": 48708809,
+   "amount_usd": 48714163,
    "amount_qualifier": "total supply",
-   "date": "2026-12-24",
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
+   "date": "2026-12-26",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
    "grade": "onchain",
-   "definition": "Total supply. 48708809.280000 tokens at ledger version 8634307271, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-aptos.json, fetched 2026-12-24T07:46:44+00:00.",
+   "definition": "Total supply. 48714163.250000 tokens at ledger version 8659362942, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-aptos.json, fetched 2026-12-26T07:41:58+00:00.",
    "source_title": "Explorer page, Aptos: BUIDL contract",
    "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-buidl-aptos-2026-12-24",
+   "derivation": "latest observation o-buidl-aptos-2026-12-26",
    "title": "BUIDL on Aptos",
    "label": "On Aptos",
    "history": [
@@ -4053,9 +4053,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-24",
-     "amount_usd": 48708809,
-     "as_of": "2026-12-24",
+     "available": "2026-12-26",
+     "amount_usd": 48714163,
+     "as_of": "2026-12-26",
      "amount_qualifier": "total supply",
      "source_title": "Explorer page, Aptos: BUIDL contract",
      "grade": "onchain"
@@ -4068,18 +4068,18 @@
    "payee": "arbitrum",
    "type": "settles",
    "status": "cash_moved",
-   "amount_usd": 12683424,
+   "amount_usd": 12684714,
    "amount_qualifier": "total supply",
-   "date": "2026-12-24",
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
+   "date": "2026-12-26",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
    "grade": "onchain",
-   "definition": "Total supply. 12683424.390000 tokens at block 536220713, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-arbitrum.json, fetched 2026-12-24T07:46:41+00:00.",
+   "definition": "Total supply. 12684714.310000 tokens at block 536810551, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-arbitrum.json, fetched 2026-12-26T07:41:55+00:00.",
    "source_title": "Explorer page, Arbitrum: BUIDL contract",
    "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-buidl-arbitrum-2026-12-24",
+   "derivation": "latest observation o-buidl-arbitrum-2026-12-26",
    "title": "BUIDL on Arbitrum One",
    "label": "On Arbitrum One",
    "history": [
@@ -4092,9 +4092,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-24",
-     "amount_usd": 12683424,
-     "as_of": "2026-12-24",
+     "available": "2026-12-26",
+     "amount_usd": 12684714,
+     "as_of": "2026-12-26",
      "amount_qualifier": "total supply",
      "source_title": "Explorer page, Arbitrum: BUIDL contract",
      "grade": "onchain"
@@ -4107,18 +4107,18 @@
    "payee": "avalanche",
    "type": "settles",
    "status": "cash_moved",
-   "amount_usd": 319679179,
+   "amount_usd": 319714318,
    "amount_qualifier": "total supply",
-   "date": "2026-12-24",
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
+   "date": "2026-12-26",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
    "grade": "onchain",
-   "definition": "Total supply. 319679178.590000 tokens at block 103956549, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-avalanche.json, fetched 2026-12-24T07:46:43+00:00.",
+   "definition": "Total supply. 319714318.050000 tokens at block 104122367, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-avalanche.json, fetched 2026-12-26T07:41:57+00:00.",
    "source_title": "Explorer page, Avalanche C-Chain: BUIDL contract",
    "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-buidl-avalanche-2026-12-24",
+   "derivation": "latest observation o-buidl-avalanche-2026-12-26",
    "title": "BUIDL on Avalanche",
    "label": "On Avalanche",
    "history": [
@@ -4139,9 +4139,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-24",
-     "amount_usd": 319679179,
-     "as_of": "2026-12-24",
+     "available": "2026-12-26",
+     "amount_usd": 319714318,
+     "as_of": "2026-12-26",
      "amount_qualifier": "total supply",
      "source_title": "Explorer page, Avalanche C-Chain: BUIDL contract",
      "grade": "onchain"
@@ -4154,18 +4154,18 @@
    "payee": "ethereum",
    "type": "settles",
    "status": "cash_moved",
-   "amount_usd": 160649856,
+   "amount_usd": 158979494,
    "amount_qualifier": "total supply",
-   "date": "2026-12-24",
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
+   "date": "2026-12-26",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
    "grade": "onchain",
-   "definition": "Total supply. 160649856.197549 tokens at block 26698834, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-ethereum-rpc.json, fetched 2026-12-24T07:46:41+00:00.",
+   "definition": "Total supply. 158979493.617549 tokens at block 26713101, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-ethereum-rpc.json, fetched 2026-12-26T07:41:54+00:00.",
    "source_title": "Explorer page, Ethereum: BUIDL contract",
    "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-buidl-ethereum-2026-12-24",
+   "derivation": "latest observation o-buidl-ethereum-2026-12-26",
    "title": "BUIDL on Ethereum",
    "label": "On Ethereum",
    "history": [
@@ -4178,9 +4178,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-24",
-     "amount_usd": 160649856,
-     "as_of": "2026-12-24",
+     "available": "2026-12-26",
+     "amount_usd": 158979494,
+     "as_of": "2026-12-26",
      "amount_qualifier": "total supply",
      "source_title": "Explorer page, Ethereum: BUIDL contract",
      "grade": "onchain"
@@ -4193,18 +4193,18 @@
    "payee": "optimism",
    "type": "settles",
    "status": "cash_moved",
-   "amount_usd": 26686921,
+   "amount_usd": 26689635,
    "amount_qualifier": "total supply",
-   "date": "2026-12-24",
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
+   "date": "2026-12-26",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
    "grade": "onchain",
-   "definition": "Total supply. 26686921.190000 tokens at block 161249812, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-optimism.json, fetched 2026-12-24T07:46:42+00:00.",
+   "definition": "Total supply. 26689635.200000 tokens at block 161336069, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-optimism.json, fetched 2026-12-26T07:41:55+00:00.",
    "source_title": "Explorer page, OP Mainnet: BUIDL contract",
    "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-buidl-optimism-2026-12-24",
+   "derivation": "latest observation o-buidl-optimism-2026-12-26",
    "title": "BUIDL on OP Mainnet",
    "label": "On OP Mainnet",
    "history": [
@@ -4217,9 +4217,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-24",
-     "amount_usd": 26686921,
-     "as_of": "2026-12-24",
+     "available": "2026-12-26",
+     "amount_usd": 26689635,
+     "as_of": "2026-12-26",
      "amount_qualifier": "total supply",
      "source_title": "Explorer page, OP Mainnet: BUIDL contract",
      "grade": "onchain"
@@ -4232,18 +4232,18 @@
    "payee": "polygon",
    "type": "settles",
    "status": "cash_moved",
-   "amount_usd": 12838560,
+   "amount_usd": 12839971,
    "amount_qualifier": "total supply",
-   "date": "2026-12-24",
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
+   "date": "2026-12-26",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
    "grade": "onchain",
-   "definition": "Total supply. 12838560.120000 tokens at block 99595249, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-polygon.json, fetched 2026-12-24T07:46:43+00:00.",
+   "definition": "Total supply. 12839971.340000 tokens at block 99710256, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-polygon.json, fetched 2026-12-26T07:41:56+00:00.",
    "source_title": "Explorer page, Polygon PoS: BUIDL contract",
    "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-buidl-polygon-2026-12-24",
+   "derivation": "latest observation o-buidl-polygon-2026-12-26",
    "title": "BUIDL on Polygon PoS",
    "label": "On Polygon PoS",
    "history": [
@@ -4272,9 +4272,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-24",
-     "amount_usd": 12838560,
-     "as_of": "2026-12-24",
+     "available": "2026-12-26",
+     "amount_usd": 12839971,
+     "as_of": "2026-12-26",
      "amount_qualifier": "total supply",
      "source_title": "Explorer page, Polygon PoS: BUIDL contract",
      "grade": "onchain"
@@ -4287,18 +4287,18 @@
    "payee": "solana",
    "type": "settles",
    "status": "cash_moved",
-   "amount_usd": 249618382,
+   "amount_usd": 249645819,
    "amount_qualifier": "total supply",
-   "date": "2026-12-24",
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
+   "date": "2026-12-26",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
    "grade": "onchain",
-   "definition": "Total supply. 249618382.270000 tokens at slot 485320253, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-solana.json, fetched 2026-12-24T07:46:44+00:00.",
+   "definition": "Total supply. 249645818.830000 tokens at slot 486117399, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-solana.json, fetched 2026-12-26T07:41:59+00:00.",
    "source_title": "Explorer page, Solana: BUIDL contract",
    "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-buidl-solana-2026-12-24",
+   "derivation": "latest observation o-buidl-solana-2026-12-26",
    "title": "BUIDL on Solana",
    "label": "On Solana",
    "history": [
@@ -4319,9 +4319,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-24",
-     "amount_usd": 249618382,
-     "as_of": "2026-12-24",
+     "available": "2026-12-26",
+     "amount_usd": 249645819,
+     "as_of": "2026-12-26",
      "amount_qualifier": "total supply",
      "source_title": "Explorer page, Solana: BUIDL contract",
      "grade": "onchain"
@@ -4490,18 +4490,18 @@
    "payee": "ethereum",
    "type": "settles",
    "status": "cash_moved",
-   "amount_usd": 28511869,
+   "amount_usd": 28524561,
    "amount_qualifier": "total supply (token count)",
-   "date": "2026-12-24",
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
+   "date": "2026-12-26",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
    "grade": "onchain",
-   "definition": "Total supply (token count). 28511868.88 tokens at block 26698834. A token count; the value per token was not read. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/jltxx-ethereum.json, fetched 2026-12-24T07:46:46+00:00.",
+   "definition": "Total supply (token count). 28524560.96 tokens at block 26713101. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/jltxx-ethereum.json, fetched 2026-12-26T07:42:00+00:00.",
    "source_title": "Explorer page, Ethereum: JLTXX contract",
    "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-jltxx-ethereum-2026-12-24",
+   "derivation": "latest observation o-jltxx-ethereum-2026-12-26",
    "title": "JLTXX on Ethereum",
    "label": "On Ethereum",
    "history": [
@@ -4514,9 +4514,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-24",
-     "amount_usd": 28511869,
-     "as_of": "2026-12-24",
+     "available": "2026-12-26",
+     "amount_usd": 28524561,
+     "as_of": "2026-12-26",
      "amount_qualifier": "total supply (token count)",
      "source_title": "Explorer page, Ethereum: JLTXX contract",
      "grade": "onchain"
@@ -4529,18 +4529,18 @@
    "payee": "solana",
    "type": "settles",
    "status": "cash_moved",
-   "amount_usd": 389122592,
+   "amount_usd": 389295811,
    "amount_qualifier": "total supply (token count)",
-   "date": "2026-12-24",
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
+   "date": "2026-12-26",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
    "grade": "onchain",
-   "definition": "Total supply (token count). 389122592.50 tokens at slot 485320257. A token count; the value per token was not read. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/jltxx-solana.json, fetched 2026-12-24T07:46:45+00:00.",
+   "definition": "Total supply (token count). 389295810.81 tokens at slot 486117403. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/jltxx-solana.json, fetched 2026-12-26T07:42:00+00:00.",
    "source_title": "Explorer page, Solana: JLTXX contract",
    "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-jltxx-solana-2026-12-24",
+   "derivation": "latest observation o-jltxx-solana-2026-12-26",
    "title": "JLTXX on Solana",
    "label": "On Solana",
    "history": [
@@ -4577,9 +4577,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-24",
-     "amount_usd": 389122592,
-     "as_of": "2026-12-24",
+     "available": "2026-12-26",
+     "amount_usd": 389295811,
+     "as_of": "2026-12-26",
      "amount_qualifier": "total supply (token count)",
      "source_title": "Explorer page, Solana: JLTXX contract",
      "grade": "onchain"
@@ -4633,16 +4633,16 @@
    "status": "cash_moved",
    "amount_usd": 6,
    "amount_qualifier": "total supply (token count)",
-   "date": "2026-12-24",
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
+   "date": "2026-12-26",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
    "grade": "onchain",
-   "definition": "Total supply (token count). 6.0000 tokens at slot 485320255. A token count; the value per token was not read. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/mony-solana.json, fetched 2026-12-24T07:46:45+00:00.",
+   "definition": "Total supply (token count). 6.0000 tokens at slot 486117402. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/mony-solana.json, fetched 2026-12-26T07:41:59+00:00.",
    "source_title": "Explorer page, Solana: MONY contract",
    "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-mony-solana-2026-12-24",
+   "derivation": "latest observation o-mony-solana-2026-12-26",
    "title": "MONY on Solana",
    "label": "On Solana",
    "history": [
@@ -4679,9 +4679,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-24",
+     "available": "2026-12-26",
      "amount_usd": 6,
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-26",
      "amount_qualifier": "total supply (token count)",
      "source_title": "Explorer page, Solana: MONY contract",
      "grade": "onchain"
@@ -5191,18 +5191,18 @@
    "payee": "xrpl",
    "type": "settles",
    "status": "cash_moved",
-   "amount_usd": 694091950,
+   "amount_usd": 692809314,
    "amount_qualifier": "total supply",
-   "date": "2026-12-24",
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
+   "date": "2026-12-26",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
    "grade": "onchain",
-   "definition": "Total supply. 694091949.7815378 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/rlusd-xrpl.json, fetched 2026-12-24T07:46:40+00:00.",
+   "definition": "Total supply. 692809313.5515242 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/rlusd-xrpl.json, fetched 2026-12-26T07:41:53+00:00.",
    "source_title": "XRPSCAN API, the XRP Ledger: RLUSD contract",
    "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-rlusd-xrpl-2026-12-24",
+   "derivation": "latest observation o-rlusd-xrpl-2026-12-26",
    "title": "RLUSD on XRP Ledger",
    "label": "On XRP Ledger",
    "history": [
@@ -5223,9 +5223,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-24",
-     "amount_usd": 694091950,
-     "as_of": "2026-12-24",
+     "available": "2026-12-26",
+     "amount_usd": 692809314,
+     "as_of": "2026-12-26",
      "amount_qualifier": "total supply",
      "source_title": "XRPSCAN API, the XRP Ledger: RLUSD contract",
      "grade": "onchain"
@@ -5894,16 +5894,16 @@
    "status": "cash_moved",
    "amount_usd": 91178109623,
    "amount_qualifier": "total supply",
-   "date": "2026-12-24",
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
+   "date": "2026-12-26",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
    "grade": "onchain",
-   "definition": "Total supply. 91178109622.661687 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/usdt-tron.json, fetched 2026-12-24T07:46:40+00:00.",
+   "definition": "Total supply. 91178109622.661687 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/usdt-tron.json, fetched 2026-12-26T07:41:53+00:00.",
    "source_title": "Tronscan API, Tron: USDT contract",
    "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
    "level": "entity",
    "derived": true,
-   "derivation": "latest observation o-usdt-tron-2026-12-24",
+   "derivation": "latest observation o-usdt-tron-2026-12-26",
    "title": "USDT on Tron",
    "label": "On Tron",
    "history": [
@@ -5916,9 +5916,9 @@
      "grade": "onchain"
     },
     {
-     "available": "2026-12-24",
+     "available": "2026-12-26",
      "amount_usd": 91178109623,
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-26",
      "amount_qualifier": "total supply",
      "source_title": "Tronscan API, Tron: USDT contract",
      "grade": "onchain"
@@ -7474,13 +7474,13 @@
    "source_title": "Explorer page, Aptos: BUIDL contract"
   },
   {
-   "id": "o-buidl-aptos-2026-12-24",
+   "id": "o-buidl-aptos-2026-12-26",
    "subject": "buidl",
    "metric": "supply_aptos",
    "chain": "aptos",
    "period_start": null,
-   "period_end": "2026-12-24",
-   "value_usd": 48708809,
+   "period_end": "2026-12-26",
+   "value_usd": 48714163,
    "basis": "total supply",
    "method": "Public RPC (fullnode.mainnet.aptoslabs.com), read by the collector",
    "derived": false,
@@ -7488,9 +7488,9 @@
    "grade": "onchain",
    "accn": "Public RPC (fullnode.mainnet.aptoslabs.com), read by the collector",
    "form": null,
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
-   "definition": "Total supply. 48708809.280000 tokens at ledger version 8634307271, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-aptos.json, fetched 2026-12-24T07:46:44+00:00.",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
+   "definition": "Total supply. 48714163.250000 tokens at ledger version 8659362942, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-aptos.json, fetched 2026-12-26T07:41:58+00:00.",
    "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
    "source_title": "Explorer page, Aptos: BUIDL contract"
   },
@@ -7516,13 +7516,13 @@
    "source_title": "Explorer page, Arbitrum: BUIDL contract"
   },
   {
-   "id": "o-buidl-arbitrum-2026-12-24",
+   "id": "o-buidl-arbitrum-2026-12-26",
    "subject": "buidl",
    "metric": "supply_arbitrum",
    "chain": "arbitrum",
    "period_start": null,
-   "period_end": "2026-12-24",
-   "value_usd": 12683424,
+   "period_end": "2026-12-26",
+   "value_usd": 12684714,
    "basis": "total supply",
    "method": "Public RPC (arb1.arbitrum.io), read by the collector",
    "derived": false,
@@ -7530,9 +7530,9 @@
    "grade": "onchain",
    "accn": "Public RPC (arb1.arbitrum.io), read by the collector",
    "form": null,
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
-   "definition": "Total supply. 12683424.390000 tokens at block 536220713, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-arbitrum.json, fetched 2026-12-24T07:46:41+00:00.",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
+   "definition": "Total supply. 12684714.310000 tokens at block 536810551, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-arbitrum.json, fetched 2026-12-26T07:41:55+00:00.",
    "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
    "source_title": "Explorer page, Arbitrum: BUIDL contract"
   },
@@ -7579,13 +7579,13 @@
    "source_title": "Explorer page, Avalanche C-Chain: BUIDL contract"
   },
   {
-   "id": "o-buidl-avalanche-2026-12-24",
+   "id": "o-buidl-avalanche-2026-12-26",
    "subject": "buidl",
    "metric": "supply_avalanche",
    "chain": "avalanche",
    "period_start": null,
-   "period_end": "2026-12-24",
-   "value_usd": 319679179,
+   "period_end": "2026-12-26",
+   "value_usd": 319714318,
    "basis": "total supply",
    "method": "Public RPC (api.avax.network), read by the collector",
    "derived": false,
@@ -7593,9 +7593,9 @@
    "grade": "onchain",
    "accn": "Public RPC (api.avax.network), read by the collector",
    "form": null,
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
-   "definition": "Total supply. 319679178.590000 tokens at block 103956549, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-avalanche.json, fetched 2026-12-24T07:46:43+00:00.",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
+   "definition": "Total supply. 319714318.050000 tokens at block 104122367, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-avalanche.json, fetched 2026-12-26T07:41:57+00:00.",
    "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F",
    "source_title": "Explorer page, Avalanche C-Chain: BUIDL contract"
   },
@@ -7621,13 +7621,13 @@
    "source_title": "Blockscout, Ethereum: BUIDL contract"
   },
   {
-   "id": "o-buidl-ethereum-2026-12-24",
+   "id": "o-buidl-ethereum-2026-12-26",
    "subject": "buidl",
    "metric": "supply_ethereum",
    "chain": "ethereum",
    "period_start": null,
-   "period_end": "2026-12-24",
-   "value_usd": 160649856,
+   "period_end": "2026-12-26",
+   "value_usd": 158979494,
    "basis": "total supply",
    "method": "Public RPC (ethereum-rpc.publicnode.com), read by the collector",
    "derived": false,
@@ -7635,9 +7635,9 @@
    "grade": "onchain",
    "accn": "Public RPC (ethereum-rpc.publicnode.com), read by the collector",
    "form": null,
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
-   "definition": "Total supply. 160649856.197549 tokens at block 26698834, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-ethereum-rpc.json, fetched 2026-12-24T07:46:41+00:00.",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
+   "definition": "Total supply. 158979493.617549 tokens at block 26713101, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-ethereum-rpc.json, fetched 2026-12-26T07:41:54+00:00.",
    "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc",
    "source_title": "Explorer page, Ethereum: BUIDL contract"
   },
@@ -7663,13 +7663,13 @@
    "source_title": "Explorer page, OP Mainnet: BUIDL contract"
   },
   {
-   "id": "o-buidl-optimism-2026-12-24",
+   "id": "o-buidl-optimism-2026-12-26",
    "subject": "buidl",
    "metric": "supply_optimism",
    "chain": "optimism",
    "period_start": null,
-   "period_end": "2026-12-24",
-   "value_usd": 26686921,
+   "period_end": "2026-12-26",
+   "value_usd": 26689635,
    "basis": "total supply",
    "method": "Public RPC (mainnet.optimism.io), read by the collector",
    "derived": false,
@@ -7677,9 +7677,9 @@
    "grade": "onchain",
    "accn": "Public RPC (mainnet.optimism.io), read by the collector",
    "form": null,
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
-   "definition": "Total supply. 26686921.190000 tokens at block 161249812, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-optimism.json, fetched 2026-12-24T07:46:42+00:00.",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
+   "definition": "Total supply. 26689635.200000 tokens at block 161336069, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-optimism.json, fetched 2026-12-26T07:41:55+00:00.",
    "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
    "source_title": "Explorer page, OP Mainnet: BUIDL contract"
   },
@@ -7747,13 +7747,13 @@
    "source_title": "Explorer page, Polygon PoS: BUIDL contract"
   },
   {
-   "id": "o-buidl-polygon-2026-12-24",
+   "id": "o-buidl-polygon-2026-12-26",
    "subject": "buidl",
    "metric": "supply_polygon",
    "chain": "polygon",
    "period_start": null,
-   "period_end": "2026-12-24",
-   "value_usd": 12838560,
+   "period_end": "2026-12-26",
+   "value_usd": 12839971,
    "basis": "total supply",
    "method": "Public RPC (polygon-bor-rpc.publicnode.com), read by the collector",
    "derived": false,
@@ -7761,9 +7761,9 @@
    "grade": "onchain",
    "accn": "Public RPC (polygon-bor-rpc.publicnode.com), read by the collector",
    "form": null,
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
-   "definition": "Total supply. 12838560.120000 tokens at block 99595249, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-polygon.json, fetched 2026-12-24T07:46:43+00:00.",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
+   "definition": "Total supply. 12839971.340000 tokens at block 99710256, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-polygon.json, fetched 2026-12-26T07:41:56+00:00.",
    "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99",
    "source_title": "Explorer page, Polygon PoS: BUIDL contract"
   },
@@ -7810,13 +7810,13 @@
    "source_title": "Explorer page, Solana: BUIDL contract"
   },
   {
-   "id": "o-buidl-solana-2026-12-24",
+   "id": "o-buidl-solana-2026-12-26",
    "subject": "buidl",
    "metric": "supply_solana",
    "chain": "solana",
    "period_start": null,
-   "period_end": "2026-12-24",
-   "value_usd": 249618382,
+   "period_end": "2026-12-26",
+   "value_usd": 249645819,
    "basis": "total supply",
    "method": "Public RPC (api.mainnet-beta.solana.com), read by the collector",
    "derived": false,
@@ -7824,9 +7824,9 @@
    "grade": "onchain",
    "accn": "Public RPC (api.mainnet-beta.solana.com), read by the collector",
    "form": null,
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
-   "definition": "Total supply. 249618382.270000 tokens at slot 485320253, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-solana.json, fetched 2026-12-24T07:46:44+00:00.",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
+   "definition": "Total supply. 249645818.830000 tokens at slot 486117399, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-solana.json, fetched 2026-12-26T07:41:59+00:00.",
    "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
    "source_title": "Explorer page, Solana: BUIDL contract"
   },
@@ -8020,13 +8020,13 @@
    "source_title": "Explorer page, Ethereum: JLTXX contract"
   },
   {
-   "id": "o-jltxx-ethereum-2026-12-24",
+   "id": "o-jltxx-ethereum-2026-12-26",
    "subject": "jltxx",
    "metric": "supply_ethereum",
    "chain": "ethereum",
    "period_start": null,
-   "period_end": "2026-12-24",
-   "value_usd": 28511869,
+   "period_end": "2026-12-26",
+   "value_usd": 28524561,
    "basis": "total supply (token count)",
    "method": "Public RPC (ethereum-rpc.publicnode.com), read by the collector",
    "derived": false,
@@ -8034,9 +8034,9 @@
    "grade": "onchain",
    "accn": "Public RPC (ethereum-rpc.publicnode.com), read by the collector",
    "form": null,
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
-   "definition": "Total supply (token count). 28511868.88 tokens at block 26698834. A token count; the value per token was not read. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/jltxx-ethereum.json, fetched 2026-12-24T07:46:46+00:00.",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
+   "definition": "Total supply (token count). 28524560.96 tokens at block 26713101. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/jltxx-ethereum.json, fetched 2026-12-26T07:42:00+00:00.",
    "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8",
    "source_title": "Explorer page, Ethereum: JLTXX contract"
   },
@@ -8104,13 +8104,13 @@
    "source_title": "Explorer page, Solana: JLTXX contract"
   },
   {
-   "id": "o-jltxx-solana-2026-12-24",
+   "id": "o-jltxx-solana-2026-12-26",
    "subject": "jltxx",
    "metric": "supply_solana",
    "chain": "solana",
    "period_start": null,
-   "period_end": "2026-12-24",
-   "value_usd": 389122592,
+   "period_end": "2026-12-26",
+   "value_usd": 389295811,
    "basis": "total supply (token count)",
    "method": "Public RPC (api.mainnet-beta.solana.com), read by the collector",
    "derived": false,
@@ -8118,9 +8118,9 @@
    "grade": "onchain",
    "accn": "Public RPC (api.mainnet-beta.solana.com), read by the collector",
    "form": null,
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
-   "definition": "Total supply (token count). 389122592.50 tokens at slot 485320257. A token count; the value per token was not read. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/jltxx-solana.json, fetched 2026-12-24T07:46:45+00:00.",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
+   "definition": "Total supply (token count). 389295810.81 tokens at slot 486117403. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/jltxx-solana.json, fetched 2026-12-26T07:42:00+00:00.",
    "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
    "source_title": "Explorer page, Solana: JLTXX contract"
   },
@@ -8230,12 +8230,12 @@
    "source_title": "Explorer page, Solana: MONY contract"
   },
   {
-   "id": "o-mony-solana-2026-12-24",
+   "id": "o-mony-solana-2026-12-26",
    "subject": "mony",
    "metric": "supply_solana",
    "chain": "solana",
    "period_start": null,
-   "period_end": "2026-12-24",
+   "period_end": "2026-12-26",
    "value_usd": 6,
    "basis": "total supply (token count)",
    "method": "Public RPC (api.mainnet-beta.solana.com), read by the collector",
@@ -8244,9 +8244,9 @@
    "grade": "onchain",
    "accn": "Public RPC (api.mainnet-beta.solana.com), read by the collector",
    "form": null,
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
-   "definition": "Total supply (token count). 6.0000 tokens at slot 485320255. A token count; the value per token was not read. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/mony-solana.json, fetched 2026-12-24T07:46:45+00:00.",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
+   "definition": "Total supply (token count). 6.0000 tokens at slot 486117402. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/mony-solana.json, fetched 2026-12-26T07:41:59+00:00.",
    "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
    "source_title": "Explorer page, Solana: MONY contract"
   },
@@ -8776,13 +8776,13 @@
    "source_title": "XRPSCAN API, the XRP Ledger: RLUSD contract"
   },
   {
-   "id": "o-rlusd-xrpl-2026-12-24",
+   "id": "o-rlusd-xrpl-2026-12-26",
    "subject": "rlusd",
    "metric": "supply_xrpl",
    "chain": "xrpl",
    "period_start": null,
-   "period_end": "2026-12-24",
-   "value_usd": 694091950,
+   "period_end": "2026-12-26",
+   "value_usd": 692809314,
    "basis": "total supply",
    "method": "XRPSCAN API",
    "derived": false,
@@ -8790,9 +8790,9 @@
    "grade": "onchain",
    "accn": "XRPSCAN API",
    "form": null,
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
-   "definition": "Total supply. 694091949.7815378 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/rlusd-xrpl.json, fetched 2026-12-24T07:46:40+00:00.",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
+   "definition": "Total supply. 692809313.5515242 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/rlusd-xrpl.json, fetched 2026-12-26T07:41:53+00:00.",
    "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations",
    "source_title": "XRPSCAN API, the XRP Ledger: RLUSD contract"
   },
@@ -9595,12 +9595,12 @@
    "source_title": "Tronscan API, Tron: USDT contract"
   },
   {
-   "id": "o-usdt-tron-2026-12-24",
+   "id": "o-usdt-tron-2026-12-26",
    "subject": "usdt",
    "metric": "supply_tron",
    "chain": "tron",
    "period_start": null,
-   "period_end": "2026-12-24",
+   "period_end": "2026-12-26",
    "value_usd": 91178109623,
    "basis": "total supply",
    "method": "Tronscan API",
@@ -9609,9 +9609,9 @@
    "grade": "onchain",
    "accn": "Tronscan API",
    "form": null,
-   "available": "2026-12-24",
-   "as_of": "2026-12-24",
-   "definition": "Total supply. 91178109622.661687 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/usdt-tron.json, fetched 2026-12-24T07:46:40+00:00.",
+   "available": "2026-12-26",
+   "as_of": "2026-12-26",
+   "definition": "Total supply. 91178109622.661687 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/usdt-tron.json, fetched 2026-12-26T07:41:53+00:00.",
    "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
    "source_title": "Tronscan API, Tron: USDT contract"
   },
@@ -12815,181 +12815,181 @@
    "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz"
   },
   {
-   "id": "e-o-buidl-aptos-2026-12-24",
-   "date": "2026-12-24",
+   "id": "e-o-buidl-aptos-2026-12-26",
+   "date": "2026-12-26",
    "entities": [
     "buidl"
    ],
    "flow": null,
-   "observation": "o-buidl-aptos-2026-12-24",
+   "observation": "o-buidl-aptos-2026-12-26",
    "level": "entity",
-   "title": "BUIDL on Aptos: $48.7M total supply at 2026-12-24 (-18% vs prior reading)",
-   "detail": "Total supply. 48708809.280000 tokens at ledger version 8634307271, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-aptos.json, fetched 2026-12-24T07:46:44+00:00.",
+   "title": "BUIDL on Aptos: $48.7M total supply at 2026-12-26 (-18% vs prior reading)",
+   "detail": "Total supply. 48714163.250000 tokens at ledger version 8659362942, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-aptos.json, fetched 2026-12-26T07:41:58+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Aptos: BUIDL contract",
    "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet"
   },
   {
-   "id": "e-o-buidl-arbitrum-2026-12-24",
-   "date": "2026-12-24",
+   "id": "e-o-buidl-arbitrum-2026-12-26",
+   "date": "2026-12-26",
    "entities": [
     "buidl"
    ],
    "flow": null,
-   "observation": "o-buidl-arbitrum-2026-12-24",
+   "observation": "o-buidl-arbitrum-2026-12-26",
    "level": "entity",
-   "title": "BUIDL on Arbitrum One: $12.7M total supply at 2026-12-24 (+0% vs prior reading)",
-   "detail": "Total supply. 12683424.390000 tokens at block 536220713, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-arbitrum.json, fetched 2026-12-24T07:46:41+00:00.",
+   "title": "BUIDL on Arbitrum One: $12.7M total supply at 2026-12-26 (+0% vs prior reading)",
+   "detail": "Total supply. 12684714.310000 tokens at block 536810551, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-arbitrum.json, fetched 2026-12-26T07:41:55+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Arbitrum: BUIDL contract",
    "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872"
   },
   {
-   "id": "e-o-buidl-avalanche-2026-12-24",
-   "date": "2026-12-24",
+   "id": "e-o-buidl-avalanche-2026-12-26",
+   "date": "2026-12-26",
    "entities": [
     "buidl"
    ],
    "flow": null,
-   "observation": "o-buidl-avalanche-2026-12-24",
+   "observation": "o-buidl-avalanche-2026-12-26",
    "level": "entity",
-   "title": "BUIDL on Avalanche: $319.7M total supply at 2026-12-24 (-10% vs prior reading)",
-   "detail": "Total supply. 319679178.590000 tokens at block 103956549, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-avalanche.json, fetched 2026-12-24T07:46:43+00:00.",
+   "title": "BUIDL on Avalanche: $319.7M total supply at 2026-12-26 (-10% vs prior reading)",
+   "detail": "Total supply. 319714318.050000 tokens at block 104122367, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-avalanche.json, fetched 2026-12-26T07:41:57+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Avalanche C-Chain: BUIDL contract",
    "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F"
   },
   {
-   "id": "e-o-buidl-ethereum-2026-12-24",
-   "date": "2026-12-24",
+   "id": "e-o-buidl-ethereum-2026-12-26",
+   "date": "2026-12-26",
    "entities": [
     "buidl"
    ],
    "flow": null,
-   "observation": "o-buidl-ethereum-2026-12-24",
+   "observation": "o-buidl-ethereum-2026-12-26",
    "level": "entity",
-   "title": "BUIDL on Ethereum: $160.6M total supply at 2026-12-24 (-4% vs prior reading)",
-   "detail": "Total supply. 160649856.197549 tokens at block 26698834, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-ethereum-rpc.json, fetched 2026-12-24T07:46:41+00:00.",
+   "title": "BUIDL on Ethereum: $159.0M total supply at 2026-12-26 (-5% vs prior reading)",
+   "detail": "Total supply. 158979493.617549 tokens at block 26713101, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-ethereum-rpc.json, fetched 2026-12-26T07:41:54+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Ethereum: BUIDL contract",
    "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc"
   },
   {
-   "id": "e-o-buidl-optimism-2026-12-24",
-   "date": "2026-12-24",
+   "id": "e-o-buidl-optimism-2026-12-26",
+   "date": "2026-12-26",
    "entities": [
     "buidl"
    ],
    "flow": null,
-   "observation": "o-buidl-optimism-2026-12-24",
+   "observation": "o-buidl-optimism-2026-12-26",
    "level": "entity",
-   "title": "BUIDL on OP Mainnet: $26.7M total supply at 2026-12-24 (+0% vs prior reading)",
-   "detail": "Total supply. 26686921.190000 tokens at block 161249812, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-optimism.json, fetched 2026-12-24T07:46:42+00:00.",
+   "title": "BUIDL on OP Mainnet: $26.7M total supply at 2026-12-26 (+0% vs prior reading)",
+   "detail": "Total supply. 26689635.200000 tokens at block 161336069, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-optimism.json, fetched 2026-12-26T07:41:55+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, OP Mainnet: BUIDL contract",
    "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5"
   },
   {
-   "id": "e-o-buidl-polygon-2026-12-24",
-   "date": "2026-12-24",
+   "id": "e-o-buidl-polygon-2026-12-26",
+   "date": "2026-12-26",
    "entities": [
     "buidl"
    ],
    "flow": null,
-   "observation": "o-buidl-polygon-2026-12-24",
+   "observation": "o-buidl-polygon-2026-12-26",
    "level": "entity",
-   "title": "BUIDL on Polygon PoS: $12.8M total supply at 2026-12-24 (+44% vs prior reading)",
-   "detail": "Total supply. 12838560.120000 tokens at block 99595249, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-polygon.json, fetched 2026-12-24T07:46:43+00:00.",
+   "title": "BUIDL on Polygon PoS: $12.8M total supply at 2026-12-26 (+44% vs prior reading)",
+   "detail": "Total supply. 12839971.340000 tokens at block 99710256, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-polygon.json, fetched 2026-12-26T07:41:56+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Polygon PoS: BUIDL contract",
    "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99"
   },
   {
-   "id": "e-o-buidl-solana-2026-12-24",
-   "date": "2026-12-24",
+   "id": "e-o-buidl-solana-2026-12-26",
+   "date": "2026-12-26",
    "entities": [
     "buidl"
    ],
    "flow": null,
-   "observation": "o-buidl-solana-2026-12-24",
+   "observation": "o-buidl-solana-2026-12-26",
    "level": "entity",
-   "title": "BUIDL on Solana: $249.6M total supply at 2026-12-24 (-32% vs prior reading)",
-   "detail": "Total supply. 249618382.270000 tokens at slot 485320253, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/buidl-solana.json, fetched 2026-12-24T07:46:44+00:00.",
+   "title": "BUIDL on Solana: $249.6M total supply at 2026-12-26 (-32% vs prior reading)",
+   "detail": "Total supply. 249645818.830000 tokens at slot 486117399, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/buidl-solana.json, fetched 2026-12-26T07:41:59+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Solana: BUIDL contract",
    "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr"
   },
   {
-   "id": "e-o-jltxx-ethereum-2026-12-24",
-   "date": "2026-12-24",
+   "id": "e-o-jltxx-ethereum-2026-12-26",
+   "date": "2026-12-26",
    "entities": [
     "jltxx"
    ],
    "flow": null,
-   "observation": "o-jltxx-ethereum-2026-12-24",
+   "observation": "o-jltxx-ethereum-2026-12-26",
    "level": "entity",
-   "title": "JLTXX on Ethereum: $28.5M total supply (token count) at 2026-12-24 (-3% vs prior reading)",
-   "detail": "Total supply (token count). 28511868.88 tokens at block 26698834. A token count; the value per token was not read. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/jltxx-ethereum.json, fetched 2026-12-24T07:46:46+00:00.",
+   "title": "JLTXX on Ethereum: $28.5M total supply (token count) at 2026-12-26 (-3% vs prior reading)",
+   "detail": "Total supply (token count). 28524560.96 tokens at block 26713101. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/jltxx-ethereum.json, fetched 2026-12-26T07:42:00+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Ethereum: JLTXX contract",
    "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8"
   },
   {
-   "id": "e-o-jltxx-solana-2026-12-24",
-   "date": "2026-12-24",
+   "id": "e-o-jltxx-solana-2026-12-26",
+   "date": "2026-12-26",
    "entities": [
     "jltxx"
    ],
    "flow": null,
-   "observation": "o-jltxx-solana-2026-12-24",
+   "observation": "o-jltxx-solana-2026-12-26",
    "level": "entity",
-   "title": "JLTXX on Solana: $389.1M total supply (token count) at 2026-12-24 (-33% vs prior reading)",
-   "detail": "Total supply (token count). 389122592.50 tokens at slot 485320257. A token count; the value per token was not read. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/jltxx-solana.json, fetched 2026-12-24T07:46:45+00:00.",
+   "title": "JLTXX on Solana: $389.3M total supply (token count) at 2026-12-26 (-33% vs prior reading)",
+   "detail": "Total supply (token count). 389295810.81 tokens at slot 486117403. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/jltxx-solana.json, fetched 2026-12-26T07:42:00+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Solana: JLTXX contract",
    "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz"
   },
   {
-   "id": "e-o-mony-solana-2026-12-24",
-   "date": "2026-12-24",
+   "id": "e-o-mony-solana-2026-12-26",
+   "date": "2026-12-26",
    "entities": [
     "mony"
    ],
    "flow": null,
-   "observation": "o-mony-solana-2026-12-24",
+   "observation": "o-mony-solana-2026-12-26",
    "level": "entity",
-   "title": "MONY on Solana: $0.0M total supply (token count) at 2026-12-24 (+0% vs prior reading)",
-   "detail": "Total supply (token count). 6.0000 tokens at slot 485320255. A token count; the value per token was not read. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/mony-solana.json, fetched 2026-12-24T07:46:45+00:00.",
+   "title": "MONY on Solana: $0.0M total supply (token count) at 2026-12-26 (+0% vs prior reading)",
+   "detail": "Total supply (token count). 6.0000 tokens at slot 486117402. A token count; the value per token was not read. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/mony-solana.json, fetched 2026-12-26T07:41:59+00:00.",
    "grade": "onchain",
    "source_title": "Explorer page, Solana: MONY contract",
    "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY"
   },
   {
-   "id": "e-o-rlusd-xrpl-2026-12-24",
-   "date": "2026-12-24",
+   "id": "e-o-rlusd-xrpl-2026-12-26",
+   "date": "2026-12-26",
    "entities": [
     "rlusd"
    ],
    "flow": null,
-   "observation": "o-rlusd-xrpl-2026-12-24",
+   "observation": "o-rlusd-xrpl-2026-12-26",
    "level": "entity",
-   "title": "RLUSD on XRP Ledger: $694.1M total supply at 2026-12-24 (+17% vs prior reading)",
-   "detail": "Total supply. 694091949.7815378 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/rlusd-xrpl.json, fetched 2026-12-24T07:46:40+00:00.",
+   "title": "RLUSD on XRP Ledger: $692.8M total supply at 2026-12-26 (+16% vs prior reading)",
+   "detail": "Total supply. 692809313.5515242 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/rlusd-xrpl.json, fetched 2026-12-26T07:41:53+00:00.",
    "grade": "onchain",
    "source_title": "XRPSCAN API, the XRP Ledger: RLUSD contract",
    "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations"
   },
   {
-   "id": "e-o-usdt-tron-2026-12-24",
-   "date": "2026-12-24",
+   "id": "e-o-usdt-tron-2026-12-26",
+   "date": "2026-12-26",
    "entities": [
     "usdt"
    ],
    "flow": null,
-   "observation": "o-usdt-tron-2026-12-24",
+   "observation": "o-usdt-tron-2026-12-26",
    "level": "entity",
-   "title": "USDT on Tron: $91.18B total supply at 2026-12-24 (-3% vs prior reading)",
-   "detail": "Total supply. 91178109622.661687 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit cd39fde), snapshots/2026-12-24/usdt-tron.json, fetched 2026-12-24T07:46:40+00:00.",
+   "title": "USDT on Tron: $91.18B total supply at 2026-12-26 (-3% vs prior reading)",
+   "detail": "Total supply. 91178109622.661687 tokens at the explorer's current figure, valued at $1 a token. Raw response kept in the collect branch (commit 3fd44ca), snapshots/2026-12-26/usdt-tron.json, fetched 2026-12-26T07:41:53+00:00.",
    "grade": "onchain",
    "source_title": "Tronscan API, Tron: USDT contract",
    "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1"
@@ -13857,8 +13857,8 @@
  ],
  "runs": [
   {
-   "id": "run-2026-12-24",
-   "as_of": "2026-12-24",
+   "id": "run-2026-12-26",
+   "as_of": "2026-12-26",
    "rows": 611
   }
  ],
@@ -14080,7 +14080,7 @@
   },
   {
    "topic": "Collector days missing or partial",
-   "note": "The collector took no snapshot on 3 Dec 2026. On 20, 21, 22, 23 and 24 Dec 2026 its Ethereum explorer reads failed for USDT, USDC, PYUSD, MONY, RLUSD, USDe, USDS, BUIDL and USTB, and the daily run could not open the same explorer pages on 21, 22 or 23 Dec. The latest chain reading is 19 Dec 2026 for the first seven; BUIDL on Ethereum is also read through a public RPC and is current to 23 Dec; USTB is valued by hand and was not updated (see the issuer pages gap). The other chains were read on 23 Dec. Readings within a month replace each other unless the value moves 10% or more, so history between month-ends is not kept."
+   "note": "The collector took no snapshot on 3 Dec 2026. On 20, 21, 22, 23, 24, 25 and 26 Dec 2026 its Ethereum explorer reads failed for USDT, USDC, PYUSD, MONY, RLUSD, USDe, USDS, BUIDL and USTB, and the daily run could not open the same explorer pages on 21, 22, 23 or 26 Dec. The latest chain reading is 19 Dec 2026 for the first seven; BUIDL on Ethereum is also read through a public RPC and is current to 26 Dec; USTB is valued by hand and was not updated (see the issuer pages gap). The other chains were read on 26 Dec. Readings within a month replace each other unless the value moves 10% or more, so history between month-ends is not kept."
   },
   {
    "topic": "FYOXX's reserve split by class",
@@ -14130,6 +14130,10 @@
   {
    "topic": "Items from 17-23 Dec 2026 not opened",
    "note": "These primary pages could not be opened in the 24 Dec run, so there are no rows: Circle's blog on UK regulators allowing USDC and EURC for Digital Securities Sandbox settlement; tZERO's release on distributing Franklin Templeton's BENJI; Figure's release on AAA-rated bonds issued on-chain in its FIGRE Trust 2026-HE13 securitization; Bridge's own blog post on its final approval (Stripe's newsroom copy is used instead); and Circle's 8-K for the Variational commitment (the Business Wire release is used instead). Also seen in press only and not followed up: Broadridge tokenizing its shares, Qivalis beginning EURqi issuance, a Cboe\u2013Ondo memorandum, and Kakao Pay working with Coinbase on a won stablecoin."
+  },
+  {
+   "topic": "26 Dec 2026 run: no page could be opened",
+   "note": "Every page the unattended run of 26 Dec 2026 asked to read was refused while waiting for an approval nobody was there to give: the Ethereum explorer pages, the issuer transparency pages and the news search leads. No new flow or event was added and no issuer page, attestation or filing was read; only the collector's own readings changed."
   }
  ],
  "pending_close": [
@@ -15484,8 +15488,8 @@
   }
  ],
  "headline": {
-  "money": 268335635108,
-  "assets_gross": 13606328587,
+  "money": 268334352472,
+  "assets_gross": 13604731570,
   "assets_stated": 5021935750,
   "netting": 729617241,
   "stated_not_counted": {
@@ -15517,9 +15521,9 @@
     "counted": true
    },
    "buidl": {
-    "amount": 830865131,
+    "amount": 829268114,
     "grade": "onchain",
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-26",
     "row": null,
     "partial": true,
     "chains": [
@@ -15564,7 +15568,7 @@
    "mony": {
     "amount": 53489545,
     "grade": "onchain",
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-26",
     "row": null,
     "partial": true,
     "chains": [
@@ -15611,9 +15615,9 @@
     "counted": true
    },
    "rlusd": {
-    "amount": 3007197152,
+    "amount": 3005914516,
     "grade": "onchain",
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-26",
     "row": null,
     "partial": true,
     "chains": [
@@ -15769,28 +15773,28 @@
    "h-usdgo-buidl",
    "h-ousg-buidl"
   ],
-  "assets": 12876711346,
+  "assets": 12875114329,
   "as_of_range": [
    "2026-07-29",
-   "2026-12-24"
+   "2026-12-26"
   ]
  },
  "verification": {
-  "verified_at": "2026-12-24",
+  "verified_at": "2026-12-26",
   "method": "Each of the 30 cited sources was fetched with WebFetch on 14 Nov 2026 (long filings and Federal Register documents in several offset windows) and every number, date, name and definition sentence in the 104 rows was compared with what the source prints; the five explorer supplies and the two Ondo pages were compared with the live values, which matched the rows to the unit. Where a row states a fact that is not in its own cited source it is a finding even if another source on this ledger supports it, unless the row itself names that other source and I verified it there. Not checked: the full text of the Federal Reserve and FDIC proposals beyond their headers, the on-chain data behind any attestation, and the Business Wire release date, which appears only in the URL id (20260805) and not in the fetched text. Second pass, 14 Nov 2026 (60 new rows: reserve components, legal wrappers and five new players): Each of the 15 cited sources was fetched with WebFetch and every figure, name, date and held-at statement in the 60 rows was compared with the text as printed; PDF tables were re-added to their printed totals, and reports were fetched a second time to search for named custodians, banks and fund managers. Live sources matched the rows exactly on the day (Blockscout total_supply 533063044200 at 4 decimals = 53,306,304.42 MONY; Ondo OUSG as of 13 Nov 2026 and USDY as of 11 Nov 2026). Limits: PDFs were read as extracted text through a summarising fetcher, not as page images; the Business Wire copy of the ICE/OKX release carries its date only in the URL (20260305), which ICE's own copy on ir.theice.com confirms as 'Mar 05, 2026'; the BDO report covers one pooled reserve for all fiat-denominated Tether tokens with no per-token split, so the USDT rows are that pool; and status labels inside claims could be checked only against what the release says. Third pass, 14 Nov 2026 (14 rows from two SEC Form N-MFP3 filings): Fetched both cited N-MFP3 XML documents from sec.gov with WebFetch (the Franklin document in two parts, characters 0-100000 and 100000-167751, through its closing tag; the WisdomTree document whole) and compared every number, date and name in each row with the printed element values, then re-summed the four components of each fund. Filing dates and the presence of later N-MFP3 filings were checked against the two data.sec.gov submissions indexes. Values were read out by the fetch tool's extraction model over two differently worded passes per document, not from a raw byte copy. Fourth pass, 14 Nov 2026 (52 rows: RLUSD, USDe, USDS, PAXG, XAUT, USYC, JLTXX, USTB, SWEEP, DTCC, Mastercard and the FCA): Each of the 19 cited sources was fetched with WebFetch (plus the J.P. Morgan AM CUSIP snapshot cited inside h-usdgo-jltxx and the EDGAR filing index), and every figure, date, name and definition sentence in the 52 rows was compared with the text as printed; the 1,068,017-character N-CSRS was read in eleven 100,000-character windows plus targeted passes on the OnChain fund's statements and notes. Gold values (ounces x US$4,157.41) and the USTB value (on-chain shares x $676,987,663 / 60,015,423.56 = $11.2802280) were recomputed and match to the dollar, and live sources read on 14 Nov 2026 matched exactly (Blockscout XAUT 827,417.63, RLUSD 2,019,899,967.19, USDe 4,909,359,615.97, USDS 5,318,034,118.92, USTB 39,660,945.507784; XRPScan RLUSD 762,824,103.291486; Ripple $2,689.9M and $2,826.5M as of 11/12/2026; Circle $312,976,695.16; Superstate $676,987,663). Limits: text was read through a summarising fetcher, not page images; the Business Wire page prints no date (URL 20251210, matched by a MarketScreener/S&P Capital IQ copy dated 12/10/2025); Circle lists 'BNB', read as BNB Smart Chain; o-ustb-ethereum matches only with the unrounded NAV (at exactly $11.2802 it would be $447,383,398); two 'missing' findings name rows that do not exist and are not counted in rows_with_findings. Passes 5 to 9 (14 Nov 2026) checked batch three, tokenized equities, plus four rows left unchecked after pass 4: 33 rows, then the 14 rows changed after pass 5, the 4 changed after pass 6 and the Nasdaq order row after passes 7 and 8, each by a fresh agent that had not seen the work, against the cited page or its mirror of the company's own release. Two pass-5 findings (Ondo and bStocks amounts shown as None) came from the check file leaving out amounts; the pages state the counted figures. Passes 10 and 11 rechecked the Ondo Stocks and bStocks readings with their amounts included; one clause in the Ondo note that rested on another page was moved to a gap note. Passes 19 and 20 (20 Dec 2026) checked the rows added since 14 Nov by fresh agents: 26 rows from 11 SEC fund filings (Form N-MFP3 net assets, net-asset metrics and reserve components for BENJI, WTGXX, JLTXX and FYOXX; WebFetch summaries cross-checked by arithmetic), 7 regulatory rows (OCC decision PDFs were read as text extracted from the fetched bytes), and 47 on-chain readings, which were recomputed from the collector's saved raw explorer or RPC responses because explorer hosts cannot be reached from the checking environment. The two Robinhood stock-token readings were recomputed from the saved price tail only; the Cboe response bodies are not kept in the snapshot. Eight readings and one flow had findings (clauses from other documents, and a settlement tie the prospectus does not support); they were cut or removed, and the eight readings were confirmed again in pass 20. Not checked: the text past the first 100,000 characters of the long Federal Register and SEC pages that the checkers read in part.",
-  "rows_checked": 564,
+  "rows_checked": 582,
   "counts": {
    "flows": 70,
    "observations": 55,
    "metrics": 17,
    "events": 12,
    "confirmed": 427,
-   "rows_with_findings": 101,
-   "findings": 128,
+   "rows_with_findings": 113,
+   "findings": 146,
    "backing": 52,
    "wrappers": 17,
    "chains_listed": 7,
-   "passes": 27
+   "passes": 28
   },
   "confirmed": [
    "b-benji-1",
@@ -17204,6 +17208,150 @@
     "run": "run-2026-12-24",
     "source_url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
     "note": "Legal form 'equity' is not stated on the page. It says only \"a $100 million investment in Variational Research's Series B\" and never uses the word equity. Everything else matches the release: \"Circle is committing $300 million to the partnership\"; \"the companies will build an institutional trading platform together\"; \"Omni will become Arc's flagship retail trading venue\"; \"New accounts will begin settling trades on Arc in the coming weeks\"; \"subject to customary closing conditions\". The amount $100M and its qualifier inside the $300M are right. The page prints no date, so the date comes from the URL id 20261222, as the row says. 'Announced' grade: Business Wire carries the companies' own release text (datelined George Town, Cayman Islands; press contacts for Variational and Circle)."
+   },
+   {
+    "row": "o-usdt-tron-2026-12-26",
+    "severity": "unreadable",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
+    "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Checked: raw snapshot at origin/collect 3fd44ca snapshots/2026-12-26/usdt-tron.json shows contract TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t, total_supply_with_decimals 91178109622661687, decimals 6 = 91,178,109,622.661687, matching the row; fetched_at matches. Registry address_source is the ledger's own page (buildoutledger.com/tokenization/), not an issuer page; it was refused by WebFetch too. Note: the source is the Tronscan API endpoint, not an explorer page."
+   },
+   {
+    "row": "o-rlusd-xrpl-2026-12-26",
+    "severity": "unreadable",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations",
+    "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Checked: raw snapshot 3fd44ca snapshots/2026-12-26/rlusd-xrpl.json shows obligations currency 524C5553440... (RLUSD) value 692809313.5515242 for issuer rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De, matching the row. Registry address_source is the ledger's own page (buildoutledger.com/tokenization/), not an issuer page; it was refused by WebFetch too. Note: the source is the XRPSCAN API endpoint, not an explorer page."
+   },
+   {
+    "row": "o-buidl-ethereum-2026-12-26",
+    "severity": "unreadable",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc",
+    "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/buidl-ethereum-rpc: eth_call totalSupply 0x90974c3e5f8d at block 0x1979c0d (26713101), decimals 6 = 158,979,493.617549; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302304035 (BlackRock BUIDL share classes, 13 Nov 2024)) was also refused by WebFetch (tried once), so the address could not be checked against it."
+   },
+   {
+    "row": "o-buidl-arbitrum-2026-12-26",
+    "severity": "unreadable",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
+    "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/buidl-arbitrum: eth_call totalSupply 0xb8963e3f970 at block 0x1fff1437 (536810551), decimals 6 = 12,684,714.31; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302304035) was also refused by WebFetch (tried once), so the address could not be checked against it."
+   },
+   {
+    "row": "o-buidl-optimism-2026-12-26",
+    "severity": "unreadable",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
+    "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/buidl-optimism: eth_call totalSupply 0x18462a39ac00 at block 0x99dcb05 (161336069), decimals 6 = 26,689,635.2; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302304035) was also refused by WebFetch (tried once), so the address could not be checked against it."
+   },
+   {
+    "row": "o-buidl-polygon-2026-12-26",
+    "severity": "unreadable",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99",
+    "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/buidl-polygon: eth_call totalSupply 0xbad89ee3ee0 at block 0x5f17530 (99710256), decimals 6 = 12,839,971.34; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302304035) was also refused by WebFetch (tried once), so the address could not be checked against it."
+   },
+   {
+    "row": "o-buidl-avalanche-2026-12-26",
+    "severity": "unreadable",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F",
+    "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/buidl-avalanche: eth_call totalSupply 0x122c74a5b62d0 at block 0x634c7ff (104122367), decimals 6 = 319,714,318.05; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302304035) was also refused by WebFetch (tried once), so the address could not be checked against it."
+   },
+   {
+    "row": "o-buidl-aptos-2026-12-26",
+    "severity": "unreadable",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+    "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/buidl-aptos: fungible_asset::supply 48714163250000, decimals 6 = 48,714,163.25 (metadata object 0x50038be5...); ledger version 8659362942 is in the collector's parsed field; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302304035) was also refused by WebFetch (tried once), so the address could not be checked against it."
+   },
+   {
+    "row": "o-buidl-aptos-2026-12-22",
+    "severity": "unreadable",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+    "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-22/buidl-aptos (commit ba89918): fungible_asset::supply 59696971000000, decimals 6 = 59,696,971.00; ledger version 8607058179 is in the collector's parsed field; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302304035) was also refused by WebFetch (tried once), so the address could not be checked against it. Historical reading: even if the page opened, a current explorer figure would not test this dated value; JLTXX supply moved 678.96M -> 579.03M -> 389.30M over 22-26 Dec."
+   },
+   {
+    "row": "o-buidl-solana-2026-12-26",
+    "severity": "unreadable",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+    "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/buidl-solana: getTokenSupply amount 249645818830000, decimals 6, slot 486117399 = 249,645,818.83; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302410160 (BUIDL on Solana, 25 Mar 2025)) was also refused by WebFetch (tried once), so the address could not be checked against it."
+   },
+   {
+    "row": "o-mony-solana-2026-12-26",
+    "severity": "finding",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
+    "note": "Also a finding independent of the page: amount_usd is 6, but the row's own definition says it is a token count and 'the value per token was not read', so the USD figure is unsupported. WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/mony-solana: getTokenSupply amount 60000, decimals 4, slot 486117402 = 6.0000; matches the row. The issuer page named in registry address_source (am.jpmorgan.com Solana release, 22 Oct 2026) was also refused by WebFetch (tried once), so the address could not be checked against it."
+   },
+   {
+    "row": "o-jltxx-solana-2026-12-26",
+    "severity": "finding",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+    "note": "Also a finding independent of the page: amount_usd is 389295811, but the row's own definition says it is a token count and 'the value per token was not read', so the USD figure is unsupported. WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/jltxx-solana: amount 38929581081, decimals 2, slot 486117403 = 389,295,810.81; matches the row. The issuer page named in registry address_source (am.jpmorgan.com Solana release, 22 Oct 2026) was also refused by WebFetch (tried once), so the address could not be checked against it."
+   },
+   {
+    "row": "o-jltxx-solana-2026-12-22",
+    "severity": "finding",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+    "note": "Also a finding independent of the page: amount_usd is 678962649, but the row's own definition says it is a token count and 'the value per token was not read', so the USD figure is unsupported. WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-22/jltxx-solana (commit ba89918): amount 67896264865, decimals 2, slot 484523237 = 678,962,648.65; matches the row. The issuer page named in registry address_source (am.jpmorgan.com Solana release, 22 Oct 2026) was also refused by WebFetch (tried once), so the address could not be checked against it. Historical reading: even if the page opened, a current explorer figure would not test this dated value; JLTXX supply moved 678.96M -> 579.03M -> 389.30M over 22-26 Dec."
+   },
+   {
+    "row": "o-jltxx-solana-2026-12-23",
+    "severity": "finding",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+    "note": "Also a finding independent of the page: amount_usd is 579026614, but the row's own definition says it is a token count and 'the value per token was not read', so the USD figure is unsupported. WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-23/jltxx-solana (commit 7dccb31): amount 57902661360, decimals 2, slot 484919592 = 579,026,613.60; matches the row. The issuer page named in registry address_source (am.jpmorgan.com Solana release, 22 Oct 2026) was also refused by WebFetch (tried once), so the address could not be checked against it. Historical reading: even if the page opened, a current explorer figure would not test this dated value; JLTXX supply moved 678.96M -> 579.03M -> 389.30M over 22-26 Dec."
+   },
+   {
+    "row": "o-jltxx-ethereum-2026-12-26",
+    "severity": "finding",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8",
+    "note": "Also a finding independent of the page: amount_usd is 28524561, but the row's own definition says it is a token count and 'the value per token was not read', so the USD figure is unsupported. WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/jltxx-ethereum: eth_call totalSupply 0xaa0506a0 at block 0x1979c0d (26713101), decimals 2 = 28,524,560.96; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (am.jpmorgan.com JLTXX Ethereum release (13 May 2026)) was also refused by WebFetch (tried once), so the address could not be checked against it."
+   },
+   {
+    "row": "d-circle-variational",
+    "severity": "unreadable",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
+    "note": "WebFetch refused the Business Wire page (tried once). Nothing in the claim, label 'Investment', $100M amount, $300M qualifier, equity form, 'status announced', Omni/Arc clauses, closing-conditions clause or the 2026-12-22 date (from the release id) could be checked. Could not tell whether the Business Wire page carries the companies' own release text, as the 'announced' grade needs."
+   },
+   {
+    "row": "h-ousg-fyoxx",
+    "severity": "unreadable",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://ondo.finance/ousg",
+    "note": "WebFetch refused ondo.finance/ousg (tried once). The $23,640,401 FYOXX line, the 13 Nov 2026 date, the 'Fidelity Treasury Digital Fund (FYOXX)' name and the 'cash_moved' status could not be checked. A live portfolio page may also no longer show the 13 Nov figure."
+   },
+   {
+    "row": "o-ustb-ethereum-2026-11-15",
+    "severity": "finding",
+    "pass": 28,
+    "run": "run-2026-12-26",
+    "source_url": "https://eth.blockscout.com/api/v2/tokens/0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
+    "note": "Finding independent of the page: amount_usd multiplies supply by a NAV 'derived from Superstate's page on 12 Nov 2026'; that NAV is not in the cited source (the Blockscout API), so the USD amount is not supported by its source. Raw snapshot bb5e7a9 snapshots/2026-11-15/ustb-ethereum.json confirms total_supply 39770123805585, decimals 6 = 39,770,123.805585; 448,616,065 / that = 11.28023 per share. The same Blockscout response names the token 'Invesco Short Duration US Government Securities Fund', not Superstate, which the row does not mention. WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Registry address_source is the ledger's own page (buildoutledger.com/tokenization/), not an issuer page; it was refused by WebFetch too."
    }
   ],
   "addressed": [
@@ -17352,26 +17500,44 @@
      "d-circle-variational"
     ],
     "note": "Second pass: the release says Circle is committing and the transactions are subject to customary closing conditions, with no signed agreement stated. Status cut from contracted to announced; title reworded to 'commits' and names Variational Research's Series B."
+   },
+   {
+    "date": "2026-12-26",
+    "rows": [
+     "o-buidl-aptos-2026-12-24",
+     "o-buidl-arbitrum-2026-12-24",
+     "o-buidl-avalanche-2026-12-24",
+     "o-buidl-ethereum-2026-12-24",
+     "o-buidl-optimism-2026-12-24",
+     "o-buidl-polygon-2026-12-24",
+     "o-buidl-solana-2026-12-24",
+     "o-jltxx-ethereum-2026-12-24",
+     "o-jltxx-solana-2026-12-24",
+     "o-mony-solana-2026-12-24",
+     "o-rlusd-xrpl-2026-12-24",
+     "o-usdt-tron-2026-12-24"
+    ],
+    "note": "These 24 Dec collector readings were replaced by the 26 Dec readings of the same token and chain under the same-month rule in tools/add_reading.py, so they no longer exist; their 26 Dec replacements are in verification_pending instead."
    }
   ],
   "pending": [
    "d-circle-variational",
    "h-ousg-fyoxx",
    "o-buidl-aptos-2026-12-22",
-   "o-buidl-aptos-2026-12-24",
-   "o-buidl-arbitrum-2026-12-24",
-   "o-buidl-avalanche-2026-12-24",
-   "o-buidl-ethereum-2026-12-24",
-   "o-buidl-optimism-2026-12-24",
-   "o-buidl-polygon-2026-12-24",
-   "o-buidl-solana-2026-12-24",
-   "o-jltxx-ethereum-2026-12-24",
+   "o-buidl-aptos-2026-12-26",
+   "o-buidl-arbitrum-2026-12-26",
+   "o-buidl-avalanche-2026-12-26",
+   "o-buidl-ethereum-2026-12-26",
+   "o-buidl-optimism-2026-12-26",
+   "o-buidl-polygon-2026-12-26",
+   "o-buidl-solana-2026-12-26",
+   "o-jltxx-ethereum-2026-12-26",
    "o-jltxx-solana-2026-12-22",
    "o-jltxx-solana-2026-12-23",
-   "o-jltxx-solana-2026-12-24",
-   "o-mony-solana-2026-12-24",
-   "o-rlusd-xrpl-2026-12-24",
-   "o-usdt-tron-2026-12-24",
+   "o-jltxx-solana-2026-12-26",
+   "o-mony-solana-2026-12-26",
+   "o-rlusd-xrpl-2026-12-26",
+   "o-usdt-tron-2026-12-26",
    "o-ustb-ethereum-2026-11-15"
   ]
  }
