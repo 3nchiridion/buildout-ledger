@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "schema": {
   "grades": {
    "filed": "Regulatory filing (SEC XBRL)",
@@ -15673,8 +15673,8 @@
  ],
  "runs": [
   {
-   "id": "run-2026-12-24",
-   "as_of": "2026-12-24",
+   "id": "run-2026-12-25",
+   "as_of": "2026-12-25",
    "rows": 714
   }
  ],
@@ -16006,11 +16006,15 @@
   {
    "topic": "Press-only rows checked against SEC search, 25 Dec 2026",
    "note": "For Meta's and Nvidia's CoreWeave orders of September 2025, Meta's part in Entergy's gas plants, Meta's Google TPU rental, Nvidia's 2026 investment total and S&P's cut to Nvidia's rating, SEC full-text search returned only other companies' S-1/A filings: Nscale, Cerebras, QumulusAI, SharonAI, ERock, Fervo Energy, Swarmer, Cashlin and AZIO AI. Their text is not in the snapshots, so none of the six rows was upgraded in this run. The two CoreWeave rows cite press accounts of a CoreWeave SEC filing; that filing is not in the snapshots either. No newer figure for the five stale metrics the audit lists was in the snapshots."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 26 Dec 2026",
+   "note": "For Nvidia's $30 billion in OpenAI and OpenAI's Cerebras order, SEC full-text search returned only S-1/A filings by SB Energy and Cerebras. Their text is not in the snapshots, so neither row was upgraded. The likeliest to confirm the Cerebras order are Cerebras's own S-1/A of 4 May 2026 (https://www.sec.gov/Archives/edgar/data/2021728/000162828026029503/cerebras-sx1amay2026.htm) and its Exhibit 10.11 (https://www.sec.gov/Archives/edgar/data/2021728/000162828026029503/exhibit1011-sx1a.htm). No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
   }
  ],
  "backtest": {
   "from": "2026-09-01",
-  "to": "2026-12-24",
+  "to": "2026-12-25",
   "rows_at_from": 483,
   "rows_at_to": 660,
   "new_rows": [
