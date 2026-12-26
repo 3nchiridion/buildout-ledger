@@ -3931,7 +3931,7 @@
   },
   {
    "topic": "Collector days missing or partial",
-   "note": "The collector took no snapshot on 3 Dec 2026. On 20, 21, 22, 23 and 24 Dec 2026 its Ethereum explorer reads failed for USDT, USDC, PYUSD, MONY, RLUSD, USDe, USDS, BUIDL and USTB, and the daily run could not open the same explorer pages on 21, 22 or 23 Dec. The latest chain reading is 19 Dec 2026 for the first seven; BUIDL on Ethereum is also read through a public RPC and is current to 23 Dec; USTB is valued by hand and was not updated (see the issuer pages gap). The other chains were read on 23 Dec. Readings within a month replace each other unless the value moves 10% or more, so history between month-ends is not kept."
+   "note": "The collector took no snapshot on 3 Dec 2026. On 20, 21, 22, 23, 24, 25 and 26 Dec 2026 its Ethereum explorer reads failed for USDT, USDC, PYUSD, MONY, RLUSD, USDe, USDS, BUIDL and USTB, and the daily run could not open the same explorer pages on 21, 22, 23 or 26 Dec. The latest chain reading is 19 Dec 2026 for the first seven; BUIDL on Ethereum is also read through a public RPC and is current to 26 Dec; USTB is valued by hand and was not updated (see the issuer pages gap). The other chains were read on 26 Dec. Readings within a month replace each other unless the value moves 10% or more, so history between month-ends is not kept."
   },
   {
    "topic": "FYOXX's reserve split by class",
@@ -3981,6 +3981,10 @@
   {
    "topic": "Items from 17-23 Dec 2026 not opened",
    "note": "These primary pages could not be opened in the 24 Dec run, so there are no rows: Circle's blog on UK regulators allowing USDC and EURC for Digital Securities Sandbox settlement; tZERO's release on distributing Franklin Templeton's BENJI; Figure's release on AAA-rated bonds issued on-chain in its FIGRE Trust 2026-HE13 securitization; Bridge's own blog post on its final approval (Stripe's newsroom copy is used instead); and Circle's 8-K for the Variational commitment (the Business Wire release is used instead). Also seen in press only and not followed up: Broadridge tokenizing its shares, Qivalis beginning EURqi issuance, a Cboe–Ondo memorandum, and Kakao Pay working with Coinbase on a won stablecoin."
+  },
+  {
+   "topic": "26 Dec 2026 run: no page could be opened",
+   "note": "Every page the unattended run of 26 Dec 2026 asked to read was refused while waiting for an approval nobody was there to give: the Ethereum explorer pages, the issuer transparency pages and the news search leads. No new flow or event was added and no issuer page, attestation or filing was read; only the collector's own readings changed."
   }
  ],
  "chains_listed": [
@@ -4651,26 +4655,44 @@
     "d-circle-variational"
    ],
    "note": "Second pass: the release says Circle is committing and the transactions are subject to customary closing conditions, with no signed agreement stated. Status cut from contracted to announced; title reworded to 'commits' and names Variational Research's Series B."
+  },
+  {
+   "date": "2026-12-26",
+   "rows": [
+    "o-buidl-aptos-2026-12-24",
+    "o-buidl-arbitrum-2026-12-24",
+    "o-buidl-avalanche-2026-12-24",
+    "o-buidl-ethereum-2026-12-24",
+    "o-buidl-optimism-2026-12-24",
+    "o-buidl-polygon-2026-12-24",
+    "o-buidl-solana-2026-12-24",
+    "o-jltxx-ethereum-2026-12-24",
+    "o-jltxx-solana-2026-12-24",
+    "o-mony-solana-2026-12-24",
+    "o-rlusd-xrpl-2026-12-24",
+    "o-usdt-tron-2026-12-24"
+   ],
+   "note": "These 24 Dec collector readings were replaced by the 26 Dec readings of the same token and chain under the same-month rule in tools/add_reading.py, so they no longer exist; their 26 Dec replacements are in verification_pending instead."
   }
  ],
  "verification_pending": [
   "d-circle-variational",
   "h-ousg-fyoxx",
   "o-buidl-aptos-2026-12-22",
-  "o-buidl-aptos-2026-12-24",
-  "o-buidl-arbitrum-2026-12-24",
-  "o-buidl-avalanche-2026-12-24",
-  "o-buidl-ethereum-2026-12-24",
-  "o-buidl-optimism-2026-12-24",
-  "o-buidl-polygon-2026-12-24",
-  "o-buidl-solana-2026-12-24",
-  "o-jltxx-ethereum-2026-12-24",
+  "o-buidl-aptos-2026-12-26",
+  "o-buidl-arbitrum-2026-12-26",
+  "o-buidl-avalanche-2026-12-26",
+  "o-buidl-ethereum-2026-12-26",
+  "o-buidl-optimism-2026-12-26",
+  "o-buidl-polygon-2026-12-26",
+  "o-buidl-solana-2026-12-26",
+  "o-jltxx-ethereum-2026-12-26",
   "o-jltxx-solana-2026-12-22",
   "o-jltxx-solana-2026-12-23",
-  "o-jltxx-solana-2026-12-24",
-  "o-mony-solana-2026-12-24",
-  "o-rlusd-xrpl-2026-12-24",
-  "o-usdt-tron-2026-12-24",
+  "o-jltxx-solana-2026-12-26",
+  "o-mony-solana-2026-12-26",
+  "o-rlusd-xrpl-2026-12-26",
+  "o-usdt-tron-2026-12-26",
   "o-ustb-ethereum-2026-11-15"
  ],
  "stress": {
