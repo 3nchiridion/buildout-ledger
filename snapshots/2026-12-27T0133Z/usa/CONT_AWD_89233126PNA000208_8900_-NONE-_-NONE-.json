@@ -1,0 +1,85 @@
+{
+ "item": {
+  "id": "usa:CONT_AWD_89233126PNA000208_8900_-NONE-_-NONE-",
+  "kind": "federal_award",
+  "entities": [],
+  "grade": "filed",
+  "recipient": "AMAZON WEB SERVICES, INC.",
+  "amount_usd": 10000000.0,
+  "award_group": "contracts",
+  "agency": "Department of Energy",
+  "date": "2026-01-05",
+  "title": "Department of Energy contract to AMAZON WEB SERVICES, INC.: $10,000,000",
+  "url": "https://www.usaspending.gov/award/CONT_AWD_89233126PNA000208_8900_-NONE-_-NONE-"
+ },
+ "fetched_at": "2026-12-27T01:34:27+00:00",
+ "request": {
+  "url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+  "body": {
+   "filters": {
+    "recipient_search_text": [
+     "OpenAI",
+     "Anthropic",
+     "X.AI",
+     "Palantir",
+     "Anduril",
+     "Scale AI",
+     "NVIDIA",
+     "CoreWeave",
+     "Oracle America",
+     "Microsoft",
+     "Amazon Web Services",
+     "Google Public Sector",
+     "Intel",
+     "Micron",
+     "TSMC Arizona",
+     "Samsung Austin",
+     "SK hynix",
+     "Commonwealth Fusion",
+     "TerraPower",
+     "X-energy",
+     "Kairos Power",
+     "Oklo"
+    ],
+    "award_type_codes": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "time_period": [
+     {
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-27"
+     }
+    ]
+   },
+   "fields": [
+    "Award ID",
+    "Recipient Name",
+    "Award Amount",
+    "Description",
+    "Start Date",
+    "Awarding Agency",
+    "Awarding Sub Agency"
+   ],
+   "limit": 100,
+   "page": 1,
+   "sort": "Award Amount",
+   "order": "desc"
+  }
+ },
+ "award": {
+  "internal_id": 125570516,
+  "Award ID": "89233126PNA000208",
+  "Recipient Name": "AMAZON WEB SERVICES, INC.",
+  "Award Amount": 10000000.0,
+  "Description": "AWS GENESIS DEMONSTRATOR",
+  "Start Date": "2026-01-05",
+  "Awarding Agency": "Department of Energy",
+  "Awarding Sub Agency": "Department of Energy",
+  "awarding_agency_id": 930,
+  "agency_slug": "department-of-energy",
+  "generated_internal_id": "CONT_AWD_89233126PNA000208_8900_-NONE-_-NONE-"
+ }
+}
