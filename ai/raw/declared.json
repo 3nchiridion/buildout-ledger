@@ -5233,6 +5233,10 @@
   {
    "topic": "Press-only rows checked against SEC search, 26 Dec 2026",
    "note": "For Nvidia's $30 billion in OpenAI and OpenAI's Cerebras order, SEC full-text search returned only S-1/A filings by SB Energy and Cerebras. Their text is not in the snapshots, so neither row was upgraded. The likeliest to confirm the Cerebras order are Cerebras's own S-1/A of 4 May 2026 (https://www.sec.gov/Archives/edgar/data/2021728/000162828026029503/cerebras-sx1amay2026.htm) and its Exhibit 10.11 (https://www.sec.gov/Archives/edgar/data/2021728/000162828026029503/exhibit1011-sx1a.htm). No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 27 Dec 2026",
+   "note": "For OpenAI's Oracle cloud contract and Oracle's Nvidia chips for Abilene, SEC full-text search returned only S-1/A filings by Cerebras, SB Energy and Nscale, none of them a party to either deal. Their text is not in the snapshots, so neither row was upgraded. The search for Oracle's DTE power contract failed (HTTP 500), so that row was not checked. No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
   }
  ],
  "corrections": [
