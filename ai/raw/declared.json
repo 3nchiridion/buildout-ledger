@@ -4773,6 +4773,20 @@
    "grade": "reported",
    "source_title": "CNBC, Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker, 23 Dec 2026",
    "source_url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+  },
+  {
+   "id": "e-wulf-justified-close",
+   "date": "2026-12-28",
+   "entities": [
+    "terawulf"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "TeraWulf's subsidiary closes its $5.25B note offering for the Justified Data Campus in Kentucky",
+   "detail": "Raylan Finance LLC, an indirect TeraWulf subsidiary, completed its private offering of $5.25 billion aggregate principal amount of 10.250% senior secured notes due 2031, issued at 97.500% of principal. It intends to use the net proceeds to finance a portion of the construction and development of the Justified Data Campus in Hawesville, Kentucky: three data center buildings under 20-year leases with the tenant, which the 8-K's text does not name. The equity portion was funded at closing with TeraWulf's existing capital, including amounts already invested. TeraWulf gave a completion guarantee for the project and a guarantee of certain payments to the credit support provider; the notes themselves are not guaranteed by TeraWulf.",
+   "grade": "filed",
+   "source_title": "TeraWulf Form 8-K, completion of the senior secured notes offering, 28 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm"
   }
  ],
  "ranges": [
@@ -5237,6 +5251,10 @@
   {
    "topic": "Press-only rows checked against SEC search, 27 Dec 2026",
    "note": "For OpenAI's Oracle cloud contract and Oracle's Nvidia chips for Abilene, SEC full-text search returned only S-1/A filings by Cerebras, SB Energy and Nscale, none of them a party to either deal. Their text is not in the snapshots, so neither row was upgraded. The search for Oracle's DTE power contract failed (HTTP 500), so that row was not checked. No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 28 Dec 2026",
+   "note": "For SoftBank's $30 billion in OpenAI, SEC full-text search returned only S-1/A filings by SB Energy (filed 4 September, 21 September and 19 November 2026). For Tesla's Samsung chip order it returned only S-1/A filings by Simwon America, Archimedes Tech SPAC Partners III, FreeCast and Texas Precious Metals Trust. None is a filing by a party to either deal, and their text is not in the snapshots, so neither row was upgraded. The likeliest to mention SoftBank's OpenAI investment is SB Energy's S-1/A of 19 November 2026 (https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm). No newer figure for the five stale metrics the audit lists was in the two runs' snapshots either."
   }
  ],
  "corrections": [
@@ -5537,7 +5555,8 @@
   "r-xai-grok45",
   "u-cursor-grok",
   "u-cursor-oai",
-  "u-oai-g42"
+  "u-oai-g42",
+  "e-wulf-justified-close"
  ],
  "verification_pending": [
   "m-amzn-backlog-2606",
