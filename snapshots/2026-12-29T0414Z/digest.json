@@ -1,0 +1,89 @@
+{
+ "run": "2026-12-29T0414Z",
+ "date": "2026-12-29",
+ "run_at": "2026-12-29T04:16:39+00:00",
+ "since": "2026-12-26",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 4,
+ "failed_reads": [],
+ "log": [
+  "xbrl_watch: amazon does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: broadcom does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: meta does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: nvidia does not report FinanceLeaseLiability",
+  "xbrl_watch: nvidia does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "press: 1 feed read(s) failed; read back to 2026-11-14: https://venturebeat.com/feed/ page 1: HTTP 429"
+ ],
+ "items": [
+  {
+   "id": "sec:0001628280-26-081321",
+   "kind": "sec_filing",
+   "entities": [
+    "terawulf"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0001628280-26-081321",
+   "filed": "2026-12-28",
+   "report_date": "2026-12-28",
+   "items_8k": "1.01,2.03,9.01",
+   "sec_name": "TERAWULF INC.",
+   "description": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/",
+   "title": "TERAWULF INC. 8-K filed 2026-12-28",
+   "snapshot": "snapshots/2026-12-29T0414Z/sec/terawulf-000162828026081321.json"
+  },
+  {
+   "id": "hf:inclusionAI/DT-OCR-1.0",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/DT-OCR-1.0 (image-text-to-text)",
+   "date": "2026-12-28",
+   "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-29T0414Z/hf/inclusionAI-DT-OCR-1.0.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+   "kind": "press_lead",
+   "entities": [
+    "openai"
+   ],
+   "grade": "reported",
+   "title": "Stalled growth and soaring costs reportedly threaten OpenAI\u2019s $1T IPO plan",
+   "date": "2026-12-29",
+   "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/",
+   "snapshot": "snapshots/2026-12-29T0414Z/press/siliconangle.com-stalled-growth-and-soaring-costs-reportedly-threaten-openai.json"
+  },
+  {
+   "id": "press:https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+   "kind": "press_lead",
+   "entities": [
+    "anthropic"
+   ],
+   "grade": "reported",
+   "title": "Stocks are hit with a double-whammy \u2014 plus, our Anthropic investment case",
+   "date": "2026-12-28",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+   "publisher": "cnbc.com",
+   "page_ok": true,
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "snapshot": "snapshots/2026-12-29T0414Z/press/cnbc.com-stocks-are-hit-with-a-double-whammy-plus-our-anthropic-inves.json"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/DT-OCR-1.0",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/DT-OCR-1.0 (image-text-to-text)",
+  "date": "2026-12-28",
+  "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-29T04:15:13+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b31fbe33195a1105b09b435",
+  "id": "inclusionAI/DT-OCR-1.0",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2026-12-28T11:20:59.000Z",
+  "likes": 18,
+  "private": false,
+  "sha": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+  "downloads": 0,
+  "tags": [
+   "safetensors",
+   "qwen3_5",
+   "ocr",
+   "document-parsing",
+   "table-recognition",
+   "formula-recognition",
+   "qwen3.5",
+   "image-text-to-text",
+   "conversational",
+   "en",
+   "zh",
+   "license:apache-2.0",
+   "eval-results",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "createdAt": "2026-12-28T06:04:19.000Z",
+  "modelId": "inclusionAI/DT-OCR-1.0",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "LICENSE"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "docs/assets/omnidocbench-v1.6-comparison.png"
+   },
+   {
+    "rfilename": "docs/assets/real5-omnidocbench-comparison.png"
+   },
+   {
+    "rfilename": "docs/assets/throughput-comparison.png"
+   },
+   {
+    "rfilename": "generation_config.json"
+   },
+   {
+    "rfilename": "model.safetensors"
+   },
+   {
+    "rfilename": "processor_config.json"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   }
+  ]
+ }
+}
