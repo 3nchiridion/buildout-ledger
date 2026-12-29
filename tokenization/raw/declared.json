@@ -3931,7 +3931,7 @@
   },
   {
    "topic": "Collector days missing or partial",
-   "note": "The collector took no snapshot on 3 Dec 2026. On 20, 21, 22, 23, 24, 25, 26 and 27 Dec 2026 its Ethereum explorer reads failed for USDT, USDC, PYUSD, MONY, RLUSD, USDe, USDS, BUIDL and USTB, and the daily run could not open the same explorer pages on 21, 22, 23, 26 or 27 Dec. The latest chain reading is 19 Dec 2026 for the first seven; BUIDL on Ethereum is also read through a public RPC and is current to 27 Dec; USTB is valued by hand and was not updated (see the issuer pages gap). The other chains were read on 27 Dec. Readings within a month replace each other unless the value moves 10% or more, so history between month-ends is not kept."
+   "note": "The collector took no snapshot on 3 Dec 2026. On 20, 21, 22, 23, 24, 25, 26, 27 and 28 Dec 2026 its Ethereum explorer reads failed for USDT, USDC, PYUSD, MONY, RLUSD, USDe, USDS, BUIDL and USTB, and the daily run could not open the same explorer pages on 21, 22, 23, 26, 27 or 29 Dec. The latest chain reading is 19 Dec 2026 for the first seven; BUIDL on Ethereum is also read through a public RPC and is current to 28 Dec; USTB is valued by hand and was not updated (see the issuer pages gap). The other chains were read on 28 Dec. The collector's 29 Dec snapshot had not been committed when the 29 Dec run read the collect branch. Readings within a month replace each other unless the value moves 10% or more, so history between month-ends is not kept."
   },
   {
    "topic": "FYOXX's reserve split by class",
@@ -3989,6 +3989,10 @@
   {
    "topic": "27 Dec 2026 run: no page could be opened",
    "note": "Every page the unattended run of 27 Dec 2026 asked to read was refused while waiting for an approval nobody was there to give: the Ethereum explorer pages and the issuer pages (Ondo, Superstate, Circle, Figure, Ripple). Web search returned leads but no source page could be opened, so no new flow or event was added and no issuer page, attestation or filing was read; only the collector's own readings changed."
+  },
+  {
+   "topic": "29 Dec 2026 run: no page could be opened",
+   "note": "Every page the unattended run of 29 Dec 2026 asked to read was refused while waiting for an approval nobody was there to give: the Ethereum explorer pages and the issuer pages (Ondo). Web search returned leads but no source page could be opened, so no new flow or event was added and no issuer page, attestation or filing was read; only the collector's own readings changed."
   }
  ],
  "chains_listed": [
@@ -4695,26 +4699,44 @@
     "o-usdt-tron-2026-12-26"
    ],
    "note": "These 26 Dec collector readings were replaced by the 27 Dec readings of the same token and chain under the same-month rule in tools/add_reading.py, so they no longer exist; their 27 Dec replacements are in verification_pending instead."
+  },
+  {
+   "date": "2026-12-29",
+   "rows": [
+    "o-buidl-aptos-2026-12-27",
+    "o-buidl-arbitrum-2026-12-27",
+    "o-buidl-avalanche-2026-12-27",
+    "o-buidl-ethereum-2026-12-27",
+    "o-buidl-optimism-2026-12-27",
+    "o-buidl-polygon-2026-12-27",
+    "o-buidl-solana-2026-12-27",
+    "o-jltxx-ethereum-2026-12-27",
+    "o-jltxx-solana-2026-12-27",
+    "o-mony-solana-2026-12-27",
+    "o-rlusd-xrpl-2026-12-27",
+    "o-usdt-tron-2026-12-27"
+   ],
+   "note": "These 27 Dec collector readings were replaced by the 28 Dec readings of the same token and chain under the same-month rule in tools/add_reading.py, so they no longer exist; their 28 Dec replacements are in verification_pending instead."
   }
  ],
  "verification_pending": [
   "d-circle-variational",
   "h-ousg-fyoxx",
   "o-buidl-aptos-2026-12-22",
-  "o-buidl-aptos-2026-12-27",
-  "o-buidl-arbitrum-2026-12-27",
-  "o-buidl-avalanche-2026-12-27",
-  "o-buidl-ethereum-2026-12-27",
-  "o-buidl-optimism-2026-12-27",
-  "o-buidl-polygon-2026-12-27",
-  "o-buidl-solana-2026-12-27",
-  "o-jltxx-ethereum-2026-12-27",
+  "o-buidl-aptos-2026-12-28",
+  "o-buidl-arbitrum-2026-12-28",
+  "o-buidl-avalanche-2026-12-28",
+  "o-buidl-ethereum-2026-12-28",
+  "o-buidl-optimism-2026-12-28",
+  "o-buidl-polygon-2026-12-28",
+  "o-buidl-solana-2026-12-28",
+  "o-jltxx-ethereum-2026-12-28",
   "o-jltxx-solana-2026-12-22",
   "o-jltxx-solana-2026-12-23",
-  "o-jltxx-solana-2026-12-27",
-  "o-mony-solana-2026-12-27",
-  "o-rlusd-xrpl-2026-12-27",
-  "o-usdt-tron-2026-12-27",
+  "o-jltxx-solana-2026-12-28",
+  "o-mony-solana-2026-12-28",
+  "o-rlusd-xrpl-2026-12-28",
+  "o-usdt-tron-2026-12-28",
   "o-ustb-ethereum-2026-11-15"
  ],
  "stress": {
