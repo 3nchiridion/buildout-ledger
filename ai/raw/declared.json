@@ -4787,6 +4787,21 @@
    "grade": "filed",
    "source_title": "TeraWulf Form 8-K, completion of the senior secured notes offering, 28 Dec 2026",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm"
+  },
+  {
+   "id": "e-goog-gemini-intrusion",
+   "date": "2026-12-24",
+   "entities": [
+    "google",
+    "gemini"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Alphabet discloses a cyber intrusion that copied code from versions of two Gemini 4 models",
+   "detail": "Alphabet's 8-K says Google experienced a cyber intrusion on December 24 and 25, 2026 into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google's security teams blocked the attacker's access to the testing environment. The filing says there are no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data, and that Google has seen no indication that its other models, including unreleased ones, were accessed. Google says its products and operations continue to operate normally, and it is working with law enforcement to investigate and to identify the attacker. The filing gives no cost figure.",
+   "grade": "filed",
+   "source_title": "Alphabet Form 8-K, Item 1.05 (Material Cybersecurity Incidents), 29 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
   }
  ],
  "ranges": [
@@ -5255,6 +5270,14 @@
   {
    "topic": "Press-only rows checked against SEC search, 28 Dec 2026",
    "note": "For SoftBank's $30 billion in OpenAI, SEC full-text search returned only S-1/A filings by SB Energy (filed 4 September, 21 September and 19 November 2026). For Tesla's Samsung chip order it returned only S-1/A filings by Simwon America, Archimedes Tech SPAC Partners III, FreeCast and Texas Precious Metals Trust. None is a filing by a party to either deal, and their text is not in the snapshots, so neither row was upgraded. The likeliest to mention SoftBank's OpenAI investment is SB Energy's S-1/A of 19 November 2026 (https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm). No newer figure for the five stale metrics the audit lists was in the two runs' snapshots either."
+  },
+  {
+   "topic": "Gemini Neon and Hydrogen, release dates",
+   "note": "Google's recap of 29 Dec 2026 (https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) lists \"Introducing Gemini Neon\" and \"Introducing Gemini Hydrogen\" among its November 2026 news, and Alphabet's 8-K of 29 Dec 2026 calls Gemini 4 Hydrogen widely available. Neither page gives the day of release, and the two release posts are not in the snapshots, so neither model has a release row yet."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 29 Dec 2026",
+   "note": "For Nebius's June 2026 backlog, SEC full-text search returned only other companies' filings: DMINT (S-1/A of 29 Dec 2026), Nscale, SharonAI and Stark Focus Group. For Perplexity's two run-rate rows it returned only filings by Onfolio and Change Agents. Their text is not in the snapshots, so none of the three rows was upgraded. Nebius's later backlog, at 30 September 2026, is already on the map from its own filing. No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
   }
  ],
  "corrections": [
@@ -5556,7 +5579,8 @@
   "u-cursor-grok",
   "u-cursor-oai",
   "u-oai-g42",
-  "e-wulf-justified-close"
+  "e-wulf-justified-close",
+  "e-goog-gemini-intrusion"
  ],
  "verification_pending": [
   "m-amzn-backlog-2606",
