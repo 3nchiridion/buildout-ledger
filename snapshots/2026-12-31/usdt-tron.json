@@ -1,0 +1,42 @@
+{
+ "id": "usdt-tron",
+ "token": "usdt",
+ "chain": "tron",
+ "kind": "tronscan_trc20",
+ "address": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+ "fetched_at": "2026-12-31T08:27:42+00:00",
+ "explorer_url": "https://tronscan.org/#/token20/TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+ "address_source": {
+  "title": "Address already on the ledger (on-chain reading since 14 Nov 2026); checked by the verifier",
+  "url": "https://buildoutledger.com/tokenization/"
+ },
+ "value_rule": {
+  "type": "usd_per_token",
+  "usd": 1
+ },
+ "calls": [
+  {
+   "request": {
+    "url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
+    "method": "GET",
+    "body": null
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "Date": "Thu, 31 Dec 2026 08:27:43 GMT",
+     "Content-Type": "application/json;charset=utf-8"
+    },
+    "text": "{\"total\":1,\"contractMap\":{},\"rangeTotal\":1,\"trc20_tokens\":[{\"issue_ts\":0,\"symbol\":\"USDT\",\"redTag\":\"\",\"token_desc\":\"USDT is the official stablecoin issued by Tether on the TRON network.\",\"price_trx\":0,\"fromThirdParty\":false,\"price\":\"\",\"vip\":true,\"announcement\":\"\",\"icon_url\":\"https://static.tronscan.org/production/logo/usdtlogo.png\",\"level\":\"2\",\"volume24h\":48365335580.94,\"index\":1,\"market_cap_usd\":\"91082543979.903058\",\"transfer24h_rate\":0.0313,\"market_info\":{\"fPrecision\":6,\"fShortName\":\"USDT\",\"fTokenAddr\":\"TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t\",\"filter\":false,\"gain\":-0.0000064155,\"liquidity\":86886375.523674072927631164,\"pairUrl\":\"https://sun.io/#/scan/tokenDetail?tokenAddress=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&version=v2\",\"priceFrom\":\"SUNSWAPV2\",\"priceInTrx\":3.495778014480669797,\"priceInUsd\":\"0.998951879533869200\",\"sPrecision\":6,\"sShortName\":\"TRX\",\"volume24hGain\":1.085639,\"volume24hInTrx\":172389876597.00084486036066975256827},\"volume\":0,\"liquidity24h\":93965465.763264385294320864,\"name\":\"Tether USD\",\"white_paper_level\":0,\"tokenType\":\"trc20\",\"social_media\":\"\",\"totalTurnOver\":\"91178108183813998\",\"greyTag\":\"\",\"contract_address\":\"TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t\",\"publicTag\":\"\",\"gain\":\"\",\"home_page\":\"https://tether.to/\",\"inTvcToken\":true,\"justSwapVolume24h\":18863451.447819389006904703,\"git_hub\":\"\",\"total_supply_with_decimals\":\"91178109622661687\",\"transfer24h\":2345598,\"specific_token\":false,\"social_media_list\":[{\"name\":\"Twitter\",\"links\":[{\"url\":\"https://twitter.com/Tether_to\",\"url_level\":0}]}],\"justSwapVolume24h_rate\":0.0667,\"volume24h_rate\":-0.0209,\"email\":\"\",\"liquidity24h_rate\":0.0000,\"total_supply\":0,\"date_created\":1555400628,\"total_supply_str\":\"\",\"symbolShow\":true,\"contract_name\":\"TetherToken\",\"blueTag\":\"\",\"totalTurnOverInUsd\":\"91082542542.563454\",\"issue_address\":\"THPvaUhoh2Qn2y9THCZML3H815hhFhn5YC\",\"home_page_level\":0,\"transfer_num\":3908924983,\"holders_count\":76563950,\"tokenPriceLine\":{\"total\":25,\"data\":[{\"priceUsd\":\"0.9989621387069112\",\"time\":\"1798617600\"},{\"priceUsd\":\"0.999100932657008\",\"time\":\"1798621200\"},{\"priceUsd\":\"0.999076807048159\",\"time\":\"1798624800\"},{\"priceUsd\":\"0.9990725215249646\",\"time\":\"1798628400\"},{\"priceUsd\":\"0.9989590182353164\",\"time\":\"1798632000\"},{\"priceUsd\":\"0.9988975421348264\",\"time\":\"1798635600\"},{\"priceUsd\":\"0.9990107087064308\",\"time\":\"1798639200\"},{\"priceUsd\":\"0.9989870013327278\",\"time\":\"1798642800\"},{\"priceUsd\":\"0.9989081967927335\",\"time\":\"1798646400\"},{\"priceUsd\":\"0.9990183338984973\",\"time\":\"1798650000\"},{\"priceUsd\":\"0.998880112711719\",\"time\":\"1798653600\"},{\"priceUsd\":\"0.9988201625521945\",\"time\":\"1798657200\"},{\"priceUsd\":\"0.9988069135913957\",\"time\":\"1798660800\"},{\"priceUsd\":\"0.9989627325224942\",\"time\":\"1798664400\"},{\"priceUsd\":\"0.9989055038982534\",\"time\":\"1798668000\"},{\"priceUsd\":\"0.9989287649279762\",\"time\":\"1798671600\"},{\"priceUsd\":\"0.998954604716401\",\"time\":\"1798675200\"},{\"priceUsd\":\"0.9990259528421693\",\"time\":\"1798678800\"},{\"priceUsd\":\"0.9987961022665425\",\"time\":\"1798682400\"},{\"priceUsd\":\"0.9988720209542293\",\"time\":\"1798686000\"},{\"priceUsd\":\"0.9988029340844641\",\"time\":\"1798689600\"},{\"priceUsd\":\"0.9989085066787128\",\"time\":\"1798693200\"},{\"priceUsd\":\"0.9986856155009752\",\"time\":\"1798696800\"},{\"priceUsd\":\"0.9987434934464834\",\"time\":\"1798700400\"},{\"priceUsd\":\"0.9988714892429325\",\"time\":\"1798704000\"}]},\"decimals\":6,\"issue_time\":\"2019-04-16 20:41:20\",\"white_paper\":\"https://tether.to/wp-content/uploads/2016/06/TetherWhitePaper.pdf\"}]}\n"
+   }
+  }
+ ],
+ "parsed": {
+  "raw_supply": "91178109622661687",
+  "decimals": 6,
+  "supply_text": "91178109622.661687",
+  "supply": 91178109622.66168
+ },
+ "ok": true,
+ "value_usd": 91178109622.66
+}
