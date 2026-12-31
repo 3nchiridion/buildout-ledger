@@ -1,0 +1,209 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/LLaDA3.0-Air-Preview",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/LLaDA3.0-Air-Preview (image-text-to-text)",
+  "date": "2026-12-30",
+  "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-31T02:47:43+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b34bde2d587dcc5108a7cb0",
+  "id": "inclusionAI/LLaDA3.0-Air-Preview",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2026-12-30T15:12:43.000Z",
+  "likes": 36,
+  "private": false,
+  "sha": "153b6250295304060e8cd0087d092165ed7e0101",
+  "downloads": 0,
+  "tags": [
+   "safetensors",
+   "llada3_moe_vl",
+   "llada",
+   "mixture-of-experts",
+   "block-diffusion",
+   "self-speculative-decoding",
+   "sglang",
+   "image-text-to-text",
+   "conversational",
+   "custom_code",
+   "zh",
+   "en",
+   "base_model:inclusionAI/Ling-3.2-air",
+   "base_model:finetune:inclusionAI/Ling-3.2-air",
+   "license:mit",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "createdAt": "2026-12-30T08:16:34.000Z",
+  "modelId": "inclusionAI/LLaDA3.0-Air-Preview",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "LICENSE"
+   },
+   {
+    "rfilename": "LICENSE-APACHE-2.0"
+   },
+   {
+    "rfilename": "NOTICE.md"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "assets/ant-group-white.png"
+   },
+   {
+    "rfilename": "assets/ant-group.png"
+   },
+   {
+    "rfilename": "assets/architecture.png"
+   },
+   {
+    "rfilename": "assets/benchmarks.png"
+   },
+   {
+    "rfilename": "assets/cover-wide.png"
+   },
+   {
+    "rfilename": "assets/downlink.png"
+   },
+   {
+    "rfilename": "assets/inclusion-ai.png"
+   },
+   {
+    "rfilename": "assets/llada-logo-black.svg"
+   },
+   {
+    "rfilename": "assets/llada-logo-white.svg"
+   },
+   {
+    "rfilename": "assets/teams.png"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "configuration_llada3_moe_vl.py"
+   },
+   {
+    "rfilename": "generation_config.json"
+   },
+   {
+    "rfilename": "image_processing_llada3_moe_vl.py"
+   },
+   {
+    "rfilename": "llada3_moe_vl_utils.py"
+   },
+   {
+    "rfilename": "llada3_moe_vl_utils_video.py"
+   },
+   {
+    "rfilename": "model-00001-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00002-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00003-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00004-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00005-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00006-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00007-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00008-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00009-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00010-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00011-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00012-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00013-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00014-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00015-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00016-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00017-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00018-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00019-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00020-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00021-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00022-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00023-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model-00024-of-00024.safetensors"
+   },
+   {
+    "rfilename": "model.safetensors.index.json"
+   },
+   {
+    "rfilename": "modeling_llada3_moe_vl.py"
+   },
+   {
+    "rfilename": "preprocessor_config.json"
+   },
+   {
+    "rfilename": "processing_llada3_moe_vl.py"
+   },
+   {
+    "rfilename": "special_tokens_map.json"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   }
+  ]
+ }
+}

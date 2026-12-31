@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0000950142-26-003393",
+  "kind": "sec_filing",
+  "entities": [
+   "apollo"
+  ],
+  "grade": "filed",
+  "form": "8-K",
+  "accn": "0000950142-26-003393",
+  "filed": "2026-12-30",
+  "report_date": "2026-12-30",
+  "items_8k": "1.01,9.01",
+  "sec_name": "Apollo Global Management, Inc.",
+  "description": "FORM 8-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003393/eh260871525_8k.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003393/",
+  "title": "Apollo Global Management, Inc. 8-K filed 2026-12-30"
+ },
+ "fetched_at": "2026-12-31T02:46:44+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001858681.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003393/eh260871525_8k.htm",
+   "text": "false\n 0001858681\n\n 0001858681\n\n 2026-12-30\n 2026-12-30\n\n 0001858681\n\n us-gaap:CommonStockMember\n\n 2026-12-30\n 2026-12-30\n\n 0001858681\n\n APO:Sec7.625FixedrateResettableJuniorSubordinatedNotesDue2053Member\n\n 2026-12-30\n 2026-12-30\n\n iso4217:USD\n\n xbrli:shares\n\n iso4217:USD\n\n xbrli:shares\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWASHINGTON, D.C. 20549\n\nFORM 8-K\n\nCURRENT REPORT\n\nPURSUANT TO SECTION 13 OR 15(D)\n\nOF THE SECURITIES EXCHANGE ACT OF 1934\n\nDate of Report (Date of earliest event reported):\nDecember 30, 2026\n\nApollo Global Management, Inc.\n\n(Exact name of registrant as specified in its charter)\n\n Delaware\n\n 001-41197\n\n 86-3155788\n\n (State or other jurisdiction\n\nof incorporation)\n\n (Commission\n\nFile Number)\n\n (IRS Employer\n\nIdentification No.)\n\n9 West 57th Street, 42nd Floor\n\nNew York, New York 10019\n\nAttn: Corporate Secretary\n\n(Address of principal executive offices) (Zip Code)\n\n(212) 515-3200\n\n(Registrant\u2019s Telephone Number, Including Area\nCode)\n\nN/A\n\n(Former Name or Former Address, if Changed Since Last\nReport)\n\nCheck the appropriate box below if the Form 8-K filing is intended\nto simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction\nA.2. below):\n\n \u2610\n Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n\n \u2610\n Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n\n \u2610\n Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n\n \u2610\n Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant to Section 12(b) of the Act:\n\nTitle of each\n class\n\nTrading\n\nSymbol(s)\n\nName of each exchange\n\non which registered\n\n Common Stock\n\n APO\n\n New York Stock Exchange\n\n 7.625% Fixed-Rate Resettable Junior Subordinated Notes due 2053\n\n APOS\n\n New York Stock Exchange\n\nIndicate by check mark whether the registrant is an emerging growth\ncompany as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange\nAct of 1934 (\u00a7240.12b-2 of this chapter).\n\nEmerging growth company \u2610\n\nIf an emerging growth company, indicate by check mark if the registrant\nhas elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant\nto Section 13(a) of the Exchange Act. \u2610\n\nItem\u20091.01Entry into a Material Definitive Agreement. \n\nOn December 30, 2026, each\nof Marc J. Rowan and Leon D. Black irrevocably waived his rights to nominate himself or any designee to our board of directors under the\nStockholders Agreement dated as of January 1, 2022 (the \u201cStockholders Agreement\u201d). The foregoing description is qualified\nby reference to the waivers, which are filed as Exhibits 10.1 and 10.2 to this Current Report and are incorporated by reference herein.\n\nJoshua J. Harris continues\nto have the right to nominate himself or any designee to our board of directors under the Stockholders Agreement. If Mr. Harris exercises\nhis board nomination right, Mr. Black and various Black family entities have irrevocably granted to an entity controlled by officers of\nApollo Global Management, Inc. a proxy to vote all of their shares of common stock as required by the Stockholders Agreement.\n\nItem\u20099.01Financial Statements and Exhibits. \n\n(d) Exhibits. \n\nExhibit\n\nNo.\n\n Description\n\n 10.1\n\n Waiver by Marc J. Rowan, dated as of December 30, 2026\n\n 10.2\n\n Waiver by Leon D. Black, dated as of December 30, 2026\n\n 104\n\n Cover Page Interactive Data File (embedded within\n the Inline XBRL document).\n\nSIGNATURES \n\nPursuant to the requirements\nof the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned\nhereunto duly authorized.\n\n APOLLO GLOBAL MANAGEMENT, INC.\n\nDate: December 30, 2026\n\n By:\n /s/\n Jessica L. Lomm\n\n Name:\n Jessica L. Lomm\n\n Title:\n Vice President and Secretary"
+  }
+ ]
+}

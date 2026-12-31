@@ -1,0 +1,119 @@
+{
+ "run": "2026-12-31T0246Z",
+ "date": "2026-12-31",
+ "run_at": "2026-12-31T02:49:04+00:00",
+ "since": "2026-12-28",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 6,
+ "failed_reads": [],
+ "log": [
+  "xbrl_watch: amazon does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: broadcom does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: meta does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: nvidia does not report FinanceLeaseLiability",
+  "xbrl_watch: nvidia does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "press: 1 feed read(s) failed; read back to 2026-11-14: https://venturebeat.com/feed/ page 1: HTTP 429"
+ ],
+ "items": [
+  {
+   "id": "sec:0000950142-26-003393",
+   "kind": "sec_filing",
+   "entities": [
+    "apollo"
+   ],
+   "grade": "filed",
+   "form": "8-K",
+   "accn": "0000950142-26-003393",
+   "filed": "2026-12-30",
+   "report_date": "2026-12-30",
+   "items_8k": "1.01,9.01",
+   "sec_name": "Apollo Global Management, Inc.",
+   "description": "FORM 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003393/eh260871525_8k.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003393/",
+   "title": "Apollo Global Management, Inc. 8-K filed 2026-12-30",
+   "snapshot": "snapshots/2026-12-31T0246Z/sec/apollo-000095014226003393.json"
+  },
+  {
+   "id": "fr:2026-26561",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2026-12-30",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26561/combined-notice-of-filings-1",
+   "term": "interconnection queue",
+   "snapshot": "snapshots/2026-12-31T0246Z/fr/2026-26561.json"
+  },
+  {
+   "id": "usa:CONT_AWD_89233126FNA400763_8900_47QTCA24D004L_4732",
+   "kind": "federal_award",
+   "entities": [],
+   "grade": "filed",
+   "recipient": "PALANTIR TECHNOLOGIES INC.",
+   "amount_usd": 16450000.0,
+   "award_group": "contracts",
+   "agency": "Department of Energy",
+   "date": "2026-04-01",
+   "title": "Department of Energy contract to PALANTIR TECHNOLOGIES INC.: $16,450,000",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_89233126FNA400763_8900_47QTCA24D004L_4732",
+   "snapshot": "snapshots/2026-12-31T0246Z/usa/CONT_AWD_89233126FNA400763_8900_47QTCA24D004L_4732.json"
+  },
+  {
+   "id": "hf:inclusionAI/LLaDA3.0-Air-Preview",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/LLaDA3.0-Air-Preview (image-text-to-text)",
+   "date": "2026-12-30",
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-31T0246Z/hf/inclusionAI-LLaDA3.0-Air-Preview.json"
+  },
+  {
+   "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1 (image-text-to-text)",
+   "date": "2026-12-30",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2026-12-31T0246Z/hf/inclusionAI-Uni-Merge-Qwen3.5-9B-Embodied-9in1.json"
+  },
+  {
+   "id": "press:https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+   "kind": "press_lead",
+   "entities": [
+    "broadcom",
+    "openai",
+    "oracle"
+   ],
+   "grade": "reported",
+   "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+   "date": "2026-12-30",
+   "url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+   "publisher": "siliconangle.com",
+   "page_ok": true,
+   "feed": "https://siliconangle.com/feed/",
+   "snapshot": "snapshots/2026-12-31T0246Z/press/siliconangle.com-oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy.json"
+  }
+ ]
+}

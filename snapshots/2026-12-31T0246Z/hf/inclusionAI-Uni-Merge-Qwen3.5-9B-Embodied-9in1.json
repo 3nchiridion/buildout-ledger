@@ -1,0 +1,149 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1 (image-text-to-text)",
+  "date": "2026-12-30",
+  "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2026-12-31T02:47:43+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b34a8a3df848a369a747f1e",
+  "id": "inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2026-12-30T13:55:31.000Z",
+  "likes": 1,
+  "private": false,
+  "sha": "851571d29b613d009429e1a3a25fcab59dac11f1",
+  "downloads": 0,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "gguf",
+   "qwen3_5",
+   "image-text-to-text",
+   "arxiv:2612.38977",
+   "merge",
+   "model-merging",
+   "uni-merge",
+   "unimerge",
+   "calibflow",
+   "multimodal",
+   "9b",
+   "embodied-9in1",
+   "embodied-ai",
+   "embodied-perception",
+   "spatial-reasoning",
+   "3d-spatial",
+   "affordance",
+   "gui-agent",
+   "mllm",
+   "vlm",
+   "llm",
+   "conversational",
+   "en",
+   "zh",
+   "multilingual",
+   "base_model:Alibaba-DAMO-Academy/RynnBrain1.1-9B",
+   "base_model:merge:Alibaba-DAMO-Academy/RynnBrain1.1-9B",
+   "base_model:NU-World-Model-Embodied-AI/phyjudge-9B",
+   "base_model:merge:NU-World-Model-Embodied-AI/phyjudge-9B",
+   "base_model:OraRL/Video-ORA-9B",
+   "base_model:merge:OraRL/Video-ORA-9B",
+   "base_model:Qwen/Qwen3.5-9B",
+   "base_model:merge:Qwen/Qwen3.5-9B",
+   "base_model:YuhongLiu/SpatialASM-Qwen3.5-9B",
+   "base_model:merge:YuhongLiu/SpatialASM-Qwen3.5-9B",
+   "base_model:hhj-ai/Evidence-RL-9B",
+   "base_model:merge:hhj-ai/Evidence-RL-9B",
+   "base_model:inclusionAI/VISTA-9B",
+   "base_model:merge:inclusionAI/VISTA-9B",
+   "base_model:inclusionAI/ZoomGain-9B",
+   "base_model:merge:inclusionAI/ZoomGain-9B",
+   "base_model:tencent/WeMM-Ecom-9B",
+   "base_model:merge:tencent/WeMM-Ecom-9B",
+   "base_model:x-square-robot/Wall-Brain-9B-0930",
+   "base_model:merge:x-square-robot/Wall-Brain-9B-0930",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us",
+   "imatrix"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "createdAt": "2026-12-30T06:45:55.000Z",
+  "modelId": "inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "assets/overview.png"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "gguf/SHA256SUMS"
+   },
+   {
+    "rfilename": "gguf/Uni-Merge-Qwen3.5-9B-Embodied-9in1-Q4_K_M.gguf"
+   },
+   {
+    "rfilename": "gguf/Uni-Merge-Qwen3.5-9B-Embodied-9in1-Q8_0.gguf"
+   },
+   {
+    "rfilename": "gguf/mmproj-F16.gguf"
+   },
+   {
+    "rfilename": "merges.txt"
+   },
+   {
+    "rfilename": "model-00001-of-00005.safetensors"
+   },
+   {
+    "rfilename": "model-00002-of-00005.safetensors"
+   },
+   {
+    "rfilename": "model-00003-of-00005.safetensors"
+   },
+   {
+    "rfilename": "model-00004-of-00005.safetensors"
+   },
+   {
+    "rfilename": "model-00005-of-00005.safetensors"
+   },
+   {
+    "rfilename": "model.safetensors.index.json"
+   },
+   {
+    "rfilename": "preprocessor_config.json"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   },
+   {
+    "rfilename": "video_preprocessor_config.json"
+   },
+   {
+    "rfilename": "vocab.json"
+   }
+  ]
+ }
+}
