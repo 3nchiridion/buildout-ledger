@@ -3882,6 +3882,23 @@
    "definition": "CNBC reports that Nvidia said in October that it planned to invest $3 billion in Meta's equity offering. The row is dated by the article, which gives no day for the statement.",
    "source_title": "CNBC, Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker, 23 Dec 2026",
    "source_url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+  },
+  {
+   "id": "f-avgo-orcl-loan",
+   "payer": "broadcom",
+   "payee": "oracle",
+   "type": "debt",
+   "status": "contracted",
+   "amount_usd": 15700000000.0,
+   "amount_qualifier": "up to; Oracle can draw it down through March 29, 2029",
+   "date": "2026-12-30",
+   "grade": "reported",
+   "level": "entity",
+   "title": "Broadcom lends Oracle up to $15.7B to buy data center equipment",
+   "label": "Equipment loan",
+   "definition": "SiliconANGLE reports that Oracle disclosed the loan in a regulatory filing. Oracle will draw down up to $15.7 billion through March 29, 2029 and repay it in up to 20 installments at a 5.5% annual interest rate, with the data center equipment it buys as collateral. The filing did not specify the hardware. Citing The Information, the article says Oracle may use the financing to buy OpenAI's Jalapeño AI chips. The article adds that Broadcom helped develop them and that OpenAI is expected to lease them back from Oracle. The row is dated by the article.",
+   "source_title": "SiliconANGLE, Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips, 30 Dec 2026",
+   "source_url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/"
   }
  ],
  "events": [
@@ -5278,6 +5295,14 @@
   {
    "topic": "Press-only rows checked against SEC search, 29 Dec 2026",
    "note": "For Nebius's June 2026 backlog, SEC full-text search returned only other companies' filings: DMINT (S-1/A of 29 Dec 2026), Nscale, SharonAI and Stark Focus Group. For Perplexity's two run-rate rows it returned only filings by Onfolio and Change Agents. Their text is not in the snapshots, so none of the three rows was upgraded. Nebius's later backlog, at 30 September 2026, is already on the map from its own filing. No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
+  },
+  {
+   "topic": "Oracle's filing on the Broadcom loan",
+   "note": "SiliconANGLE's article of 30 Dec 2026 (https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/) says Oracle disclosed the loan of up to $15.7 billion in a regulatory filing on Tuesday. The collector's Oracle and Broadcom SEC reads listed no new filing in the runs of 30 and 31 Dec 2026 (UTC), so the row is press-only until that filing is in the snapshots. The Jalapeño chip purchase (attributed to The Information) and OpenAI's lease of the chips are press-reported as possible or expected; no line is drawn for either."
+  },
+  {
+   "topic": "Stale metrics, 30 Dec 2026",
+   "note": "No newer figure for Amazon's backlog, ChatGPT subscribers, Claude Code's run-rate, Cursor's run-rate or Meta AI's monthly users was in this run's snapshots."
   }
  ],
  "corrections": [
@@ -5580,7 +5605,8 @@
   "u-cursor-oai",
   "u-oai-g42",
   "e-wulf-justified-close",
-  "e-goog-gemini-intrusion"
+  "e-goog-gemini-intrusion",
+  "f-avgo-orcl-loan"
  ],
  "verification_pending": [
   "m-amzn-backlog-2606",
