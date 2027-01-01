@@ -714,7 +714,8 @@ function makeRoom(goal, R, frameOf){
   for (const id of ids){ const g = goal[id]; g.hx ??= g.x; g.hy ??= g.y; g.x = g.hx; g.y = g.hy; } if (!ids.some(id => nodes[id].held)) return;
   const items = ids.map(id => { const g = goal[id], h = nodes[id].held, q = h || g, r = Math.max(g.w, g.h) / 2, up = g.name ? g.fs * 0.68 : 0, x = q.x, y = q.y + up;
     return {id, r: r + up, up, x, y, tx: x, ty: y, kx: 0.2, ky: 0.2, pin: !!h, frame: h ? far : frameOf ? frameOf(id) : R, ...(isPill(id) ? {r: g.h / 2, hw: g.w / 2, hh: g.h / 2} : g.name ? {hw: Math.max(r, g.name.length * g.fs * 0.28), hh: r + up} : {})}; });
-  settle(items, [], 4, 200); for (const a of items) if (!a.pin){ goal[a.id].x = a.x; goal[a.id].y = a.y - a.up; }
+  if (settle(items, [], 4, 160) > 1){ for (const a of items) a.kx = a.ky = 0.015; settle(items, [], 2, 420); }      // in a tight room they may drift further from home
+  for (const a of items) if (!a.pin){ goal[a.id].x = a.x; goal[a.id].y = a.y - a.up; }
 }
 const standing = goal => { const at = {}; for (const id in goal){ const h = nodes[id].held; at[id] = h ? {...goal[id], x: h.x, y: h.y} : goal[id]; } return at; };      // where each one is now, moved ones included
 // pick a circle on the open map: it takes the centre, and everyone it deals with gathers round. Money in from the left, money out to the right
