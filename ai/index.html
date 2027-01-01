@@ -1287,6 +1287,7 @@ function drawFlowLabels(c){
   for (const g of order){
     const f = g.f, hot = hover && hover.kind === 'flow' && hover.id === f.id, mine = f0 && sel.id === f.id;
     if (!mine && !hot && !f.amount_usd) continue;                      // a blank is counted in the panel, not repeated across the map
+    if (CHAIN && f0 && !mine && !allLabels) continue;                  // a picked deal shows its own amount, not its neighbours'
     if (rel && !rel.flows.has(f.id)) continue;
     if (stacked() && !mine && !(picks ? picks.flows.has(f.id) : allLabels)) continue;
     if (!mine && !hot && count > (wide ? 14 : 8) && !allLabels) break;
@@ -1809,7 +1810,7 @@ function chainLine(){
   const all = buildRings(), r = ringNow(), part = !r && keyIds(ringKey), nm = id => ents[id].name;
   if (r) return `${[...r.ids, r.ids[0]].map(nm).join(' → ')}: ${r.paid || 'none'} of ${r.n} deals paid`;
   if (part) return `${part.map(nm).join(' → ')}: not a circle yet`;
-  if (sel){ const f = sel.kind === 'flow' && V.flows.find(x => x.id === sel.id), n = ringsThrough(sel).length; return `${f ? `${nm(f.payer)} → ${nm(f.payee)}` : nm(sel.id)} is part of ${n || 'none'} of the ${all.length} circles`; }
+  if (sel){ const f = sel.kind === 'flow' && V.flows.find(x => x.id === sel.id), n = ringsThrough(sel).length; return `${f ? `${nm(f.payer)} → ${nm(f.payee)}` : nm(sel.id)} is ${n ? 'part of ' + n : 'in none'} of the ${all.length} circles`; }
   const paid = all.filter(x => x.paid === x.n).length; return all.length ? `${all.length} circles of AI money, ${paid ? paid : 'none'} paid all the way round` : 'No circles of AI money yet';
 }
 function headline(){
