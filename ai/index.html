@@ -545,7 +545,7 @@ let RMAXV = 1;
 function settle(items, links, gap, rounds){
   const n = items.length, by = Object.fromEntries(items.map(i => [i.id, i]));
   for (let it = 0; it < rounds; it++){
-    const cool = Math.max(0, 1 - it / (rounds * 0.72));
+    const cool = Math.max(0, 1 - it / (rounds * 0.72)); let hit = false;
     for (const a of items){ a.x += (a.tx - a.x) * a.kx * cool; a.y += (a.ty - a.y) * a.ky * cool; }
     if (cool > 0) for (const [u, v, k] of links){ const a = by[u], b = by[v]; if (!a || !b) continue; const dx = b.x - a.x, dy = b.y - a.y; a.y += dy * k * cool; b.y -= dy * k * cool; a.x += dx * k * 0.35 * cool; b.x -= dx * k * 0.35 * cool; }
     for (let pass = 0; pass < 3; pass++) for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++){
@@ -553,13 +553,14 @@ function settle(items, links, gap, rounds){
       if (a.hw || b.hw){   // pills: push apart along the axis that overlaps least
         const ox = (a.hw || a.r) + (b.hw || b.r) + gap - Math.abs(dx), oy = (a.hh || a.r) + (b.hh || b.r) + gap - Math.abs(dy);
         const wa = a.pin ? 0 : b.pin ? 2 : 1, wb = b.pin ? 0 : a.pin ? 2 : 1;
-        if (ox > 0 && oy > 0){ if (ox < oy){ const s = (dx < 0 ? -1 : 1) * ox / 2; a.x -= s * wa; b.x += s * wb; } else { const s = (dy < 0 ? -1 : 1) * oy / 2; a.y -= s * wa; b.y += s * wb; } }
+        if (ox > 0 && oy > 0){ hit = true; if (ox < oy){ const s = (dx < 0 ? -1 : 1) * ox / 2; a.x -= s * wa; b.x += s * wb; } else { const s = (dy < 0 ? -1 : 1) * oy / 2; a.y -= s * wa; b.y += s * wb; } }
         continue;
       }
       const min = a.r + b.r + gap + (a.pad || 0) + (b.pad || 0), d2 = dx * dx + dy * dy;
-      if (d2 < min * min){ const d = Math.sqrt(d2) || 0.01, p = (min - d) / d / 2, wa = a.pin ? 0 : b.pin ? 2 : 1, wb = b.pin ? 0 : a.pin ? 2 : 1; a.x -= dx * p * wa; a.y -= dy * p * wa; b.x += dx * p * wb; b.y += dy * p * wb; }
+      if (d2 < min * min){ hit = true; const d = Math.sqrt(d2) || 0.01, p = (min - d) / d / 2, wa = a.pin ? 0 : b.pin ? 2 : 1, wb = b.pin ? 0 : a.pin ? 2 : 1; a.x -= dx * p * wa; a.y -= dy * p * wa; b.x += dx * p * wb; b.y += dy * p * wb; }
     }
     for (const a of items){ const hw = (a.hw || a.r), hh = (a.hh || a.r) + (a.under || 0), f = a.frame; a.x = Math.max(f.left + hw, Math.min(f.right - hw, a.x)); a.y = Math.max(f.top + (a.hh || a.r), Math.min(f.bottom - hh, a.y)); }
+    if (!cool && !hit) break;      // nobody touches anybody any more
   }
   let worst = 0;
   for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++){ const a = items[i], b = items[j], dx = Math.abs(b.x - a.x), dy = Math.abs(b.y - a.y);
@@ -714,7 +715,7 @@ function makeRoom(goal, R, frameOf){
   for (const id of ids){ const g = goal[id]; g.hx ??= g.x; g.hy ??= g.y; g.x = g.hx; g.y = g.hy; } if (!ids.some(id => nodes[id].held)) return;
   const items = ids.map(id => { const g = goal[id], h = nodes[id].held, q = h || g, r = Math.max(g.w, g.h) / 2, up = g.name ? g.fs * 0.68 : 0, x = q.x, y = q.y + up;
     return {id, r: r + up, up, x, y, tx: x, ty: y, kx: 0.2, ky: 0.2, pin: !!h, frame: h ? far : frameOf ? frameOf(id) : R, ...(isPill(id) ? {r: g.h / 2, hw: g.w / 2, hh: g.h / 2} : g.name ? {hw: Math.max(r, g.name.length * g.fs * 0.28), hh: r + up} : {})}; });
-  if (settle(items, [], 4, 160) > 1){ for (const a of items) a.kx = a.ky = 0.015; settle(items, [], 2, 420); }      // in a tight room they may drift further from home
+  if (settle(items, [], 4, 90) > 1){ for (const a of items) a.kx = a.ky = 0.015; settle(items, [], 2, 220); }      // in a tight room they may drift further from home
   for (const a of items) if (!a.pin){ goal[a.id].x = a.x; goal[a.id].y = a.y - a.up; }
 }
 const standing = goal => { const at = {}; for (const id in goal){ const h = nodes[id].held; at[id] = h ? {...goal[id], x: h.x, y: h.y} : goal[id]; } return at; };      // where each one is now, moved ones included
