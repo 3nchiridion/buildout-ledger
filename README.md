@@ -13,13 +13,13 @@ Interactive maps of who is building what, where every line is a sourced row, and
 
 One line, one earth, three ways in. Pointing at a name turns the earth to its picture; on its own it goes round once and rests. It can be turned by hand, and a tap shows the next picture.
 
-- **AI map:** a circle for every company, set down at its head office, its area the money it touches (press reports included, as on the map). Companies that share a city are nudged apart. Bonds, funding rounds and the data center bucket have no office, so they are left off.
+- **AI map:** a circle for every company, set down at its head office, its area the money it touches (press reports included, as on the map). Circles can't overlap, so the largest stands on its own city and the others take the nearest free ground. Bonds, funding rounds and the data center bucket have no office, so they are left off.
 - **Tokenization map:** one dot for every $100 million, in a round patch where the token's issuer is licensed. That is a legal address, not where the business or its users are.
-- **Geopolitics:** the globe opens into a flat disc seen from above the North Pole. A circle for each government, its number the things it holds, and an arrow for the limits one has written against another.
+- **Geopolitics:** the globe opens into a flat disc seen from above the North Pole. A circle for each government that has written a limit on another or faces one, larger the more of the 17 things it has a hand in. An arrow's number is how many limits are in force.
 
 The first two figures are the maps' own headlines. Opening a map's door leaves the picture in the browser's session storage, and the map (`HAND` in each page) goes on from where the circles or dots stand; on any other visit the maps open as usual.
 
-`home/figures.py` writes `home/figures.json` (about 5 KB) from the two ledgers; `.github/workflows/home-figures.yml` runs it whenever either ledger changes on main. `home/places.json` holds each head office and issuer's home with its source, and is edited by hand: a new company with no row there is left off the earth, and `python3 home/places.py` lists them. `home/land.json` is Natural Earth's 1:110m land (public domain). `home/earth.js` is the projection, built from [d3-geo](https://github.com/d3/d3-geo) (ISC licence).
+`home/figures.py` writes `home/figures.json` (about 5 KB) from the two ledgers; `.github/workflows/home-figures.yml` runs it whenever either ledger changes on main. `home/places.json` holds each head office and issuer's home with its source, and is edited by hand: a new company with no row there is left off the earth, and `python3 home/places.py` lists them. `home/land.json` is Natural Earth's 1:110m land (public domain). `home/earth.js` holds the projection and the placing of names, built from `home/earth.src.js` and [d3-geo](https://github.com/d3/d3-geo) (ISC licence) with `esbuild earth.src.js --bundle --minify --format=iife`.
 
 ## The AI Buildout Ledger
 

@@ -186,20 +186,27 @@ function size(){
 }
 const radius = () => Math.min(W, H) / 2 - 6;
 function layout(){           // each government is a circle of the things it holds, set down where it is and nudged clear of its neighbours
-  const R = radius(), r = Math.max(6, R * 0.034), v = Earth.view(1, EDGE).set(90, LON, 0, 0, R), c = r * 1.24;
+  const R = radius(), r = Math.max(6, R * 0.034), v = Earth.view(1, EDGE).set(90, LON, 0, 0, R), c = r * 1.16;
   for (const n of nodes){
     const q = v.at(n.lon, n.lat) || [0, 0]; n.ax = q[0]; n.ay = q[1]; n.r = r;
     n.p.forEach((p, i) => { const d = n.p.length === 1 ? 0 : c * Math.sqrt(i + 0.5), a = i * 2.39996 - 1.2; p.x = d * Math.cos(a); p.y = d * Math.sin(a); });
     if (n.p.length){ const mx = n.p.reduce((t, p) => t + p.x, 0) / n.p.length, my = n.p.reduce((t, p) => t + p.y, 0) / n.p.length; n.p.forEach(p => { p.x -= mx; p.y -= my; }); }
-    n.R = n.p.length ? Math.max(...n.p.map(p => Math.hypot(p.x, p.y))) + r * 1.55 : 3.5; n.x = n.ax; n.y = n.ay;
+    n.R = n.p.length ? Math.max(...n.p.map(p => Math.hypot(p.x, p.y))) + r * 1.36 : 3.5; n.x = n.ax; n.y = n.ay;
   }
-  const room = n => n.p.length ? 7 : 5;
-  for (let k = 0; k < 400; k++){
-    for (const n of nodes){ n.x += (n.ax - n.x) * 0.04; n.y += (n.ay - n.y) * 0.04; }
-    for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++){ const a = nodes[i], b = nodes[j], dx = b.x - a.x || 0.01, dy = (b.y - a.y || 0.01), lab = a.p.length || b.p.length ? 15 : 0, hy = Math.abs(dy) > Math.abs(dx) * 0.6 ? lab : 0, d = Math.hypot(dx, dy), m = a.R + b.R + room(a) + hy; if (d < m){ const f = (m - d) / d / 2, wa = b.R / (a.R + b.R) * 2, wb = a.R / (a.R + b.R) * 2; a.x -= dx * f * wa; a.y -= dy * f * wa; b.x += dx * f * wb; b.y += dy * f * wb; } }
+  const room = n => n.p.length ? 6 : 5;
+  for (let k = 0; k < 500; k++){
+    if (k < 440) for (const n of nodes){ n.x += (n.ax - n.x) * 0.06; n.y += (n.ay - n.y) * 0.06; }
+    for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++){ const a = nodes[i], b = nodes[j], dx = b.x - a.x || 0.01, dy = (b.y - a.y || 0.01), d = Math.hypot(dx, dy), m = a.R + b.R + (a.p.length && b.p.length ? room(a) : 2); if (d < m){ const f = (m - d) / d / 2, wa = b.R / (a.R + b.R) * 2, wb = a.R / (a.R + b.R) * 2; a.x -= dx * f * wa; a.y -= dy * f * wa; b.x += dx * f * wb; b.y += dy * f * wb; } }
     for (const n of nodes){ const d = Math.hypot(n.x, n.y), m = R - n.R - 4; if (d > m && n.p.length){ n.x *= m / d; n.y *= m / d; } }
   }
   for (const n of nodes){ n.ox = n.x - n.ax; n.oy = n.y - n.ay; }
+  const px = W < 620 ? 11 : 13, big = nodes.filter(n => n.p.length); ctx.font = `600 ${px}px ${SANS}`; for (const n of big){ n.w = ctx.measureText(n.name).width; n.r_ = n.r; n.r = n.R; }
+  const pts = arcs.filter(a => a.b.p.length).map(a => { const c = Earth.clear(g => curve(a.a, a.b, g), big.filter(n => n !== a.a && n !== a.b)); a.g = c.g; return a.pts = c.points; });
+  Earth.names(big, pts, R, px + 3); const taken = []; for (const a of arcs) if (a.pts && a.l.length > 1) a.u = Earth.badge(a.pts, big, px + 3, taken); for (const n of big) n.r = n.r_;
+}
+function curve(A, B, g = 1){         // from edge to edge, bowed to one side, so that two limits that face each other stay apart
+  const dx = B.x - A.x, dy = B.y - A.y, d = Math.hypot(dx, dy) || 1, bow = Math.min(0.2, 40 / d + 0.08) * d * g, m = [(A.x + B.x) / 2 + dy / d * bow, (A.y + B.y) / 2 - dx / d * bow], edge = (p, r) => { const ex = m[0] - p.x, ey = m[1] - p.y, l = Math.hypot(ex, ey) || 1; return [p.x + ex / l * r, p.y + ey / l * r]; };
+  return [edge(A, A.R + 3), m, edge(B, B.R + 5)];
 }
 const lit = () => hover || sel;       // what the map is explaining right now
 function on(n, L){ if (!L) return true; if (L.g) return n.id === L.g || arcs.some(a => (a.a.id === L.g && a.b === n) || (a.b.id === L.g && a.a === n)); return n.p.some(p => p.id === L.p); }
@@ -213,9 +220,10 @@ function paint(){
   ctx.beginPath(); path(land); ctx.fillStyle = '#E8E5DC'; ctx.fill();
   for (const n of nodes) if (n.shape && n.p.length){ ctx.beginPath(); path(n.shape); ctx.fillStyle = L && on(n, L) && (L.g ? n.id === L.g : true) ? '#BDB8AB' : '#D6D2C6'; ctx.fill(); }
   ctx.beginPath(); ctx.arc(cx, cy, rim, 0, 7); ctx.strokeStyle = INK; ctx.lineWidth = 1.3; ctx.stroke();
-  for (const n of nodes){ const q = V.at(n.lon, n.lat); n.vis = !!q; if (q){ n.sx = q[0] + n.ox * grow; n.sy = q[1] + n.oy * grow; } }
+  for (const n of nodes){ const q = V.at(n.lon, n.lat); n.vis = !!q; if (q){ n.gx = q[0]; n.gy = q[1]; n.sx = q[0] + n.ox * grow; n.sy = q[1] + n.oy * grow; } }
   if (grow <= 0) return;
   for (const a of arcs) if (a.a.vis && a.b.vis && (a.b.p.length || (L && L.g && arcOn(a, L)))) arrow(a, arcOn(a, L), L, grow);
+  for (const n of nodes) if (n.vis && n.p.length){ const d = Math.hypot(n.sx - n.gx, n.sy - n.gy); if (d < n.R * grow + 2) continue; ctx.globalAlpha = (on(n, L) ? 1 : 0.22) * grow; ctx.beginPath(); ctx.moveTo(n.gx, n.gy); ctx.lineTo(n.sx, n.sy); ctx.strokeStyle = INK; ctx.lineWidth = 0.8; ctx.stroke(); ctx.beginPath(); ctx.arc(n.gx, n.gy, 2.2, 0, 7); ctx.fillStyle = INK; ctx.fill(); }      // a circle that had to step aside keeps a line to its true spot
   for (const n of nodes){
     if (!n.vis || (!n.p.length && !(L && L.g && on(n, L)))) continue; const k = on(n, L) ? 1 : 0.22, s = grow; ctx.globalAlpha = k * grow;
     if (!n.p.length){ ctx.beginPath(); ctx.arc(n.sx, n.sy, 3.5, 0, 7); ctx.fillStyle = INK; ctx.fill(); label(n, n.sy + 15, 500, 11.5); continue; }
@@ -223,18 +231,16 @@ function paint(){
     for (const p of n.p){ const hit = L && L.p ? L.p === p.id : true; ctx.globalAlpha = k * grow * (hit ? 1 : 0.18); ctx.beginPath(); ctx.arc(n.sx + p.x * s, n.sy + p.y * s, n.r * 0.92 * s, 0, 7); ctx.fillStyle = p.holds ? TINT[p.layer] : '#fff'; ctx.fill(); ctx.lineWidth = L && L.p === p.id ? 2.2 : 1.1; if (!p.holds) ctx.setLineDash([2.5, 2]); ctx.stroke(); ctx.setLineDash([]); }
     
   }
-  for (const n of nodes) if (n.vis && n.p.length && (W >= 620 || n.p.length > 1 || n.id === 'NL' || (L && on(n, L)))){ ctx.globalAlpha = (on(n, L) ? 1 : 0.22) * grow; label(n, n.sy + n.R * grow + 12, 600, W < 620 ? 11 : 13); }      // names last, so no circle covers one
+  for (const n of nodes) if (n.vis && n.p.length){ ctx.globalAlpha = (on(n, L) ? 1 : 0.22) * grow; label(n, n.sy + n.ly, 600, W < 620 ? 11 : 13, n.sx + n.lx); }      // names last, so no circle covers one
   ctx.globalAlpha = 1;
 }
-function label(n, y, w, px){ ctx.font = `${w} ${px}px ${SANS}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.strokeStyle = 'rgba(251,250,247,.92)'; ctx.lineWidth = 4; ctx.strokeText(n.name, n.sx, y); ctx.fillStyle = INK; ctx.fillText(n.name, n.sx, y); }
+function label(n, y, w, px, x = n.sx){ ctx.font = `${w} ${px}px ${SANS}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.strokeStyle = 'rgba(251,250,247,.92)'; ctx.lineWidth = 4; ctx.strokeText(n.name, x, y); ctx.fillStyle = INK; ctx.fillText(n.name, x, y); }
 function arrow(a, hit, L, grow){        // a limit runs from the government that wrote it to the one it is aimed at; two that face each other bow apart
-  const A = a.a, B = a.b, dx = B.sx - A.sx, dy = B.sy - A.sy, d = Math.hypot(dx, dy) || 1, bow = Math.min(0.2, 40 / d + 0.08) * d, mx = (A.sx + B.sx) / 2 + dy / d * bow, my = (A.sy + B.sy) / 2 - dx / d * bow;
-  const edge = (p, q, r) => { const ex = q[0] - p[0], ey = q[1] - p[1], l = Math.hypot(ex, ey) || 1; return [p[0] + ex / l * r, p[1] + ey / l * r]; };
-  const s = edge([A.sx, A.sy], [mx, my], A.R * grow + 3), t = edge([B.sx, B.sy], [mx, my], B.R * grow + 5), live = a.n > 0;
+  const A = a.a, B = a.b, [s, [mx, my], t] = curve({x: A.sx, y: A.sy, R: A.R * grow}, {x: B.sx, y: B.sy, R: B.R * grow}, a.g), live = a.n > 0;
   ctx.globalAlpha = grow * (hit ? (a.opens ? 0.55 : 1) : 0.08); ctx.strokeStyle = ctx.fillStyle = INK; ctx.lineWidth = a.opens ? 1 : Math.min(3.4, 1.1 + a.n * 0.3); if (!live) ctx.setLineDash([5, 4]);
   ctx.beginPath(); ctx.moveTo(...s); ctx.quadraticCurveTo(mx, my, ...t); ctx.stroke(); ctx.setLineDash([]);
   const an = Math.atan2(t[1] - my, t[0] - mx), h = a.opens ? 6 : 7 + Math.min(4, a.n * 0.5); ctx.beginPath(); ctx.moveTo(t[0] + 2 * Math.cos(an), t[1] + 2 * Math.sin(an)); ctx.lineTo(t[0] - h * Math.cos(an - 0.42), t[1] - h * Math.sin(an - 0.42)); ctx.lineTo(t[0] - h * Math.cos(an + 0.42), t[1] - h * Math.sin(an + 0.42)); ctx.closePath(); ctx.fill();
-  a.mx = (s[0] + 2 * mx + t[0]) / 4; a.my = (s[1] + 2 * my + t[1]) / 4;
+  const u = a.u || 0.5, v = 1 - u; a.mx = v * v * s[0] + 2 * u * v * mx + u * u * t[0]; a.my = v * v * s[1] + 2 * u * v * my + u * u * t[1];
   if (a.n > 1 || a.l.length > 1){ const txt = String(a.n || a.l.length), r = 9.5; ctx.beginPath(); ctx.arc(a.mx, a.my, r, 0, 7); ctx.fillStyle = INK; ctx.fill(); ctx.fillStyle = PAPER; ctx.font = `600 11px ${MONO}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, a.mx, a.my + 0.5); }
 }
 const ease = t => t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;
@@ -265,10 +271,10 @@ const tos = l => 'to ' + join(l.to.map(name)), froms = l => 'by ' + name(l.from)
 const yearsBar = y => { if (y.basis === 'none') return ''; const lo = y.low * 10, hi = y.high == null ? 100 : Math.min(100, y.high * 10); return `<span class="yr" style="display:block"><i style="left:0"></i><i style="left:20%"></i><i style="left:50%"></i><i style="left:100%"></i><span class="b ${y.basis} ${y.high == null ? 'open' : ''}" style="left:${lo}%;width:${Math.max(hi - lo, 2)}%"></span></span>`; };
 const back = '<button class="back" data-clear>Close</button>';
 function intro(){
-  const has = c => P.points.filter(p => p.places.some(x => x.cc === c && x.role === 'holds')), us = has('US'), cn = has('CN'), pau = G.limits.filter(l => l.status === 'paused' && l.group === 'supply' && !late(l.until)), last = [...new Set(pau.map(l => l.until))].sort();
+  const has = c => P.points.filter(p => p.places.some(x => x.cc === c && x.role === 'holds')), us = has('US'), more = P.points.filter(p => !us.includes(p) && p.places.some(x => x.cc === 'US' && HAS.has(x.role))).length, cn = has('CN'), pau = G.limits.filter(l => l.status === 'paused' && l.group === 'supply' && !late(l.until)), last = [...new Set(pau.map(l => l.until))].sort();
   const apart = P.points.filter(p => { const h = new Set(p.places.filter(x => x.role === 'holds').map(x => x.cc)); return p.places.some(x => (x.role === 'makes' || x.role === 'part') && !h.has(x.cc)); });
   return `<div class="kicker">The short version</div>
-    <div class="big"><b>${us.length}</b><p>of the ${P.points.length} things have a seller or a gatekeeper based in the United States, so Washington can give the order.</p></div>
+    <div class="big"><b>${us.length}</b><p>of the ${P.points.length} things have a seller or a gatekeeper based in the United States, so Washington can give the order.${more ? ` ${more} more are made there, or need a part that is.` : ''}</p></div>
     <div class="big"><b>${cn.length}</b><p>are based in China: ${join(cn.map(p => p.name.toLowerCase()))}. Both take years to replace.</p></div>
     <div class="big"><b>${apart.length}</b><p>are also made, or need a part, somewhere other than the seller’s home. That second government has a say too.</p></div>
     ${pau.length ? `<div class="big"><b>${pau.length}</b><p>${pau.length > 1 ? 'limits are written and paused. The pauses end' : 'limit is written and paused. The pause ends'} on ${join(last.map(day))} unless ${pau.length > 1 ? 'they are' : 'it is'} extended.</p></div>` : ''}
@@ -298,7 +304,7 @@ function pick(s, quiet){
 }
 function rest(){
   const big = nodes.filter(n => n.p.length).sort((a, b) => b.p.length - a.p.length);
-  $('#gov').innerHTML = big.map(n => `<button data-g="${n.id}" aria-pressed="false">${esc(n.name)}<em>${n.p.length}</em></button>`).join('');
+  $('#gov').innerHTML = '<span class="def" style="width:100%;text-align:center;margin:0">How many of the 17 each government has a hand in</span>' + big.map(n => `<button data-g="${n.id}" aria-pressed="false">${esc(n.name)}<em>${n.p.length}</em></button>`).join('');
   const lev = id => { const p = pt(id), n = G.limits.filter(l => l.points.includes(id) && l.status === 'in force' && !l.opens).length, h = [...new Set(p.places.filter(x => x.role === 'holds').map(x => G.governments[x.cc].name))]; return `<button class="lev" data-p="${id}"><span><b>${esc(p.name)}</b><small>${esc(join(h))}${n ? `, ${n} limit${n > 1 ? 's' : ''} in force` : ''}</small></span><span>${p.years.basis === 'none' ? '<span class="none">No source gives a time</span>' : yearsBar(p.years) + `<span class="lb" style="display:block">${esc(p.years.label)}</span>`}</span></button>`; };
   const ax = '<div class="ax" aria-hidden="true"><span style="left:0">0</span><span style="left:20%">2</span><span style="left:50%">5</span><span style="left:100%">10</span></div>';
   $('#sides').innerHTML = `<div><h3>The US and its partners</h3>${ax}${['foundry', 'euv', 'memory', 'resist', 'design'].map(lev).join('')}</div><div><h3>China</h3>${ax}${['magnets', 'batteries'].map(lev).join('')}<div class="lev" style="cursor:default"><span><b style="text-decoration:none">Gallium, germanium and antimony</b><small>China’s ban on the US is paused to ${day(G.limits.find(l => l.id === 'cn-gallium-us').until)}</small></span><span class="none">No source gives a time</span></div></div>`;
