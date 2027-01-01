@@ -572,6 +572,12 @@ function warm(){
   if (!wide) return; const R = stageRect(), jobs = [() => mapLayout({...R, right: W - 24 - PANELW}), () => layerLayout(R), () => layerLayout({...R, right: W - 24 - PANELW})], idle = f => window.requestIdleCallback ? requestIdleCallback(f, {timeout: 300}) : setTimeout(f, 60);
   const next = () => { const j = jobs.shift(); if (j){ j(); idle(next); } }; idle(next);
 }
+// the same for circular financing, whose buttons move to a row of their own once a panel is open
+function warmRings(){
+  if (!wide || mode !== 'rings' || panelOpen || drag) return; const b = document.body, h = $('header'), low = () => h.getBoundingClientRect().bottom;
+  h.style.transition = 'none'; b.classList.add('popen'); const top = Math.round(low()) + 12; b.classList.remove('popen'); low(); h.style.transition = '';
+  const go = () => mapLayout({left: 24, right: W - 24 - PANELW, top, bottom: H - 68}); window.requestIdleCallback ? requestIdleCallback(go, {timeout: 400}) : setTimeout(go, 60);
+}
 const LAYOUT = {};         // one answer per view and window size
 const COLX = {capital: 0.055, applications: 0.19, models: 0.37, infrastructure: 0.58, chips: 0.8, energy: 0.945};
 const bandOf = id => ents[id].layer || 'capital';
@@ -1094,7 +1100,7 @@ function setMode(m, o = {}){
   panelOpen = wide && (!!sel || m !== 'tower' && (m === 'rings' ? ringList : changes));
   if (m === 'tower'){ openDrawer('tower'); drawTower(); }
   syncUI(); renderPanel(); if (phone && m === 'rings') setSheet('peek');
-  compose({lead: was === 'tower' ? 0.05 : 0, instant: o.instant}); pushHash();
+  compose({lead: was === 'tower' ? 0.05 : 0, instant: o.instant}); pushHash(); if (m === 'rings') setTimeout(warmRings, 1300);
 }
 function syncUI(){
   headline();
