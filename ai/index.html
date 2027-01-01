@@ -1653,7 +1653,8 @@ function renderPanel(){
   if (!wide) $('#sheet-x').hidden = land ? !lopen : !sel;
   const P = $('#panel'), backBtn = `<button class="back" data-home>← ${mode === 'rings' ? ringKey ? 'Back to the circle' : 'Back to all circles' : mode === 'tower' || drawer === 'tower' ? 'Back to the tower' : 'Back to the map'}</button>`;
   // in circular financing, whoever is picked lists its circles first, and one of them can be lit
-  const through = xs => mode !== 'rings' ? '' : xs.length ? `<h3>In ${xs.length} circle${xs.length === 1 ? '' : 's'} of financing</h3>${ringKey && xs.length > 1 ? '<button class="btn" data-rall>Light all of them</button>' : ''}${xs.map(r => `<button class="ring" data-ring="${esc(r.key)}" aria-pressed="${r.key === ringKey}"><span>${r.ids.map(x => esc(ents[x].name)).join(' <i>→</i> ')}</span></button>`).join('')}` : '<h3>Circles of financing</h3><p class="note">None of the circles on record runs through here.</p>';
+  const ringBtn = r => `<button class="ring" data-ring="${esc(r.key)}" aria-pressed="${r.key === ringKey}"><span>${r.ids.map(x => esc(ents[x].name)).join(' <i>→</i> ')}</span></button>`;
+  const through = xs => mode !== 'rings' ? '' : xs.length ? `<h3>In ${xs.length} circle${xs.length === 1 ? '' : 's'} of financing</h3>${ringKey && xs.length > 1 ? '<button class="btn" data-rall>Light all of them</button>' : ''}${xs.length > 6 ? xs.slice(0, 5).map(ringBtn).join('') + `<details class="more"${xs.findIndex(r => r.key === ringKey) > 4 ? ' open' : ''}><summary>${xs.length - 5} more</summary>${xs.slice(5).map(ringBtn).join('')}</details>` : xs.map(ringBtn).join('')}` : '<h3>Circles of financing</h3><p class="note">None of the circles on record runs through here.</p>';
   if (!sel){ P.innerHTML = mode === 'rings' ? ringHTML() : changesHTML();
   } else if (sel.kind === 'entity'){
     const e = ents[sel.id], all = V.flows.filter(f => f.payer === e.id || f.payee === e.id);
