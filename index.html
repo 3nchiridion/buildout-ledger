@@ -182,7 +182,7 @@ header{padding:22px 24px 0;text-align:center}
 .brand{font:650 15px/1.45 var(--sans);letter-spacing:-.01em;margin:0;text-align:left}
 h1{font:700 clamp(28px,3.1vw,60px)/1.06 var(--sans);letter-spacing:-.03em;margin:clamp(8px,2.2vh,30px) 0 0;text-wrap:balance}
 main{display:grid;grid-template-rows:minmax(0,1fr) auto;padding:clamp(12px,2.4vh,30px) 24px 0;min-height:0}
-#earth{min-height:260px;justify-self:center;width:min(100%,88vh);cursor:grab;touch-action:pan-y} #earth:active{cursor:grabbing}
+#earth{min-height:260px;justify-self:center;width:min(100%,88vh);cursor:pointer;touch-action:pan-y}
 nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;max-width:1180px;margin:0 auto;padding-top:clamp(14px,2.8vh,34px);transition:opacity .3s}
 .door{display:block;text-align:center;text-decoration:none;color:var(--muted);transition:color .3s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .door b{display:block;font:700 clamp(20px,1.7vw,30px)/1.15 var(--sans);letter-spacing:-.02em}
@@ -369,10 +369,10 @@ function open(D, e){
 function ready(D){ if (D.asked || (navigator.connection && navigator.connection.saveData)) return; D.asked = true; for (const u of [D.a.href, D.a.href + (D.file || 'ledger.json')]) fetch(u, {priority: 'low'}).catch(() => {}); }
 
 let drag = null;
-function bindEarth(){         // the earth can be turned by hand, and a tap shows the next picture
-  const el = $('#earth'); el.addEventListener('pointerdown', e => { if (leaving) return; drag = {x: e.clientX, y: e.clientY, at: [E.lat, E.lon], far: 0}; el.setPointerCapture(e.pointerId); });
+function bindEarth(){         // the earth can be turned by hand, and a click or a tap opens the map it is showing
+  const el = $('#earth'); el.addEventListener('pointerdown', e => { if (leaving || e.button) return; const D = doors.reduce((a, b) => b.al.v > a.al.v ? b : a); ready(D); drag = {x: e.clientX, y: e.clientY, at: [E.lat, E.lon], far: 0, D}; el.setPointerCapture(e.pointerId); });      // D: the picture in view as the press began, even if the earth is about to move on
   el.addEventListener('pointermove', e => { if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.far = Math.max(drag.far, Math.hypot(dx, dy)); if (drag.far < 5) return; round = null; E.to = [Math.max(-88, Math.min(88, drag.at[0] + dy / E.R / RAD)), drag.at[1] - dx / E.R / RAD / Math.max(0.35, Math.cos(drag.at[0] * RAD))]; if (!reduce){ [E.lat, E.lon] = E.to; E.vlat = E.vlon = 0; } wake(0.5); });
-  const up = e => { if (!drag) return; const tap = drag.far < 5 && e.type === 'pointerup'; drag = null; if (tap) turnTo(doors[(doors.indexOf(now) + 1) % doors.length]); }; el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
+  const up = e => { if (!drag) return; const D = drag.far < 5 && e.type === 'pointerup' && drag.D; drag = null; if (D) D.a.dispatchEvent(new MouseEvent('click', {bubbles: true, cancelable: true, view: window, metaKey: e.metaKey, ctrlKey: e.ctrlKey, shiftKey: e.shiftKey})); }; el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
 }
 function start(data){
   for (const id in DOORS){ const a = document.getElementById(id), S = DOORS[id]; if (!a || (id === 'geopolitics' && !data.geo)) continue;

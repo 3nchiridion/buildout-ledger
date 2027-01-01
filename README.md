@@ -11,7 +11,7 @@ Interactive maps of who is building what, where every line is a sourced row, and
 
 ## The home page
 
-One line, one earth, three ways in. Pointing at a name turns the earth to its picture; on its own it goes round once and rests. It can be turned by hand, and a tap shows the next picture.
+One line, one earth, three ways in. Pointing at a name turns the earth to its picture; on its own it goes round once and rests. It can be turned by hand, and a click on it opens the map it is showing.
 
 - **AI map:** a circle for every company, set down at its head office, its area the money it touches (press reports included, as on the map). Circles can't overlap, so the largest stands on its own city and the others take the nearest free ground. Bonds, funding rounds and the data center bucket have no office, so they are left off.
 - **Tokenization map:** one dot for every $100 million, in a round patch where the token's issuer is licensed. That is a legal address, not where the business or its users are.
