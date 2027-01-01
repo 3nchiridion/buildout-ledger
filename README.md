@@ -4,9 +4,15 @@ Interactive maps of who is building what, where every line is a sourced row. Fre
 
 | Page | Address | Folder |
 |---|---|---|
-| Home: both maps and their latest structural shifts | [buildoutledger.com](https://buildoutledger.com) | `index.html` (reads both ledgers in the browser) |
+| Home: a picture of each map, and the way in | [buildoutledger.com](https://buildoutledger.com) | `index.html`, `home/` |
 | The AI Buildout Ledger | [buildoutledger.com/ai](https://buildoutledger.com/ai/) | `ai/` (moved from the root on 15 Nov 2026; old links forward) |
 | The Tokenization Buildout Ledger | [buildoutledger.com/tokenization](https://buildoutledger.com/tokenization/) | `tokenization/` |
+
+## The home page
+
+One line, two pictures, two doors. The circles are the AI map's players, each one's area the money it touches (press reports included, as on the map). The dots are the counted dollar tokens, one for every $100 million. The two figures are the maps' own headlines. Opening a door hands the picture over, so the map goes on from where the circles or dots stand.
+
+`home/figures.py` writes `home/figures.json` (about 5 KB) from the two ledgers, and the page reads only that. `.github/workflows/home-figures.yml` runs it whenever either ledger changes on main, so the nightly runs don't touch the home page. `home/share_card.py` draws `og-home.png`, which carries no figures.
 
 ## The AI Buildout Ledger
 

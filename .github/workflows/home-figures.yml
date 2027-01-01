@@ -1,0 +1,36 @@
+# Keeps the home page's numbers and pictures the same as the maps'. Whenever a run or a person changes either ledger on
+# main, home/figures.py rewrites home/figures.json from both, and the site is rebuilt. Free: no model, no secret, no schedule.
+name: Home page figures
+on:
+  push:
+    branches: [main]
+    paths: [ai/ledger.json, tokenization/ledger.json, home/figures.py]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: {group: home-figures, cancel-in-progress: false}
+jobs:
+  figures:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: Rewrite home/figures.json from the two ledgers
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          git config user.name "buildoutledger-run"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 home/figures.py
+            if git diff --quiet -- home/figures.json; then echo "Nothing changed."; exit 0; fi
+            git commit -qm "Home page figures from the ledgers of $(date -u +%F)" -- home/figures.json
+            if git push -q origin HEAD:main; then
+              # a push made with the workflow's own token may not start a Pages deploy by itself, so ask for one
+              gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null 2>&1 && echo "Requested a site rebuild." || echo "Could not request a site rebuild; the next push to main will deploy it."
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "main kept moving; run this again."; exit 1
