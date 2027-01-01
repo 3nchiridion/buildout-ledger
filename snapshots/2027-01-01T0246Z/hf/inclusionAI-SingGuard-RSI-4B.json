@@ -1,0 +1,140 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/SingGuard-RSI-4B",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/SingGuard-RSI-4B (text-generation)",
+  "date": "2026-12-29",
+  "url": "https://huggingface.co/inclusionAI/SingGuard-RSI-4B",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2027-01-01T02:47:13+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b336a420711afab4e4ce05c",
+  "id": "inclusionAI/SingGuard-RSI-4B",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2026-12-31T03:26:54.000Z",
+  "likes": 6,
+  "private": false,
+  "sha": "a0b65c4900196e1779ba1e43a08c941ef6489fc6",
+  "downloads": 0,
+  "tags": [
+   "safetensors",
+   "qwen3_5",
+   "guardrail",
+   "safety",
+   "agent-safety",
+   "content-safety",
+   "policy-adaptive",
+   "system-1",
+   "decision-model",
+   "qwen3.5",
+   "singguard",
+   "text-generation",
+   "conversational",
+   "en",
+   "zh",
+   "base_model:Qwen/Qwen3.5-4B",
+   "base_model:finetune:Qwen/Qwen3.5-4B",
+   "license:apache-2.0",
+   "region:us"
+  ],
+  "pipeline_tag": "text-generation",
+  "createdAt": "2026-12-29T08:07:30.000Z",
+  "modelId": "inclusionAI/SingGuard-RSI-4B",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "assets/fig_case_study_base.png"
+   },
+   {
+    "rfilename": "backend.json"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "checkpoint-manifest.json"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "decision_config.json"
+   },
+   {
+    "rfilename": "inference/__init__.py"
+   },
+   {
+    "rfilename": "inference/client.py"
+   },
+   {
+    "rfilename": "inference/converter.py"
+   },
+   {
+    "rfilename": "inference/model.py"
+   },
+   {
+    "rfilename": "inference/presets.py"
+   },
+   {
+    "rfilename": "inference/requirements.txt"
+   },
+   {
+    "rfilename": "inference/schema.py"
+   },
+   {
+    "rfilename": "merge_receipt.json"
+   },
+   {
+    "rfilename": "model-00001.safetensors"
+   },
+   {
+    "rfilename": "model-00002.safetensors"
+   },
+   {
+    "rfilename": "model-00003.safetensors"
+   },
+   {
+    "rfilename": "model-00004.safetensors"
+   },
+   {
+    "rfilename": "model-00005.safetensors"
+   },
+   {
+    "rfilename": "model-00006.safetensors"
+   },
+   {
+    "rfilename": "model-00007.safetensors"
+   },
+   {
+    "rfilename": "model-00008.safetensors"
+   },
+   {
+    "rfilename": "model-00009.safetensors"
+   },
+   {
+    "rfilename": "model-00010.safetensors"
+   },
+   {
+    "rfilename": "model.safetensors.index.json"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   }
+  ]
+ }
+}
