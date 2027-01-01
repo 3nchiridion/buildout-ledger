@@ -100,12 +100,15 @@ Seventeen things AI can't do without, where each one sits, and the rules by whic
 - **A limit** is a rule by which one government can stop or condition a sale. Each has a status (in force, paused, not in force yet, policy), its dates, a grade and a source. An arrow needs a named target; limits on every destination are in the list only.
 - **Time to replace** is sourced where a source gives one. Hatched bars are this site's inference.
 - A date that has passed is marked on the page until somebody reads the source again.
+- **Inside a country:** a click on a country turns the earth to it and comes closer. Its dots fly out to the towns where each thing is run from, made or planned. A filled dot is at work, one with a dark centre is a head office, a white one is the country's own version of something others lead, a dashed one is being built or planned, and a black one is the office that writes the limits. `#US`, `#US/phoenix` and `#US/foundry` are links to a country, a place and a thing in it.
 
 | Path | What it is |
 |---|---|
 | `geopolitics/index.html` | The page |
 | `geopolitics/geopolitics.json` | The governments, every limit, the dates to watch and what was left off |
 | `geopolitics/points.json` | The 17 things: who supplies each, where it sits, years to replace, facts with sources |
+| `geopolitics/sites.json` | The places inside each country: town, what is done there, whether it is at work, being built or planned, and sources. The main ones, not every one |
+| `geopolitics/shapes/` | Finer coasts and borders for each country that can be zoomed into, cut from Natural Earth (public domain). Each file matches that country's line in `VIEW` in the page |
 | `geopolitics/verification.json` | Results of the second read of each source |
 | `geopolitics/door.py`, `door.json` | What the home page draws; run it whenever either file above changes |
 | `og-geopolitics.png` | Share card |

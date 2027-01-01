@@ -500,6 +500,33 @@
      "publisher": "Tom’s Hardware",
      "source_url": "https://www.tomshardware.com/tech-industry/nvidia-and-intel-tout-chips-built-in-america-but-every-arizona-made-blackwell-die-is-still-packaged-in-taiwan",
      "source_date": "2026-07-06"
+    },
+    {
+     "cc": "JP",
+     "role": "part",
+     "claim": "Ibiden makes the boards under AI chips at Ono. Its president puts its share of the advanced ones at 70 to 80 percent.",
+     "grade": "reported",
+     "publisher": "Nikkan Kogyo Shimbun (Newswitch)",
+     "source_url": "https://newswitch.jp/p/50681",
+     "source_date": "2026-10-30"
+    },
+    {
+     "cc": "CN",
+     "role": "part",
+     "claim": "Innolight, near Shanghai, makes the optical links that join AI chips across a data center. It had 21% of world sales in 2025.",
+     "grade": "reported",
+     "publisher": "Light Reading",
+     "source_url": "https://www.lightreading.com/finance/china-s-zhongji-innolight-set-for-7b-ipo-as-it-rides-ai-optical-boom",
+     "source_date": "2026-07-23"
+    },
+    {
+     "cc": "MY",
+     "role": "part",
+     "claim": "AT&S makes boards at Kulim that sit under AMD’s data center processors.",
+     "grade": "announced",
+     "publisher": "AT&S",
+     "source_url": "https://ats.net/en/press/ats-expands-kulim-site-to-support-long-term-customer-demand-and-deepen-strategic-technology-partnerships/",
+     "source_date": "2026-06-15"
     }
    ]
   },
@@ -844,6 +871,15 @@
      "publisher": "IO+",
      "source_url": "https://ioplus.nl/en/posts/without-trumpfs-lasers-there-would-be-no-asml-euv-machines",
      "source_date": "2026-12-15"
+    },
+    {
+     "cc": "NL",
+     "role": "part",
+     "claim": "Besi, run from Duiven, sells machines that bond chips directly to each other, a step in the newest chip packaging.",
+     "grade": "filed",
+     "publisher": "Besi",
+     "source_url": "https://live.euronext.com/sites/default/files/esg_document_files/2026-03/062133_Annual_Report_2025_2026-03-16_15%3A55.pdf",
+     "source_date": "2026-03-16"
     }
    ]
   },
@@ -920,11 +956,11 @@
     {
      "cc": "DE",
      "role": "part",
-     "claim": "Zeiss is ASML’s only supplier of the mirrors and other optics. They are built at Oberkochen and Wetzlar in Germany.",
-     "grade": "announced",
-     "publisher": "Zeiss",
-     "source_url": "https://www.zeiss.com/semiconductor-manufacturing-technology/about-us.html",
-     "source_date": null
+     "claim": "Zeiss is ASML’s only supplier of the mirrors and other optics for these machines. They are built at Oberkochen in Germany.",
+     "grade": "reported",
+     "publisher": "Tom's Hardware",
+     "source_url": "https://tomshardware.com/tech-industry/zeiss-expands-german-site-that-caps-asmls-euv-scanner-output",
+     "source_date": "2026-07-26"
     },
     {
      "cc": "DE",
