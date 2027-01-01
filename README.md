@@ -10,7 +10,7 @@ Interactive maps of who is building what, where every line is a sourced row. Fre
 
 ## The home page
 
-One line, two pictures, two doors. The circles are the AI map's players, each one's area the money it touches (press reports included, as on the map). The dots are the counted dollar tokens, one for every $100 million. The two figures are the maps' own headlines. Opening a door hands the picture over, so the map goes on from where the circles or dots stand.
+One line, two pictures, two doors. The circles are the AI map's players, each one's area the money it touches (press reports included, as on the map). The dots are the counted dollar tokens, one for every $100 million. The two figures are the maps' own headlines. Opening a door leaves the picture in the browser's session storage, and the map (`HAND` in each page) goes on from where the circles or dots stand; on any other visit the maps open as usual.
 
 `home/figures.py` writes `home/figures.json` (about 5 KB) from the two ledgers, and the page reads only that. `.github/workflows/home-figures.yml` runs it whenever either ledger changes on main, so the nightly runs don't touch the home page. `home/share_card.py` draws `og-home.png`, which carries no figures.
 
