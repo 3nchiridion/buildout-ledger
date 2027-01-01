@@ -48,7 +48,8 @@ h1{font:700 clamp(34px,4.6vw,56px)/1.02 var(--sans);letter-spacing:-.03em;margin
 .main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:36px;align-items:start}
 .world{position:relative}
 #map{display:block;width:100%;touch-action:pan-y;cursor:default}
-#tip{position:absolute;left:0;top:0;pointer-events:none;background:var(--ink);color:var(--paper);font-size:12.5px;line-height:1.35;padding:5px 9px;border-radius:7px;max-width:230px;opacity:0;transition:opacity .12s;z-index:2}
+#out{position:absolute;left:0;top:0;border:1px solid var(--ink);border-radius:999px;background:var(--paper);padding:6px 14px 6px 11px;font-size:13px;font-weight:600;z-index:1;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s} #out.on{opacity:1;visibility:visible} #out:hover{background:var(--ink);color:var(--paper)}
+#tip{position:absolute;left:0;top:0;pointer-events:none;background:var(--ink);color:var(--paper);font-size:12.5px;line-height:1.35;padding:5px 9px;border-radius:7px;max-width:250px;opacity:0;transition:opacity .12s;z-index:2} #tip b{display:block;font-weight:600}
 .gov{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;justify-content:center}
 .gov button,.tabs button{border:1px solid var(--line-2);border-radius:999px;padding:4px 11px;font-size:13px;line-height:1.4}
 .gov button em,.tabs button em{font:600 11.5px var(--mono);color:var(--muted);margin-left:5px}
@@ -56,6 +57,10 @@ h1{font:700 clamp(34px,4.6vw,56px)/1.02 var(--sans);letter-spacing:-.03em;margin
 .gov button[aria-pressed="true"] em,.tabs button[aria-pressed="true"] em{color:inherit}
 .key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--ink-2);margin:14px 0 0;align-items:center;justify-content:center}
 .key i{display:inline-block;vertical-align:-2px;margin-right:6px}
+.key[hidden]{display:none} .key canvas{width:15px;height:15px;vertical-align:-3px;margin-right:6px} .key+.key{margin-top:6px} .key .sw{width:11px;height:11px;border-radius:50%;border:1px solid var(--ink);vertical-align:-1px}
+.thing{border-top:1px solid var(--line)} .thing>summary{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:1px 10px;align-items:center;padding:9px 0;cursor:pointer;list-style:none} .thing>summary::-webkit-details-marker{display:none}
+.thing>summary i{width:12px;height:12px;border-radius:50%;border:1.2px solid var(--ink)} .thing>summary b{font-weight:600;line-height:1.25} .thing>summary:hover b{text-decoration:underline;text-underline-offset:3px} .thing>summary em{font:600 11.5px var(--mono);color:var(--muted)} .thing>summary small{grid-column:2/-1;font-size:12.5px;color:var(--muted);line-height:1.35} .thing>div{padding:0 0 8px 22px}
+.thing[open]>summary small{display:none} .ln{text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px} .ln:hover{text-decoration-color:var(--ink)}
 .yr{position:relative;height:14px}
 .yr i{position:absolute;top:-4px;bottom:-4px;width:1px;background:var(--line)}
 .yr .b{position:absolute;top:2px;height:10px;border-radius:2px;background:var(--ink);min-width:4px}
@@ -115,6 +120,7 @@ footer{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;ma
   .world{margin:0 -10px} .main{gap:18px} section{margin-top:36px}
   .pt{grid-template-columns:12px minmax(0,1fr) auto;gap:3px 12px} .pt .wh,.pt .yc{grid-column:2 / -1} .pt .n{grid-row:1;grid-column:3} .pt .yc .yr{width:120px;display:inline-block;vertical-align:-3px;margin-right:10px} .pt .yc .lb{display:inline} .hd{display:none}
   .lev{grid-template-columns:minmax(0,1fr) 112px} .ax{margin-left:calc(100% - 112px)}
+  .in .gov{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:8px -18px 0;padding:0 18px 4px;scrollbar-width:none} .in .gov span{display:none} .in .gov button{flex:none} .in .key{margin-top:10px;gap:4px 14px;font-size:12px}
   .item{grid-template-columns:82px minmax(0,1fr)}
 }
 @media (prefers-reduced-motion:reduce){ *{transition:none !important} }
@@ -129,13 +135,15 @@ footer{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;ma
   </div>
   <div class="main">
     <div>
-      <div class="world"><canvas id="map" role="img" aria-label="The world seen from above the North Pole, with a circle for each government that holds something AI needs, and arrows for the limits between them. The buttons below open the same details."></canvas><div id="tip" role="status"></div></div>
+      <div class="world"><canvas id="map" role="img" aria-label="The world seen from above the North Pole, with a circle for each government that holds something AI needs, and arrows for the limits between them. The buttons below open the same details."></canvas><button id="out" type="button">← World</button><div id="tip" role="status"></div></div>
       <div class="gov" id="gov" role="group" aria-label="Governments"></div>
-      <div class="key">
+      <div class="key" id="key-world">
         <span><i style="width:13px;height:13px;border-radius:50%;background:var(--t-chips);border:1.2px solid var(--ink)"></i>its seller is based there</span>
         <span><i style="width:13px;height:13px;border-radius:50%;background:#fff;border:1.2px dashed var(--ink)"></i>made there, or a part is</span>
         <span><i style="width:22px;height:0;border-top:1.8px solid var(--ink);vertical-align:3px"></i>limits in force, and how many</span>
-              </div>
+      </div>
+      <div class="key" id="key-place" hidden><span data-k="makes">made or running here</span><span data-k="holds">head office</span><span data-k="rival">its own version</span><span data-k="soon">being built or planned</span><span data-k="rules">writes the limits</span></div>
+      <div class="key" id="key-layer" hidden><span><i class="sw" style="background:var(--t-applications)"></i>phones</span><span><i class="sw" style="background:var(--t-models)"></i>models</span><span><i class="sw" style="background:var(--t-infrastructure)"></i>data centers</span><span><i class="sw" style="background:var(--t-chips)"></i>chips</span><span><i class="sw" style="background:var(--t-energy)"></i>power</span><span><i class="sw" style="background:var(--t-physical)"></i>magnets and batteries</span></div>
     </div>
     <aside class="panel" id="panel" aria-live="polite"><p class="load">Loading…</p></aside>
   </div>
@@ -151,10 +159,10 @@ footer{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;ma
 
   <section class="how">
     <div><div class="kicker">What counts</div><p>A thing is on the page when AI needs it, a handful or fewer can supply it, and it can be refused. A limit is on the page when it is written down by a government, or reported by a named agency and labelled as press.</p></div>
-    <div><div class="kicker">What the map leaves out</div><p>An arrow needs a named target. Limits that cover every destination have no arrow, and are in the list. Arrows are counted, not weighed: one rule can matter more than five. Land shapes are Natural Earth’s, and say nothing about who owns what.</p></div>
+    <div><div class="kicker">What the map leaves out</div><p>An arrow needs a named target. Limits that cover every destination have no arrow, and are in the list. Arrows are counted, not weighed: one rule can matter more than five. Inside a country, the places are the main ones that companies and governments name themselves, not every one. Land shapes are Natural Earth’s, and say nothing about who owns what.</p></div>
     <div><div class="kicker">Sources and credit</div><p>Registers, regulators and filings come first. Press and estimates are labelled. The question of where the stack gets narrow was prompted by <a href="https://research.socialcapital.com/p/the-ai-stack" rel="noopener" target="_blank">Chamath Palihapitiya’s piece for Social Capital</a> (May 2026). The facts and readings here are this site’s own.</p></div>
   </section>
-  <footer><span>The Buildout Ledger, by Derek. <span id="asof"></span></span><span><a href="https://github.com/3nchiridion/buildout-ledger/issues/new?template=correction.yml">Send a correction</a> · <a href="/geopolitics/geopolitics.json">Limits</a> · <a href="/geopolitics/points.json">Points</a> · <a href="https://github.com/3nchiridion/buildout-ledger">Code on GitHub</a></span></footer>
+  <footer><span>The Buildout Ledger, by Derek. <span id="asof"></span></span><span><a href="https://github.com/3nchiridion/buildout-ledger/issues/new?template=correction.yml">Send a correction</a> · <a href="/geopolitics/geopolitics.json">Limits</a> · <a href="/geopolitics/points.json">Points</a> · <a href="/geopolitics/sites.json">Places</a> · <a href="https://github.com/3nchiridion/buildout-ledger">Code on GitHub</a></span></footer>
 </div>
 <script src="/home/earth.js"></script>
 <script>
@@ -179,9 +187,12 @@ const pt = id => P.points.find(p => p.id === id);
 /* ---------- the map: a globe that opens into a flat disc, seen from above the North Pole, so every government here is in view at once ---------- */
 const cv = $('#map'), ctx = cv.getContext('2d'), tip = $('#tip');
 let W = 0, H = 0, dpr = 1, flat = reduce ? 1 : 0, nodes = [], arcs = [], V, land, t0 = 0, raf = 0, hover = null;
-const LON = 6, EDGE = 100;
+const LON = 6, EDGE = 100, WORLD = {lat: 90, lon: LON, e: EDGE};
+// where the earth turns to for each country, and how many degrees around that point are in the frame. These match the files in shapes/
+const VIEW = {US:[38.6,-96.2,26],CN:[36,104.5,26.5],JP:[37.6,137,8.6],KR:[36.3,127.9,2.5],TW:[23.75,120.9,1.75],DE:[51.2,10.4,5],NL:[52.15,5.5,1.9],FR:[46.6,2.5,6],BE:[50.55,4.6,1.7],NO:[64.8,14.5,8.3],MX:[23.8,-102.3,14],IN:[21.5,81,16],SG:[1.36,103.85,0.55],MY:[4.1,102.2,4.6],AE:[24.2,54.4,3.4],SA:[24,45,11],ID:[-2.5,118,23],TH:[13.2,101.2,8.5],BR:[-14,-53,23]};
+const cam = {...WORLD}, layers = {}; let S = null, zoom = null, wa = 1, move = null;       // zoom: the country we are in, if any. wa: how much of the world picture shows
 function size(){
-  W = cv.parentNode.clientWidth; const top = W < 760 ? W * 1.0 : Math.min(W * 0.98, Math.max(520, Math.min(innerHeight - 250, 820))); H = Math.round(top); dpr = Math.min(2, devicePixelRatio || 1);
+  W = cv.parentNode.clientWidth; const top = W < 760 ? W * 1.0 : Math.min(W * 0.98, Math.max(520, Math.min(innerHeight - 250, 820))); H = Math.round(top); dpr = Math.min(2, devicePixelRatio || 1); for (const c in layers) layers[c].R = 0;
   cv.style.height = H + 'px'; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); layout();
 }
 const radius = () => Math.min(W, H) / 2 - 6;
@@ -193,16 +204,18 @@ function layout(){           // each government is a circle of the things it hol
     if (n.p.length){ const mx = n.p.reduce((t, p) => t + p.x, 0) / n.p.length, my = n.p.reduce((t, p) => t + p.y, 0) / n.p.length; n.p.forEach(p => { p.x -= mx; p.y -= my; }); }
     n.R = n.p.length ? Math.max(...n.p.map(p => Math.hypot(p.x, p.y))) + r * 1.36 : 3.5; n.x = n.ax; n.y = n.ay;
   }
-  const room = n => n.p.length ? 6 : 5;
-  for (let k = 0; k < 500; k++){
-    if (k < 440) for (const n of nodes){ n.x += (n.ax - n.x) * 0.06; n.y += (n.ay - n.y) * 0.06; }
-    for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++){ const a = nodes[i], b = nodes[j], dx = b.x - a.x || 0.01, dy = (b.y - a.y || 0.01), d = Math.hypot(dx, dy), m = a.R + b.R + (a.p.length && b.p.length ? room(a) : 2); if (d < m){ const f = (m - d) / d / 2, wa = b.R / (a.R + b.R) * 2, wb = a.R / (a.R + b.R) * 2; a.x -= dx * f * wa; a.y -= dy * f * wa; b.x += dx * f * wb; b.y += dy * f * wb; } }
-    for (const n of nodes){ const d = Math.hypot(n.x, n.y), m = R - n.R - 4; if (d > m && n.p.length){ n.x *= m / d; n.y *= m / d; } }
-  }
+  apart(nodes, R, a => (a.p.length ? 6 : 5), n => n.p.length);
   for (const n of nodes){ n.ox = n.x - n.ax; n.oy = n.y - n.ay; }
   const px = W < 620 ? 11 : 13, big = nodes.filter(n => n.p.length); ctx.font = `600 ${px}px ${SANS}`; for (const n of big){ n.w = ctx.measureText(n.name).width; n.r_ = n.r; n.r = n.R; }
   const pts = arcs.filter(a => a.b.p.length).map(a => { const c = Earth.clear(g => curve(a.a, a.b, g), big.filter(n => n !== a.a && n !== a.b)); a.g = c.g; return a.pts = c.points; });
   Earth.names(big, pts, R, px + 3); const taken = []; for (const a of arcs) if (a.pts && a.l.length > 1) a.u = Earth.badge(a.pts, big, px + 3, taken); for (const n of big) n.r = n.r_;
+}
+function apart(L, R, room, solid){     // circles that would overlap step aside, the small ones furthest, and each is drawn back towards its true spot
+  for (let k = 0; k < 500; k++){
+    if (k < 440) for (const n of L){ n.x += (n.ax - n.x) * 0.06; n.y += (n.ay - n.y) * 0.06; }
+    for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++){ const a = L[i], b = L[j], dx = b.x - a.x || 0.01, dy = (b.y - a.y || 0.01), d = Math.hypot(dx, dy), m = a.R + b.R + (solid(a) && solid(b) ? room(a) : 2); if (d < m){ const f = (m - d) / d / 2, wa = b.R / (a.R + b.R) * 2, wb = a.R / (a.R + b.R) * 2; a.x -= dx * f * wa; a.y -= dy * f * wa; b.x += dx * f * wb; b.y += dy * f * wb; } }
+    for (const n of L){ const d = Math.hypot(n.x, n.y), m = R - n.R - 4; if (d > m && solid(n)){ n.x *= m / d; n.y *= m / d; } }
+  }
 }
 function curve(A, B, g = 1){         // from edge to edge, bowed to one side, so that two limits that face each other stay apart
   const dx = B.x - A.x, dy = B.y - A.y, d = Math.hypot(dx, dy) || 1, bow = Math.min(0.2, 40 / d + 0.08) * d * g, m = [(A.x + B.x) / 2 + dy / d * bow, (A.y + B.y) / 2 - dx / d * bow], edge = (p, r) => { const ex = m[0] - p.x, ey = m[1] - p.y, l = Math.hypot(ex, ey) || 1; return [p.x + ex / l * r, p.y + ey / l * r]; };
@@ -212,53 +225,145 @@ const lit = () => hover || sel;       // what the map is explaining right now
 function on(n, L){ if (!L) return true; if (L.g) return n.id === L.g || arcs.some(a => (a.a.id === L.g && a.b === n) || (a.b.id === L.g && a.a === n)); return n.p.some(p => p.id === L.p); }
 function arcOn(a, L){ if (!L) return true; if (L.g) return a.a.id === L.g || a.b.id === L.g; return a.l.some(l => l.points.includes(L.p)); }
 function paint(){
-  const R = radius(), cx = W / 2, cy = H / 2, e = flat, grow = Math.max(0, Math.min(1, (flat - 0.25) / 0.6)), L = lit();
+  const R = radius(), cx = W / 2, cy = H / 2, e = flat, grow = Math.max(0, Math.min(1, (flat - 0.25) / 0.6)), L = zoom ? null : lit();
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
-  V = Earth.view(e, EDGE).set(90 - 50 * (1 - e), LON - 60 * (1 - e), cx, cy, R * (0.86 + 0.14 * e));
+  V = Earth.view(e, cam.e).set(cam.lat - 50 * (1 - e), cam.lon - 60 * (1 - e), cx, cy, R * (0.86 + 0.14 * e));
   const path = Earth.path(V.p, ctx), rim = R * (0.86 + 0.14 * e);
   ctx.beginPath(); ctx.arc(cx, cy, rim, 0, 7); ctx.fillStyle = '#FBFAF7'; ctx.fill();
   ctx.beginPath(); path(land); ctx.fillStyle = '#E8E5DC'; ctx.fill();
-  for (const n of nodes) if (n.shape && n.p.length){ ctx.beginPath(); path(n.shape); ctx.fillStyle = L && on(n, L) && (L.g ? n.id === L.g : true) ? '#BDB8AB' : '#D6D2C6'; ctx.fill(); }
+  for (const n of nodes) if (n.shape && n.p.length){ ctx.beginPath(); path(n.shape); ctx.fillStyle = L && on(n, L) && (L.g ? n.id === L.g : true) || n.id === zoom ? '#BDB8AB' : '#D6D2C6'; ctx.fill(); }
+  for (const c in layers) if (layers[c].a > 0.5) detail(layers[c], R, (layers[c].a - 0.5) * 2);
   ctx.beginPath(); ctx.arc(cx, cy, rim, 0, 7); ctx.strokeStyle = INK; ctx.lineWidth = 1.3; ctx.stroke();
   for (const n of nodes){ const q = V.at(n.lon, n.lat); n.vis = !!q; if (q){ n.gx = q[0]; n.gy = q[1]; n.sx = q[0] + n.ox * grow; n.sy = q[1] + n.oy * grow; } }
-  if (grow <= 0) return;
+  if (grow <= 0) return; if (wa > 0.01) world(L, grow); for (const c in layers) if (layers[c].a > 0) places(layers[c], R); ctx.globalAlpha = 1;
+}
+function world(L, grow){
   for (const a of arcs) if (a.a.vis && a.b.vis && (a.b.p.length || (L && L.g && arcOn(a, L)))) arrow(a, arcOn(a, L), L, grow);
-  for (const n of nodes) if (n.vis && n.p.length){ const d = Math.hypot(n.sx - n.gx, n.sy - n.gy); if (d < n.R * grow + 2) continue; ctx.globalAlpha = (on(n, L) ? 1 : 0.22) * grow; ctx.beginPath(); ctx.moveTo(n.gx, n.gy); ctx.lineTo(n.sx, n.sy); ctx.strokeStyle = INK; ctx.lineWidth = 0.8; ctx.stroke(); ctx.beginPath(); ctx.arc(n.gx, n.gy, 2.2, 0, 7); ctx.fillStyle = INK; ctx.fill(); }      // a circle that had to step aside keeps a line to its true spot
+  for (const n of nodes) if (n.vis && n.p.length){ const d = Math.hypot(n.sx - n.gx, n.sy - n.gy); if (d < n.R * grow + 2) continue; ctx.globalAlpha = (on(n, L) ? 1 : 0.22) * grow * wa; ctx.beginPath(); ctx.moveTo(n.gx, n.gy); ctx.lineTo(n.sx, n.sy); ctx.strokeStyle = INK; ctx.lineWidth = 0.8; ctx.stroke(); ctx.beginPath(); ctx.arc(n.gx, n.gy, 2.2, 0, 7); ctx.fillStyle = INK; ctx.fill(); }      // a circle that had to step aside keeps a line to its true spot
   for (const n of nodes){
-    if (!n.vis || (!n.p.length && !(L && L.g && on(n, L)))) continue; const k = on(n, L) ? 1 : 0.22, s = grow; ctx.globalAlpha = k * grow;
+    if (!n.vis || (!n.p.length && !(L && L.g && on(n, L)))) continue; const k = on(n, L) ? 1 : 0.22, s = grow; ctx.globalAlpha = k * grow * wa;
     if (!n.p.length){ ctx.beginPath(); ctx.arc(n.sx, n.sy, 3.5, 0, 7); ctx.fillStyle = INK; ctx.fill(); label(n, n.sy + 15, 500, 11.5); continue; }
     ctx.beginPath(); ctx.arc(n.sx, n.sy, n.R * s, 0, 7); ctx.fillStyle = '#fff'; ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = sel && sel.g === n.id ? 2.4 : 1.3; ctx.stroke();
-    for (const p of n.p){ const hit = L && L.p ? L.p === p.id : true; ctx.globalAlpha = k * grow * (hit ? 1 : 0.18); ctx.beginPath(); ctx.arc(n.sx + p.x * s, n.sy + p.y * s, n.r * 0.92 * s, 0, 7); ctx.fillStyle = p.holds ? TINT[p.layer] : '#fff'; ctx.fill(); ctx.lineWidth = L && L.p === p.id ? 2.2 : 1.1; if (!p.holds) ctx.setLineDash([2.5, 2]); ctx.stroke(); ctx.setLineDash([]); }
+    if (!(layers[n.id] && layers[n.id].a > 0)) for (const p of n.p){ const hit = L && L.p ? L.p === p.id : true; ctx.globalAlpha = k * grow * wa * (hit ? 1 : 0.18); ctx.beginPath(); ctx.arc(n.sx + p.x * s, n.sy + p.y * s, n.r * 0.92 * s, 0, 7); ctx.fillStyle = p.holds ? TINT[p.layer] : '#fff'; ctx.fill(); ctx.lineWidth = L && L.p === p.id ? 2.2 : 1.1; if (!p.holds) ctx.setLineDash([2.5, 2]); ctx.stroke(); ctx.setLineDash([]); }
     
   }
-  for (const n of nodes) if (n.vis && n.p.length){ ctx.globalAlpha = (on(n, L) ? 1 : 0.22) * grow; label(n, n.sy + n.ly, 600, W < 620 ? 11 : 13, n.sx + n.lx); }      // names last, so no circle covers one
+  for (const n of nodes) if (n.vis && n.p.length){ ctx.globalAlpha = (on(n, L) ? 1 : 0.22) * grow * wa; label(n, n.sy + n.ly, 600, W < 620 ? 11 : 13, n.sx + n.lx); }      // names last, so no circle covers one
   ctx.globalAlpha = 1;
 }
 function label(n, y, w, px, x = n.sx){ ctx.font = `${w} ${px}px ${SANS}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.strokeStyle = 'rgba(251,250,247,.92)'; ctx.lineWidth = 4; ctx.strokeText(n.name, x, y); ctx.fillStyle = INK; ctx.fillText(n.name, x, y); }
 function arrow(a, hit, L, grow){        // a limit runs from the government that wrote it to the one it is aimed at; two that face each other bow apart
   const A = a.a, B = a.b, [s, [mx, my], t] = curve({x: A.sx, y: A.sy, R: A.R * grow}, {x: B.sx, y: B.sy, R: B.R * grow}, a.g), live = a.n > 0;
-  ctx.globalAlpha = grow * (hit ? (a.opens ? 0.55 : 1) : 0.08); ctx.strokeStyle = ctx.fillStyle = INK; ctx.lineWidth = a.opens ? 1 : Math.min(3.4, 1.1 + a.n * 0.3); if (!live) ctx.setLineDash([5, 4]);
+  ctx.globalAlpha = grow * wa * (hit ? (a.opens ? 0.55 : 1) : 0.08); ctx.strokeStyle = ctx.fillStyle = INK; ctx.lineWidth = a.opens ? 1 : Math.min(3.4, 1.1 + a.n * 0.3); if (!live) ctx.setLineDash([5, 4]);
   ctx.beginPath(); ctx.moveTo(...s); ctx.quadraticCurveTo(mx, my, ...t); ctx.stroke(); ctx.setLineDash([]);
   const an = Math.atan2(t[1] - my, t[0] - mx), h = a.opens ? 6 : 7 + Math.min(4, a.n * 0.5); ctx.beginPath(); ctx.moveTo(t[0] + 2 * Math.cos(an), t[1] + 2 * Math.sin(an)); ctx.lineTo(t[0] - h * Math.cos(an - 0.42), t[1] - h * Math.sin(an - 0.42)); ctx.lineTo(t[0] - h * Math.cos(an + 0.42), t[1] - h * Math.sin(an + 0.42)); ctx.closePath(); ctx.fill();
   const u = a.u || 0.5, v = 1 - u; a.mx = v * v * s[0] + 2 * u * v * mx + u * u * t[0]; a.my = v * v * s[1] + 2 * u * v * my + u * u * t[1];
   if (a.n > 1 || a.l.length > 1){ const txt = String(a.n || a.l.length), r = 9.5; ctx.beginPath(); ctx.arc(a.mx, a.my, r, 0, 7); ctx.fillStyle = INK; ctx.fill(); ctx.fillStyle = PAPER; ctx.font = `600 11px ${MONO}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, a.mx, a.my + 0.5); }
 }
+
+/* ---------- inside a country: the same earth, closer. The dots in its circle fly out to the towns where each thing is made, run or planned ---------- */
+const clamp = x => Math.max(0, Math.min(1, x)), mix = (a, b, t) => a + (b - a) * t, slug = t => t.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const shapes = {};
+function fetchShape(c){ if (!VIEW[c] || shapes[c]) return; shapes[c] = {}; get(`/geopolitics/shapes/${c}.json`).then(d => { const un = L => L.map(r => { const o = []; let x = 0, y = 0; for (let i = 0; i < r.length; i += 2){ x += r[i]; y += r[i + 1]; o.push([x / d.k, y / d.k]); } return o; }); shapes[c] = {land: d.land.map(un), shape: un(d.shape), lines: un(d.lines), borders: un(d.borders)}; redraw(); }).catch(() => { delete shapes[c]; }); }
+function detail(Z, R, a){         // finer coasts, borders and state lines, drawn over the plain world once we are close
+  const s = shapes[Z.id]; if (!s || !s.land) return; const run = L => { ctx.beginPath(); for (const r of L) for (let i = 0; i < r.length; i++){ const q = V.p(r[i]); if (i) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); } };
+  ctx.save(); ctx.globalAlpha = clamp(a); ctx.beginPath(); ctx.arc(W / 2, H / 2, R, 0, 7); ctx.clip(); ctx.fillStyle = '#FBFAF7'; ctx.fill();
+  ctx.fillStyle = '#EAE7DF'; for (const g of s.land){ run(g); ctx.fill('evenodd'); } run(s.shape); ctx.fillStyle = '#DEDACF'; ctx.fill('evenodd'); ctx.lineJoin = 'round';
+  run(s.lines); ctx.strokeStyle = '#CCC7B9'; ctx.lineWidth = 0.7; ctx.stroke(); run(s.borders); ctx.strokeStyle = '#B5B0A2'; ctx.lineWidth = 0.9; ctx.stroke(); ctx.restore();
+}
+const RANK = ['rules', 'holds', 'gate', 'makes', 'part', 'sits', 'rival'];
+function setOut(Z, R){            // where everything in the country comes to rest. Worked out once for each size of the map
+  const [lat, lon, edge] = VIEW[Z.id], v = Earth.view(1, edge).set(lat, lon, 0, 0, R), by = {}, lay = Object.keys(TINT), small = W < 620, r = Math.max(4.4, R * 0.0205), c = r * 1.13; Z.R = R; Z.r = r;
+  for (const s of (S || []).filter(s => s.cc === Z.id)) (by[s.area] ||= []).push(s);
+  Z.at = Object.entries(by).map(([name, L]) => { L.sort((a, b) => RANK.indexOf(a.role) - RANK.indexOf(b.role) || lay.indexOf(pt(a.point).layer) - lay.indexOf(pt(b.point).layer)); const la = L.reduce((t, s) => t + s.lat, 0) / L.length, lo = L.reduce((t, s) => t + s.lon, 0) / L.length, q = v.at(lo, la) || [0, 0];
+    const d = L.map((s, i) => { const k = L.length === 1 ? 0 : c * Math.sqrt(i + 0.5), a = i * 2.39996 - 1.2; return {s, x: k * Math.cos(a), y: k * Math.sin(a)}; }), mx = d.reduce((t, p) => t + p.x, 0) / d.length, my = d.reduce((t, p) => t + p.y, 0) / d.length; for (const p of d){ p.x -= mx; p.y -= my; }
+    return {name, slug: slug(name), lat: la, lon: lo, d, ax: q[0], ay: q[1], x: q[0], y: q[1], R: L.length === 1 ? r + 1 : Math.max(...d.map(p => Math.hypot(p.x, p.y))) + r * 1.3}; }).sort((a, b) => b.d.length - a.d.length);
+  apart(Z.at, R - 10, () => 2.5, () => true); for (const q of Z.at){ q.ox = q.x - q.ax; q.oy = q.y - q.ay; }
+  // limits to and from the others: each leaves the office that writes them for the edge of the frame, in the direction of the other government
+  const seat = Z.at.find(q => q.d.some(p => p.s.role === 'rules')) || Z.at[0] || {x: 0, y: 0, R: 4}, far = Earth.view(1, 179).set(lat, lon, 0, 0, R), M = {}; Z.seat = seat;
+  for (const a of arcs) if (a.a.id === Z.id || a.b.id === Z.id){ const o = a.a.id === Z.id ? a.b : a.a; if (!o.p.length && !['AE', 'SA'].includes(Z.id)) continue; (M[o.id] ||= {id: o.id, name: o.name, n: o})[a.a.id === Z.id ? 'out' : 'in'] = a; }
+  Z.marks = Object.values(M).map(m => { const q = far.at(m.n.lon, m.n.lat) || [0, -1]; const near = v.at(m.n.lon, m.n.lat); return {...m, t: Math.atan2(q[1], q[0]), near: near && Math.hypot(near[0], near[1]) < R * 0.86 ? near : null}; }).sort((a, b) => a.t - b.t); const gap = small ? 0.3 : 0.2;
+  for (let k = 0; k < 60; k++) for (let i = 0; i < Z.marks.length; i++) for (let j = i + 1; j < Z.marks.length; j++){ const a = Z.marks[i], b = Z.marks[j]; if (a.near || b.near) continue; let d = b.t - a.t; if (d > Math.PI) d -= 2 * Math.PI; if (Math.abs(d) < gap){ const f = (gap - Math.abs(d)) / 2 * (d < 0 ? -1 : 1); a.t -= f; b.t += f; } }
+  const hits = (B, o) => { const dx = o.x - Math.max(B[0], Math.min(o.x, B[2])), dy = o.y - Math.max(B[1], Math.min(o.y, B[3])); return Math.hypot(dx, dy) < o.R + 1; }, px = small ? 10.5 : 12.5; ctx.font = `600 ${px}px ${SANS}`; Z.px = px;
+  const h = px + 3, free = []; for (const m of Z.marks){ m.w = ctx.measureText(m.name).width; let best = null; if (m.near){ const [x, y] = m.near, up = y > seat.y ? 1 : -1, yy = y + up * (h / 2 + 7); best = {B: [x - m.w / 2 - 3, yy - h / 2, x + m.w / 2 + 3, yy + h / 2], t: Math.atan2(y, x), end: Math.hypot(x, y), bad: 0}; } else for (const d of [0, 0.07, -0.07, 0.14, -0.14, 0.21, -0.21, 0.3, -0.3, 0.4, -0.4, 0.5, -0.5, 0.6, -0.6]){ const t = m.t + d, u = Math.cos(t), v = Math.sin(t), in_ = m.w / 2 * Math.abs(u) + h / 2 * Math.abs(v), l = R - 9 - in_, x = l * u, y = l * v, B = [x - m.w / 2 - 3, y - h / 2, x + m.w / 2 + 3, y + h / 2], bad = free.filter(P => P[0] < B[2] && P[2] > B[0] && P[1] < B[3] && P[3] > B[1]).length * 3 + Z.at.filter(o => hits(B, o)).length + (Math.hypot((l - in_) * u - seat.x, (l - in_) * v - seat.y) < R * 0.3 ? 2 : 0); if (!best || bad < best.bad) best = {bad, B, t, end: l - in_ - 5}; if (!bad) break; }      // the name sits on the rim, and the arrow stops short of it
+    m.tag = best.B; free.push(best.B); m.R = 3; m.x = best.end * Math.cos(best.t); m.y = best.end * Math.sin(best.t); const B = {x: m.x, y: m.y, R: 2}; for (const k of ['out', 'in']) if (m[k]){ const [f, g] = k === 'out' ? [seat, B] : [B, seat]; let b = null; for (const u of [1, 0.6, 1.5, 0.3, -1, -0.6, -1.5, 2.2, -2.2]){ const e = curve(f, g, u), P = Array.from({length: 21}, (_, i) => bez(e, i / 20)), hit = P.filter(p => Z.at.some(q => q !== seat && Math.hypot(p[0] - q.x, p[1] - q.y) < q.R + 2)).length; if (!b || hit < b.hit) b = {e, P, hit}; } m[k + 'c'] = b; } }
+  // names: the busiest places first, each where it covers nothing. A name with no room is left to the pointer and the list
+  const put = free, box = (q, [a, b], w, h) => { const g = q.R + 4, x = q.x + a * g + (a > 0 ? 0 : a < 0 ? -w : -w / 2), y = q.y + b * (g + h * 0.36) - h / 2; return [x - 2, y, x + w + 2, y + h]; };
+  const lines = Z.marks.flatMap(m => [m.outc, m.inc]).filter(Boolean).flatMap(b => b.P);
+  for (const q of Z.at){ q.w = ctx.measureText(q.name).width; q.tag = null; let low = 1e9; SIDES.forEach((sd, i) => { const B = box(q, sd, q.w, h); if ([[B[0], B[1]], [B[2], B[1]], [B[0], B[3]], [B[2], B[3]]].some(([x, y]) => Math.hypot(x, y) > R - 3)) return; if (Z.at.some(o => o !== q && hits(B, o)) || put.some(P => P[0] < B[2] && P[2] > B[0] && P[1] < B[3] && P[3] > B[1])) return; const cost = i + lines.filter(([x, y]) => x > B[0] && x < B[2] && y > B[1] && y < B[3]).length * 3; if (cost < low){ low = cost; q.tag = B; } }); if (q.tag) put.push(q.tag); else q.any = box(q, [0, q.y > 0 ? -1 : 1], q.w, h); }
+}
+const SIDES = [[1, 0], [-1, 0], [0, 1], [0, -1], [0.72, 0.72], [-0.72, 0.72], [0.72, -0.72], [-0.72, -0.72]];
+const bez = ([s, m, t], u) => { const v = 1 - u; return [v * v * s[0] + 2 * u * v * m[0] + u * u * t[0], v * v * s[1] + 2 * u * v * m[1] + u * u * t[1]]; };
+function dot(c, x, y, r, s, k = 1){       // one thing at one place
+  const soon = s.status !== 'running', own = s.role === 'rival' || s.role === 'gate'; c.beginPath(); c.arc(x, y, r, 0, 7); c.fillStyle = s.role === 'rules' ? INK : soon || own ? '#fff' : TINT[s.layer || pt(s.point).layer]; c.fill();
+  if (soon || own){ c.save(); c.globalAlpha *= 0.55; c.fillStyle = TINT[s.layer || pt(s.point).layer]; c.beginPath(); c.arc(x, y, r * 0.55, 0, 7); c.fill(); c.restore(); }
+  c.beginPath(); c.arc(x, y, r, 0, 7); c.strokeStyle = INK; c.lineWidth = 1.1 * k; if (soon) c.setLineDash([2.2, 1.9]); c.stroke(); c.setLineDash([]); if (s.role === 'holds'){ c.beginPath(); c.arc(x, y, r * 0.3, 0, 7); c.fillStyle = INK; c.fill(); }
+}
+function places(Z, R){
+  if (Z.R !== R) setOut(Z, R); const m = ease(clamp(Z.a)), cx = W / 2, cy = H / 2, n = nodes.find(n => n.id === Z.id), home = V.at(n.lon, n.lat) || [cx, cy], F = zoom === Z.id ? (hover && hover.a) || (sel && sel.a) : null, P = zoom === Z.id && sel && sel.p, still = m > 0.98, T = {};
+  const shown = q => (!F || q.slug === F) && (!P || q.d.some(p => p.s.point === P));
+  if (m > 0.7){ const u = (m - 0.7) / 0.3; for (const k of Z.marks) for (const w of ['out', 'in']) if (k[w]) wire(k, w, u * (F || P ? 0.3 : 1), cx, cy); }
+  for (const q of Z.at){ const g = V.at(q.lon, q.lat); q.sx = (g ? g[0] : home[0]) + q.ox * m; q.sy = (g ? g[1] : home[1]) + q.oy * m; const far = Math.hypot(q.ox, q.oy);
+    if (g && far > q.R * 0.75 + 2){ ctx.globalAlpha = m * (shown(q) ? 0.9 : 0.2); ctx.beginPath(); ctx.moveTo(g[0], g[1]); ctx.lineTo(q.sx, q.sy); ctx.strokeStyle = ctx.fillStyle = INK; ctx.lineWidth = 0.7; ctx.stroke(); ctx.beginPath(); ctx.arc(g[0], g[1], 1.7, 0, 7); ctx.fill(); } }
+  for (const q of Z.at){ const on = shown(q); if (q.d.length > 1){ ctx.globalAlpha = m * (on ? 1 : 0.3); ctx.beginPath(); ctx.arc(q.sx, q.sy, q.R * m, 0, 7); ctx.fillStyle = '#fff'; ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = q.slug === F ? 2.2 : 1; ctx.stroke(); }
+    q.d.forEach((p, i) => { const from = n.p.find(d => d.id === p.s.point), x0 = (n.sx || home[0]) + (from ? from.x : 0), y0 = (n.sy || home[1]) + (from ? from.y : 0), e = still ? 1 : m; ctx.globalAlpha = (from && wa > 0.001 ? 1 : (from ? 1 : m) * Math.min(1, m * 3)) * (on && (!P || p.s.point === P) ? 1 : 0.16); dot(ctx, mix(x0, q.sx + p.x, e), mix(y0, q.sy + p.y, e), mix(n.r * 0.92, Z.r * 0.92, e), p.s, q.d.length === 1 && q.slug === F ? 2 : 1); }); }
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.font = `600 ${Z.px}px ${SANS}`; const a = clamp((m - 0.75) * 4);
+  if (a > 0){ for (const q of [...Z.at, ...Z.marks]){ const mark = !q.d, on = mark ? !(F || P) : shown(q), B = q.tag || ((mark || ((F || P) && on)) && q.any); if (!B) continue; ctx.globalAlpha = a * (on ? 1 : 0.25); const x = cx + (B[0] + B[2]) / 2, y = cy + (B[1] + B[3]) / 2; ctx.strokeStyle = 'rgba(251,250,247,.9)'; ctx.lineWidth = 3.5; ctx.strokeText(q.name, x, y); ctx.fillStyle = INK; ctx.fillText(q.name, x, y); } }
+}
+function wire(k, w, a, cx, cy){           // limits between this government and another, and how many are in force
+  const [s, c, t] = k[w + 'c'].e.map(p => [p[0] + cx, p[1] + cy]), n = k[w].n, N = k[w].l.length; ctx.globalAlpha = a; ctx.strokeStyle = ctx.fillStyle = INK; ctx.lineWidth = Math.min(3, 1 + n * 0.3); if (!n) ctx.setLineDash([5, 4]); ctx.beginPath(); ctx.moveTo(...s); ctx.quadraticCurveTo(...c, ...t); ctx.stroke(); ctx.setLineDash([]);
+  const an = Math.atan2(t[1] - c[1], t[0] - c[0]), h = 8; ctx.beginPath(); ctx.moveTo(t[0] + 2 * Math.cos(an), t[1] + 2 * Math.sin(an)); ctx.lineTo(t[0] - h * Math.cos(an - 0.42), t[1] - h * Math.sin(an - 0.42)); ctx.lineTo(t[0] - h * Math.cos(an + 0.42), t[1] - h * Math.sin(an + 0.42)); ctx.fill();
+  const [x, y] = bez([s, c, t], w === 'out' ? 0.72 : 0.28); k[w + 'x'] = [x, y]; if (N > 1 || n > 1){ ctx.beginPath(); ctx.arc(x, y, 9.5, 0, 7); ctx.fill(); ctx.fillStyle = PAPER; ctx.font = `600 11px ${MONO}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(n || N, x, y + 0.5); }
+}
+function go(c){                // one move: the earth turns, tips and comes closer. Between two countries it backs away first, as far as it must to keep both in reach
+  if (c === zoom && !move) return; const from = {...cam, wa, a: Object.fromEntries(Object.entries(layers).map(([k, Z]) => [k, Z.a]))}, was = zoom, to = c ? {lat: VIEW[c][0], lon: VIEW[c][1], e: VIEW[c][2]} : {...WORLD}; zoom = c; hover = null; if (c){ fetchShape(c); layers[c] ||= {id: c, a: 0, R: 0}; }
+  while (to.lon - from.lon > 180) to.lon -= 360; while (to.lon - from.lon < -180) to.lon += 360;
+  const d = Earth.apart([from.lon, from.lat], [to.lon, to.lat]) * 180 / Math.PI, top = c && was ? Math.max(from.e, to.e, Math.min(95, d * 1.15)) : 0, mid = (Math.log(from.e) + Math.log(to.e)) / 2, lift = top ? Math.max(0, Math.log(top) - mid) : 0, T = reduce ? 0 : c && was ? 2100 : 1600;
+  $('#out').classList.toggle('on', !!c); document.body.classList.toggle('in', !!c); $('#key-world').hidden = !!c; $('#key-place').hidden = $('#key-layer').hidden = !c; cv.setAttribute('aria-label', c ? `${G.governments[c].name}, close up, with a dot for each place where one of the 17 things is made, run or planned. The list beside the map holds the same places.` : WORDS);
+  if (raf && flat < 1){ cancelAnimationFrame(raf); raf = 0; } const f0 = flat; let s0 = 0; const token = move = {};
+  const step = now => { if (move !== token) return; if (!s0) s0 = now; const t = T ? Math.min(1, (now - s0) / T) : 1, u = ease(t); flat = mix(f0, 1, Math.min(1, t * 1.6));
+    cam.lat = mix(from.lat, to.lat, u); cam.lon = mix(from.lon, to.lon, u); cam.e = Math.min(EDGE, Math.exp(mix(Math.log(from.e), Math.log(to.e), u) + lift * 4 * u * (1 - u)));
+    wa = c ? from.wa * (1 - clamp(u / 0.4)) : Math.max(from.wa * (1 - u), clamp((u - 0.5) / 0.5)); for (const k in layers) layers[k].a = k === c ? Math.max(from.a[k] || 0, clamp((u - 0.35) / 0.65)) : (from.a[k] || 0) * (1 - clamp(u / (c ? 0.4 : 0.75)));
+    if (t >= 1){ Object.assign(cam, to); while (cam.lon > 180) cam.lon -= 360; while (cam.lon < -180) cam.lon += 360; for (const k in layers) if (k !== c) layers[k].a = 0; move = null; }
+    paint(); if (move) requestAnimationFrame(step); };
+  if (T) requestAnimationFrame(step); else step(1);
+}
+const WORDS = cv.getAttribute('aria-label');
+function findPlace(x, y){
+  const Z = layers[zoom]; if (!Z || move || !Z.at) return null; let best = null, low = 1e9; for (const q of Z.at){ const d = Math.hypot(x - q.sx, y - q.sy) - q.R; if (d < (matchMedia('(pointer:coarse)').matches ? 12 : 4) && d < low){ low = d; best = q; } }
+  if (best){ const p = best.d.find(p => Math.hypot(x - best.sx - p.x, y - best.sy - p.y) < Z.r * 1.05); return {g: zoom, a: best.slug, q: best, dot: p}; }
+  const X = x - W / 2, Y = y - H / 2; for (const q of Z.at) if (q.tag && X > q.tag[0] && X < q.tag[2] && Y > q.tag[1] && Y < q.tag[3]) return {g: zoom, a: q.slug, q};
+  for (const k of Z.marks){ const B = k.tag || k.any, hit = (X > B[0] - 4 && X < B[2] + 4 && Y > B[1] - 4 && Y < B[3] + 4) || ['outx', 'inx'].some(w => k[w] && Math.hypot(x - k[w][0], y - k[w][1]) < 13); if (hit) return {g: k.id, mark: k}; }
+  return null;
+}
+const does = s => ({rules: 'writes the limits', holds: 'run from here', gate: 'decides what may be sold', makes: 'made here', part: 'a part is made here', rival: 'its own version', sits: 'data center'}[s.role]) + (s.status === 'running' ? '' : s.status === 'building' ? ', not yet at work' : ', planned');
+function say(h){              // the note beside the pointer
+  const list = a => a.l.length ? [...new Set(a.l.map(l => l.name))].slice(0, 4).join(', ') + (a.l.length > 4 ? ` and ${a.l.length - 4} more` : '') : '';
+  if (h.arc) return `<b>${esc(h.arc.a.name)} to ${esc(h.arc.b.name)}</b>${esc(list(h.arc))}`;
+  if (h.mark){ const m = h.mark, o = G.governments[zoom].name; return [m.out && `<b>${esc(o)} to ${esc(m.name)}</b>${esc(list(m.out))}`, m.in && `<b>${esc(m.name)} to ${esc(o)}</b>${esc(list(m.in))}`].filter(Boolean).join('') + `<b style="margin-top:4px">Click to go there</b>`; }
+  if (h.q){ const L = h.dot ? [h.dot] : h.q.d; return `<b>${esc(h.q.name)}</b>` + L.slice(0, 5).map(p => `${esc(p.s.who)}: ${esc(pt(p.s.point).name.toLowerCase().replace(/^nvidia/, 'Nvidia'))}, ${does(p.s)}`).join('<br>') + (L.length > 5 ? `<br>and ${L.length - 5} more` : ''); }
+  return `<b>${esc(h.at.name)}</b>${h.dot ? `${esc(pt(h.dot.id).name)}: ${h.dot.holds ? 'its seller is based here' : 'made here, or a part is'}. ` : ''}${VIEW[h.at.id] ? 'Click to zoom in' : ''}`;
+}
+function keys(){ for (const el of $$('#key-place span')){ const c = document.createElement('canvas'), k = el.dataset.k; c.width = c.height = 45; const x = c.getContext('2d'); x.scale(3, 3); dot(x, 7.5, 7.5, 6, {role: k === 'soon' ? 'makes' : k, status: k === 'soon' ? 'building' : 'running', layer: 'chips'}); el.prepend(c); } }
+
 const ease = t => t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;
-function open(now){ if (!t0) t0 = now; const t = Math.min(1, (now - t0) / 1900); flat = ease(t); paint(); if (t < 1) raf = requestAnimationFrame(open); }
-const redraw = () => { if (flat >= 1) requestAnimationFrame(paint); };
+function open(now){ if (move) return; if (!t0) t0 = now; const t = Math.min(1, (now - t0) / 1900); flat = ease(t); paint(); if (t < 1) raf = requestAnimationFrame(open); }
+const redraw = () => { if (flat >= 1 && !move) requestAnimationFrame(paint); };
 function find(x, y){
-  for (const n of nodes) if (n.vis && n.p.length && Math.hypot(x - n.sx, y - n.sy) < n.R + 2){ const p = n.p.find(p => Math.hypot(x - n.sx - p.x, y - n.sy - p.y) < n.r * 1.05); return p ? {p: p.id, at: n} : {g: n.id, at: n}; }
-  for (const a of arcs) if (a.mx && (a.n > 1 || a.l.length > 1) && Math.hypot(x - a.mx, y - a.my) < 13) return {a, g: a.a.id};
+  if (zoom) return findPlace(x, y); if (move) return null;
+  for (const n of nodes) if (n.vis && n.p.length && Math.hypot(x - n.sx, y - n.sy) < n.R + 2){ const p = n.p.find(p => Math.hypot(x - n.sx - p.x, y - n.sy - p.y) < n.r * 1.05); return {g: n.id, at: n, dot: p}; }
+  for (const a of arcs) if (a.mx && (a.n > 1 || a.l.length > 1) && Math.hypot(x - a.mx, y - a.my) < 13) return {arc: a, g: a.a.id};
   if (sel && sel.g) for (const n of nodes) if (n.vis && !n.p.length && on(n, sel) && Math.hypot(x - n.sx, y - n.sy) < 14) return {g: n.id, at: n};
   return null;
 }
-const same = (a, b) => (a && a.g) === (b && b.g) && (a && a.p) === (b && b.p);
+const same = (a, b) => (a && a.g) === (b && b.g) && (a && a.p) === (b && b.p) && (a && a.a) === (b && b.a);
+const up = () => pick(sel && sel.g && (sel.a || sel.p) && VIEW[sel.g] ? {g: sel.g} : null);       // one step out: from a place to its country, from a country to the world
 function bind(){
   cv.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse' || flat < 1) return; const x = e.offsetX, y = e.offsetY, h = find(x, y); cv.style.cursor = h ? 'pointer' : 'default';
-    tip.style.opacity = h ? 1 : 0; if (h){ tip.textContent = h.a ? `${h.a.a.name} to ${h.a.b.name}: ${[...new Set(h.a.l.map(l => l.name))].slice(0, 4).join(', ')}${h.a.l.length > 4 ? ` and ${h.a.l.length - 4} more` : ''}` : h.p ? `${pt(h.p).name}: ${h.at.p.find(p => p.id === h.p).holds ? 'its seller is based here' : 'made here, or a part is'}` : h.at.name; tip.style.transform = `translate(${Math.min(x + 14, W - 236)}px,${y + 16}px)`; }
-    if (!same(h, hover)){ hover = h && !h.a ? h : null; redraw(); } });
+    tip.style.opacity = h ? 1 : 0; if (h){ tip.innerHTML = say(h); tip.style.transform = `translate(${Math.max(0, Math.min(x + 14, W - 256))}px,${y + 16}px)`; }
+    if (!same(h, hover)){ hover = h && !h.arc ? h : null; redraw(); if (h && h.g && h.g !== zoom) fetchShape(h.g); } });
   cv.addEventListener('pointerleave', () => { tip.style.opacity = 0; if (hover){ hover = null; redraw(); } });
-  cv.addEventListener('click', e => { const h = find(e.offsetX, e.offsetY); hover = null; pick(h ? (h.p ? {p: h.p} : {g: h.g}) : null); });
+  cv.addEventListener('click', e => { const h = find(e.offsetX, e.offsetY); hover = null; tip.style.opacity = 0; if (h) pick(h.a ? {g: h.g, a: h.a} : {g: h.g}); else up(); });
+  $('#out').addEventListener('click', () => { pick(null); cv.focus && $('#gov button').focus({preventScroll: true}); }); addEventListener('keydown', e => { if (e.key === 'Escape' && sel && !e.defaultPrevented) up(); });
   let w = innerWidth; addEventListener('resize', () => { size(); paint(); w = innerWidth; });
 }
 
@@ -278,7 +383,7 @@ function intro(){
     <div class="big"><b>${cn.length}</b><p>are based in China: ${join(cn.map(p => p.name.toLowerCase()))}. Both take years to replace.</p></div>
     <div class="big"><b>${apart.length}</b><p>are also made, or need a part, somewhere other than the seller’s home. That second government has a say too.</p></div>
     ${pau.length ? `<div class="big"><b>${pau.length}</b><p>${pau.length > 1 ? 'limits are written and paused. The pauses end' : 'limit is written and paused. The pause ends'} on ${join(last.map(day))} unless ${pau.length > 1 ? 'they are' : 'it is'} extended.</p></div>` : ''}
-    <p class="def" style="margin-top:12px">Pick a circle for a government, or one of the small dots inside it for a thing. An arrow is a limit one wrote against the other.</p>`;
+    <p class="def" style="margin-top:12px">Pick a government to zoom in and see where inside it each thing is made. An arrow is a limit one wrote against the other.</p>`;
 }
 function govPanel(c){
   const g = G.governments[c], rows = P.points.flatMap(p => p.places.filter(x => x.cc === c).map(x => ({p, x}))), out = G.limits.filter(l => l.from === c), inn = G.limits.filter(l => l.to.includes(c)), ord = ['holds', 'makes', 'part', 'leans', 'planned', 'rival', 'sits', 'gate'];
@@ -291,20 +396,46 @@ function ptPanel(p){
   const ls = G.limits.filter(l => l.points.includes(p.id)), y = p.years;
   return `${back}<div class="kicker">${esc({applications: 'Applications', models: 'Models', infrastructure: 'Infrastructure', chips: 'Chips', energy: 'Energy', physical: 'Machines that move'}[p.layer])}</div><h2>${esc(p.name)}</h2><p class="what">${esc(p.what)}</p>
     <h3>Who can supply it</h3><p class="def"><b>${p.count.n} ${esc(p.count.unit)}:</b> ${esc(join(p.holders.map(h => h.name)))}.</p>
-    <h3>Where it sits</h3>${p.places.map(x => `<div class="fact"><p><button data-g="${x.cc}" style="text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px"><b>${esc(G.governments[x.cc].name)}</b></button>, ${ROLE[x.role]}. ${esc(x.claim)}</p>${src(x)}</div>`).join('')}
+    <h3>Where it sits</h3>${p.places.map(x => `<div class="fact"><p><button class="ln" data-g="${x.cc}" data-in="${p.id}"><b>${esc(G.governments[x.cc].name)}</b></button>, ${ROLE[x.role]}. ${esc(x.claim)}</p>${src(x)}</div>`).join('')}
     <h3>Limits on it <span>${ls.length}</span></h3>${ls.length ? ls.map(l => limit(l, l => `by ${name(l.from)}, ${tos(l)}`)).join('') : '<p class="def">None found.</p>'}
     <h3>Time to replace</h3><p class="def"><b>${esc(y.basis === 'none' ? 'No source gives a time.' : y.label + '.')}</b> ${esc(y.note)}${y.basis === 'inference' ? ' <span class="chip inf">inference</span>' : ''}</p>${(p.facts.depends || []).length ? `<h3>Who depends on it</h3>${p.facts.depends.map(fact).join('')}` : ''}${(p.facts.past || []).length ? `<h3>It has happened before</h3>${p.facts.past.map(fact).join('')}` : ''}
     <h3>Weak spot</h3><p class="def">${esc(p.weak)}</p>`;
 }
-function pick(s, quiet){
-  if (s && sel && same(s, sel)) s = null; sel = s && ((s.g && G.governments[s.g]) || (s.p && pt(s.p))) ? s : null;
-  const pan = $('#panel'); pan.innerHTML = sel ? sel.g ? govPanel(sel.g) : ptPanel(pt(sel.p)) : intro(); pan.scrollTop = 0;
+const HOW = {holds: 'based here', makes: 'made here', part: 'a part is made here', leans: 'makes something it depends on', rival: 'its own version', sits: 'data centers', gate: 'decides who may sell here', planned: 'a plant is coming', rules: 'writes the limits'}, ORD = Object.keys(HOW);
+const cites = s => s.sources.map(x => `${chip(x.grade)}<a href="${esc(x.url)}" rel="noopener" target="_blank">${esc(x.publisher)}</a>${x.date ? `<time>${day(x.date)}</time>` : ''}`).join('');
+const site = (s, town) => `<div class="fact"><p>${town ? `<button class="ln" data-g="${s.cc}" data-a="${slug(s.area)}"><b>${esc(s.city)}${s.region && s.region !== s.city ? `, ${esc(s.region)}` : ''}</b></button>. ` : `<b>${esc(s.who)}</b>, ${esc(s.city)}. `}${esc(s.claim)}</p><div class="m">${s.status === 'running' ? '' : `<span class="chip off">${s.status === 'building' ? 'not yet at work' : 'planned'}</span>`}${cites(s)}</div></div>`;
+function limitsOf(c){
+  const out = G.limits.filter(l => l.from === c), inn = G.limits.filter(l => l.to.includes(c));
+  return `${out.length ? `<h3>Limits it sets <span>${out.length}</span></h3>${out.map(l => limit(l, tos)).join('')}` : ''}${inn.length ? `<h3>Limits aimed at it <span>${inn.length}</span></h3>${inn.map(l => limit(l, froms)).join('')}` : ''}${!out.length && !inn.length ? '<h3>Limits</h3><p class="def">None found that bear on the 17 things.</p>' : ''}`;
+}
+function countryPanel(c, lit){          // what the country has a hand in, what it still gets from others, and where inside it each thing is
+  const g = G.governments[c], mine = (S || []).filter(s => s.cc === c), rows = P.points.map(p => ({p, f: p.places.filter(x => x.cc === c), s: mine.filter(s => s.point === p.id && s.role !== 'rules')})), hand = rows.filter(r => r.f.some(x => HAS.has(x.role))), lack = rows.filter(r => !hand.includes(r)), tries = lack.filter(r => r.s.some(s => s.role === 'rival') || r.f.some(x => x.role === 'rival'));
+  const live = l => l.status === 'in force' && !l.opens && l.group === 'supply', out = G.limits.filter(l => l.from === c && live(l)).length, inn = G.limits.filter(l => l.to.includes(c) && live(l)).length, low = p => p.name.toLowerCase().replace(/^nvidia/, 'Nvidia'), best = r => Math.min(...[...r.f, ...r.s].map(x => ORD.indexOf(x.role)));
+  const list = rows.filter(r => r.f.length || r.s.length).sort((a, b) => best(a) - best(b) || b.s.length - a.s.length), rules = mine.filter(s => s.role === 'rules');
+  return `<button class="back" data-clear>Back to the world</button><div class="kicker">Country</div><h2>${esc(g.name)}</h2>
+    <div class="big" style="border-top:0"><b>${hand.length}</b><p>of the 17 things have a seller, a plant or a vital part here.</p></div>
+    ${hand.length > 1 && (tries.length || lack.length < 7) ? `<div class="big"><b>${lack.length}</b><p>it leans on others for${lack.length < 7 ? `: ${esc(join(lack.map(r => low(r.p))))}` : ''}.${tries.length ? ` It has its own version of ${tries.length === lack.length ? (lack.length > 1 ? 'all of them' : 'it') : tries.length}.` : ''}</p></div>` : ''}
+    ${out || inn ? `<div class="big"><b>${out}</b><p>limit${out === 1 ? '' : 's'} on others that it has in force. ${inn ? `${inn} of theirs ${inn === 1 ? 'is' : 'are'} aimed at it.` : 'None of theirs name it.'}</p></div>` : ''}
+    <h3>Where, thing by thing</h3>${S ? '' : '<p class="load">Loading the places…</p>'}${list.map(r => { const towns = [...new Set(r.s.map(s => s.area))]; return `<details class="thing" data-t="${r.p.id}"${lit === r.p.id ? ' open' : ''}><summary><i style="background:${TINT[r.p.layer]}"></i><b>${esc(r.p.name)}</b><em>${r.s.length || ''}</em><small>${esc(ORD[best(r)] === 'rival' || !towns.length ? HOW[ORD[best(r)]] + (towns.length ? ': ' : '') : '')}${towns.length ? `${esc(towns.slice(0, 4).join(', '))}${towns.length > 4 ? ` and ${towns.length - 4} more` : ''}` : ''}</small></summary><div>${r.f.filter(x => !r.s.some(s => s.sources.some(q => q.url === x.source_url))).map(x => `<div class="fact"><p>${esc(x.claim)}</p>${src(x)}</div>`).join('')}${r.s.map(s => site(s, true)).join('')}<p class="def"><button class="ln" data-p="${r.p.id}">See it across the world</button></p></div></details>`; }).join('')}
+    ${rules.length ? `<h3>Where the limits are written</h3>${rules.map(s => site(s, true)).join('')}` : ''}${limitsOf(c)}<p class="def" style="margin-top:16px">Places read at their sources on 1 January 2027. They are the main ones, not every one.</p>`;
+}
+function placePanel(c, a){
+  const L = S.filter(s => s.cc === c && slug(s.area) === a).sort((x, y) => (x.status !== 'running') - (y.status !== 'running') || RANK.indexOf(x.role) - RANK.indexOf(y.role)); return `<button class="back" data-g="${c}">Back to ${esc(name(c).replace(/^the US$/, 'the United States'))}</button><div class="kicker">${esc(G.governments[c].name)}</div><h2>${esc(L[0].area)}</h2>${[...new Set(L.map(s => s.role === 'rules' ? 'rules' : s.point))].map(k => `<h3>${k === 'rules' ? 'Writes the limits' : `<button data-g="${c}" data-in="${k}" style="letter-spacing:inherit;text-transform:inherit;text-decoration:underline;text-underline-offset:3px">${esc(pt(k).name)}</button>`}</h3>${L.filter(s => (s.role === 'rules' ? 'rules' : s.point) === k).map(s => site(s)).join('')}`).join('')}`;
+}
+const link = s => s ? '#' + (s.g ? s.g + (s.a ? '/' + s.a : s.p ? '/' + s.p : '') : s.p) : location.pathname + location.search;
+function parse(){ const [h, k] = decodeURIComponent(location.hash.slice(1)).split('/'); return G.governments[h] ? {g: h, ...(k ? pt(k) ? {p: k} : {a: k} : {})} : pt(h) ? {p: h} : null; }
+function pick(s, how){         // how: nothing for a click; start, again or back when the address already says it
+  if (s && !how && sel && same(s, sel)) s = s.a || (s.g && s.p) ? {g: s.g} : null; if (s && s.g && !G.governments[s.g]) s = null; if (s && !s.g && !(s.p && pt(s.p))) s = null;
+  if (s && s.a && S && !S.some(q => q.cc === s.g && slug(q.area) === s.a)) s = {g: s.g}; const was = sel && sel.g, into = s && s.g && VIEW[s.g] ? s.g : null; sel = s;
+  if (into !== zoom) go(into); const pan = $('#panel'), old = pan.scrollTop, keep = how === 'again'; pan.innerHTML = !sel ? intro() : into ? (sel.a && S ? placePanel(sel.g, sel.a) : countryPanel(sel.g, sel.p)) : sel.g ? govPanel(sel.g) : ptPanel(pt(sel.p)); pan.scrollTop = keep ? old : 0;
+  const d = sel && sel.g && sel.p && pan.querySelector('.thing[open]'); if (d && !keep) pan.scrollTop = Math.max(0, d.offsetTop - pan.offsetTop - 60);
   $$('#gov button').forEach(b => b.setAttribute('aria-pressed', !!(sel && sel.g === b.dataset.g)));
-  if (!quiet) history.replaceState(null, '', sel ? '#' + (sel.g || sel.p) : location.pathname + location.search); redraw();
+  if (!how && sel && innerWidth <= 1020){ const y = $('#panel').getBoundingClientRect().top, want = innerHeight * 0.66; if (y > want + 40) scrollBy({top: y - want, behavior: reduce ? 'auto' : 'smooth'}); }       // on a phone the words are under the map, so they come into view
+  if (!how){ const url = link(sel), step = ((sel && sel.g) || null) !== (was || null); try { history[step ? 'pushState' : 'replaceState'](null, '', url); } catch (_) {} }       // a country is a step that the back button takes back redraw();
 }
 function rest(){
   const big = nodes.filter(n => n.p.length).sort((a, b) => b.p.length - a.p.length);
-  $('#gov').innerHTML = '<span class="def" style="width:100%;text-align:center;margin:0">How many of the 17 each government has a hand in</span>' + big.map(n => `<button data-g="${n.id}" aria-pressed="false">${esc(n.name)}<em>${n.p.length}</em></button>`).join('');
+  $('#gov').innerHTML = '<span class="def" style="width:100%;text-align:center;margin:0">Zoom into a country, and how many of the 17 it has a hand in</span>' + big.map(n => `<button data-g="${n.id}" aria-pressed="false">${esc(n.name)}<em>${n.p.length}</em></button>`).join('');
   const lev = id => { const p = pt(id), n = G.limits.filter(l => l.points.includes(id) && l.status === 'in force' && !l.opens).length, h = [...new Set(p.places.filter(x => x.role === 'holds').map(x => G.governments[x.cc].name))]; return `<button class="lev" data-p="${id}"><span><b>${esc(p.name)}</b><small>${esc(join(h))}${n ? `, ${n} limit${n > 1 ? 's' : ''} in force` : ''}</small></span><span>${p.years.basis === 'none' ? '<span class="none">No source gives a time</span>' : yearsBar(p.years) + `<span class="lb" style="display:block">${esc(p.years.label)}</span>`}</span></button>`; };
   const ax = '<div class="ax" aria-hidden="true"><span style="left:0">0</span><span style="left:20%">2</span><span style="left:50%">5</span><span style="left:100%">10</span></div>';
   $('#sides').innerHTML = `<div><h3>The US and its partners</h3>${ax}${['foundry', 'euv', 'memory', 'resist', 'design'].map(lev).join('')}</div><div><h3>China</h3>${ax}${['magnets', 'batteries'].map(lev).join('')}<div class="lev" style="cursor:default"><span><b style="text-decoration:none">Gallium, germanium and antimony</b><small>China’s ban on the US is paused to ${day(G.limits.find(l => l.id === 'cn-gallium-us').until)}</small></span><span class="none">No source gives a time</span></div></div>`;
@@ -329,10 +460,12 @@ Promise.all([get('/geopolitics/geopolitics.json'), get('/geopolitics/points.json
   G = g; P = p; land = Earth.unpack(l.land); const aimed = new Set(G.limits.filter(x => x.group === 'supply').flatMap(x => x.to)), lay = Object.keys(TINT);
   for (const id in G.governments){ const q = G.governments[id], ps = P.points.filter(x => x.places.some(y => y.cc === id && HAS.has(y.role))).map(x => ({id: x.id, layer: x.layer, holds: x.places.some(y => y.cc === id && y.role === 'holds')})); if (!ps.length && !aimed.has(id)) continue; ps.sort((a, b) => b.holds - a.holds || lay.indexOf(a.layer) - lay.indexOf(b.layer)); nodes.push({id, name: q.name, lat: q.lat, lon: q.lon, p: ps, shape: q.shape && Earth.unpack(q.shape)}); }
   for (const x of G.limits) if (x.group === 'supply') for (const c of x.to){ const a = nodes.find(n => n.id === x.from), b = nodes.find(n => n.id === c); if (!a || !b) continue; let e = arcs.find(r => r.a === a && r.b === b); if (!e) arcs.push(e = {a, b, l: [], n: 0, opens: true}); e.l.push(x); if (x.status === 'in force') e.n++; if (!x.opens) e.opens = false; }
-  rest(); size(); bind(); const h = location.hash.slice(1); pick(G.governments[h] ? {g: h} : pt(h) ? {p: h} : null, true);
-  if (reduce){ paint(); } else { paint(); raf = requestAnimationFrame(open); }
-  document.addEventListener('click', e => { const b = e.target.closest('[data-g],[data-p],[data-clear],[data-show]'); if (!b) return; if (b.dataset.show){ show = b.dataset.show; tabs(); return; } const far = !b.closest('.main'); pick(b.dataset.g ? {g: b.dataset.g} : b.dataset.p ? {p: b.dataset.p} : null); if (far && sel) $('.main').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); });
-  addEventListener('hashchange', () => { const h = location.hash.slice(1); sel = null; pick(G.governments[h] ? {g: h} : pt(h) ? {p: h} : null, true); });
+  rest(); size(); bind(); keys(); pick(parse(), 'start');
+  if (reduce){ paint(); } else { paint(); if (!move) raf = requestAnimationFrame(open); }
+  get('/geopolitics/sites.json').then(d => { S = d.sites; for (const c in layers) layers[c].R = 0; if (sel && sel.g) pick(parse(), 'again'); redraw(); }).catch(() => { S = []; if (zoom) pick(parse(), 'again'); });
+  document.addEventListener('click', e => { const b = e.target.closest('[data-g],[data-p],[data-clear],[data-show]'); if (!b) return; if (b.dataset.show){ show = b.dataset.show; tabs(); return; } const far = !b.closest('.main'); pick(b.dataset.g ? {g: b.dataset.g, a: b.dataset.a, p: b.dataset.in} : b.dataset.p ? {p: b.dataset.p} : null); if (far && sel) $('.main').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); });
+  addEventListener('popstate', () => pick(parse(), 'back'));
+  $('#panel').addEventListener('toggle', e => { const d = e.target; if (!d.classList.contains('thing') || !zoom || !sel) return; if (d.open) $$('#panel .thing[open]').forEach(o => { if (o !== d) o.open = false; }); const p = d.open ? d.dataset.t : sel.p === d.dataset.t ? undefined : sel.p; if (p !== sel.p){ sel = {...sel, p}; try { history.replaceState(null, '', link(sel)); } catch (_) {} redraw(); } }, true);
 }).catch(e => { $('#panel').innerHTML = '<p class="load">The data could not be loaded. Please reload the page.</p>'; console.error(e); });
 })();
 </script>
