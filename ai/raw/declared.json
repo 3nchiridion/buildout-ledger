@@ -5303,6 +5303,10 @@
   {
    "topic": "Stale metrics, 30 Dec 2026",
    "note": "No newer figure for Amazon's backlog, ChatGPT subscribers, Claude Code's run-rate, Cursor's run-rate or Meta AI's monthly users was in this run's snapshots."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 31 Dec 2026",
+   "note": "For Amazon's 2026 capex outlook (October 2026), SEC full-text search listed S-1/A filings by Anthropic and Duke Holding and an 8-K/A by Fox, none of them a filing by Amazon. For Anthropic's gas-generator orders it listed Anthropic's own S-1/A filings of 2, 10 and 17 Nov 2026. Their text is not in the snapshots, so neither row was upgraded. The likeliest to confirm the generator orders is S-1/A No. 3 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm). No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
   }
  ],
  "corrections": [
