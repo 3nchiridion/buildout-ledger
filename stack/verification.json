@@ -434,7 +434,8 @@
   },
   {
    "id": "mg7",
-   "result": "ok"
+   "result": "corrected",
+   "note": "Updated 1 Jan 2027 after the truce was extended on 23 Dec 2026. Read by the builder."
   },
   {
    "id": "mg15",
@@ -575,6 +576,11 @@
   {
    "id": "pr-catl",
    "result": "ok"
+  },
+  {
+   "id": "law-1",
+   "result": "ok",
+   "note": "Added 1 Jan 2027. Read by the builder in two printings of the same Associated Press report, not in the bill."
   }
  ]
 }

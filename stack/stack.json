@@ -11,7 +11,8 @@
   },
   "count": "How many can supply the point today at the level AI needs. For permissions, how many decide.",
   "years": "low and high are years; high null means open-ended; basis none means no source gives a time",
-  "inference": "years with basis inference, direction and reading are this site’s own reading"
+  "inference": "years with basis inference, direction and reading are this site’s own reading",
+  "until": "The day a fact goes out of date unless it is read again. The page marks it from the day after."
  },
  "credit": {
   "title": "Deep Dive: Where Value Accrues in the AI Stack",
@@ -230,8 +231,8 @@
     "low": 0,
     "high": 0.25,
     "basis": "sourced",
-    "label": "Weeks to months",
-    "note": "A rule can’t be out-built, only changed. Two past cut-offs lasted 40 days and about three months."
+    "label": "Weeks to months for an order",
+    "note": "An order can’t be out-built, only lifted. Two past cut-offs lasted 40 days and about three months. The limit that Congress passed in December 2026 is a law, so an agency can’t lift it alone."
    },
    "direction": "tightening",
    "facts": {
@@ -242,6 +243,7 @@
      "x6"
     ],
     "direction": [
+     "law-1",
      "x10",
      "x3"
     ],
@@ -255,7 +257,7 @@
     "holder": "Threaten more than it uses, because every cut-off pays a rival to build around it.",
     "dependents": "Stockpile, reroute through third countries, and fund home-grown chips."
    },
-   "weak": "China holds a matching lever on gallium, germanium and rare earths. See the dates below."
+   "weak": "The December law is known here from press reports, and its text wasn’t read. China holds a matching lever on gallium, germanium and rare earths. See the dates below."
   },
   {
    "id": "accelerators",
@@ -2047,13 +2049,14 @@
   },
   "mg7": {
    "id": "mg7",
-   "claim": "China’s wider export controls are paused only until 10 January 2027.",
+   "claim": "China’s wider export controls are paused. The US says the truce now runs to 10 July 2027, but by 28 December China had published no notice past 10 January.",
    "grade": "reported",
-   "as_of": "2026-11-09",
-   "source_title": "China extends rare earth export suspension to January 2027",
-   "publisher": "S&P Global",
-   "source_url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
-   "source_date": "2026-11-09"
+   "as_of": "2026-12-28",
+   "source_title": "Rare earths: many open questions heading into the new year",
+   "publisher": "RAWMATERIALS.net",
+   "source_url": "https://rawmaterials.net/rare-earths-many-open-questions-heading-into-the-new-year/",
+   "source_date": "2026-12-28",
+   "until": "2027-01-10"
   },
   "mg15": {
    "id": "mg15",
@@ -2143,17 +2146,19 @@
    "source_title": "China extends pause on US minerals ban to January 2027",
    "publisher": "S&P Global Energy",
    "source_url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/112426-china-extends-pause-on-us-minerals-ban-to-january-2027",
-   "source_date": "2026-11-24"
+   "source_date": "2026-11-24",
+   "until": "2027-01-27"
   },
   "dis-8": {
    "id": "dis-8",
    "claim": "Google’s search appeal is due to be argued, including whether a ban on paying for defaults should be looked at again.",
    "grade": "reported",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-27",
    "source_title": "Google antitrust appeal 2027",
    "publisher": "eCorpIT, citing the court's calendar",
    "source_url": "https://ecorpit.com/google-search-antitrust-appeal-2027-seo-ads/",
-   "source_date": "2026-12-05"
+   "source_date": "2026-12-05",
+   "until": "2027-01-28"
   },
   "f12b": {
    "id": "f12b",
@@ -2204,6 +2209,16 @@
    "publisher": "Anthropic",
    "source_url": "https://anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
    "source_date": "2025-12-09"
+  },
+  "law-1": {
+   "id": "law-1",
+   "claim": "Congress passed a bill in December 2026 that bars sales of Nvidia’s more advanced Blackwell chips to China. It was due to become law on 1 January 2027 without the president’s signature.",
+   "grade": "reported",
+   "as_of": "2026-12-27",
+   "source_title": "Trump says he won’t sign chips export control bill but it can become law without him",
+   "publisher": "Associated Press, in The Washington Times",
+   "source_url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/",
+   "source_date": "2026-12-27"
   }
  },
  "margins": {
@@ -2472,7 +2487,7 @@
   {
    "date": "2027-01-10",
    "when": null,
-   "text": "The pause on China’s wider rare-earth export controls ends, unless it is extended again.",
+   "text": "China’s written pause on its wider rare-earth export controls ends. The US says the truce runs to 10 July, but China had published no new notice by 28 December.",
    "point": "magnets",
    "fact": "mg7"
   },
@@ -2547,5 +2562,9 @@
    "why": "Precision gears and roller screws may be narrow. No sourced share, count or lead time was found, so they wait.",
    "fact": null
   }
- ]
+ ],
+ "rechecked": {
+  "date": "2027-01-01",
+  "what": "The facts behind the four January 2027 dates, and news on export licences"
+ }
 }

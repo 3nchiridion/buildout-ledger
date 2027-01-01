@@ -25,9 +25,9 @@
 :root{
   color-scheme: light;
   --paper:#F6F5F1; --paper-2:#EFEDE7; --card:#FFFFFF; --line:#DEDBD3; --line-2:#C8C4BA;
-  --ink:#16171B; --ink-2:#3B3E46; --muted:#6C717D; --dim:#9AA0AA;
-  --equity:#1F5BD6; --commit:#E0561C; --warn:#A86A12;
-  --t-applications:#FBE7EE; --t-models:#E6EDFB; --t-infrastructure:#E2F2E9; --t-chips:#FCEEDC; --t-energy:#F7F0D3; --t-physical:#EDEBE6;
+  --ink:#16171B; --ink-2:#3B3E46; --muted:#62676F; --dim:#6C717D;
+  --equity:#1F5BD6; --commit:#CC4E12; --warn:#8F5A0E;
+  --t-applications:#F9DCE6; --t-models:#D9E5FB; --t-infrastructure:#D3EDDE; --t-chips:#FBE2C2; --t-energy:#F4EAB4; --t-physical:#E5E2DA;
   --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
   --cols:132px minmax(190px,1fr) 188px 128px 138px;
@@ -197,6 +197,7 @@ const money = v => v >= 1e12 ? `$${(v / 1e12).toFixed(2)}T` : v >= 1e9 ? `$${(v 
 const FIRM = new Set(['filed', 'government']);
 const chip = g => `<span class="chip ${FIRM.has(g) ? 'firm' : g === 'reported' ? 'press' : ''}">${esc(g === 'reported' ? 'press' : g)}</span>`;
 const LAYERS = [['applications', 'Applications'], ['models', 'Models'], ['infrastructure', 'Infrastructure'], ['chips', 'Chips'], ['energy', 'Energy']];
+const TODAY = new Date().toLocaleDateString('en-CA'), late = d => d && (d.length < 5 ? d + '-12-31' : d.length < 8 ? d + '-31' : d) < TODAY;      // past its day: said on the page until somebody reads the source again
 const DIR = {loosening: 'looser', tightening: 'tighter', holding: 'not moving', mixed: 'both ways'};
 const YMAX = 10, W = n => Math.min(n, 6) * 15.5;                       // the column is drawn to scale: one unit of width per supplier
 const pct = m => Math.max(0, Math.min(100, m + 10));                   // margin axis runs from -10% to 90%
@@ -259,7 +260,8 @@ function draw(){
   render(list, $('#stack')); render(S.points.filter(p => p.layer === 'physical').map(p => ({p})), $('#branch'));
   document.querySelectorAll('.row').forEach(r => { const p = S.points.find(q => q.id === r.dataset.p); if (!p.margins.length && p.kind !== 'permission') r.querySelector('.cell.d:last-child .none').textContent = 'No comparable figure'; });
 }
-const src = f => `<div class="m">${chip(f.grade)}<a href="${esc(f.source_url)}" rel="noopener" target="_blank">${esc(f.publisher)}</a>${f.as_of ? `<time datetime="${esc(f.as_of)}">as of ${day(f.as_of)}</time>` : ''}</div>`;
+const OLD = '<span class="chip press">date passed, not re-read</span>';
+const src = f => `<div class="m">${chip(f.grade)}<a href="${esc(f.source_url)}" rel="noopener" target="_blank">${esc(f.publisher)}</a>${f.as_of ? `<time datetime="${esc(f.as_of)}">as of ${day(f.as_of)}</time>` : ''}${late(f.until) ? OLD : ''}</div>`;
 const fact = id => { const f = S.facts[id]; return `<div class="fact"><p>${esc(f.claim)}</p>${src(f)}</div>`; };
 function panelHTML(p){
   const sec = (k, t, extra = '') => (p.facts[k] || []).length || extra ? `<h3>${t}</h3>${extra}${(p.facts[k] || []).map(fact).join('')}` : '';
@@ -293,15 +295,15 @@ function finds(){
   const M = S.money, off = S.points.filter(p => !p.onMap).length, m = id => S.margins[id];
   const mem = S.points.find(p => p.id === 'memory').margins.map(m), euv = m(S.points.find(p => p.id === 'euv').margins[0]);
   const cells = [];
-  if (M) cells.push([`${Math.floor(M.infra / M.total * 100)}%`, `of the ${money(M.total)} in priced purchase commitments on the AI map goes to rented computing, the widest point here. Chip, material and turbine makers mostly state no amounts.`],
+  if (M) cells.push([`${Math.round(M.infra / M.total * 100)}%`, `of the ${money(M.total)} in priced purchase commitments on the AI map goes to rented computing, the widest point here. Chip, material and turbine makers mostly state no amounts.`],
                     [`${off} of ${S.points.length}`, `control points have no holder on the AI map at all. Following the money doesn’t lead to them.`]);
   cells.push([range(mem), `is the operating margin of the three memory makers. The only maker of EUV machines earns ${Math.round(euv.value)}%. Selling something scarce pays better than being the only seller.`]);
   $('#finds').innerHTML = cells.map(([b, t]) => `<div><b>${b}</b><p>${t}</p></div>`).join('');
 }
 function lists(){
-  $('#dates').innerHTML = S.dates.map(d => { const f = S.facts[d.fact], p = S.points.find(q => q.id === d.point); return `<div class="item"><time datetime="${esc(d.date)}">${esc(d.when || day(d.date))}</time><p>${esc(d.text)}</p><div class="m">${chip(f.grade)}<a href="${esc(f.source_url)}" rel="noopener" target="_blank">${esc(f.publisher)}</a><a href="#${p.id}">${esc(p.name)}</a></div></div>`; }).join('');
+  $('#dates').innerHTML = S.dates.map(d => { const f = S.facts[d.fact], p = S.points.find(q => q.id === d.point); return `<div class="item"><time datetime="${esc(d.date)}">${esc(d.when || day(d.date))}</time><p>${esc(d.text)}</p><div class="m">${chip(f.grade)}<a href="${esc(f.source_url)}" rel="noopener" target="_blank">${esc(f.publisher)}</a><a href="#${p.id}">${esc(p.name)}</a>${late(d.date) ? OLD : ''}</div></div>`; }).join('');
   $('#left').innerHTML = S.left_off.map(l => `<div class="item" style="grid-template-columns:minmax(0,1fr)"><p><b>${esc(l.name)}.</b> ${esc(l.why)}</p>${l.fact ? `<div class="m" style="grid-column:1">${chip(S.facts[l.fact].grade)}<a href="${esc(S.facts[l.fact].source_url)}" rel="noopener" target="_blank">${esc(S.facts[l.fact].publisher)}</a></div>` : ''}</div>`).join('');
-  $('#asof').textContent = `Stack facts as of ${day(S.as_of)}${S.money ? ', money as of ' + day(S.money.as_of) : ''}.`;
+  $('#asof').textContent = `Stack facts as of ${day(S.as_of)}${S.rechecked ? ', January dates re-read ' + day(S.rechecked.date) : ''}${S.money ? ', money as of ' + day(S.money.as_of) : ''}.`;
 }
 const get = u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
 Promise.all([get('/stack/stack.json'), get('/ai/ledger.json').catch(() => null)]).then(([s, L]) => {

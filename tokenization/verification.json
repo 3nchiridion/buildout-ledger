@@ -1,19 +1,19 @@
 {
- "verified_at": "2026-12-24",
+ "verified_at": "2026-12-31",
  "method": "Each of the 30 cited sources was fetched with WebFetch on 14 Nov 2026 (long filings and Federal Register documents in several offset windows) and every number, date, name and definition sentence in the 104 rows was compared with what the source prints; the five explorer supplies and the two Ondo pages were compared with the live values, which matched the rows to the unit. Where a row states a fact that is not in its own cited source it is a finding even if another source on this ledger supports it, unless the row itself names that other source and I verified it there. Not checked: the full text of the Federal Reserve and FDIC proposals beyond their headers, the on-chain data behind any attestation, and the Business Wire release date, which appears only in the URL id (20260805) and not in the fetched text. Second pass, 14 Nov 2026 (60 new rows: reserve components, legal wrappers and five new players): Each of the 15 cited sources was fetched with WebFetch and every figure, name, date and held-at statement in the 60 rows was compared with the text as printed; PDF tables were re-added to their printed totals, and reports were fetched a second time to search for named custodians, banks and fund managers. Live sources matched the rows exactly on the day (Blockscout total_supply 533063044200 at 4 decimals = 53,306,304.42 MONY; Ondo OUSG as of 13 Nov 2026 and USDY as of 11 Nov 2026). Limits: PDFs were read as extracted text through a summarising fetcher, not as page images; the Business Wire copy of the ICE/OKX release carries its date only in the URL (20260305), which ICE's own copy on ir.theice.com confirms as 'Mar 05, 2026'; the BDO report covers one pooled reserve for all fiat-denominated Tether tokens with no per-token split, so the USDT rows are that pool; and status labels inside claims could be checked only against what the release says. Third pass, 14 Nov 2026 (14 rows from two SEC Form N-MFP3 filings): Fetched both cited N-MFP3 XML documents from sec.gov with WebFetch (the Franklin document in two parts, characters 0-100000 and 100000-167751, through its closing tag; the WisdomTree document whole) and compared every number, date and name in each row with the printed element values, then re-summed the four components of each fund. Filing dates and the presence of later N-MFP3 filings were checked against the two data.sec.gov submissions indexes. Values were read out by the fetch tool's extraction model over two differently worded passes per document, not from a raw byte copy. Fourth pass, 14 Nov 2026 (52 rows: RLUSD, USDe, USDS, PAXG, XAUT, USYC, JLTXX, USTB, SWEEP, DTCC, Mastercard and the FCA): Each of the 19 cited sources was fetched with WebFetch (plus the J.P. Morgan AM CUSIP snapshot cited inside h-usdgo-jltxx and the EDGAR filing index), and every figure, date, name and definition sentence in the 52 rows was compared with the text as printed; the 1,068,017-character N-CSRS was read in eleven 100,000-character windows plus targeted passes on the OnChain fund's statements and notes. Gold values (ounces x US$4,157.41) and the USTB value (on-chain shares x $676,987,663 / 60,015,423.56 = $11.2802280) were recomputed and match to the dollar, and live sources read on 14 Nov 2026 matched exactly (Blockscout XAUT 827,417.63, RLUSD 2,019,899,967.19, USDe 4,909,359,615.97, USDS 5,318,034,118.92, USTB 39,660,945.507784; XRPScan RLUSD 762,824,103.291486; Ripple $2,689.9M and $2,826.5M as of 11/12/2026; Circle $312,976,695.16; Superstate $676,987,663). Limits: text was read through a summarising fetcher, not page images; the Business Wire page prints no date (URL 20251210, matched by a MarketScreener/S&P Capital IQ copy dated 12/10/2025); Circle lists 'BNB', read as BNB Smart Chain; o-ustb-ethereum matches only with the unrounded NAV (at exactly $11.2802 it would be $447,383,398); two 'missing' findings name rows that do not exist and are not counted in rows_with_findings. Passes 5 to 9 (14 Nov 2026) checked batch three, tokenized equities, plus four rows left unchecked after pass 4: 33 rows, then the 14 rows changed after pass 5, the 4 changed after pass 6 and the Nasdaq order row after passes 7 and 8, each by a fresh agent that had not seen the work, against the cited page or its mirror of the company's own release. Two pass-5 findings (Ondo and bStocks amounts shown as None) came from the check file leaving out amounts; the pages state the counted figures. Passes 10 and 11 rechecked the Ondo Stocks and bStocks readings with their amounts included; one clause in the Ondo note that rested on another page was moved to a gap note. Passes 19 and 20 (20 Dec 2026) checked the rows added since 14 Nov by fresh agents: 26 rows from 11 SEC fund filings (Form N-MFP3 net assets, net-asset metrics and reserve components for BENJI, WTGXX, JLTXX and FYOXX; WebFetch summaries cross-checked by arithmetic), 7 regulatory rows (OCC decision PDFs were read as text extracted from the fetched bytes), and 47 on-chain readings, which were recomputed from the collector's saved raw explorer or RPC responses because explorer hosts cannot be reached from the checking environment. The two Robinhood stock-token readings were recomputed from the saved price tail only; the Cboe response bodies are not kept in the snapshot. Eight readings and one flow had findings (clauses from other documents, and a settlement tie the prospectus does not support); they were cut or removed, and the eight readings were confirmed again in pass 20. Not checked: the text past the first 100,000 characters of the long Federal Register and SEC pages that the checkers read in part.",
- "rows_checked": 564,
+ "rows_checked": 654,
  "counts": {
   "flows": 70,
   "observations": 55,
   "metrics": 17,
   "events": 12,
   "confirmed": 427,
-  "rows_with_findings": 101,
-  "findings": 128,
+  "rows_with_findings": 161,
+  "findings": 218,
   "backing": 52,
   "wrappers": 17,
   "chains_listed": 7,
-  "passes": 27
+  "passes": 32
  },
  "confirmed": [
   "b-benji-1",
@@ -1427,6 +1427,726 @@
    "run": "run-2026-12-24",
    "source_url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
    "note": "Legal form 'equity' is not stated on the page. It says only \"a $100 million investment in Variational Research's Series B\" and never uses the word equity. Everything else matches the release: \"Circle is committing $300 million to the partnership\"; \"the companies will build an institutional trading platform together\"; \"Omni will become Arc's flagship retail trading venue\"; \"New accounts will begin settling trades on Arc in the coming weeks\"; \"subject to customary closing conditions\". The amount $100M and its qualifier inside the $300M are right. The page prints no date, so the date comes from the URL id 20261222, as the row says. 'Announced' grade: Business Wire carries the companies' own release text (datelined George Town, Cayman Islands; press contacts for Variational and Circle)."
+  },
+  {
+   "row": "o-usdt-tron-2026-12-26",
+   "severity": "unreadable",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
+   "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Checked: raw snapshot at origin/collect 3fd44ca snapshots/2026-12-26/usdt-tron.json shows contract TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t, total_supply_with_decimals 91178109622661687, decimals 6 = 91,178,109,622.661687, matching the row; fetched_at matches. Registry address_source is the ledger's own page (buildoutledger.com/tokenization/), not an issuer page; it was refused by WebFetch too. Note: the source is the Tronscan API endpoint, not an explorer page."
+  },
+  {
+   "row": "o-rlusd-xrpl-2026-12-26",
+   "severity": "unreadable",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations",
+   "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Checked: raw snapshot 3fd44ca snapshots/2026-12-26/rlusd-xrpl.json shows obligations currency 524C5553440... (RLUSD) value 692809313.5515242 for issuer rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De, matching the row. Registry address_source is the ledger's own page (buildoutledger.com/tokenization/), not an issuer page; it was refused by WebFetch too. Note: the source is the XRPSCAN API endpoint, not an explorer page."
+  },
+  {
+   "row": "o-buidl-ethereum-2026-12-26",
+   "severity": "unreadable",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc",
+   "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/buidl-ethereum-rpc: eth_call totalSupply 0x90974c3e5f8d at block 0x1979c0d (26713101), decimals 6 = 158,979,493.617549; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302304035 (BlackRock BUIDL share classes, 13 Nov 2024)) was also refused by WebFetch (tried once), so the address could not be checked against it."
+  },
+  {
+   "row": "o-buidl-arbitrum-2026-12-26",
+   "severity": "unreadable",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
+   "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/buidl-arbitrum: eth_call totalSupply 0xb8963e3f970 at block 0x1fff1437 (536810551), decimals 6 = 12,684,714.31; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302304035) was also refused by WebFetch (tried once), so the address could not be checked against it."
+  },
+  {
+   "row": "o-buidl-optimism-2026-12-26",
+   "severity": "unreadable",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
+   "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/buidl-optimism: eth_call totalSupply 0x18462a39ac00 at block 0x99dcb05 (161336069), decimals 6 = 26,689,635.2; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302304035) was also refused by WebFetch (tried once), so the address could not be checked against it."
+  },
+  {
+   "row": "o-buidl-polygon-2026-12-26",
+   "severity": "unreadable",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99",
+   "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/buidl-polygon: eth_call totalSupply 0xbad89ee3ee0 at block 0x5f17530 (99710256), decimals 6 = 12,839,971.34; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302304035) was also refused by WebFetch (tried once), so the address could not be checked against it."
+  },
+  {
+   "row": "o-buidl-avalanche-2026-12-26",
+   "severity": "unreadable",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F",
+   "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/buidl-avalanche: eth_call totalSupply 0x122c74a5b62d0 at block 0x634c7ff (104122367), decimals 6 = 319,714,318.05; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302304035) was also refused by WebFetch (tried once), so the address could not be checked against it."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-26",
+   "severity": "unreadable",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/buidl-aptos: fungible_asset::supply 48714163250000, decimals 6 = 48,714,163.25 (metadata object 0x50038be5...); ledger version 8659362942 is in the collector's parsed field; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302304035) was also refused by WebFetch (tried once), so the address could not be checked against it."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-22",
+   "severity": "unreadable",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-22/buidl-aptos (commit ba89918): fungible_asset::supply 59696971000000, decimals 6 = 59,696,971.00; ledger version 8607058179 is in the collector's parsed field; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302304035) was also refused by WebFetch (tried once), so the address could not be checked against it. Historical reading: even if the page opened, a current explorer figure would not test this dated value; JLTXX supply moved 678.96M -> 579.03M -> 389.30M over 22-26 Dec."
+  },
+  {
+   "row": "o-buidl-solana-2026-12-26",
+   "severity": "unreadable",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+   "note": "WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/buidl-solana: getTokenSupply amount 249645818830000, decimals 6, slot 486117399 = 249,645,818.83; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (prnewswire.com 302410160 (BUIDL on Solana, 25 Mar 2025)) was also refused by WebFetch (tried once), so the address could not be checked against it."
+  },
+  {
+   "row": "o-mony-solana-2026-12-26",
+   "severity": "finding",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
+   "note": "Also a finding independent of the page: amount_usd is 6, but the row's own definition says it is a token count and 'the value per token was not read', so the USD figure is unsupported. WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/mony-solana: getTokenSupply amount 60000, decimals 4, slot 486117402 = 6.0000; matches the row. The issuer page named in registry address_source (am.jpmorgan.com Solana release, 22 Oct 2026) was also refused by WebFetch (tried once), so the address could not be checked against it."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-26",
+   "severity": "finding",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "Also a finding independent of the page: amount_usd is 389295811, but the row's own definition says it is a token count and 'the value per token was not read', so the USD figure is unsupported. WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/jltxx-solana: amount 38929581081, decimals 2, slot 486117403 = 389,295,810.81; matches the row. The issuer page named in registry address_source (am.jpmorgan.com Solana release, 22 Oct 2026) was also refused by WebFetch (tried once), so the address could not be checked against it."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-22",
+   "severity": "finding",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "Also a finding independent of the page: amount_usd is 678962649, but the row's own definition says it is a token count and 'the value per token was not read', so the USD figure is unsupported. WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-22/jltxx-solana (commit ba89918): amount 67896264865, decimals 2, slot 484523237 = 678,962,648.65; matches the row. The issuer page named in registry address_source (am.jpmorgan.com Solana release, 22 Oct 2026) was also refused by WebFetch (tried once), so the address could not be checked against it. Historical reading: even if the page opened, a current explorer figure would not test this dated value; JLTXX supply moved 678.96M -> 579.03M -> 389.30M over 22-26 Dec."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-23",
+   "severity": "finding",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "Also a finding independent of the page: amount_usd is 579026614, but the row's own definition says it is a token count and 'the value per token was not read', so the USD figure is unsupported. WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-23/jltxx-solana (commit 7dccb31): amount 57902661360, decimals 2, slot 484919592 = 579,026,613.60; matches the row. The issuer page named in registry address_source (am.jpmorgan.com Solana release, 22 Oct 2026) was also refused by WebFetch (tried once), so the address could not be checked against it. Historical reading: even if the page opened, a current explorer figure would not test this dated value; JLTXX supply moved 678.96M -> 579.03M -> 389.30M over 22-26 Dec."
+  },
+  {
+   "row": "o-jltxx-ethereum-2026-12-26",
+   "severity": "finding",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8",
+   "note": "Also a finding independent of the page: amount_usd is 28524561, but the row's own definition says it is a token count and 'the value per token was not read', so the USD figure is unsupported. WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Recomputed from raw snapshot snapshots/2026-12-26/jltxx-ethereum: eth_call totalSupply 0xaa0506a0 at block 0x1979c0d (26713101), decimals 2 = 28,524,560.96; matches the row's token figure, block/slot and fetched_at. The issuer page named in registry address_source (am.jpmorgan.com JLTXX Ethereum release (13 May 2026)) was also refused by WebFetch (tried once), so the address could not be checked against it."
+  },
+  {
+   "row": "d-circle-variational",
+   "severity": "unreadable",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
+   "note": "WebFetch refused the Business Wire page (tried once). Nothing in the claim, label 'Investment', $100M amount, $300M qualifier, equity form, 'status announced', Omni/Arc clauses, closing-conditions clause or the 2026-12-22 date (from the release id) could be checked. Could not tell whether the Business Wire page carries the companies' own release text, as the 'announced' grade needs."
+  },
+  {
+   "row": "h-ousg-fyoxx",
+   "severity": "unreadable",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://ondo.finance/ousg",
+   "note": "WebFetch refused ondo.finance/ousg (tried once). The $23,640,401 FYOXX line, the 13 Nov 2026 date, the 'Fidelity Treasury Digital Fund (FYOXX)' name and the 'cash_moved' status could not be checked. A live portfolio page may also no longer show the 13 Nov figure."
+  },
+  {
+   "row": "o-ustb-ethereum-2026-11-15",
+   "severity": "finding",
+   "pass": 28,
+   "run": "run-2026-12-26",
+   "source_url": "https://eth.blockscout.com/api/v2/tokens/0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
+   "note": "Finding independent of the page: amount_usd multiplies supply by a NAV 'derived from Superstate's page on 12 Nov 2026'; that NAV is not in the cited source (the Blockscout API), so the USD amount is not supported by its source. Raw snapshot bb5e7a9 snapshots/2026-11-15/ustb-ethereum.json confirms total_supply 39770123805585, decimals 6 = 39,770,123.805585; 448,616,065 / that = 11.28023 per share. The same Blockscout response names the token 'Invesco Short Duration US Government Securities Fund', not Superstate, which the row does not mention. WebFetch refused the source URL (user did not answer the permission request; tried once, not retried), so the explorer's current figure, the contract page itself and the 1% check could not be done. Registry address_source is the ledger's own page (buildoutledger.com/tokenization/), not an issuer page; it was refused by WebFetch too."
+  },
+  {
+   "row": "d-circle-variational",
+   "severity": "unreadable",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
+   "note": "WebFetch refused the URL (PROVENANCE_REQUIRED: permission request not answered). Could not check the $300M/$100M Series B amounts, Omni/Arc clauses, closing conditions, the date, or whether the wire page carries Circle's or Variational's own release text."
+  },
+  {
+   "row": "h-ousg-fyoxx",
+   "severity": "unreadable",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://ondo.finance/ousg",
+   "note": "WebFetch refused the URL (PROVENANCE_REQUIRED). Could not check the $23,640,401 FYOXX holding or the 13 Nov 2026 as-of date."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-22",
+   "severity": "unreadable",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "Explorer page and address_source (PR Newswire BUIDL multichain release) were never fetched; the WebFetch session was refusing URLs (PROVENANCE_REQUIRED). Snapshot at ba89918 recomputes: raw 59696971000000 / 10^6 = 59,696,971.000000 at ledger version 8607058179, fetched 2026-12-22T07:51:35Z. That matches the row, but the address and the explorer could not be verified."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-27",
+   "severity": "unreadable",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "Explorer page and address_source were never fetched; the WebFetch session was refusing URLs (PROVENANCE_REQUIRED). Snapshot at 127773b recomputes: raw 48714163250000 / 10^6 = 48,714,163.25 at ledger version 8670717150. That matches the row, but the address and the current explorer value were not checked."
+  },
+  {
+   "row": "o-buidl-arbitrum-2026-12-27",
+   "severity": "unreadable",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
+   "note": "WebFetch refused the explorer URL (PROVENANCE_REQUIRED); address_source not fetched. Snapshot at 127773b recomputes: 0xb8963e3f970 = 12684714310000 / 10^6 = 12,684,714.31 at block 0x20034d1c = 537087260. That matches the row, but the address and the current explorer value were not checked."
+  },
+  {
+   "row": "o-buidl-avalanche-2026-12-27",
+   "severity": "unreadable",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F",
+   "note": "Explorer page and address_source were never fetched; the WebFetch session was refusing URLs (PROVENANCE_REQUIRED). Snapshot at 127773b recomputes: 0x122c74a5b62d0 / 10^6 = 319,714,318.05 at block 104197266. That matches the row, but the address and the current explorer value were not checked."
+  },
+  {
+   "row": "o-buidl-ethereum-2026-12-27",
+   "severity": "unreadable",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc",
+   "note": "Explorer page and address_source were never fetched; the WebFetch session was refusing URLs (PROVENANCE_REQUIRED). Snapshot buidl-ethereum-rpc at 127773b recomputes: 0x90974c3e5f8d / 10^6 = 158,979,493.617549 at block 26720234 (rounds to 158,979,494). That matches the row, but the address and the current explorer value were not checked."
+  },
+  {
+   "row": "o-buidl-optimism-2026-12-27",
+   "severity": "unreadable",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
+   "note": "Explorer page and address_source were never fetched; the WebFetch session was refusing URLs (PROVENANCE_REQUIRED). Snapshot at 127773b recomputes: 0x18462a39ac00 / 10^6 = 26,689,635.20 at block 161379210. That matches the row, but the address and the current explorer value were not checked."
+  },
+  {
+   "row": "o-buidl-polygon-2026-12-27",
+   "severity": "unreadable",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99",
+   "note": "Explorer page and address_source were never fetched; the WebFetch session was refusing URLs (PROVENANCE_REQUIRED). Snapshot at 127773b recomputes: 0xbad89ee3ee0 / 10^6 = 12,839,971.34 at block 99767778. That matches the row, but the address and the current explorer value were not checked."
+  },
+  {
+   "row": "o-buidl-solana-2026-12-27",
+   "severity": "unreadable",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+   "note": "WebFetch refused the explorer URL (PROVENANCE_REQUIRED); address_source (PR Newswire Solana release) not fetched. Snapshot at 127773b recomputes: raw 249645818830000 / 10^6 = 249,645,818.83 at slot 486516766. That matches the row, but the address and the current explorer value were not checked."
+  },
+  {
+   "row": "o-jltxx-ethereum-2026-12-27",
+   "severity": "finding",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8",
+   "note": "amount_usd 28524561 is the token count, but the row's own definition says 'the value per token was not read', so a dollar figure is unsupported. The snapshot has no value_usd and its value_rule is null. Snapshot at 127773b: 0xaa0506a0 / 10^2 = 28,524,560.96 at block 26720235, which matches the count. The explorer page and the JPM address_source were never fetched (WebFetch was refusing URLs)."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-22",
+   "severity": "finding",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "amount_usd 678962649 is the token count while the definition says 'the value per token was not read', so the dollar amount is unsupported. The snapshot value_rule is null and it has no value_usd. Snapshot at ba89918: raw 67896264865 / 10^2 = 678,962,648.65 at slot 484523237, which matches the count. The explorer page and address_source were never fetched (WebFetch was refusing URLs)."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-23",
+   "severity": "finding",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "amount_usd 579026614 is the token count while the definition says 'the value per token was not read', so the dollar amount is unsupported. Snapshot at 7dccb31: raw 57902661360 / 10^2 = 579,026,613.60 at slot 484919592, which matches the count. The explorer page and address_source were never fetched (WebFetch was refusing URLs)."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-27",
+   "severity": "finding",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "amount_usd 389295811 is the token count while the definition says 'the value per token was not read', so the dollar amount is unsupported. Snapshot at 127773b: raw 38929581081 / 10^2 = 389,295,810.81 at slot 486516769, which matches the count. The explorer page and address_source were never fetched (WebFetch was refusing URLs)."
+  },
+  {
+   "row": "o-mony-solana-2026-12-27",
+   "severity": "finding",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
+   "note": "amount_usd 6 is the token count while the definition says 'the value per token was not read', so the dollar amount is unsupported. Snapshot at 127773b: raw 60000 / 10^4 = 6.0000 at slot 486516768, which matches the count. The explorer page and address_source were never fetched (WebFetch was refusing URLs)."
+  },
+  {
+   "row": "o-rlusd-xrpl-2026-12-27",
+   "severity": "unreadable",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations",
+   "note": "Never fetched; the WebFetch session was refusing URLs (PROVENANCE_REQUIRED). The snapshot at 127773b shows obligations value 692809313.5515243 for currency 524C5553...(RLUSD), which matches the row. The issuing account and the current figure were not checked live. The address_source is the ledger's own site ('Address already on the ledger'), not an issuer page."
+  },
+  {
+   "row": "o-usdt-tron-2026-12-27",
+   "severity": "unreadable",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
+   "note": "Never fetched; the WebFetch session was refusing URLs (PROVENANCE_REQUIRED). Snapshot at 127773b: raw supply 91178109622661687 / 10^6 = 91,178,109,622.661687, which matches the row. The current figure was not checked live. The address_source is the ledger's own site, not Tether's page."
+  },
+  {
+   "row": "o-ustb-ethereum-2026-11-15",
+   "severity": "finding",
+   "pass": 29,
+   "run": "run-2026-12-27",
+   "source_url": "https://eth.blockscout.com/api/v2/tokens/0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
+   "note": "The NAV clause (about $11.2802 'derived from Superstate's page on 12 Nov 2026', reused on 15 Nov) relies on a page that is not the cited source, so the cited explorer API cannot support it. The 11/15 snapshot (bb5e7a9) does match the supply: total_supply 39770123805585, 6 decimals. That same snapshot names the token 'Invesco Short Duration US Government Securities Fund', not Superstate, and gives exchange_rate 11.28. The live page was never fetched (WebFetch was refusing URLs), so the current value is unchecked."
+  },
+  {
+   "row": "d-circle-variational",
+   "severity": "unreadable",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
+   "note": "WebFetch refused the source URL (permission request not answered; told not to retry), so the page could not be opened. No element of the row (amounts, Series B, Omni/Arc, closing conditions, date) could be checked, and neither could whether the Business Wire text is Circle's or Variational's own release."
+  },
+  {
+   "row": "h-ousg-fyoxx",
+   "severity": "unreadable",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://ondo.finance/ousg",
+   "note": "WebFetch refused the source URL (permission request not answered; told not to retry), so the page could not be opened. The $23,640,401 FYOXX line, the 13 Nov 2026 as-of date and the holder were not checked."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-22",
+   "severity": "unreadable",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "WebFetch refused the source URL (permission request not answered; told not to retry), so the page could not be opened. Snapshot 2026-12-22/buidl-aptos at commit ba89918 recomputes exactly (raw 59696971000000, 6 decimals = 59,696,971.000000 at ledger version 8607058179), and the address matches registry.json; but the address_source page (PR Newswire, 13 Nov 2024) was not opened either, so the address is not checked against the issuer's page, and the current explorer figure (1% test) could not be read. This reading is 22% above the 28 Dec one, so the two Aptos rows cannot both be within 1% of the current figure."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-28",
+   "severity": "unreadable",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "WebFetch refused the source URL (permission request not answered; told not to retry), so the page could not be opened. Snapshot 2026-12-28/buidl-aptos at commit 9c32b91 recomputes exactly (raw 48714163250000, 6 decimals = 48,714,163.25 at ledger version 8683554904), and the address matches registry.json; but the address_source page (PR Newswire, 13 Nov 2024) was not opened either, so the address is not checked against the issuer's page, and the current explorer figure (1% test) could not be read."
+  },
+  {
+   "row": "o-buidl-arbitrum-2026-12-28",
+   "severity": "unreadable",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
+   "note": "WebFetch refused the source URL (permission request not answered; told not to retry), so the page could not be opened. Snapshot 2026-12-28/buidl-arbitrum at commit 9c32b91 recomputes exactly (totalSupply 12684714310000, 6 decimals, block 0x2007ef60 = 537390944), and the address matches registry.json; but the address_source page (PR Newswire, 13 Nov 2024) was not opened either, so the address is not checked against the issuer's page, and the current explorer figure (1% test) could not be read."
+  },
+  {
+   "row": "o-buidl-avalanche-2026-12-28",
+   "severity": "unreadable",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F",
+   "note": "WebFetch refused the source URL (permission request not answered; told not to retry), so the page could not be opened. Snapshot 2026-12-28/buidl-avalanche at commit 9c32b91 recomputes exactly (totalSupply 319714318050000, 6 decimals, block 104281515), and the address matches registry.json; but the address_source page (PR Newswire, 13 Nov 2024) was not opened either, so the address is not checked against the issuer's page, and the current explorer figure (1% test) could not be read."
+  },
+  {
+   "row": "o-buidl-ethereum-2026-12-28",
+   "severity": "unreadable",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc",
+   "note": "WebFetch refused the source URL (permission request not answered; told not to retry), so the page could not be opened. Snapshot 2026-12-28/buidl-ethereum-rpc at commit 9c32b91 recomputes exactly (totalSupply 158979493617549, 6 decimals, block 26727699; amount 158,979,494 is a correct rounding), and the address matches registry.json; but the address_source page (PR Newswire, 13 Nov 2024) was not opened either, so the address is not checked against the issuer's page, and the current explorer figure (1% test) could not be read."
+  },
+  {
+   "row": "o-buidl-optimism-2026-12-28",
+   "severity": "unreadable",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
+   "note": "WebFetch refused the source URL (permission request not answered; told not to retry), so the page could not be opened. Snapshot 2026-12-28/buidl-optimism at commit 9c32b91 recomputes exactly (totalSupply 26689635200000, 6 decimals, block 161424281), and the address matches registry.json; but the address_source page (PR Newswire, 13 Nov 2024) was not opened either, so the address is not checked against the issuer's page, and the current explorer figure (1% test) could not be read."
+  },
+  {
+   "row": "o-buidl-polygon-2026-12-28",
+   "severity": "unreadable",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99",
+   "note": "WebFetch refused the source URL (permission request not answered; told not to retry), so the page could not be opened. Snapshot 2026-12-28/buidl-polygon at commit 9c32b91 recomputes exactly (totalSupply 12839971340000, 6 decimals, block 99827871), and the address matches registry.json; but the address_source page (PR Newswire, 13 Nov 2024) was not opened either, so the address is not checked against the issuer's page, and the current explorer figure (1% test) could not be read."
+  },
+  {
+   "row": "o-buidl-solana-2026-12-28",
+   "severity": "unreadable",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+   "note": "WebFetch refused the source URL (permission request not answered; told not to retry), so the page could not be opened. Snapshot 2026-12-28/buidl-solana at commit 9c32b91 recomputes exactly (amount 249645818830000, 6 decimals, slot 486933693), and the address matches registry.json; but the address_source page (PR Newswire, 25 Mar 2025) was not opened either, so the address is not checked against the issuer's page, and the current explorer figure (1% test) could not be read."
+  },
+  {
+   "row": "o-jltxx-ethereum-2026-12-28",
+   "severity": "finding",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8",
+   "note": "amount_usd carries the token count (28,524,561) as a dollar figure, while the definition says 'the value per token was not read'. The dollar amount is unsupported. The snapshot recomputes (raw 2852456096, 2 decimals, block 26727699, 2026-12-28/jltxx-ethereum at 9c32b91) and the address matches the registry. Still unchecked: the explorer page (refused by WebFetch) and the issuer page (J.P. Morgan AM release, 13 May 2026)."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-22",
+   "severity": "finding",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "amount_usd carries the token count (678,962,649) as a dollar figure, while the definition says 'the value per token was not read'. The dollar amount is unsupported. The snapshot recomputes (raw 67896264865, 2 decimals, slot 484523237, 2026-12-22/jltxx-solana at ba89918) and the address matches the registry. Still unchecked: the explorer page (refused by WebFetch) and the issuer page (J.P. Morgan AM release, 22 Oct 2026)."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-23",
+   "severity": "finding",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "amount_usd carries the token count (579,026,614) as a dollar figure, while the definition says 'the value per token was not read'. The dollar amount is unsupported. The snapshot recomputes (raw 57902661360, 2 decimals, slot 484919592, 2026-12-23/jltxx-solana at 7dccb31) and the address matches the registry. Still unchecked: the explorer page (refused by WebFetch) and the issuer page (J.P. Morgan AM release, 22 Oct 2026)."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-28",
+   "severity": "finding",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "amount_usd carries the token count (389,295,811) as a dollar figure, while the definition says 'the value per token was not read'. The dollar amount is unsupported. The snapshot recomputes (raw 38929581081, 2 decimals, slot 486933699, 2026-12-28/jltxx-solana at 9c32b91) and the address matches the registry. Still unchecked: the explorer page (refused by WebFetch) and the issuer page (J.P. Morgan AM release, 22 Oct 2026)."
+  },
+  {
+   "row": "o-mony-solana-2026-12-28",
+   "severity": "finding",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
+   "note": "amount_usd carries the token count (6) as a dollar figure, while the definition says 'the value per token was not read'. The dollar amount is unsupported. The snapshot recomputes (raw 60000, 4 decimals = 6 tokens, slot 486933696, 2026-12-28/mony-solana at 9c32b91) and the address matches the registry. Still unchecked: the explorer page (refused by WebFetch) and the issuer page (J.P. Morgan AM release, 22 Oct 2026)."
+  },
+  {
+   "row": "o-rlusd-xrpl-2026-12-28",
+   "severity": "finding",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations",
+   "note": "address_source in registry.json is 'Address already on the ledger ... checked by the verifier' (buildoutledger.com/tokenization/), which is the ledger's own page, not the issuer's, so no issuer page supports the address. The cited URL is the XRPSCAN API obligations endpoint, not the explorer page (registry explorer_url is xrpscan.com/account/...). The snapshot (9c32b91) recomputes: RLUSD (hex 524C5553...) value 711709350.5515371. WebFetch refused the source URL (permission request not answered; told not to retry), so the page could not be opened."
+  },
+  {
+   "row": "o-usdt-tron-2026-12-28",
+   "severity": "finding",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
+   "note": "address_source in registry.json is 'Address already on the ledger ... checked by the verifier' (buildoutledger.com/tokenization/), which is the ledger's own page, not the issuer's, so no issuer page supports the address. The cited URL is the Tronscan API endpoint, not the explorer page (registry explorer_url is tronscan.org/#/token20/...). The snapshot (9c32b91) recomputes: total_supply_with_decimals 91178109622661687, 6 decimals = 91,178,109,622.66. WebFetch refused the source URL (permission request not answered; told not to retry), so the page could not be opened."
+  },
+  {
+   "row": "o-ustb-ethereum-2026-11-15",
+   "severity": "finding",
+   "pass": 30,
+   "run": "run-2026-12-29",
+   "source_url": "https://eth.blockscout.com/api/v2/tokens/0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
+   "note": "The raw snapshot (bb5e7a9) gives this contract's name as 'Invesco Short Duration US Government Securities Fund', not a Superstate fund, yet the definition values it with a NAV 'derived from Superstate's page'. Superstate's page is not cited, and that dollar component is not an explorer read. Blockscout's own exchange_rate is 11.28, and its circulating_market_cap is 676,820,824. address_source in registry.json is 'Address already on the ledger ... checked by the verifier' (buildoutledger.com/tokenization/), which is the ledger's own page, not the issuer's, so no issuer page supports the address. The cited URL is the Blockscout API, not the explorer page. Supply recomputes: 39770123805585 / 1e6 = 39,770,123.805585; 448,616,065 / supply = 11.28023. WebFetch refused the source URL (permission request not answered; told not to retry), so the page could not be opened."
+  },
+  {
+   "row": "d-circle-variational",
+   "severity": "unreadable",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
+   "note": "Source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so no element (parties, $300M/$100M, Series B, platform, Omni/Arc, closing conditions, date, whether this is the companies' own release text) could be checked."
+  },
+  {
+   "row": "h-ousg-fyoxx",
+   "severity": "unreadable",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://ondo.finance/ousg",
+   "note": "Source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the $23,640,401 FYOXX line and the 13 Nov 2026 as-of date could not be checked."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-22",
+   "severity": "unreadable",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "Source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page (token identity, current supply, 1% check) and the issuer page named in address_source could not be checked. Raw snapshot recomputes: raw 59696971000000, 6 decimals = 59,696,971.000000 at ledger version 8607058179 (commit ba89918, fetched 2026-12-22T07:51:35Z); matches the row."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-30",
+   "severity": "unreadable",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "Source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page (token identity, current supply, 1% check) and the issuer page named in address_source could not be checked. Raw snapshot recomputes: raw 48741163460000, 6 decimals = 48,741,163.46 at ledger version 8709862594 (commit beb4c93); matches the row."
+  },
+  {
+   "row": "o-buidl-arbitrum-2026-12-30",
+   "severity": "unreadable",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
+   "note": "Source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page (token identity, current supply, 1% check) and the issuer page named in address_source could not be checked. Raw snapshot recomputes: raw 0x0b8ae7e09ed0 = 12691223650000, 6 decimals = 12,691,223.65 at block 0x20112b5d = 537996125; matches the row."
+  },
+  {
+   "row": "o-buidl-avalanche-2026-12-30",
+   "severity": "unreadable",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F",
+   "note": "Source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page (token identity, current supply, 1% check) and the issuer page named in address_source could not be checked. Raw snapshot recomputes: raw 319291527100000, 6 decimals = 319,291,527.10 at block 104437381; matches the row."
+  },
+  {
+   "row": "o-buidl-ethereum-2026-12-30",
+   "severity": "unreadable",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc",
+   "note": "Source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page (token identity, current supply, 1% check) and the issuer page named in address_source could not be checked. Raw snapshot recomputes: raw 153498819767549, 6 decimals = 153,498,819.767549 at block 26741906; matches the row."
+  },
+  {
+   "row": "o-buidl-optimism-2026-12-30",
+   "severity": "unreadable",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
+   "note": "Source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page (token identity, current supply, 1% check) and the issuer page named in address_source could not be checked. Raw snapshot recomputes: raw 26703331030000, 6 decimals = 26,703,331.03 at block 161510160; matches the row."
+  },
+  {
+   "row": "o-buidl-polygon-2026-12-30",
+   "severity": "unreadable",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99",
+   "note": "Source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page (token identity, current supply, 1% check) and the issuer page named in address_source could not be checked. Raw snapshot recomputes: raw 12847088150000, 6 decimals = 12,847,088.15 at block 99942374; matches the row."
+  },
+  {
+   "row": "o-buidl-solana-2026-12-30",
+   "severity": "unreadable",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+   "note": "Source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page (token identity, current supply, 1% check) and the issuer page named in address_source could not be checked. Raw snapshot recomputes: raw 249533965380000, 6 decimals = 249,533,965.38 at slot 487726720; matches the row."
+  },
+  {
+   "row": "o-jltxx-ethereum-2026-12-30",
+   "severity": "finding",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8",
+   "note": "amount_usd (28,530,911) is a dollar figure, but the row itself says the value per token was not read, and the snapshot has value_rule null and no value_usd; nothing supports the USD amount. Token count is right: raw 2853091063, 2 decimals = 28,530,910.63 at block 26741907. Separately, source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page and the address_source issuer page could not be checked."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-22",
+   "severity": "finding",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "amount_usd (678,962,649) is a dollar figure, but the row itself says the value per token was not read, and the snapshot has value_rule null and no value_usd; nothing supports the USD amount. Token count is right: raw 67896264865, 2 decimals = 678,962,648.65 at slot 484523237. Separately, source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page and the address_source issuer page could not be checked."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-23",
+   "severity": "finding",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "amount_usd (579,026,614) is a dollar figure, but the row itself says the value per token was not read, and the snapshot has value_rule null and no value_usd; nothing supports the USD amount. Token count is right: raw 57902661360, 2 decimals = 579,026,613.60 at slot 484919592. Separately, source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page and the address_source issuer page could not be checked."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-30",
+   "severity": "finding",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "amount_usd (389,382,469) is a dollar figure, but the row itself says the value per token was not read, and the snapshot has value_rule null and no value_usd; nothing supports the USD amount. Token count is right: raw 38938246938, 2 decimals = 389,382,469.38 at slot 487726725. Separately, source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page and the address_source issuer page could not be checked."
+  },
+  {
+   "row": "o-mony-solana-2026-12-30",
+   "severity": "finding",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
+   "note": "amount_usd (6) is a dollar figure, but the row itself says the value per token was not read, and the snapshot has value_rule null and no value_usd; nothing supports the USD amount. Token count is right: raw 60000, 4 decimals = 6.0000 at slot 487726723. Separately, source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page and the address_source issuer page could not be checked."
+  },
+  {
+   "row": "o-rlusd-xrpl-2026-12-30",
+   "severity": "unreadable",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations",
+   "note": "Source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page (token identity, current supply, 1% check) and the issuer page named in address_source could not be checked. Raw snapshot recomputes: obligations value for currency 524C5553440... = 681,757,258.3415472; matches the row. Also, the registry's address_source for this read is the ledger's own page (buildoutledger.com/tokenization), not an issuer page, so it cannot vouch for the address."
+  },
+  {
+   "row": "o-usdt-tron-2026-12-30",
+   "severity": "unreadable",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
+   "note": "Source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the explorer page (token identity, current supply, 1% check) and the issuer page named in address_source could not be checked. Raw snapshot recomputes: total_supply_with_decimals 91178109622661687, 6 decimals = 91,178,109,622.661687; matches the row. Also, the registry's address_source for this read is the ledger's own page (buildoutledger.com/tokenization), not an issuer page, so it cannot vouch for the address."
+  },
+  {
+   "row": "o-ustb-ethereum-2026-11-15",
+   "severity": "unreadable",
+   "pass": 31,
+   "run": "run-2026-12-30",
+   "source_url": "https://eth.blockscout.com/api/v2/tokens/0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
+   "note": "Source page could not be opened: WebFetch refused the URL (permission request not answered; told not to retry), so the current figure could not be checked. Raw snapshot recomputes: total_supply 39770123805585, 6 decimals = 39,770,123.805585 (commit bb5e7a9, fetched 2026-11-15T06:09:50Z); 448,616,065 / that = 11.280228 per share. The NAV derived from Superstate's 12 Nov page is not in the snapshot and could not be checked. Note: the snapshot gives the token name as 'Invesco Short Duration US Government Securities Fund', not Superstate. address_source is the ledger's own page, not an issuer page."
+  },
+  {
+   "row": "d-circle-variational",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. No mirror or other copy was used; announcement text, amounts, Series B, closing-conditions clause and the release-id date could not be checked."
+  },
+  {
+   "row": "h-ousg-fyoxx",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://ondo.finance/ousg",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. The FYOXX line, $23,640,401 and 13 Nov 2026 as-of date could not be checked."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-22",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: raw 59696971000000 / 10^6 = 59,696,971.000000 at ledger version 8607058179, metadata object via ds_token::metadata of the cited address; matches the row. The registry's address_source issuer page could not be opened either, so the address was not checked against it; and the explorer's current figure (1% test) was not read."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-31",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: raw 48746565390000 / 10^6 = 48,746,565.39 at ledger version 8724509199; matches the row. The registry's address_source issuer page could not be opened either, so the address was not checked against it; and the explorer's current figure (1% test) was not read."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-22",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: getTokenSupply amount 67896264865, 2 decimals = 678,962,648.65 at slot 484523237; matches. The registry's address_source issuer page could not be opened either, so the address was not checked against it; and the explorer's current figure (1% test) was not read."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-23",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: amount 57902661360, 2 decimals = 579,026,613.60 at slot 484919592; matches. The registry's address_source issuer page could not be opened either, so the address was not checked against it; and the explorer's current figure (1% test) was not read."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-31",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: amount 38942579090, 2 decimals = 389,425,790.90 at slot 488126965; matches. The registry's address_source issuer page could not be opened either, so the address was not checked against it; and the explorer's current figure (1% test) was not read."
+  },
+  {
+   "row": "o-ustb-ethereum-2026-11-15",
+   "severity": "finding",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://eth.blockscout.com/api/v2/tokens/0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
+   "note": "Source page itself could not be opened (WebFetch refused, PROVENANCE_REQUIRED), but the raw snapshot the note cites contradicts the row: Blockscout's response names this contract \"Invesco Short Duration US Government Securities Fund\" (Invesco icon), not Superstate USTB, so the token attribution is unsupported. Also the NAV clause rests on 'Superstate's page on 12 Nov 2026', which is not the cited source and could not be checked; the cited response only carries exchange_rate \"11.28\". Supply arithmetic does recompute: raw 39770123805585 / 10^6 = 39,770,123.805585; x ~11.28023 = $448,616,065. Address source in the registry is the ledger itself, not an issuer page."
+  },
+  {
+   "row": "o-buidl-arbitrum-2026-12-31",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: totalSupply 0xb8b357f60e0 = 12692525900000, decimals 6 = 12,692,525.90 at block 0x2015dde0 = 538303968; matches. The registry's address_source issuer page could not be opened either, so the address was not checked against it; and the explorer's current figure (1% test) was not read."
+  },
+  {
+   "row": "o-buidl-avalanche-2026-12-31",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: 0x1226d17531090 = 319326914810000, decimals 6 = 319,326,914.81 at block 104516245; matches. The registry's address_source issuer page could not be opened either, so the address was not checked against it; and the explorer's current figure (1% test) was not read."
+  },
+  {
+   "row": "o-buidl-ethereum-2026-12-31",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: 0x8b9ee56704dd = 153514569827549, decimals 6 = 153,514,569.827549 at block 26749068; matches. The registry's address_source issuer page could not be opened either, so the address was not checked against it; and the explorer's current figure (1% test) was not read."
+  },
+  {
+   "row": "o-buidl-optimism-2026-12-31",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: 0x1849fde088f0 = 26706071030000, decimals 6 = 26,706,071.03 at block 161553444; matches. The registry's address_source issuer page could not be opened either, so the address was not checked against it; and the explorer's current figure (1% test) was not read."
+  },
+  {
+   "row": "o-buidl-polygon-2026-12-31",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: 0xbaf86fe8710 = 12848512010000, decimals 6 = 12,848,512.01 at block 100000087; matches. The registry's address_source issuer page could not be opened either, so the address was not checked against it; and the explorer's current figure (1% test) was not read."
+  },
+  {
+   "row": "o-buidl-solana-2026-12-31",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: amount 249561619990000, 6 decimals = 249,561,619.99 at slot 488126959; matches. The registry's address_source issuer page could not be opened either, so the address was not checked against it; and the explorer's current figure (1% test) was not read."
+  },
+  {
+   "row": "o-jltxx-ethereum-2026-12-31",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: 0xaa138eea = 2853408490, decimals 2 = 28,534,084.90 at block 26749069; matches. The registry's address_source issuer page could not be opened either, so the address was not checked against it; and the explorer's current figure (1% test) was not read."
+  },
+  {
+   "row": "o-mony-solana-2026-12-31",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: amount 60000, 4 decimals = 6.0000 at slot 488126962; matches. The registry's address_source issuer page could not be opened either, so the address was not checked against it; and the explorer's current figure (1% test) was not read."
+  },
+  {
+   "row": "o-rlusd-xrpl-2026-12-31",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: obligations value 684823634.8415479 for currency 524C5553...; matches. The registry's address_source for this read is the ledger itself (buildoutledger.com/tokenization, 'Address already on the ledger'), not an issuer page, so the address has no issuer page to check against; the explorer's current figure (1% test) was not read."
+  },
+  {
+   "row": "o-usdt-tron-2026-12-31",
+   "severity": "unreadable",
+   "pass": 32,
+   "run": "run-2026-12-31",
+   "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
+   "note": "WebFetch refused the source URL (PROVENANCE_REQUIRED: permission request unanswered; told not to retry), so the page could not be opened. Raw snapshot recomputed: total_supply_with_decimals 91178109622661687, decimals 6 = 91,178,109,622.661687; matches. The registry's address_source for this read is the ledger itself (buildoutledger.com/tokenization, 'Address already on the ledger'), not an issuer page, so the address has no issuer page to check against; the explorer's current figure (1% test) was not read."
   }
  ]
 }

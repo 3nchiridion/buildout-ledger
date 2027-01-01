@@ -5,7 +5,7 @@ One pass of the loop: **collect → add rows → build → verify → gate (flag
 ## Rules that never bend
 
 - **Touch only `tokenization/`.** The repo root, `raw/`, `edition/` and everything else belong to the AI Buildout Ledger, which is never modified. Never touch any other artifact.
-- **Do not change the page.** `index.html`, `page_patch.py.txt` and `bs_view.js.txt` change only when Derek asks. A daily run changes data: `raw/declared.json`, `raw/readings.csv`, `ledger.json`, `verification.json`, and optionally `og.png`.
+- **Do not change the page.** `index.html` changes only when Derek asks. It reads `ledger.json` when it opens, so new data needs no change to it. A daily run changes data: `raw/declared.json`, `raw/readings.csv`, `ledger.json`, `verification.json`, and optionally `og.png`.
 - **Every figure carries a source, a grade, an as-of date and a definition.** Grades: `onchain` (a public explorer read), `attested` (an accountant's report), `filed` (a regulator or SEC document), `announced` (the company's own page or release, or a wire copy of it), `reported` (press only; shown, never counted), `estimate`.
 - **Primary sources first.** Trackers and dashboards (rwa.xyz, Token Terminal, DefiLlama and the like) only show where to look; they are never a source for a row.
 - **One row cites one page, and every clause in the row must be on that page.** Do not add facts from a second page; make a second row or a gap note. For a long order or rule, state what it does and point to it for the conditions instead of summarising them.

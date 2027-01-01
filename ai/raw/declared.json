@@ -427,7 +427,7 @@
    "layer": "energy",
    "parent": null,
    "cik": null,
-   "note": "SoftBank Group company that develops data-center campuses and power. OpenAI and SoftBank invested $1B in January 2026."
+   "note": "Develops data-center campuses and power. SoftBank controls it. Its data-center leases so far are with two tenants, OpenAI and SoftBank."
   },
   {
    "id": "vistra",
@@ -967,6 +967,17 @@
    "parent": null,
    "cik": null,
    "note": "SpaceX and Tesla chip plant planned in Grimes County, Texas, making logic, memory and packaging under one roof."
+  },
+  {
+   "id": "arm",
+   "name": "Arm",
+   "type": "company",
+   "tier": "chips",
+   "cik": "0001973239",
+   "note": "Designs the processor architecture most phones and many data-center chips use. Since March 2026 it also sells a data-center processor of its own, the Arm AGI CPU. SoftBank Group owns 86.4% of it.",
+   "layer": "chips",
+   "kind": "company",
+   "parent": null
   }
  ],
  "concepts": {
@@ -1567,7 +1578,20 @@
    "source_url": "https://heise.de/-11243025",
    "level": "map",
    "title": "SoftBank puts $30B into OpenAI's 2026 round",
-   "label": "Equity, 2026 round"
+   "label": "Equity, 2026 round",
+   "revisions": [
+    {
+     "date": "2026-10-01",
+     "amount_usd": 30000000000.0,
+     "amount_qualifier": "three payments of $10B: April, July and October 2026",
+     "grade": "announced",
+     "status": "cash_moved",
+     "title": "SoftBank finishes its $30B follow-on in OpenAI",
+     "source_title": "SoftBank Group, 1 Oct 2026",
+     "source_url": "https://group.softbank/en/news/press/20261001",
+     "note": "SoftBank says it has completed the $30.0 billion follow-on with a third payment of $10.0 billion. It has put $64.6 billion into OpenAI in total and holds approximately 13%."
+    }
+   ]
   },
   {
    "id": "f-hyperion-plant",
@@ -1822,7 +1846,8 @@
    "label": "Owns",
    "definition": "SpaceX's 10-Q says it completed its acquisition of X.AI Holdings on 2 February 2026, making xAI a wholly owned subsidiary. X.AI Corp. is now SpaceXAI Corp., and SpaceX's former AI segment, renamed Super Intelligence, includes Grok.",
    "source_title": "SpaceX 10-Q for the quarter ended 30 Sep 2026, Note 1",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/R10.htm"
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/R10.htm",
+   "control": true
   },
   {
    "id": "f-spacex-cursor",
@@ -1851,7 +1876,8 @@
      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm",
      "note": "Merger effective 14 August 2026. Cursor holders received 389,289,254 SpaceX Class A shares at the $60.0 billion implied value."
     }
-   ]
+   ],
+   "control": "2026-08-14"
   },
   {
    "id": "f-anth-spacex",
@@ -2211,7 +2237,20 @@
    "label": "Equity + 1.2 GW lease",
    "definition": "SoftBank Group and OpenAI invest $1 billion in SB Energy, and OpenAI signs a 1.2 GW data-center lease for an initial Texas campus.",
    "source_title": "OpenAI, OpenAI and SoftBank Group partner with SB Energy",
-   "source_url": "https://openai.com/index/stargate-sb-energy-partnership/"
+   "source_url": "https://openai.com/index/stargate-sb-energy-partnership/",
+   "revisions": [
+    {
+     "date": "2026-11-19",
+     "amount_usd": 500000000.0,
+     "amount_qualifier": "preferred equity, paid 9 January 2026",
+     "grade": "filed",
+     "status": "cash_moved",
+     "title": "SB Energy's filing confirms OpenAI's $500M",
+     "source_title": "SB Energy Form S-1/A no. 3, 19 Nov 2026",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+     "note": "An affiliate of OpenAI made a $500.0 million preferred equity investment in SB Energy's parent on 9 January 2026. The leases are on a row of their own."
+    }
+   ]
   },
   {
    "id": "f-meta-vistra",
@@ -3524,7 +3563,8 @@
    "definition": "Alphabet took part in Waymo's $16 billion round as its majority investor.",
    "source_title": "Waymo, Waymo raises $16 billion investment round, 2 Feb 2026",
    "source_url": "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round",
-   "level": "entity"
+   "level": "entity",
+   "control": true
   },
   {
    "id": "f-rounds-wayve",
@@ -3882,6 +3922,225 @@
    "definition": "CNBC reports that Nvidia said in October that it planned to invest $3 billion in Meta's equity offering. The row is dated by the article, which gives no day for the statement.",
    "source_title": "CNBC, Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker, 23 Dec 2026",
    "source_url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+  },
+  {
+   "id": "f-avgo-orcl-loan",
+   "payer": "broadcom",
+   "payee": "oracle",
+   "type": "debt",
+   "status": "contracted",
+   "amount_usd": 15700000000.0,
+   "amount_qualifier": "up to; Oracle can draw it down through March 29, 2029",
+   "date": "2026-12-30",
+   "grade": "reported",
+   "level": "entity",
+   "title": "Broadcom lends Oracle up to $15.7B to buy data center equipment",
+   "label": "Equipment loan",
+   "definition": "SiliconANGLE reports that Oracle disclosed the loan in a regulatory filing. Oracle will draw down up to $15.7 billion through March 29, 2029 and repay it in up to 20 installments at a 5.5% annual interest rate, with the data center equipment it buys as collateral. The filing did not specify the hardware. Citing The Information, the article says Oracle may use the financing to buy OpenAI's Jalapeño AI chips. The article adds that Broadcom helped develop them and that OpenAI is expected to lease them back from Oracle. The row is dated by the article.",
+   "source_title": "SiliconANGLE, Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips, 30 Dec 2026",
+   "source_url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/"
+  },
+  {
+   "id": "o-sbk-sbe",
+   "payer": "softbank",
+   "payee": "sbenergy",
+   "type": "owns",
+   "status": "announced",
+   "amount_usd": null,
+   "amount_qualifier": "controlling shareholder; a majority of the votes after the planned IPO, exact share left blank in the filing",
+   "date": "2026-11-19",
+   "grade": "filed",
+   "definition": "SB Energy's S-1/A calls SoftBank its ultimate parent company and controlling shareholder, and says SoftBank will hold a majority of the voting power after the offering. The exact percentage is blank in the filing. Ownership, not a payment.",
+   "source_title": "SB Energy Form S-1/A no. 3, 19 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "level": "map",
+   "title": "SoftBank controls SB Energy",
+   "label": "Controls",
+   "control": true
+  },
+  {
+   "id": "f-sbk-sbe",
+   "payer": "softbank",
+   "payee": "sbenergy",
+   "type": "equity",
+   "status": "cash_moved",
+   "amount_usd": 3200000000.0,
+   "amount_qualifier": "about, total cash put in since 2019",
+   "date": "2026-11-19",
+   "grade": "filed",
+   "definition": "SoftBank and its affiliates hold a controlling equity interest in SB Energy's parent, representing aggregate cash contributions of approximately $3.2 billion.",
+   "source_title": "SB Energy Form S-1/A no. 3, 19 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "level": "map",
+   "title": "SoftBank has put about $3.2B into SB Energy",
+   "label": "Capital contributions"
+  },
+  {
+   "id": "f-sbk-sbe-cosmos",
+   "payer": "softbank",
+   "payee": "sbenergy",
+   "type": "purchase_commitment",
+   "status": "contracted",
+   "amount_usd": 2500000000.0,
+   "amount_qualifier": "about, expected rent over 15 years",
+   "date": "2026-11-19",
+   "grade": "filed",
+   "definition": "A SoftBank affiliate is the tenant of SB Energy's Cosmos Research Campus in Travis County, Texas, about 50 MW. Expected rent over the 15-year initial term is approximately $2.5 billion. SoftBank is on both sides of this lease, so it never closes a circle here.",
+   "source_title": "SB Energy Form S-1/A no. 3, 19 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "level": "map",
+   "title": "SoftBank rents the Cosmos campus from SB Energy",
+   "label": "Cosmos lease, 15 yrs"
+  },
+  {
+   "id": "f-oai-sbe-leases",
+   "payer": "openai",
+   "payee": "sbenergy",
+   "type": "purchase_commitment",
+   "status": "contracted",
+   "amount_usd": null,
+   "amount_qualifier": "rent not stated for OpenAI alone; 19 leases for about 8.8 GW",
+   "date": "2026-11-19",
+   "grade": "filed",
+   "definition": "OpenAI affiliates are the tenants of two 15-year leases in Milam County, Texas, for about 753 MW, and of 17 leases of 20 years at the PORTS-Pike campus in Ohio, for about 8.0 GW, signed 17 August 2026. SB Energy puts its data-center backlog at about $430 billion, of which PORTS-Pike is a substantial majority, and calls its backlog a hypothetical estimate based on management's assumptions. It does not give OpenAI's rent on its own.",
+   "source_title": "SB Energy Form S-1/A no. 3, 19 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "level": "map",
+   "title": "OpenAI signs 19 data-center leases with SB Energy",
+   "label": "Leases, 8.8 GW"
+  },
+  {
+   "id": "f-sbe-oai-warrant",
+   "payer": "sbenergy",
+   "payee": "openai",
+   "type": "equity",
+   "status": "contracted",
+   "amount_usd": null,
+   "amount_qualifier": "3,991,809 warrants at $0.01; SB Energy valued its warrant liability at about $2.3B on 30 Sep 2026",
+   "date": "2026-11-19",
+   "grade": "filed",
+   "definition": "SB Energy issued OpenAI warrants at a $0.01 exercise price as a material inducement to enter into the leases, treated as a discount against rent. 3,991,809 are outstanding after the August 2026 amendment cancelled 4,562,791. The fair value was about $4.603 billion when issued on 9 January 2026 and about $2.3 billion on 30 September 2026.",
+   "source_title": "SB Energy Form S-1/A no. 3, 19 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "level": "map",
+   "title": "SB Energy gives OpenAI warrants to sign the leases",
+   "label": "Share warrants"
+  },
+  {
+   "id": "f-nvda-sbe-prepaid",
+   "payer": "nvidia",
+   "payee": "sbenergy",
+   "type": "equity",
+   "status": "cash_moved",
+   "amount_usd": 1500000000.0,
+   "amount_qualifier": "prepaid for shares to be delivered at the IPO",
+   "date": "2026-11-19",
+   "grade": "filed",
+   "definition": "Nvidia funded $1.5 billion on 17 August 2026 under a prepaid forward contract for SB Energy shares at 90% of the IPO price, to be delivered when the IPO completes.",
+   "source_title": "SB Energy Form S-1/A no. 3, 19 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "level": "map",
+   "title": "Nvidia prepays $1.5B for SB Energy shares",
+   "label": "Prepaid shares"
+  },
+  {
+   "id": "f-nvda-sbe-ipo",
+   "payer": "nvidia",
+   "payee": "sbenergy",
+   "type": "equity",
+   "status": "contracted",
+   "amount_usd": 1500000000.0,
+   "amount_qualifier": "only if the IPO closes",
+   "date": "2026-11-19",
+   "grade": "filed",
+   "definition": "Nvidia has contractually committed to buy $1.5 billion of SB Energy shares in a private placement at the IPO price. The commitment is contingent on the offering closing.",
+   "source_title": "SB Energy Form S-1/A no. 3, 19 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "level": "map",
+   "title": "Nvidia commits another $1.5B to SB Energy at its IPO",
+   "label": "Private placement at IPO"
+  },
+  {
+   "id": "o-sbk-arm",
+   "payer": "softbank",
+   "payee": "arm",
+   "type": "owns",
+   "status": "announced",
+   "amount_usd": null,
+   "amount_qualifier": "86.4% of Arm at 21 May 2026",
+   "date": "2026-05-26",
+   "grade": "filed",
+   "definition": "Arm's 20-F says SoftBank Group beneficially owns approximately 86.4% of its shares as of 21 May 2026 and is its parent company, which makes Arm a controlled company. Ownership, not a payment.",
+   "source_title": "Arm Holdings Form 20-F for the year ended 31 Mar 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+   "level": "map",
+   "title": "SoftBank owns 86.4% of Arm",
+   "label": "Owns 86.4%",
+   "control": true
+  },
+  {
+   "id": "f-oai-arm",
+   "payer": "openai",
+   "payee": "arm",
+   "type": "purchase_commitment",
+   "status": "announced",
+   "amount_usd": null,
+   "amount_qualifier": "order size not disclosed",
+   "date": "2026-03-24",
+   "grade": "announced",
+   "definition": "Arm names OpenAI among the customers that will deploy its first data-center processor, the Arm AGI CPU. No order size is given.",
+   "source_title": "Arm newsroom, 24 Mar 2026",
+   "source_url": "https://newsroom.arm.com/news/arm-agi-cpu-launch",
+   "level": "map",
+   "title": "OpenAI to deploy the Arm AGI CPU",
+   "label": "Arm AGI CPU"
+  },
+  {
+   "id": "f-meta-arm",
+   "payer": "meta",
+   "payee": "arm",
+   "type": "purchase_commitment",
+   "status": "announced",
+   "amount_usd": null,
+   "amount_qualifier": "order size not disclosed",
+   "date": "2026-03-24",
+   "grade": "announced",
+   "definition": "Meta is the lead partner and co-developer of the Arm AGI CPU, which it will use in its own infrastructure. No order size is given.",
+   "source_title": "Arm newsroom, 24 Mar 2026",
+   "source_url": "https://newsroom.arm.com/news/arm-agi-cpu-launch",
+   "level": "map",
+   "title": "Meta is lead partner for the Arm AGI CPU",
+   "label": "Arm AGI CPU"
+  },
+  {
+   "id": "f-sbk-intel",
+   "payer": "softbank",
+   "payee": "intel",
+   "type": "equity",
+   "status": "contracted",
+   "amount_usd": 2000000000.0,
+   "amount_qualifier": "at $23 a share",
+   "date": "2025-08-18",
+   "grade": "announced",
+   "definition": "SoftBank will make a $2 billion investment in Intel common stock at $23 a share.",
+   "source_title": "Intel press release, 18 Aug 2025",
+   "source_url": "https://www.intc.com/news-events/press-releases/detail/1746/softbank-group-and-intel-corporation-sign-2b-investment-agreement",
+   "level": "map",
+   "title": "SoftBank buys $2B of Intel",
+   "label": "Equity",
+   "revisions": [
+    {
+     "date": "2026-05-13",
+     "amount_usd": 2000000000.0,
+     "amount_qualifier": "at $23 a share",
+     "grade": "announced",
+     "status": "cash_moved",
+     "title": "SoftBank's $2B Intel purchase is done",
+     "source_title": "SoftBank Group, financial report for the year ended 31 Mar 2026",
+     "source_url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q4fy2025_01_en.pdf",
+     "note": "SoftBank describes a $2.0 billion investment executed in September 2025."
+    }
+   ]
   }
  ],
  "events": [
@@ -4773,6 +5032,66 @@
    "grade": "reported",
    "source_title": "CNBC, Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker, 23 Dec 2026",
    "source_url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+  },
+  {
+   "id": "e-wulf-justified-close",
+   "date": "2026-12-28",
+   "entities": [
+    "terawulf"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "TeraWulf's subsidiary closes its $5.25B note offering for the Justified Data Campus in Kentucky",
+   "detail": "Raylan Finance LLC, an indirect TeraWulf subsidiary, completed its private offering of $5.25 billion aggregate principal amount of 10.250% senior secured notes due 2031, issued at 97.500% of principal. It intends to use the net proceeds to finance a portion of the construction and development of the Justified Data Campus in Hawesville, Kentucky: three data center buildings under 20-year leases with the tenant, which the 8-K's text does not name. The equity portion was funded at closing with TeraWulf's existing capital, including amounts already invested. TeraWulf gave a completion guarantee for the project and a guarantee of certain payments to the credit support provider; the notes themselves are not guaranteed by TeraWulf.",
+   "grade": "filed",
+   "source_title": "TeraWulf Form 8-K, completion of the senior secured notes offering, 28 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm"
+  },
+  {
+   "id": "e-goog-gemini-intrusion",
+   "date": "2026-12-24",
+   "entities": [
+    "google",
+    "gemini"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Alphabet discloses a cyber intrusion that copied code from versions of two Gemini 4 models",
+   "detail": "Alphabet's 8-K says Google experienced a cyber intrusion on December 24 and 25, 2026 into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google's security teams blocked the attacker's access to the testing environment. The filing says there are no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data, and that Google has seen no indication that its other models, including unreleased ones, were accessed. Google says its products and operations continue to operate normally, and it is working with law enforcement to investigate and to identify the attacker. The filing gives no cost figure.",
+   "grade": "filed",
+   "source_title": "Alphabet Form 8-K, Item 1.05 (Material Cybersecurity Incidents), 29 Dec 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+  },
+  {
+   "id": "e-sbe-oai-software",
+   "date": "2026-11-19",
+   "entities": [
+    "sbenergy",
+    "openai"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "SB Energy must buy at least $50M of OpenAI software by 2028",
+   "detail": "SB Energy has committed to minimum purchases of OpenAI software and tools of $10.0 million, $15.0 million and $25.0 million for 2026, 2027 and 2028. Kept as an event and not drawn as a line: the smallest deal on the map is ten times larger.",
+   "grade": "filed",
+   "source_title": "SB Energy Form S-1/A no. 3, 19 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm"
+  },
+  {
+   "id": "e-nvda-sbe-guaranty",
+   "date": "2026-11-19",
+   "entities": [
+    "nvidia",
+    "sbenergy",
+    "openai"
+   ],
+   "flow": null,
+   "level": "entity",
+   "title": "Nvidia backs part of OpenAI's Ohio leases, up to $105B",
+   "detail": "Nvidia has given residual value guaranties on the first 4.25 GW of OpenAI's PORTS-Pike leases, at an aggregate guaranteed value of $105 billion, with an option to cover the remaining 3.78 GW. OpenAI pays Nvidia for them under a separate agreement. Not a payment, so it is not drawn as a line.",
+   "grade": "filed",
+   "source_title": "SB Energy Form S-1/A no. 3, 19 Nov 2026",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm"
   }
  ],
  "ranges": [
@@ -5116,7 +5435,7 @@
   },
   {
    "topic": "Labs and builders still missing",
-   "note": "Safe Superintelligence, Reflection AI, Crusoe, Vantage, QTS and SoftBank's Intel and Ampere deals are not yet on the map."
+   "note": "Safe Superintelligence, Reflection AI, Crusoe, Vantage, QTS and SoftBank's Ampere are not yet on the map. SoftBank bought all of Ampere for $6.5 billion on 25 November 2025, but no order to Ampere from a player on the map has been found in a primary source."
   },
   {
    "topic": "Lancium",
@@ -5229,6 +5548,38 @@
   {
    "topic": "Press-only rows checked against SEC search, 25 Dec 2026",
    "note": "For Meta's and Nvidia's CoreWeave orders of September 2025, Meta's part in Entergy's gas plants, Meta's Google TPU rental, Nvidia's 2026 investment total and S&P's cut to Nvidia's rating, SEC full-text search returned only other companies' S-1/A filings: Nscale, Cerebras, QumulusAI, SharonAI, ERock, Fervo Energy, Swarmer, Cashlin and AZIO AI. Their text is not in the snapshots, so none of the six rows was upgraded in this run. The two CoreWeave rows cite press accounts of a CoreWeave SEC filing; that filing is not in the snapshots either. No newer figure for the five stale metrics the audit lists was in the snapshots."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 26 Dec 2026",
+   "note": "For Nvidia's $30 billion in OpenAI and OpenAI's Cerebras order, SEC full-text search returned only S-1/A filings by SB Energy and Cerebras. Their text is not in the snapshots, so neither row was upgraded. The likeliest to confirm the Cerebras order are Cerebras's own S-1/A of 4 May 2026 (https://www.sec.gov/Archives/edgar/data/2021728/000162828026029503/cerebras-sx1amay2026.htm) and its Exhibit 10.11 (https://www.sec.gov/Archives/edgar/data/2021728/000162828026029503/exhibit1011-sx1a.htm). No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 27 Dec 2026",
+   "note": "For OpenAI's Oracle cloud contract and Oracle's Nvidia chips for Abilene, SEC full-text search returned only S-1/A filings by Cerebras, SB Energy and Nscale, none of them a party to either deal. Their text is not in the snapshots, so neither row was upgraded. The search for Oracle's DTE power contract failed (HTTP 500), so that row was not checked. No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 28 Dec 2026",
+   "note": "For SoftBank's $30 billion in OpenAI, SEC full-text search returned only S-1/A filings by SB Energy (filed 4 September, 21 September and 19 November 2026). For Tesla's Samsung chip order it returned only S-1/A filings by Simwon America, Archimedes Tech SPAC Partners III, FreeCast and Texas Precious Metals Trust. None is a filing by a party to either deal, and their text is not in the snapshots, so neither row was upgraded. The likeliest to mention SoftBank's OpenAI investment is SB Energy's S-1/A of 19 November 2026 (https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm). No newer figure for the five stale metrics the audit lists was in the two runs' snapshots either."
+  },
+  {
+   "topic": "Gemini Neon and Hydrogen, release dates",
+   "note": "Google's recap of 29 Dec 2026 (https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) lists \"Introducing Gemini Neon\" and \"Introducing Gemini Hydrogen\" among its November 2026 news, and Alphabet's 8-K of 29 Dec 2026 calls Gemini 4 Hydrogen widely available. Neither page gives the day of release, and the two release posts are not in the snapshots, so neither model has a release row yet."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 29 Dec 2026",
+   "note": "For Nebius's June 2026 backlog, SEC full-text search returned only other companies' filings: DMINT (S-1/A of 29 Dec 2026), Nscale, SharonAI and Stark Focus Group. For Perplexity's two run-rate rows it returned only filings by Onfolio and Change Agents. Their text is not in the snapshots, so none of the three rows was upgraded. Nebius's later backlog, at 30 September 2026, is already on the map from its own filing. No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
+  },
+  {
+   "topic": "Oracle's filing on the Broadcom loan",
+   "note": "SiliconANGLE's article of 30 Dec 2026 (https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/) says Oracle disclosed the loan of up to $15.7 billion in a regulatory filing on Tuesday. The collector's Oracle and Broadcom SEC reads listed no new filing in the runs of 30 and 31 Dec 2026 (UTC), so the row is press-only until that filing is in the snapshots. The Jalapeño chip purchase (attributed to The Information) and OpenAI's lease of the chips are press-reported as possible or expected; no line is drawn for either."
+  },
+  {
+   "topic": "Stale metrics, 30 Dec 2026",
+   "note": "No newer figure for Amazon's backlog, ChatGPT subscribers, Claude Code's run-rate, Cursor's run-rate or Meta AI's monthly users was in this run's snapshots."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 31 Dec 2026",
+   "note": "For Amazon's 2026 capex outlook (October 2026), SEC full-text search listed S-1/A filings by Anthropic and Duke Holding and an 8-K/A by Fox, none of them a filing by Amazon. For Anthropic's gas-generator orders it listed Anthropic's own S-1/A filings of 2, 10 and 17 Nov 2026. Their text is not in the snapshots, so neither row was upgraded. The likeliest to confirm the generator orders is S-1/A No. 3 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm). No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
   }
  ],
  "corrections": [
@@ -5529,7 +5880,10 @@
   "r-xai-grok45",
   "u-cursor-grok",
   "u-cursor-oai",
-  "u-oai-g42"
+  "u-oai-g42",
+  "e-wulf-justified-close",
+  "e-goog-gemini-intrusion",
+  "f-avgo-orcl-loan"
  ],
  "verification_pending": [
   "m-amzn-backlog-2606",
