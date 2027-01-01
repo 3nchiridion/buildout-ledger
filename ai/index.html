@@ -1175,7 +1175,7 @@ function frame(ts){
   if (playing){ const was = Math.floor(tNow); tNow = Math.min(T1, tNow + (T1 - T0) / MOTION.play * dt); if (tNow >= T1) stopPlay(); if (Math.floor(tNow) !== was || !playing) refresh(true); }
   step(dt);
   if (!wide){ const sh = stacked() && cam.k > 1.05; if (sh !== fitShown){ fitShown = sh; $('#m-fit').hidden = !sh; } }
-  const gone = wide && mode === 'tower' && colA < 0.02 && !L.entities.some(e => nodes[e.id].a > 0.015);      // behind the tower there is nothing left to draw
+  const gone = wide && mode === 'tower' && colA < 0.02 && bandA < 0.02 && !L.entities.some(e => nodes[e.id].a > 0.015);      // behind the tower there is nothing left to draw
   if (gone && wasGone) ; else if (wide || !(drawer || (phone && sheetState === 'full'))) draw(ctx, false);
   wasGone = gone; if (drawer === 'tower') drawTower();
   requestAnimationFrame(frame);
