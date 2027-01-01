@@ -552,7 +552,8 @@ function settle(items, links, gap, rounds){
       const a = items[i], b = items[j], dx = b.x - a.x, dy = b.y - a.y;
       if (a.hw || b.hw){   // pills: push apart along the axis that overlaps least
         const ox = (a.hw || a.r) + (b.hw || b.r) + gap - Math.abs(dx), oy = (a.hh || a.r) + (b.hh || b.r) + gap - Math.abs(dy);
-        if (ox > 0 && oy > 0){ if (ox < oy){ const s = (dx < 0 ? -1 : 1) * ox / 2; a.x -= s; b.x += s; } else { const s = (dy < 0 ? -1 : 1) * oy / 2; a.y -= s; b.y += s; } }
+        const wa = a.pin ? 0 : b.pin ? 2 : 1, wb = b.pin ? 0 : a.pin ? 2 : 1;
+        if (ox > 0 && oy > 0){ if (ox < oy){ const s = (dx < 0 ? -1 : 1) * ox / 2; a.x -= s * wa; b.x += s * wb; } else { const s = (dy < 0 ? -1 : 1) * oy / 2; a.y -= s * wa; b.y += s * wb; } }
         continue;
       }
       const min = a.r + b.r + gap + (a.pad || 0) + (b.pad || 0), d2 = dx * dx + dy * dy;
@@ -678,7 +679,7 @@ function compose(o = {}){
   const after = o.now ? 0 : T * 0.62;                     // stage two: the lines draw once the circles are most of the way there
   // a circle you moved stays where you put it, and keeps its place when the room changes width
   const R_ = wide && stageRect(); if (R_) for (const id in nodes){ const h = nodes[id].held; if (h && h.fx != null){ h.x = R_.left + h.fx * (R_.right - R_.left); h.y = R_.top + h.fy * (R_.bottom - R_.top); } }
-  CHAIN = null; ROUTE = {}; FOCUS = null; quiet = false;
+  CHAIN = null; ROUTE = {}; FOCUS = null; quiet = false; ARRANGE = null;
   if (mode === 'stack') stackGoals(live, goal, line);
   else if (!wide && mode !== 'rings') pocketGoals(live, goal, line, t0 + after);
   else if (mode === 'rings') chainGoals(live, goal, line, t0 + (o.T === MOTION.gather ? 0 : 0.15), o);
@@ -688,7 +689,7 @@ function compose(o = {}){
   else {
     const R = stageRect(), P = mapLayout(R);
     for (const id of live){ const par = ents[id].parent && P.pos[ents[id].parent]; if (isPill(id)){ goal[id] = {x: (par || mid(R)).x, y: (par || mid(R)).y, w: 8, h: 8, a: 0}; continue; } goal[id] = {...P.pos[id], ...bodyAt(id, P.rMax, P.fs), a: 1}; }
-    ROUTE = routes(openLines(), goal, R);
+    ARRANGE = () => { makeRoom(goal, R); ROUTE = routes(openLines(), standing(goal), R); }; ARRANGE();
     openLines().forEach((f, i) => line[f.id] = {a: 0.62, at: t0 + after + i * 0.03});
     if (allLabels) V.flows.filter(f => isMoney(f) && f.amount_usd).forEach(f => line[f.id] = {a: 0.5, at: t0 + after});
   }
@@ -706,6 +707,16 @@ function compose(o = {}){
     if (fresh){ s.p = 0; s.a = 0; s.va = 0; s.k = null; s.at = o.quiet ? clock : g.at; } if (reduce || o.instant){ s.p = 1; s.a = g.a; } }
   for (const id in FA) if (!line[id]) FA[id].to = 0;
 }
+// a circle put down somewhere else keeps its spot, and everyone settles round it again, so that nobody ends up on top of anybody. Each starts from its own place on the map, and goes back there when the moved one does
+let ARRANGE = null;
+function makeRoom(goal, R, frameOf){
+  const ids = Object.keys(goal).filter(id => goal[id].a > 0.1 && !goal[id].mute && goal[id].w > 7), far = {left: -1e5, right: 1e5, top: -1e5, bottom: 1e5};
+  for (const id of ids){ const g = goal[id]; g.hx ??= g.x; g.hy ??= g.y; g.x = g.hx; g.y = g.hy; } if (!ids.some(id => nodes[id].held)) return;
+  const items = ids.map(id => { const g = goal[id], h = nodes[id].held, q = h || g, r = Math.max(g.w, g.h) / 2, up = g.name ? g.fs * 0.68 : 0, x = q.x, y = q.y + up;
+    return {id, r: r + up, up, x, y, tx: x, ty: y, kx: 0.2, ky: 0.2, pin: !!h, frame: h ? far : frameOf ? frameOf(id) : R, ...(isPill(id) ? {r: g.h / 2, hw: g.w / 2, hh: g.h / 2} : g.name ? {hw: Math.max(r, g.name.length * g.fs * 0.28), hh: r + up} : {})}; });
+  settle(items, [], 4, 200); for (const a of items) if (!a.pin){ goal[a.id].x = a.x; goal[a.id].y = a.y - a.up; }
+}
+const standing = goal => { const at = {}; for (const id in goal){ const h = nodes[id].held; at[id] = h ? {...goal[id], x: h.x, y: h.y} : goal[id]; } return at; };      // where each one is now, moved ones included
 // pick a circle on the open map: it takes the centre, and everyone it deals with gathers round. Money in from the left, money out to the right
 function focusGoals(live, goal, line, at){
   const R = stageRect(), P = mapLayout(R), c = mid(R), w = R.right - R.left, h = R.bottom - R.top;
@@ -741,9 +752,11 @@ function focusGoals(live, goal, line, at){
 }
 function layerGoals(live, goal, line, at){
   const R = stageRect(), P = layerLayout(R); LBANDS = P.bands;
+  ARRANGE = () => makeRoom(goal, R, id => { const b = P.bands.find(b => b.id === bandOf(id)); return b ? {left: R.left + 8, right: R.right, top: b.y, bottom: b.y + b.h} : R; });
   const ch = sel && (sel.kind === 'entity' ? traceSteps(sel.id) : null), f0 = sel && sel.kind === 'flow' && V.flows.find(f => f.id === sel.id);
   for (const id of live){ const par = ents[id].parent && nodes[ents[id].parent]; const on = ch ? id in ch.ents : f0 ? f0.payer === id || f0.payee === id : true;
     const q = P.pos[id]; goal[id] = {...q, ...(q.cr ? circ(q.cr) : bodyAt(id, P.rMax, P.fs)), a: on ? 1 : 0.16, emerge: isPill(id) && par ? {x: par.x, y: par.y} : null}; }
+  ARRANGE();
   if (ch) for (const id in ch.flows){ const f = V.flows.find(x => x.id === id); line[id] = {a: !isMoney(f) ? 0.22 : f.amount_usd ? 0.92 : 0.34, at: at + ch.flows[id] * MOTION.hop, redraw: true}; }
   else if (f0) line[f0.id] = {a: 1, at, redraw: true};
 }
@@ -775,7 +788,7 @@ function chainGoals(live, goal, line, at, o){
   const litF = V.flows.filter(f => lit.has(f.id) && shown(f)), rest = V.flows.filter(f => isMoney(f) && !lit.has(f.id) && shown(f));
   litF.sort((a, b) => (b.amount_usd || 0) - (a.amount_usd || 0));
   // lines and amounts go round the circles where they stand now, so this runs again each time one is put down somewhere else
-  const lay = () => { const at_ = {}; for (const id in goal){ const h = nodes[id].held; at_[id] = h ? {...goal[id], x: h.x, y: h.y} : goal[id]; }
+  const lay = () => { makeRoom(goal, {...R, top: R.top + 18}); const at_ = standing(goal);
     const cen = pickd && {x: 0, y: 0}; if (cen) for (const id of inn) if (at_[id]){ cen.x += at_[id].x / inn.size; cen.y += at_[id].y / inn.size; }
     ROUTE = routes(litF, at_, R, cen); return pickd ? placeTags(order, at_, R) : []; };
   const tags = lay();
@@ -785,7 +798,7 @@ function chainGoals(live, goal, line, at, o){
   CHAIN = {r, part, who, order, lit, legs, inn, tags, lay};
 }
 // after a circle is put down or sent home: the lines bend again round where everyone is, and each amount slides to its new place
-function relay(){ if (!CHAIN) return; const was = Object.fromEntries(CHAIN.tags.map(t => [t.id, t])); CHAIN.tags = CHAIN.lay(); for (const t of CHAIN.tags){ const q = was[t.id]; if (q && q.cx != null){ const d = tagDrift(t); t.ox = q.cx - t.x - d.x; t.oy = q.cy - t.y - d.y; } } }
+function relay(){ if (!CHAIN) return ARRANGE && ARRANGE(); const was = Object.fromEntries(CHAIN.tags.map(t => [t.id, t])); CHAIN.tags = CHAIN.lay(); for (const t of CHAIN.tags){ const q = was[t.id]; if (q && q.cx != null){ const d = tagDrift(t); t.ox = q.cx - t.x - d.x; t.oy = q.cy - t.y - d.y; } } }
 // how far the point a tag hangs from has moved since the tag was placed
 function tagDrift(t){ const A = nodes[t.a], B = nodes[t.b], s = FA[t.id], p = curve(A, B, s && s.k != null ? s.k : ROUTE[t.id] || 0.1, 40)[t.t]; return {x: p.x - t.px, y: p.y - t.py}; }
 // a line bends whichever way keeps it clear of other circles, of the lines already drawn and, for a picked circle, away from its middle, so that it reads as a loop
@@ -1111,12 +1124,11 @@ function step(dt){
   if (stacked()){ softClamp(); if (SB){ for (const b of SB.bands){ b.dt += (b.top - b.dt) * 0.12; b.dh += (b.h - b.dh) * 0.12; if (b.dx != null){ b.dx += (b.x0 - b.dx) * 0.12; b.dw += (b.w - b.dw) * 0.12; } } if (SB.ew != null){ SB.ew += (SB.BW - SB.ew) * 0.12; SB.eh += (SB.height - SB.eh) * 0.12; } } }
   const to = (v, g) => reduce ? g : v + (g - v) * Math.min(1, dt * 5);
   bandA = to(bandA, wide && mode === 'layers' ? 1 : 0); colA = to(colA, wide && (mode === 'map' && !sel || mode === 'rings') ? 1 : 0);
-  const grab = drag && drag.id && nodes[drag.id], rel = hoverRel(), put = Object.values(nodes).filter(n => n.held && n !== grab);
+  const grab = drag && drag.id && nodes[drag.id], rel = hoverRel();
   for (const id in nodes){
     const n = nodes[id]; if (n.next && clock >= n.next.at){ n.goal = n.next.goal; n.T = n.next.T; n.next = null; }
     const g = n.goal; if (!g) continue;
     let gx = n.held ? n.held.x : g.x, gy = n.held ? n.held.y : g.y;
-    if (!n.held && n !== grab && !g.mute) for (const h of put){ const dx = gx - h.x, dy = gy - h.y, d = Math.hypot(dx, dy) || 1, min = (g.h + h.h) / 2 + 6; if (g.w < g.h * 1.2 && d < min){ gx = h.x + dx / d * min; gy = h.y + dy / d * min; } }      // the ones you put down keep their room
     if (grab && n !== grab && g.a > (CHAIN ? 0.3 : 0.5) && !n.held){     // what you hold pushes its neighbours aside, and those it deals with lean after it
       const dx = n.x - grab.x, dy = n.y - grab.y, d = Math.hypot(dx, dy) || 1, min = (n.h + grab.h) / 2 + 12;
       if (d < min){ gx = grab.x + dx / d * min; gy = grab.y + dy / d * min; }
