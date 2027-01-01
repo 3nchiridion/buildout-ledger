@@ -306,6 +306,15 @@ const mcache = {}; function measure(s, fs, w, mono){ const k = fs + '|' + w + '|
 
 function classify(){ W = innerWidth; H = innerHeight; low = H <= 500 && W > H; phone = W <= 820 && !low; wide = !phone; document.body.classList.toggle('phone', phone); document.body.classList.toggle('low', low); }
 classify();
+/* ---------- arriving from the home page: it leaves its picture as it stood, and this page goes on from there ---------- */
+const HAND = (() => { let h = null; try { h = JSON.parse(sessionStorage.getItem('handoff')); sessionStorage.removeItem('handoff'); } catch (_) {}
+  return h && h.map === 'tokenization' && Date.now() - h.at < 6e4 && h.w === innerWidth && !location.hash && !reduce ? h : null; })();
+if (HAND){      // the same picture at once, before the ledger has arrived
+  const paint = names => { const d = Math.min(2, devicePixelRatio || 1); cv.width = innerWidth * d; cv.height = innerHeight * d; ctx.setTransform(d, 0, 0, d, 0, 0); ctx.fillStyle = css('--paper'); ctx.fillRect(0, 0, innerWidth, innerHeight);
+  for (const id in HAND.items){ const q = HAND.items[id]; ctx.beginPath(); for (let i = 0; i < q.xy.length; i += 2){ ctx.moveTo(q.xy[i] + HAND.r, q.xy[i + 1]); ctx.arc(q.xy[i], q.xy[i + 1], HAND.r, 0, 7); } ctx.fillStyle = q.fill; ctx.fill(); }
+  };
+  $('#msg').textContent = ''; paint(false); if (document.fonts) document.fonts.load('600 16px "Hanken Grotesk"').then(() => { if (!L) paint(true); }).catch(() => {});
+}
 fetch('ledger.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(init)
   .catch(e => { $('#msg').hidden = false; $('#msg').textContent = 'The ledger file could not be loaded (' + e.message + '). Reload the page; if it persists, the latest run did not publish.'; });
 
@@ -316,7 +325,7 @@ function init(data){
   TB = Math.min(...L.flows.filter(f => f.type === 'issued' || (f.type === 'settles' && f.amount_usd)).flatMap(f => f.history.filter(h => h.amount_usd).map(h => toN(h.available))));
   const sc = $('#scrub'); sc.min = T0; sc.max = T1; sc.value = T1; sc.addEventListener('input', () => { stopPlay(); tNow = +sc.value; refresh(); pushHash(); });
   $('#views').innerHTML = VIEW.map(v => v ? `<button data-view="${v[0]}" aria-pressed="false">${v[1]}</button>` : '<i></i>').join(''); $('.mseg').innerHTML = VIEW.filter(Boolean).map(v => `<button data-view="${v[0]}" aria-pressed="false">${v[1]}</button>`).join('');
-  const go = () => { for (const k in mcache) delete mcache[k]; buildPools(); refresh(true); syncUI(); resize(); buildTicks(); buildKey(); bind(); if (!fromHash()) compose({intro: true}); addEventListener('hashchange', fromHash); addEventListener('resize', resize); last = performance.now() / 1000; requestAnimationFrame(frame); if (/[?&]tune\b/.test(location.search)) tuner(); };
+  const go = () => { for (const k in mcache) delete mcache[k]; buildPools(); refresh(true); syncUI(); resize(); buildTicks(); buildKey(); bind(); if (HAND) last = clock = performance.now() / 1000; if (HAND) for (const id in HAND.items){ const s = SLOT[id], xy = HAND.items[id].xy; if (s) for (let j = 0; j < s.n && 2 * j < xy.length; j++){ P.x[s.i0 + j] = xy[2 * j]; P.y[s.i0 + j] = xy[2 * j + 1]; P.a[s.i0 + j] = 1; } HAND.t0 = clock; } if (!fromHash()) compose({intro: !HAND}); addEventListener('hashchange', fromHash); addEventListener('resize', resize); last = performance.now() / 1000; requestAnimationFrame(frame); if (/[?&]tune\b/.test(location.search)) tuner(); };
   const fonts = document.fonts ? Promise.all([document.fonts.load('600 16px "Hanken Grotesk"'), document.fonts.load('600 16px "JetBrains Mono"')]).catch(() => {}) : Promise.resolve();
   Promise.race([fonts, new Promise(r => setTimeout(r, 900))]).then(go);
 }
@@ -372,7 +381,7 @@ function stageRect(pop = panelOpen){
 }
 function fitNow(S){ const key = [S.x0, S.x1, S.y0, S.y1].map(Math.round).join(); if (!FIT[key]){ const full = tokensAt(L, ents, L.flows.map(f => flowAt(f, L.as_of)).filter(Boolean), L.as_of).T; FIT[key] = {...fit(full, S, {measure, tall: phone}), lay: {}}; } return FIT[key]; }
 function layFor(view, S, quiet){ const f = fitNow(S), sig = view + D.T.map(t => t.id + Math.round(t.O / 1e7) + '.' + Math.round(t.R / 1e7)).join(); let c = f.c; while (!f.lay[sig]){ f.lay[sig] = layoutView(D.T, view, S, c, {measure, tall: phone, fold: f.fold}); c *= 0.94; if (c < 0.7) break; } return f.lay[sig]; }
-const rDot = () => LAY || PREVLAY ? (LAY || PREVLAY).c * 0.8 : 3;
+const rDot = () => { const r = LAY || PREVLAY ? (LAY || PREVLAY).c * 0.8 : 3; return HAND && HAND.t0 ? r + (HAND.r - r) * Math.exp(-Math.max(0, clock - HAND.t0) * 4) : r; };
 
 // send every dot of every token to its place in this view. A token keeps the same dots for good; which of them go where inside a group carries no meaning, only the count does
 function dotGoals(lay, set, tokLay){
