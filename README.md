@@ -57,12 +57,13 @@ What is outstanding on-chain, who issues it, where it settles and what backs it:
 
 ### How to read it
 
-- **Balance sheet (main view), left to right:** where reserves are held, what backs the token, the token, and the chains it is on. Ribbons carry dollars. Grey is a reserve whose holder is not named or a backing that is not published. A token held as backing by another token appears twice, joined by a dotted line.
-- **Roles:** players down the side; issues, distributes, tokenizes, runs a ledger, keeps reserves, charter and deals across the top.
-- **Time:** counted dollar tokens over time, with rules, charters and deals marked.
+- **One dot is $100 million, and its colour is its token.** The first five views are the same dots, sorted by a different question: *Tokens* (who issued it), *Backing* (what stands behind it), *Holders* (who holds that), *Chains* (where it lives) and *Proof* (when it was last counted, and by whom). Grey always means the record doesn't say. An open ring is an amount only its issuer states.
+- **Balance sheet, left to right:** who holds the reserves, what they are, the token, and the chains it is on, for everything at once or for one token.
+- **Stacked:** which tokens hold other tokens as their backing.
+- **Players:** who plays more than one part: issues, distributes, tokenizes, runs a chain, keeps reserves, has a charter.
 - **Headline:** two numbers, never added together. *Tokenized money* counts dollar tokens read from chain, attested by an accountant or filed. *Tokenized assets* counts funds, notes, gold and stocks on the same grades plus totals stated by the issuer, which are shown separately as issuer-stated. Where counted tokens hold each other, the overlap is netted out. Crypto-collateralised dollars (USDe, USDS) are shown and not counted.
 - **Grades:** `onchain` (a public explorer read), `attested` (an accountant's report), `filed` (a regulator or SEC filing), `announced` (the company's own page or release), `reported` (press only; never counted), `estimate`.
-- **Legal wrapper:** each token's tint is its legal form: national trust bank, other regulator, registered fund, private fund or note, bank deposit, crypto-collateralised, or no charter on the ledger.
+- **Legal wrapper:** each token's own panel gives its legal form: national trust bank, other regulator, registered fund, private fund or note, bank deposit, crypto-collateralised, or no charter on the ledger.
 - **Scope:** rows from January 2025. Money tokens from $1B outstanding, assets from $250M. Regulators for the US, EU, UK, Hong Kong, Singapore and the UAE. Trackers (rwa.xyz and the like) are used to find rows and are never a source for one.
 
 ### How it updates
@@ -80,7 +81,6 @@ A scheduled agent run follows `RUNBOOK.md` each day. Every reading comes from a 
 | `tokenization/verification.json` | Results of the independent source checks |
 | `tokenization/harness.py.txt` | The build, validation and gate code (shared with the AI map) |
 | `tokenization/collect/`, `.github/workflows/tokenization-collect.yml` | The collector: a daily GitHub Actions job that reads the registry's addresses over public, keyless explorers and RPCs and commits the raw responses to the `collect` branch |
-| `tokenization/page_patch.py.txt`, `tokenization/bs_view.js.txt` | How the page is derived from the AI map's page, and the balance sheet, role and time views |
 | `tokenization/RUNBOOK.md` | The daily run, step by step |
 | `tokenization/tools/` | The run's helpers: what is due, adding a reading, packing rows for the verifier, merging its results, logging the gate, and the share card |
 
