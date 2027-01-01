@@ -342,6 +342,7 @@ body.phone[data-mode="rings"] #m-fit{display:none}
 @media (prefers-reduced-motion:reduce){header,#sheet,body.popen #sheet,#time,#drawer{transition:none !important}}
 .chnav{display:none;align-items:center;gap:6px;font:500 13px var(--sans);color:var(--ink-2)}.chnav #ch-n{margin-right:6px;font-variant-numeric:tabular-nums}body[data-mode="rings"] .chnav{display:flex}body[data-mode="rings"] .sum{display:none}
 .say{min-height:41px}.say h1.long{font-size:clamp(18px,1.55vw,26px)}body.popen[data-mode="rings"] #ch-n{display:none}
+body.popen[data-mode="tower"]:not(.phone):not(.land) #drawer{right:24px}body.popen[data-mode="tower"]:not(.phone):not(.land) .twr{visibility:hidden}body.popen[data-mode="tower"] #sheet{z-index:2}
 #drawer .hb{height:3px;border-radius:2px;background:var(--line);margin:5px 0 4px;overflow:hidden}#drawer .hb i{display:block;height:100%;background:var(--ink)}
 body:not(.phone):not(.land) #drawer[data-kind="tower"] .twr .def{max-width:none}
 .twbar.one{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:2px 14px}.twbar.one button{flex:none}
@@ -662,6 +663,8 @@ function openLines(){ return V.flows.filter(f => isMoney(f) && f.amount_usd && f
 function compose(o = {}){
   const live = L.entities.map(e => e.id).filter(id => V.live.has(id)), goal = {}, line = {}, T = o.T || MOTION.glide, t0 = clock + (o.lead || 0);
   const after = o.now ? 0 : T * 0.62;                     // stage two: the lines draw once the circles are most of the way there
+  // a circle you moved stays where you put it, and keeps its place when the room changes width
+  const R_ = wide && stageRect(); if (R_) for (const id in nodes){ const h = nodes[id].held; if (h && h.fx != null){ h.x = R_.left + h.fx * (R_.right - R_.left); h.y = R_.top + h.fy * (R_.bottom - R_.top); } }
   CHAIN = null; ROUTE = {}; FOCUS = null; quiet = false;
   if (mode === 'stack') stackGoals(live, goal, line);
   else if (!wide && mode !== 'rings') pocketGoals(live, goal, line, t0 + after);
@@ -687,7 +690,7 @@ function compose(o = {}){
   for (const f of V.flows){ const s = FA[f.id] ||= {p: 0, a: 0, va: 0}, g = line[f.id];
     if (!g){ s.to = 0; continue; }
     const fresh = s.a < 0.03 || (g.redraw && !o.quiet); s.to = g.a; s.w = g.w || 1; s.quiet = !!g.quiet; s.T = g.T || MOTION.line;
-    if (fresh){ s.p = 0; s.a = 0; s.va = 0; s.at = o.quiet ? clock : g.at; } if (reduce || o.instant){ s.p = 1; s.a = g.a; } }
+    if (fresh){ s.p = 0; s.a = 0; s.va = 0; s.k = null; s.at = o.quiet ? clock : g.at; } if (reduce || o.instant){ s.p = 1; s.a = g.a; } }
   for (const id in FA) if (!line[id]) FA[id].to = 0;
 }
 // pick a circle on the open map: it takes the centre, and everyone it deals with gathers round. Money in from the left, money out to the right
@@ -739,27 +742,39 @@ function traceSteps(id){
     edge = nx; step++; if (step > 12) break; }
   for (const x of c.ents) if (!(x in es)) es[x] = step; return {ents: es, flows: fl};
 }
-// circular financing, on the map as it stands: nobody moves. Every leg of every circle is lit once, and all the other money stays in view behind it, thin and grey
-let CHAIN = null, ringWho = null, ROUTE = {};
+// circular financing, on the map as it stands: nobody moves unless you move them. Every leg of every circle is lit once, and all the other money stays in view behind it, thin and grey
+let CHAIN = null, ROUTE = {};
 const ringsOf = id => buildRings().filter(r => r.ids.includes(id));
+const ringsThrough = s => !s ? [] : s.kind === 'entity' ? ringsOf(s.id) : buildRings().filter(r => r.legs.some(l => l.main.id === s.id));
+const ringScope = () => { const q = ringsThrough(sel); return q.length ? q : buildRings(); };      // next and previous walk the circles of whoever is picked, or all of them
+// which players a view of the same map draws: on a phone only the largest and those in a circle, and never a product
+const drawnIn = s => { const P = wide ? mapLayout(stageRect()) : pocketLayout(stageRect()), f = s.kind === 'flow' && V.flows.find(x => x.id === s.id); return (f ? [f.payer, f.payee] : [s.id]).every(id => P.pos[id] && !isPill(id) && V.live.has(id)); };
 const keyIds = k => { const p = (k || '').split('-').filter(id => ents[id]); return p.length > 1 ? p : null; };
 function chainGoals(live, goal, line, at, o){
-  const R = stageRect(), P = wide ? mapLayout(R) : pocketLayout(R), rings = buildRings(), r = ringNow(), part = !r && keyIds(ringKey), who = !r && !part && ringWho;
+  const R = stageRect(), P = wide ? mapLayout(R) : pocketLayout(R), rings = buildRings(), r = ringNow(), part = !r && keyIds(ringKey), who = !r && !part && sel, mine = who ? ringsThrough(who) : [], f0 = who && who.kind === 'flow' && V.flows.find(f => f.id === who.id), ends = !who ? [] : f0 ? [f0.payer, f0.payee] : [who.id];
   const legs = {}; for (const q of rings) for (const l of q.legs) (legs[l.main.id] ||= {...l, rings: []}).rings.push(q);
   let order = [];
   if (r) order = r.legs; else if (part) order = part.map((a, i) => { const b = part[(i + 1) % part.length], fs = V.flows.filter(f => f.payer === a && f.payee === b && (INVEST.has(f.type) || ORDER_.has(f.type))); return fs.length ? {a, b, fs, main: mainOf(fs)} : {a, b, fs: []}; });
-  const pickd = r || part, lit = new Set(pickd ? order.filter(l => l.main).map(l => l.main.id) : Object.keys(legs).filter(id => !who || legs[id].rings.some(q => q.ids.includes(who))));
-  const inn = new Set(pickd ? (r ? r.ids : part) : Object.keys(legs).flatMap(id => lit.has(id) ? [legs[id].a, legs[id].b] : []));
+  const pickd = r || part, lit = new Set(pickd ? order.filter(l => l.main).map(l => l.main.id) : Object.keys(legs).filter(id => !who || legs[id].rings.some(q => mine.includes(q)))); if (f0) lit.add(f0.id);
+  const inn = new Set(pickd ? (r ? r.ids : part) : Object.keys(legs).flatMap(id => lit.has(id) ? [legs[id].a, legs[id].b] : [])); ends.forEach(id => inn.add(id));
   for (const id of live) if (P.pos[id] && !isPill(id)) goal[id] = {...P.pos[id], ...bodyAt(id, P.rMax, P.fs), a: inn.has(id) ? 1 : pickd || who ? 0.5 : 0.62, member: inn.has(id)};
   const shown = f => goal[f.payer] && goal[f.payee] && f.payer !== f.payee;
   const litF = V.flows.filter(f => lit.has(f.id) && shown(f)), rest = V.flows.filter(f => isMoney(f) && !lit.has(f.id) && shown(f));
-  const cen = pickd && {x: 0, y: 0}; if (cen) for (const id of inn) if (goal[id]){ cen.x += goal[id].x / inn.size; cen.y += goal[id].y / inn.size; }
-  ROUTE = routes(litF.sort((a, b) => (b.amount_usd || 0) - (a.amount_usd || 0)), goal, R, cen); 
+  litF.sort((a, b) => (b.amount_usd || 0) - (a.amount_usd || 0));
+  // lines and amounts go round the circles where they stand now, so this runs again each time one is put down somewhere else
+  const lay = () => { const at_ = {}; for (const id in goal){ const h = nodes[id].held; at_[id] = h ? {...goal[id], x: h.x, y: h.y} : goal[id]; }
+    const cen = pickd && {x: 0, y: 0}; if (cen) for (const id of inn) if (at_[id]){ cen.x += at_[id].x / inn.size; cen.y += at_[id].y / inn.size; }
+    ROUTE = routes(litF, at_, R, cen); return pickd ? placeTags(order, at_, R) : []; };
+  const tags = lay();
   const at0 = o.quiet ? clock : at;
   litF.forEach((f, i) => { const k = pickd ? order.findIndex(l => l.main && l.main.id === f.id) : 0; line[f.id] = {a: pickd ? 1 : 0.92, w: pickd ? 1.1 : 0.74, at: o.quiet ? clock : pickd ? at0 + k * MOTION.leg : at0 + i * 0.03, redraw: !o.quiet, T: pickd ? MOTION.leg : MOTION.line}; });
-  rest.forEach(f => { const leg = f.id in legs, near = inn.has(f.payer) || inn.has(f.payee); line[f.id] = {a: leg ? 0.34 : pickd && near ? 0.6 : 0.3, quiet: !leg, w: leg ? 0.5 : 1, at: clock}; });
-  CHAIN = {r, part, who, order, lit, legs, inn, tags: pickd ? placeTags(order, goal, R) : []};
+  rest.forEach(f => { const leg = f.id in legs, near = pickd ? inn.has(f.payer) || inn.has(f.payee) : ends.includes(f.payer) || ends.includes(f.payee); line[f.id] = {a: near && !leg ? 0.6 : leg ? 0.34 : 0.3, quiet: !leg, w: leg ? 0.5 : 1, at: clock}; });
+  CHAIN = {r, part, who, order, lit, legs, inn, tags, lay};
 }
+// after a circle is put down or sent home: the lines bend again round where everyone is, and each amount slides to its new place
+function relay(){ if (!CHAIN) return; const was = Object.fromEntries(CHAIN.tags.map(t => [t.id, t])); CHAIN.tags = CHAIN.lay(); for (const t of CHAIN.tags){ const q = was[t.id]; if (q && q.cx != null){ const d = tagDrift(t); t.ox = q.cx - t.x - d.x; t.oy = q.cy - t.y - d.y; } } }
+// how far the point a tag hangs from has moved since the tag was placed
+function tagDrift(t){ const A = nodes[t.a], B = nodes[t.b], s = FA[t.id], p = curve(A, B, s && s.k != null ? s.k : ROUTE[t.id] || 0.1, 40)[t.t]; return {x: p.x - t.px, y: p.y - t.py}; }
 // a line bends whichever way keeps it clear of other circles, of the lines already drawn and, for a picked circle, away from its middle, so that it reads as a loop
 function curve(A, B, k, n = 24){ const dx = B.x - A.x, dy = B.y - A.y, cx = (A.x + B.x) / 2 - dy * k, cy = (A.y + B.y) / 2 + dx * k, out = []; for (let i = 0; i <= n; i++){ const t = i / n, u = 1 - t; out.push({x: u * u * A.x + 2 * u * t * cx + t * t * B.x, y: u * u * A.y + 2 * u * t * cy + t * t * B.y}); } return out; }
 function routes(fs, goal, R, cen){
@@ -787,7 +802,7 @@ function placeTags(order, goal, R){
     for (const t of open_) for (const d of stub ? [40, -40, 54, -54, 70, -70, 90, -90, 112, -112, 136, -136, 164, -164, 192, -192] : [0, 24, -24, 42, -42, 62, -62, 86, -86, 112, -112]){ const p = pts[t], q = pts[t + 1], n = Math.hypot(q.x - p.x, q.y - p.y) || 1, x = Math.max(R.left + w / 2, Math.min(R.right - w / 2, p.x - (q.y - p.y) / n * d)), y = Math.max(R.top + h / 2 + 14, Math.min(R.bottom - h / 2, p.y + (q.x - p.x) / n * d));
       let cost = Math.abs(d) * 0.02 + Math.abs(t - mid) * 0.03; const a = {x0: x - w / 2 - 3, x1: x + w / 2 + 3, y0: y - h / 2 - 3, y1: y + h / 2 + 3}, hit = b => Math.max(0, Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0)) * Math.max(0, Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0));
       for (const b of boxes) cost += hit(b) / 120 * b.k; for (const b of rims) cost += hit(b) / 120 * b.k; for (const o of out) cost += hit({x0: o.x - o.w / 2, x1: o.x + o.w / 2, y0: o.y - o.h / 2, y1: o.y + o.h / 2}) / 40 * 5;
-      if (!best || cost < best.cost) best = {cost, x, y, w, h, px: p.x, py: p.y, far: Math.abs(d) > 26, id: f.id, top, sub, col: f.amount_usd ? COL[f.type] : css('--muted'), dashed: f.grade === 'reported'}; }
+      if (!best || cost < best.cost) best = {cost, x, y, w, h, px: p.x, py: p.y, t, a: l.a, b: l.b, far: Math.abs(d) > 26, id: f.id, top, sub, col: f.amount_usd ? COL[f.type] : css('--muted'), dashed: f.grade === 'reported'}; }
     out.push(best); });
   return out;
 }
@@ -1043,13 +1058,13 @@ const modeNow = () => mode;
 function setMode(m, o = {}){
   if (!wide && m === 'layers') m = 'stack'; if (wide && m === 'stack') m = 'layers';
   const was = mode, v0 = L && nodes ? view() : null; if (was === m && !drawer && !o.force) return;
-  if (o.keep !== true) sel = null; for (const id in nodes) nodes[id].held = null; $('#b-reset').hidden = true;
-  if (m === 'rings' && was !== m && o.pick !== true){ ringKey = null; ringWho = null; }
+  if (o.keep !== true) sel = null; letGo();
+  if (m === 'rings' && was !== m && o.pick !== true) ringKey = null;
   if (drawer) closeDrawer();
   mode = m; cam.goal = null; inert = null; Object.assign(cam, {x: 0, y: 0, k: 1});
   if (!wide && (was === 'stack') !== (m === 'stack')) rebase(v0);
-  panelOpen = wide && m !== 'tower' && (!!sel || (m === 'rings' ? ringList : changes));
-  if (m === 'tower'){ panelOpen = false; openDrawer('tower'); drawTower(); }
+  panelOpen = wide && (!!sel || m !== 'tower' && (m === 'rings' ? ringList : changes));
+  if (m === 'tower'){ openDrawer('tower'); drawTower(); }
   syncUI(); renderPanel(); if (phone && m === 'rings') setSheet('peek');
   compose({lead: was === 'tower' ? 0.05 : 0, instant: o.instant}); pushHash();
 }
@@ -1060,7 +1075,7 @@ function syncUI(){
   const tab = mode === 'rings' ? 'rings' : drawer === 'rows' ? '' : drawer === 'tower' ? 'tower' : mode === 'stack' ? 'layers' : 'map'; document.querySelectorAll('.mseg [data-mv]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mv === tab));
 }
 // the address carries the view, the pick, the date and the filter, so a shared link opens on what you were looking at
-function modeHash(){ const p = [mode === 'layers' || mode === 'stack' ? 'layers' : mode === 'rings' ? 'circles' : mode === 'tower' || drawer === 'tower' ? 'tower' : '', mode === 'rings' ? ringKey || ringWho || '' : '', sel ? sel.id : '', Math.floor(tNow) < T1 ? 'on-' + iso() : '', showMode !== 'all' ? 'show-' + showMode : ''].filter(Boolean).join('/'); return p ? '#' + p : location.pathname + location.search; }
+function modeHash(){ const p = [mode === 'layers' || mode === 'stack' ? 'layers' : mode === 'rings' ? 'circles' : mode === 'tower' || drawer === 'tower' ? 'tower' : '', mode === 'rings' ? ringKey || '' : '', sel ? sel.id : '', Math.floor(tNow) < T1 ? 'on-' + iso() : '', showMode !== 'all' ? 'show-' + showMode : ''].filter(Boolean).join('/'); return p ? '#' + p : location.pathname + location.search; }
 function pushHash(){ try { history.replaceState(null, '', modeHash()); } catch (_) {} }
 
 // phones: the board can be flung, but it springs back so the stack never leaves the screen
@@ -1088,7 +1103,7 @@ function step(dt){
     const n = nodes[id]; if (n.next && clock >= n.next.at){ n.goal = n.next.goal; n.T = n.next.T; n.next = null; }
     const g = n.goal; if (!g) continue;
     let gx = n.held ? n.held.x : g.x, gy = n.held ? n.held.y : g.y;
-    if (grab && n !== grab && g.a > 0.5 && !n.held){     // what you hold pushes its neighbours aside, and those it deals with lean after it
+    if (grab && n !== grab && g.a > (CHAIN ? 0.3 : 0.5) && !n.held){     // what you hold pushes its neighbours aside, and those it deals with lean after it
       const dx = n.x - grab.x, dy = n.y - grab.y, d = Math.hypot(dx, dy) || 1, min = (n.h + grab.h) / 2 + 12;
       if (d < min){ gx = grab.x + dx / d * min; gy = grab.y + dy / d * min; }
       else if (drag.kin.has(id)){ gx += (grab.x - gx) * 0.1; gy += (grab.y - gy) * 0.1; }
@@ -1102,6 +1117,7 @@ function step(dt){
     const s = FA[f.id] ||= {p: 0, a: 0, va: 0, to: 0}, inR = rel && rel.flows.has(f.id), goal = rel ? (inR ? 0.95 : (s.to || 0) * 0.12) : s.to || 0;
     if (inR && !(s.to > 0)) s.p = Math.min(1, s.p + dt / 0.35);
     else if (s.to > 0) s.p = reduce ? 1 : clock < s.at ? 0 : Math.min(1, Math.max(s.p, (clock - s.at) / (s.T || MOTION.line)));
+    if (f.id in ROUTE) s.k = s.k == null || reduce ? ROUTE[f.id] : s.k + (ROUTE[f.id] - s.k) * Math.min(1, dt * 8);
     if (reduce) s.a = goal; else if (!(s.to > 0 && clock < s.at && !inR)) spring(s, 'a', goal, goal < s.a ? MOTION.fade : 0.25, dt);
     if (s.a < 0.01 && !(s.to > 0) && !inR) s.p = 0;
   }
@@ -1126,7 +1142,7 @@ function geometry(v){
   for (const f of V.flows){
     const s = FA[f.id]; if (!s || s.a < 0.01 || !V.live.has(f.payer) || !V.live.has(f.payee)) continue;
     const A = nodes[f.payer], B = nodes[f.payee]; let world = [];
-    if (f.id in ROUTE) world = curve(A, B, ROUTE[f.id], 56);
+    if (f.id in ROUTE) world = curve(A, B, s.k != null ? s.k : ROUTE[f.id], 56);
     else {
       const key = f.payer < f.payee ? f.payer + '|' + f.payee : f.payee + '|' + f.payer, k = seen[key] = (seen[key] ?? -1) + 1, sign = f.payer < f.payee ? 1 : -1;
       const dx = B.x - A.x, dy = B.y - A.y, dist = Math.hypot(dx, dy) || 1, unit = stacked() ? 34 : FOCUS ? 20 : 16;
@@ -1257,12 +1273,13 @@ function tag(c, x, y, top, sub, col, a, dashed){
 }
 // a picked circle of financing: each leg's place in the order, its amount and how firm it is
 function drawChainTags(c, v){
-  for (const t of CHAIN.tags){ const s = FA[t.id]; if (!s || s.p < 0.45 || s.a < 0.5) continue; const a = Math.min(1, (s.p - 0.45) * 3) * Math.min(1, s.a), p = toScreen(t, v), q = toScreen({x: t.px, y: t.py}, v);
+  for (const t of CHAIN.tags){ const s = FA[t.id]; if (!s || s.p < 0.45 || s.a < 0.5) continue; const a = Math.min(1, (s.p - 0.45) * 3) * Math.min(1, s.a), d = tagDrift(t); if (t.ox || t.oy){ t.ox *= reduce ? 0 : 0.86; t.oy *= reduce ? 0 : 0.86; if (Math.hypot(t.ox, t.oy) < 0.3) t.ox = t.oy = 0; }
+    t.cx = t.x + d.x + (t.ox || 0); t.cy = t.y + d.y + (t.oy || 0); const p = toScreen({x: t.cx, y: t.cy}, v), q = toScreen({x: t.px + d.x, y: t.py + d.y}, v);
     if (t.far){ c.globalAlpha = a; c.strokeStyle = t.col; c.lineWidth = 1; c.beginPath(); c.moveTo(q.x, q.y); c.lineTo(p.x, p.y); c.stroke(); c.beginPath(); c.arc(q.x, q.y, 2.6, 0, 7); c.fillStyle = t.col; c.fill(); }
     tag(c, p.x, p.y, t.top, t.sub, t.col, a, t.dashed); }
 }
 function drawFlowLabels(c){
-  const rel = hoverRel(), f0 = sel && sel.kind === 'flow'; if (FOCUS && FOCUS.id) return; if (!rel && !f0 && !allLabels && !(sel && (mode === 'layers' || !wide)) && !stacked()) return;
+  const rel = hoverRel(), f0 = sel && sel.kind === 'flow'; if (FOCUS && FOCUS.id) return; if (CHAIN && CHAIN.tags.length && !rel && !allLabels) return; if (!rel && !f0 && !allLabels && !(sel && (mode === 'layers' || !wide)) && !stacked()) return;
   const placed = [], hit = r => placed.some(q => r.x < q.x + q.w && r.x + r.w > q.x && r.y < q.y + q.h && r.y + r.h > q.y);
   for (const n of N) if (!(n.n.goal && n.n.goal.mute)){ const w = n.n.w * VIEW.s, h = n.n.h * VIEW.s; placed.push({x: n.p.x - w / 2, y: n.p.y - h / 2, w, h}); if (n.n.goal && n.n.goal.name && n.n.goal.a > 0.5){ const lw = n.n.goal.name.length * n.n.goal.fs * 0.55; placed.push({x: n.p.x - lw / 2, y: n.p.y + h / 2, w: lw, h: n.n.goal.fs * 1.6}); } }
   const picks = stacked() ? related() : null, order = G.filter(g => isMoney(g.f) && g.s.p > 0.6).sort((a, b) => (b.f.amount_usd || 0) - (a.f.amount_usd || 0)); let count = 0;
@@ -1401,28 +1418,30 @@ function stamp(c){
 /* ---------- picking and gestures: drag a circle to move it, drag the board to pan, scroll or pinch to zoom ---------- */
 function pick(x, y){
   const v = view(), w = toWorld(x, y, v);
-  for (const n of [...N].reverse()) if (n.n.a > 0.5 && !(n.n.goal && n.n.goal.mute) && inside(n.e.id, w, 3 / v.s)) return {kind:'entity', id:n.e.id};
+  for (const n of [...N].reverse()) if (n.n.a > (mode === 'layers' ? 0.12 : CHAIN ? 0.3 : 0.5) && !(n.n.goal && n.n.goal.mute) && inside(n.e.id, w, 3 / v.s)) return {kind:'entity', id:n.e.id};
   let best = null, bd = 8;
   for (const g of G) if (g.s.a > 0.12) for (const p of g.pts){ const d = Math.hypot(x - p.x, y - p.y) - g.w / 2; if (d < bd){ bd = d; best = {kind:'flow', id:g.f.id}; } }
   return best;
 }
-// on the map of circular financing, a company shows the circles it is part of and a line walks through the circles it belongs to
-function tapChain(s){
-  if (!s){ if (!ringKey && !ringWho) return; ringWho = null; return setRing(null); }
-  if (s.kind === 'entity'){ if (!ringsOf(s.id).length){ setMode('map'); return select(s); } const same = ringWho === s.id && !ringKey; ringWho = same ? null : s.id; return setRing(null); }
-  const l = CHAIN && CHAIN.legs[s.id]; if (!l){ setMode('map'); return select(s); }
-  const i = l.rings.findIndex(q => q.key === ringKey); ringWho = null; setRing(l.rings[(i + 1) % l.rings.length].key);
-}
+// one pick, one meaning, in every view: a company or a deal opens its panel, and the view shows what belongs to it. Nothing picked puts everything back
 function select(s, keep){
-  if (mode === 'tower' && s){ sel = s; setMode('map', {keep: true}); return; }
-  if (wide && drawer && s) closeDrawer();
-  if (!wide && mode === 'map' && s && s.kind === 'entity' && !pocketIds().includes(s.id)){ sel = s; setMode('stack', {keep: true}); }      // not among the twenty: show it where everyone is
-  const same = JSON.stringify(s) === JSON.stringify(sel); sel = s; panelOpen = wide && (!!s || (mode === 'rings' ? ringList : changes));
+  const same = JSON.stringify(s) === JSON.stringify(sel), had = sel;
+  if (mode === 'rings'){
+    if (s && !drawnIn(s)){ ringKey = null; sel = s; setMode('map', {keep: true}); return select(s); }      // a product, or someone too small for a phone's map
+    if (same && !ringKey){ if (!s){ if (phone) setSheet('peek'); return landPanel(!!keep); } if (!phone || sheetState !== 'peek') return; }
+    if (!s || !(s.kind === 'flow' && ringNow() && ringNow().legs.some(l => l.main.id === s.id))) ringKey = null;      // a deal on the circle in view keeps that circle lit
+  }
+  if (wide && drawer && s && mode !== 'tower') closeDrawer();
+  if (!wide && !drawer && mode === 'map' && s && s.kind === 'entity' && !pocketIds().includes(s.id)){ sel = s; setMode('stack', {keep: true}); }      // not among the twenty: show it where everyone is
+  sel = s; panelOpen = wide && (!!s || mode !== 'tower' && (mode === 'rings' ? ringList : changes));
   renderPanel(); $('#panel').scrollTop = 0; syncUI();
-  if (!wide){ $('#sheet-x').hidden = !s; if (phone){ if (s && sheetState === 'peek' && !touring) setSheet('half'); else if (!s) setSheet('peek'); } if (land) landPanel(!!s || !!keep); if (s && (stacked() || phone && mode === 'map')) focusOn(s); }
-  for (const id in nodes) nodes[id].held = null; $('#b-reset').hidden = true; if (wide && !same) cam.goal = {x: 0, y: 0, k: 1};
-  if (mode !== 'rings') compose({T: MOTION.gather, instant: false}); hover = null; pushHash();
+  if (!wide){ $('#sheet-x').hidden = !s; if (phone){ if (s && sheetState === 'peek' && !touring) setSheet('half'); else if (!s) setSheet('peek'); } if (land) landPanel(!!s || !!keep); if (s && (stacked() || phone && (mode === 'map' || mode === 'rings'))) focusOn(s); else if (!s && mode === 'rings') cam.goal = {x: 0, y: 0, k: 1}; }
+  if (mode === 'map' && (s || had)) letGo(); if (wide && !same) cam.goal = {x: 0, y: 0, k: 1};
+  compose({T: MOTION.gather, instant: false}); hover = null; pushHash();
 }
+// back to where the map put them
+function letGo(){ for (const id in nodes) nodes[id].held = null; $('#b-reset').hidden = true; }
+function putDown(id){ const n = nodes[id], R = stageRect(); n.held = {x: n.x, y: n.y, fx: (n.x - R.left) / (R.right - R.left), fy: (n.y - R.top) / (R.bottom - R.top)}; $('#b-reset').hidden = false; relay(); }
 
 function focusOn(s){
   if (wide || !RECT || drawer) return;
@@ -1490,7 +1509,7 @@ function bindPhone(){
   $('#m-find').onclick = openSearch; $('#ms-x').onclick = closeSearch;
   $('#ms-in').addEventListener('input', () => renderSearch($('#ms-in').value));
   $('#ms-in').addEventListener('keydown', e => { if (e.key === 'Escape') closeSearch(); if (e.key === 'Enter'){ const b = $('#ms-list [data-pick]'); if (b) b.click(); } });
-  $('#ms-list').addEventListener('click', e => { const b = e.target.closest('[data-pick]'); if (!b) return; closeSearch(); if (mode === 'rings') setMode('map'); setDrawer(null); select({kind: 'entity', id: b.dataset.pick}); });
+  $('#ms-list').addEventListener('click', e => { const b = e.target.closest('[data-pick]'); if (!b) return; closeSearch(); if (drawer !== 'tower') setDrawer(null); select({kind: 'entity', id: b.dataset.pick}); });
   $('#m-menu').onclick = () => $('#mmenu').hidden ? openMenu() : closeMenu();
   $('#mscrim').onclick = closeMenu;
   $('#mmenu').addEventListener('click', e => { const b = e.target.closest('button'); if (b) menuAct(b); });
@@ -1542,7 +1561,7 @@ function fromHash(){
     else if (ents[id]) pickd = {kind:'entity', id}; else if (V.flows.some(f => f.id === id)) pickd = {kind:'flow', id}; else if (isRingKey(id)) rk = id;
   }
   if (!m && !pickd && !on && !sh) return false;
-  if (m === 'rings'){ ringKey = rk; ringWho = !rk && pickd && pickd.kind === 'entity' ? pickd.id : null; pickd = null; if (mode !== 'rings') setMode('rings', {pick: true}); else { syncUI(); renderPanel(); compose(); } return true; }
+  if (m === 'rings'){ ringKey = rk; sel = pickd; if (mode !== 'rings') setMode('rings', {pick: true, keep: true}); else { panelOpen = wide && (!!sel || ringList); syncUI(); renderPanel(); compose(); } if (pickd && !drawnIn(pickd)) select(pickd); else if (pickd && !wide){ if (phone) setSheet('half'); landPanel(true); } return true; }
   if (!wide && m === 'tower') setDrawer('tower'); else if (m && m !== mode) setMode(m); else if (m === 'rings') compose(); if (pickd) select(pickd); else if (!m) compose({intro: true}); return true;
 }
 /* ---------- a short tour, only when asked for ---------- */
@@ -1572,7 +1591,7 @@ function bindPointer(){
     inert = null;
     if (pts.size === 2){ const [a, b] = [...pts.values()]; pinch = Math.hypot(a.x - b.x, a.y - b.y); drag = null; PINCH = true; return; }
     const h = pick(e.clientX, e.clientY), w = toWorld(e.clientX, e.clientY, view()), touch = e.pointerType === 'touch' || !wide;
-    drag = h && h.kind === 'entity' && !touch && mode !== 'rings' ? {id: h.id, kin: new Set(V.flows.flatMap(f => f.payer === h.id ? [f.payee] : f.payee === h.id ? [f.payer] : [])), ox: nodes[h.id].x - w.x, oy: nodes[h.id].y - w.y, moved: 0, hit: h} : {id: null, kin: new Set(), moved: 0, hit: h, touch, vx: 0, vy: 0, t: performance.now()};
+    drag = h && h.kind === 'entity' && !touch ? {id: h.id, kin: new Set(V.flows.flatMap(f => f.payer === h.id ? [f.payee] : f.payee === h.id ? [f.payer] : [])), ox: nodes[h.id].x - w.x, oy: nodes[h.id].y - w.y, moved: 0, hit: h} : {id: null, kin: new Set(), moved: 0, hit: h, touch, vx: 0, vy: 0, t: performance.now()};
     cv.classList.add('drag');
   });
   cv.addEventListener('pointermove', e => {
@@ -1589,16 +1608,16 @@ function bindPointer(){
   const up = e => {
     if (!pts.has(e.pointerId)) return; pts.delete(e.pointerId); pinch = 0; if (pts.size < 2) PINCH = false;
     if (drag && !pts.size){
-      if (drag.moved < (drag.touch ? 10 : 6)) mode === "rings" ? tapChain(drag.hit) : select(drag.hit);
+      if (drag.moved < (drag.touch ? 10 : 6)) select(drag.hit);
       else if (drag.touch && !reduce && performance.now() - drag.t < 90 && Math.hypot(drag.vx, drag.vy) > 0.08){ const s0 = view().s; inert = {x: -drag.vx * 16 / s0, y: -drag.vy * 16 / s0}; }
-      else if (drag.id){ const n = nodes[drag.id]; n.held = {x: n.x, y: n.y}; $('#b-reset').hidden = false; }
+      else if (drag.id) putDown(drag.id);
       drag = null; cv.classList.remove('drag');
     }
   };
   cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
   cv.addEventListener('pointerleave', () => { if (!drag) hover = null; });
   cv.addEventListener('wheel', e => { e.preventDefault(); zoomAt(e.clientX, e.clientY, cam.k * Math.exp(-e.deltaY * 0.0012)); }, {passive:false});
-  cv.addEventListener('dblclick', e => { const h = pick(e.clientX, e.clientY); if (h && h.kind === 'entity') nodes[h.id].held = null; });
+  cv.addEventListener('dblclick', e => { const h = pick(e.clientX, e.clientY); if (h && h.kind === 'entity' && nodes[h.id].held){ nodes[h.id].held = null; $('#b-reset').hidden = !Object.values(nodes).some(n => n.held); relay(); } });
 }
 
 
@@ -1632,7 +1651,9 @@ function entityButtons(){
 }
 function renderPanel(){
   if (!wide) $('#sheet-x').hidden = land ? !lopen : !sel;
-  const P = $('#panel'), backBtn = `<button class="back" data-home>← ${mode === 'rings' ? 'Back to the circle' : 'Back to the map'}</button>`;
+  const P = $('#panel'), backBtn = `<button class="back" data-home>← ${mode === 'rings' ? ringKey ? 'Back to the circle' : 'Back to all circles' : mode === 'tower' || drawer === 'tower' ? 'Back to the tower' : 'Back to the map'}</button>`;
+  // in circular financing, whoever is picked lists its circles first, and one of them can be lit
+  const through = xs => mode !== 'rings' ? '' : xs.length ? `<h3>In ${xs.length} circle${xs.length === 1 ? '' : 's'} of financing</h3>${ringKey && xs.length > 1 ? '<button class="btn" data-rall>Light all of them</button>' : ''}${xs.map(r => `<button class="ring" data-ring="${esc(r.key)}" aria-pressed="${r.key === ringKey}"><span>${r.ids.map(x => esc(ents[x].name)).join(' <i>→</i> ')}</span></button>`).join('')}` : '<h3>Circles of financing</h3><p class="note">None of the circles on record runs through here.</p>';
   if (!sel){ P.innerHTML = mode === 'rings' ? ringHTML() : changesHTML();
   } else if (sel.kind === 'entity'){
     const e = ents[sel.id], all = V.flows.filter(f => f.payer === e.id || f.payee === e.id);
@@ -1646,11 +1667,12 @@ function renderPanel(){
     P.innerHTML = `${backBtn}<div class="kicker">${esc(KIND[e.kind] || e.kind)}${e.layer ? ' · ' + esc(LY[e.layer].label) : ' · Capital'}</div><h2>${esc(e.name)}</h2>
       <p class="peekline">${si || so ? `In ${si ? money(si) : 'not disclosed'} · Out ${so ? money(so) : 'not disclosed'} · ` : ''}${all.length} row${all.length === 1 ? '' : 's'}</p>
       <p class="note">${esc(e.note)}</p>${e.parent && ents[e.parent] ? `<p class="note">Made by <button class="btn" data-ent="${esc(e.parent)}">${esc(ents[e.parent].name)}</button></p>` : ''}
+      ${through(inRings)}
       <h3>Money out (${out.length})</h3>${byAmt(out).map(f => flowRow(f, e.id)).join('') || '<p class="note">No outgoing rows.</p>'}
       <h3>Money in (${inn.length})</h3>${byAmt(inn).map(f => flowRow(f, e.id)).join('') || '<p class="note">No incoming rows.</p>'}
       <h3>${traceDir === 'up' ? 'Who funds it' : 'Down the stack to the end'} (${ch.ents.size - 1})</h3><div class="seg"><button data-trace="down" aria-pressed="${traceDir === 'down'}">Down to energy</button><button data-trace="up" aria-pressed="${traceDir === 'up'}">Who funds it</button></div>
-      <p class="note">${traceDir === 'up' ? `Investors and lenders behind ${esc(e.name)}, and theirs, followed back through ${ch.flows.size} rows.` : `Everyone ${esc(e.name)} depends on, followed through ${ch.flows.size} rows: who it pays, who they pay, on down to energy.`}${e.kind === 'product' ? ' A product starts at the company that makes it.' : ''} ${wide && mode === 'map' ? '</p><button class="btn" data-tolayers>Watch it run through the layers</button><p class="note">' : ' Highlighted on the map.'}</p>${down.length ? down.map(([l, xs]) => `<div class="row"><div class="t"><b>${esc(l.label)}</b> <span class="num">${xs.length}</span></div><div class="m">${xs.map(x => `<button class="btn" data-ent="${esc(x)}">${esc(ents[x].name)}</button>`).join(' ')}</div></div>`).join('') : '<p class="note">Nobody on the ledger yet.</p>'}
-      ${inRings.length ? `<h3>In ${inRings.length} circle${inRings.length === 1 ? '' : 's'} of financing</h3>${inRings.slice(0, 3).map(r => `<button class="ring" data-ring="${esc(r.key)}"><span>${r.ids.map(x => esc(ents[x].name)).join(' <i>→</i> ')}</span></button>`).join('')}${inRings.length > 3 ? `<button class="btn" data-ring="${esc(inRings[0].key)}">See all ${inRings.length}</button>` : ''}` : ''}
+      <p class="note">${traceDir === 'up' ? `Investors and lenders behind ${esc(e.name)}, and theirs, followed back through ${ch.flows.size} rows.` : `Everyone ${esc(e.name)} depends on, followed through ${ch.flows.size} rows: who it pays, who they pay, on down to energy.`}${e.kind === 'product' ? ' A product starts at the company that makes it.' : ''} ${wide && mode !== 'layers' ? '</p><button class="btn" data-tolayers>Watch it run through the layers</button><p class="note">' : ' Highlighted on the map.'}</p>${down.length ? down.map(([l, xs]) => `<div class="row"><div class="t"><b>${esc(l.label)}</b> <span class="num">${xs.length}</span></div><div class="m">${xs.map(x => `<button class="btn" data-ent="${esc(x)}">${esc(ents[x].name)}</button>`).join(' ')}</div></div>`).join('') : '<p class="note">Nobody on the ledger yet.</p>'}
+      ${inRings.length && mode !== 'rings' ? `<h3>In ${inRings.length} circle${inRings.length === 1 ? '' : 's'} of financing</h3>${inRings.slice(0, 3).map(r => `<button class="ring" data-ring="${esc(r.key)}"><span>${r.ids.map(x => esc(ents[x].name)).join(' <i>→</i> ')}</span></button>`).join('')}${inRings.length > 3 ? `<button class="btn" data-rall>See all ${inRings.length}</button>` : ''}` : ''}
       ${metrics.map(m => series(e.id, m)).join('')}
       ${statedMetrics(e.id)}
       ${releasesFor(e.id)}
@@ -1666,6 +1688,7 @@ function renderPanel(){
       <p class="m" style="margin:6px 0 0"><span class="sw" style="border-color:${COL[f.type]}"></span>${esc(STATUS[f.status])} ${chip(f.grade)} <span class="note">as of <span class="num">${day(f.as_of)}</span></span></p>` : `<p class="m" style="margin:6px 0 0">${chip(f.grade)}</p>`}
       ${(() => { const ty = isMoney(f) && termYears(f); return ty ? `<p class="note">Over about ${ty} years${f.amount_usd ? `: roughly ${money(f.amount_usd / ty)} a year` : ''}. The headline counts it in full.</p>` : ''; })()}
       ${PENDING.has(f.id) ? `<p class="note"><span class="chip unchecked">not yet checked</span> An independent check of this row against its source hasn't run yet.</p>` : ''}
+      ${isMoney(f) ? through(ringsThrough(sel)) : ''}
       <h3>What the source says</h3><p class="def">${esc(f.definition)}</p>
       ${full.derivation ? `<h3>How the figure is built</h3><p class="def">${esc(full.derivation)}</p>` : ''}
       <h3>Source</h3><p class="def">${src(f)}</p>
@@ -1740,11 +1763,12 @@ function statedMetrics(id){
 $('#panel').addEventListener('click', e => {
   const tb = e.target.closest('[data-trace]'); if (tb){ traceDir = tb.dataset.trace; renderPanel(); if (mode !== 'map') compose({T: MOTION.gather}); return; }
   if (e.target.closest('[data-tolayers]')){ const s = sel; setMode('layers', {keep: true}); return; }
-  const rg = e.target.closest('[data-ring]'); if (rg){ sel = null; setRing(rg.dataset.ring); if (phone) setSheet('peek'); return; }
+  const rg = e.target.closest('[data-ring]'); if (rg){ setRing(rg.dataset.ring === ringKey && sel ? null : rg.dataset.ring, {keep: true}); if (phone) setSheet('peek'); return; }
+  if (e.target.closest('[data-rall]')) return setRing(null, {keep: true});
   const rs = e.target.closest('[data-rstep]'); if (rs) return ringStep(+rs.dataset.rstep);
   if (e.target.closest('[data-rplay]')){ for (const id in FA) FA[id].a = FA[id].p = 0; return setRing(ringKey); }
   const b = e.target.closest('[data-ent],[data-flow],[data-home]'); if (!b) return;
-  if (b.dataset.home !== undefined) select(null, true);   // back to the list: on a landscape phone the panel stays open
+  if (b.dataset.home !== undefined){ if (mode === 'rings' && ringKey){ sel = null; setRing(ringKey); if (phone) setSheet('peek'); } else select(null, true); }   // back to the list: on a landscape phone the panel stays open
   else if (b.dataset.flow && V.flows.find(f => f.id === b.dataset.flow)) select({kind:'flow', id:b.dataset.flow});
   else if (b.dataset.ent) select({kind:'entity', id:b.dataset.ent});
 });
@@ -1773,20 +1797,22 @@ function ringHTML(){
     <h3>It has happened before</h3><p class="def">At the end of its 2000 fiscal year, Lucent had committed to lend up to about $6.7B to its own customers and to guarantee up to about $1.4B more of their debt, against $33.8B of revenue that year. <a href="https://www.sec.gov/Archives/edgar/data/1006240/000095012300011855/y43690e10-k405.txt" target="_blank" rel="noopener">Lucent 10-K, fiscal 2000</a>. That was credit to buy Lucent's own gear. Most of today's circles are equity set against long computing contracts, so the two are not measured the same way.</p>`;
 }
 let ringList = false;
-function setRing(key, o){ ringKey = key; if (key) ringWho = null; if (mode !== 'rings') return setMode('rings', {pick: true}); sel = null; panelOpen = wide && ringList; syncUI(); renderPanel(); compose({T: MOTION.gather, ...o}); pushHash(); }
-function ringStep(d){ const all = ringWho ? ringsOf(ringWho) : buildRings(); if (!all.length) return; const i = all.findIndex(r => r.key === ringKey), start = d > 0 ? Math.max(0, all.indexOf(headRing())) : all.length - 1; setRing(all[i < 0 ? start : (i + d + all.length) % all.length].key); }
+function setRing(key, o){      // the panel stays on whoever is picked as long as the circle runs through them
+  ringKey = key; if (sel && !(key ? ringsThrough(sel).some(r => r.key === key) : o && o.keep)) sel = null; if (drawer) closeDrawer(); if (mode !== 'rings') return setMode('rings', {pick: true, keep: !!sel});
+  panelOpen = wide && (!!sel || ringList); if (!wide) cam.goal = {x: 0, y: 0, k: 1}; syncUI(); renderPanel(); compose({T: MOTION.gather, ...o}); pushHash(); }
+function ringStep(d){ const all = ringScope(); if (!all.length) return; const i = all.findIndex(r => r.key === ringKey), start = d > 0 ? Math.max(0, all.indexOf(headRing())) : all.length - 1; setRing(all[i < 0 ? start : (i + d + all.length) % all.length].key); }
 // the sentence at the top says what the view in front of you shows
 const legCount = () => new Set(buildRings().flatMap(r => r.legs.map(l => l.main.id))).size;
 function chainLine(){
   const all = buildRings(), r = ringNow(), part = !r && keyIds(ringKey), nm = id => ents[id].name;
   if (r) return `${[...r.ids, r.ids[0]].map(nm).join(' → ')}: ${r.paid || 'none'} of ${r.n} deals paid`;
   if (part) return `${part.map(nm).join(' → ')}: not a circle yet`;
-  if (ringWho) return `${nm(ringWho)} is part of ${ringsOf(ringWho).length} of the ${all.length} circles`;
+  if (sel){ const f = sel.kind === 'flow' && V.flows.find(x => x.id === sel.id), n = ringsThrough(sel).length; return `${f ? `${nm(f.payer)} → ${nm(f.payee)}` : nm(sel.id)} is part of ${n || 'none'} of the ${all.length} circles`; }
   const paid = all.filter(x => x.paid === x.n).length; return all.length ? `${all.length} circles of AI money, ${paid ? paid : 'none'} paid all the way round` : 'No circles of AI money yet';
 }
 function headline(){
   const h = $('#head'); if (!HEAD || !h) return; const m = mode === 'rings'; h.textContent = m ? chainLine() : HEAD.line; h.classList.toggle('long', h.textContent.length > 62);
-  if (m){ const all = ringWho ? ringsOf(ringWho) : buildRings(), i = all.findIndex(r => r.key === ringKey); $('#ch-n').textContent = i < 0 ? `${buildRings().length} circles, ${legCount()} deals` : `Circle ${i + 1} of ${all.length}`; $('#b-rlist').setAttribute('aria-pressed', panelOpen); $('#b-rall').hidden = !ringKey && !ringWho; }
+  if (m){ const all = ringScope(), i = all.findIndex(r => r.key === ringKey); $('#ch-n').textContent = i < 0 ? `${buildRings().length} circles, ${legCount()} deals` : `Circle ${i + 1} of ${all.length}`; $('#b-rlist').setAttribute('aria-pressed', panelOpen && !sel); $('#b-rall').hidden = !ringKey && !sel; }
 }
 
 /* ---------- timeline and legend ---------- */
@@ -1825,25 +1851,25 @@ function findPlayers(q){
   return live.map(e => [score(e), e]).filter(([s]) => s < 9).sort((a, b) => a[0] - b[0] || (V.total[b[1].id] || 0) - (V.total[a[1].id] || 0)).map(([, e]) => e);
 }
 function bindTools(){
-  $('#views').addEventListener('click', e => { const b = e.target.closest('[data-view]'); if (!b) return; if (b.dataset.view === mode && mode === 'rings'){ ringWho = null; setRing(null); } else if (b.dataset.view === mode) select(null); else setMode(b.dataset.view); });
+  $('#views').addEventListener('click', e => { const b = e.target.closest('[data-view]'); if (!b) return; if (b.dataset.view === mode) select(null); else setMode(b.dataset.view); });
   $('.chnav').addEventListener('click', e => { const b = e.target.closest('[data-rstep]'); if (b) ringStep(+b.dataset.rstep); });
-  $('#b-rall').onclick = () => { ringWho = null; setRing(null); };
-  $('#b-rlist').onclick = () => { ringList = !ringList; setRing(ringKey); };
+  $('#b-rall').onclick = () => select(null);
+  $('#b-rlist').onclick = () => { ringList = !(panelOpen && !sel); sel = null; setRing(ringKey); };
   $('#b-changes').onclick = () => { const on = !(panelOpen && changes && !sel); changes = on; if (on && (mode === 'rings' || mode === 'tower')) setMode('map'); sel = null; panelOpen = on; renderPanel(); syncUI(); compose({T: MOTION.gather}); pushHash(); };
-  $('#p-close').onclick = () => { changes = false; ringList = false; if (sel){ select(null); } panelOpen = false; syncUI(); compose({T: MOTION.gather}); };
+  $('#p-close').onclick = () => { changes = false; ringList = false; if (sel || ringKey && mode === 'rings') return select(null); panelOpen = false; syncUI(); compose({T: MOTION.gather}); };
   $('#b-more').onclick = () => $('#mmenu').hidden ? openMenu() : closeMenu(); $('#b-key').onclick = () => { const k = $('#key'); k.hidden = !k.hidden; $('#b-key').setAttribute('aria-pressed', !k.hidden); };
   const find = $('#find'), list = $('#find-out'); let at = 0;
   const show = () => { const q = find.value, hits = findPlayers(q).slice(0, 7); at = Math.min(at, Math.max(0, hits.length - 1)); list.hidden = !q.trim();
     list.innerHTML = hits.length ? hits.map((e, i) => `<button data-pick="${esc(e.id)}" class="${i === at ? 'on' : ''}"><b>${esc(e.name)}</b><span>${e.layer ? esc(LY[e.layer].label) : 'Capital'}</span></button>`).join('') : `<p>Nobody called “${esc(q)}” is on the map.</p>`; };
-  const take = id => { find.value = ''; list.hidden = true; find.blur(); if (mode === 'rings') setMode('map', {force: true}); select({kind: 'entity', id}); };
+  const take = id => { find.value = ''; list.hidden = true; find.blur(); select({kind: 'entity', id}); };
   find.addEventListener('input', () => { at = 0; show(); }); find.addEventListener('focus', show); find.addEventListener('blur', () => setTimeout(() => list.hidden = true, 160));
   find.addEventListener('keydown', e => { const n = list.querySelectorAll('button').length; if (e.key === 'ArrowDown'){ at = Math.min(n - 1, at + 1); show(); e.preventDefault(); } else if (e.key === 'ArrowUp'){ at = Math.max(0, at - 1); show(); e.preventDefault(); } else if (e.key === 'Enter'){ const b = list.querySelector('button.on'); if (b) take(b.dataset.pick); } else if (e.key === 'Escape'){ find.value = ''; find.blur(); } e.stopPropagation(); });
   list.addEventListener('pointerdown', e => { const b = e.target.closest('[data-pick]'); if (b) take(b.dataset.pick); });
-  $('#b-reset').onclick = () => { for (const id in nodes) nodes[id].held = null; cam.goal = {x: 0, y: 0, k: 1}; $('#b-reset').hidden = true; };
+  $('#b-reset').onclick = () => { letGo(); cam.goal = {x: 0, y: 0, k: 1}; relay(); };
   // the map by keyboard: arrows walk the players from the most money down, Enter opens one, Escape steps back
-  let k = -1; const walk = d => { const ids = L.entities.filter(e => V.live.has(e.id) && nodes[e.id].a > 0.5 && !(nodes[e.id].goal || {}).mute).sort((a, b) => (V.total[b.id] || 0) - (V.total[a.id] || 0)); if (!ids.length) return; k = (k + d + ids.length) % ids.length; const e = ids[k]; hover = {kind: 'entity', id: e.id}; $('#say').textContent = `${e.name}, ${e.layer ? LY[e.layer].label : 'Capital'}${V.total[e.id] ? ', ' + money(V.total[e.id]) : ''}`; };
-  cv.addEventListener('keydown', e => { if (mode === 'rings' && /^Arrow(Left|Right)$/.test(e.key)){ ringStep(e.key === 'ArrowRight' ? 1 : -1); return e.preventDefault(); } if (/^Arrow(Right|Down)$/.test(e.key)){ walk(1); e.preventDefault(); } else if (/^Arrow(Left|Up)$/.test(e.key)){ walk(-1); e.preventDefault(); } else if (e.key === 'Enter' && hover) select(hover); });
-  addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (!$('#mmenu').hidden) return closeMenu(); if (!$('#key').hidden) return $('#b-key').click(); if (drawer && drawer !== 'tower') return closeDrawer(); if (sel) return select(null); if (mode === 'rings' && (ringKey || ringWho)) return tapChain(null); if (mode !== 'map' && wide) setMode('map'); });
+  let k = -1; const walk = d => { const ids = L.entities.filter(e => V.live.has(e.id) && nodes[e.id].a > (mode === 'layers' ? 0.12 : CHAIN ? 0.3 : 0.5) && !(nodes[e.id].goal || {}).mute).sort((a, b) => (V.total[b.id] || 0) - (V.total[a.id] || 0)); if (!ids.length) return; k = (k + d + ids.length) % ids.length; const e = ids[k]; hover = {kind: 'entity', id: e.id}; $('#say').textContent = `${e.name}, ${e.layer ? LY[e.layer].label : 'Capital'}${V.total[e.id] ? ', ' + money(V.total[e.id]) : ''}`; };
+  cv.addEventListener('keydown', e => { if (mode === 'rings' && ringKey && /^Arrow(Left|Right)$/.test(e.key)){ ringStep(e.key === 'ArrowRight' ? 1 : -1); return e.preventDefault(); } if (/^Arrow(Right|Down)$/.test(e.key)){ walk(1); e.preventDefault(); } else if (/^Arrow(Left|Up)$/.test(e.key)){ walk(-1); e.preventDefault(); } else if (e.key === 'Enter' && hover) select(hover); });
+  addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (!$('#mmenu').hidden) return closeMenu(); if (!$('#key').hidden) return $('#b-key').click(); if (drawer && drawer !== 'tower') return closeDrawer(); if (sel) return select(null); if (mode === 'rings' && ringKey) return select(null); if (mode !== 'map' && wide) setMode('map'); });
   const ex = $('#b-export');
   const save = async dl => { draw(ctx, true); const blob = await new Promise(r => cv.toBlob(r, 'image/png')); const name = 'ai-buildout-ledger-' + iso() + '.png';
     if (dl){ try { await dl.save({filename: name, data: blob}); } catch (_) {} return; }
@@ -2109,7 +2135,7 @@ function towerPick(x, y){
 function towerHTML(){
   const thr = [[0.34, 'a third'], [0.5, 'half'], [0.67, 'two thirds']], on = id => V.live.has(id);
   const quick = [['openai'], ['anthropic'], ['meta'], ['nvidia'], ['openai', 'meta']].filter(q => q.every(on));
-  const lead = `<h2>The tower</h2><p class="note">What happens to everyone else if one player stops paying? ${wide ? 'Click' : 'Tap'} a block to pull it, or slide one out by hand. Drag beside the tower to look round it.</p>`, bars = `<div class="twbar"><span class="k">Pull</span>${quick.map(q => `<button data-twq="${q.join(',')}">${q.map(i => esc(ents[i].name)).join(' + ')}</button>`).join('')}<button data-twq="" class="ghost">Rebuild</button></div>`, limit = `<div class="twbar"><span class="k">A block slides right out when it loses</span>${thr.map(([v, t]) => `<button data-twt="${v}" aria-pressed="${TW.thr === v}">${t}</button>`).join('')}</div>
+  const lead = `<h2>The tower</h2><p class="note">What happens to everyone else if one player stops paying? ${wide ? 'Click' : 'Tap'} a block to pull it, or slide one out by hand. Drag beside the tower to look round it. ${wide ? 'Click' : 'Tap'} a name to read about that company.</p>`, bars = `<div class="twbar"><span class="k">Pull</span>${quick.map(q => `<button data-twq="${q.join(',')}">${q.map(i => esc(ents[i].name)).join(' + ')}</button>`).join('')}<button data-twq="" class="ghost">Rebuild</button></div>`, limit = `<div class="twbar"><span class="k">A block slides right out when it loses</span>${thr.map(([v, t]) => `<button data-twt="${v}" aria-pressed="${TW.thr === v}">${t}</button>`).join('')}</div>
 `, canvas = `<canvas id="tw" role="img" aria-label="Block tower of the ${TW.blocks.length} players carrying the most money. Use the Pull buttons to take one out; the result is written beside it."></canvas>`, text = `<div id="tw-out" aria-live="polite"></div>
     <h3>How it works</h3><p class="def"><b>The ledger decides who slides.</b> A pulled player pays nothing more. A supplier is hit by the orders it would lose, as a share of its whole contracted backlog. OpenAI and Anthropic are hit by the promised funding they would lose, as a share of the bills they owe. A supplier that loses 47% then pays 47% less to others, round by round. This is the linear form of DebtRank, a contagion measure from central-bank research. Each block slides out by half its length times its hit.</p>
     <p class="def"><b>Physics decides what falls.</b> ${TW.blocks.length} equal wooden blocks in a rigid-body engine, with weight, friction and collisions. A level holds while the middle of all the weight above it stays over the blocks that carry it. A hatched block was only knocked over: no money ties it to the pull beyond the share shown.</p>
@@ -2119,24 +2145,26 @@ function towerHTML(){
   return wide ? `<div class="twl">${bars}${limit}${canvas}</div><div class="twr">${lead}${text}</div>` : bars.replace('twbar', 'twbar one') + canvas + text.replace('<h3>How it works', limit + lead.replace('<h2>The tower</h2>', '') + '<h3>How it works');
 }
 function towerText(){
-  const out = $('#tw-out'); if (!out || !TW.res) return; const R = TW.res, S = TW.S, name = id => esc(ents[id].name), list = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1], rest = S && S.done && !TW.queue.length, onT = new Set(TW.blocks.map(b => b.id));
+  const out = $('#tw-out'); if (!out || !TW.res) return; const R = TW.res, S = TW.S, name = id => esc(ents[id].name), list = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1], rest = S && S.done && !TW.queue.length, onT = new Set(TW.blocks.map(b => b.id)), lnk = i => `<button data-entlink="${esc(i)}" class="lnk">${name(i)}</button>`, who = `<h3>Who is on the tower</h3><div class="ents">${TW.blocks.slice().sort((a, b) => (V.total[b.id] || 0) - (V.total[a.id] || 0)).map(b => `<button class="btn" data-entlink="${esc(b.id)}">${name(b.id)}</button>`).join('')}</div>`;
   document.querySelectorAll('[data-twt]').forEach(b => b.setAttribute('aria-pressed', TW.thr === +b.dataset.twt)); document.querySelectorAll('[data-twq]').forEach(b => b.dataset.twq && b.setAttribute('aria-pressed', b.dataset.twq.split(',').sort().join() === [...TW.pulled].sort().join()));
   const down = rest ? TW.blocks.filter(b => S.state(b.id) === 'down').map(b => b.id) : [], m = rest && !down.length && S.margin(), lean = rest ? S.lean() : 0;
   const end = !rest ? TW.fail ? 'The block physics could not load here, so only the numbers are shown.' : '' : down.length > 4 ? `The tower falls, taking ${down.length} blocks with it.` : down.length ? `The tower holds, but ${list(down.map(name))} ${down.length > 1 ? 'are' : 'is'} knocked off.` : lean > 5 ? `The tower leans ${Math.round(lean)}° and holds.` : 'The tower holds.';
-  if (!TW.pulled.size){ out.innerHTML = `<p class="note twlead">${down.length ? `${end} That was your hand, not the money: nothing on the ledger changed.` : TW.said || (TW.fail ? end : 'Every block stands.')}</p>`; return; }
+  if (!TW.pulled.size){ out.innerHTML = `<p class="note twlead">${down.length ? `${end} That was your hand, not the money: nothing on the ledger changed.` : TW.said || (TW.fail ? end : 'Every block stands.')}</p>${who}`; return; }
   const hit = Object.keys(R.h).filter(i => !TW.pulled.has(i) && R.h[i] >= 0.02).sort((a, b) => R.h[b] - R.h[a]), big = hit.filter(i => R.h[i] >= TW.thr), some = hit.filter(i => R.h[i] < TW.thr), share = TW.thr === 0.5 ? 'half' : TW.thr < 0.5 ? 'a third' : 'two thirds';
   const pc = v => Math.round(v * 100) + '%', row = i => { const x = R.info[i], from = x.from.slice(0, 3).map(f => `<button data-flowlink="${esc(f.id)}" class="lnk">${name(f.payer)} ${money(f.amount_usd)}</button>`).join(', '), what = x.ch === 'funding' ? 'the bills it owes' : x.base.kind === 'revenue' ? 'a year of its revenue' : 'its contracted backlog', press = x.firm < R.h[i] / 2 ? ' <span class="chip reported">press reports only</span>' : R.h[i] - x.firm > 0.02 ? ` ${pc(x.firm)} without press reports.` : '';
     return `<div class="row"><div class="t"><span><button data-entlink="${esc(i)}"><b>${name(i)}</b></button>${onT.has(i) ? '' : ' <span class="tag">not on the tower</span>'}</span><span class="num" style="color:${R.h[i] >= TW.thr ? css('--bad') : css('--warn')}">${pc(R.h[i])}</span></div><div class="hb"><i style="width:${R.h[i] * 100}%"></i></div><div class="m">${money(x.lost)} of ${money(x.of)}, ${what}. ${x.round > 1 ? `Hit in round ${x.round}, through ` : 'From '}${from}.${press}</div></div>`; };
   const risk = Object.entries(R.risk).filter(([, r]) => r.orders + r.stake >= 1e9).sort((a, b) => b[1].orders + b[1].stake - a[1].orders - a[1].stake);
-  out.innerHTML = `<p class="twlead"><b>${list([...TW.pulled].map(name))} ${TW.pulled.size > 1 ? 'stop' : 'stops'} paying.</b> ${big.length ? `${list(big.map(name))} ${big.length > 1 ? 'lose' : 'loses'} ${share} or more.` : hit.length ? `Nobody loses ${share}. ${name(hit[0])} is hit hardest, at ${pc(R.h[hit[0]])}${R.info[hit[0]].firm < R.h[hit[0]] / 2 ? ', on press reports alone' : ''}.` : 'No supplier with a stated backlog is hit.'} ${end}</p>
+  out.innerHTML = `<p class="twlead"><b>${list([...TW.pulled].map(lnk))} ${TW.pulled.size > 1 ? 'stop' : 'stops'} paying.</b> ${big.length ? `${list(big.map(name))} ${big.length > 1 ? 'lose' : 'loses'} ${share} or more.` : hit.length ? `Nobody loses ${share}. ${name(hit[0])} is hit hardest, at ${pc(R.h[hit[0]])}${R.info[hit[0]].firm < R.h[hit[0]] / 2 ? ', on press reports alone' : ''}.` : 'No supplier with a stated backlog is hit.'} ${end}</p>
     ${rest ? `<p class="note">${m ? `Tightest level: the weight above ${list(m.on.map(name)) || 'the table'} sits ${m.d.toFixed(1)} block widths inside the edge.` : ''}${TW.nudge ? ` Run again ${NUDGES} times with the blocks nudged, it fell ${TW.nudge.fell === 0 ? 'in none of them' : TW.nudge.fell === NUDGES ? 'every time' : 'in ' + TW.nudge.fell}.` : ''}</p>` : ''}
     ${big.length ? `<h3>Loses ${share} or more</h3><div class="mlist">${big.map(row).join('')}</div>` : ''}
     ${some.length ? `<h3>Strained</h3><div class="mlist">${some.map(row).join('')}</div>` : ''}
     ${risk.length ? `<h3>Money at risk, share unknown</h3><div class="mlist">${risk.map(([i, r]) => `<div class="row"><div class="t"><span><button data-entlink="${esc(i)}"><b>${name(i)}</b></button>${onT.has(i) ? '' : ' <span class="tag">not on the tower</span>'}</span><span class="num">${money(r.orders + r.stake)}</span></div><div class="m">${r.orders ? 'Orders it is owed' : ''}${r.orders && r.stake ? ', and money' : r.stake ? 'Money' : ''}${r.stake ? ' it has put in or promised' : ''}.</div></div>`).join('')}</div>` : ''}
-    ${down.length ? `<h3>Only knocked over</h3><p class="def">${list(down.map(name))}. That is gravity, not exposure. Any share of their own is listed above.</p>` : ''}`;
+    ${down.length ? `<h3>Only knocked over</h3><p class="def">${list(down.map(name))}. That is gravity, not exposure. Any share of their own is listed above.</p>` : ''}
+    ${who}`;
 }
 function hookTower(){
-  const cvs = $('#tw'); if (!cvs) return; TW.cw = 0; let d = null; const at = e => { const r = cvs.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  const cvs = $('#tw'); if (!cvs) return; TW.cw = 0; let d = null; const box = $('#tw-out');
+  box.addEventListener('pointerover', e => { const b = e.target.closest('[data-entlink]'); TW.hot = b ? b.dataset.entlink : null; }); box.addEventListener('pointerleave', () => TW.hot = null);      // a name lights its block const at = e => { const r = cvs.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
   cvs.addEventListener('pointerdown', e => { const id = towerPick(...at(e)); d = {x: e.clientX, y: e.clientY, yaw: TW.yaw, moved: 0, id, mode: null}; });
   cvs.addEventListener('pointermove', e => {
     if (!d){ if (e.pointerType !== 'touch'){ const id = towerPick(...at(e)); TW.hot = id; cvs.style.cursor = id ? 'pointer' : 'grab'; cvs.title = id ? ents[id].name + (TW.res.h[id] >= 0.02 && !TW.pulled.has(id) ? ', ' + Math.round(TW.res.h[id] * 100) + '% hit' : '') : ''; } return; }
