@@ -79,12 +79,12 @@
    ["xai","xAI","models",0,-0.7073,-0.6296,0.0515],
    ["xenergy","X-energy","energy",0,0.8823,0.1858,0.0515]
  ]},
- "tokenization": {"as_of": "2026-12-31", "dollars_usd": 268326366793, "dot_usd": 100000000, "tokens": [
+ "tokenization": {"as_of": "2027-01-01", "dollars_usd": 268217552853, "dot_usd": 100000000, "tokens": [
    ["usdt","USDT",1835],
    ["usdc","USDC",705],
    ["usd1","USD1",38],
    ["usdg","USDG",32],
-   ["rlusd","RLUSD",30],
+   ["rlusd","RLUSD",29],
    ["pyusd","PYUSD",27],
    ["usdgo","USDGO",12],
    ["usdtb","USDtb",4]
