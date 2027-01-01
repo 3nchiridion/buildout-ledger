@@ -1,5 +1,5 @@
 {
- "ai": {"as_of": "2026-12-30", "deals_usd": 1267721000000, "circles": [
+ "ai": {"as_of": "2026-12-31", "deals_usd": 1267721000000, "circles": [
    ["openai","OpenAI","models",0,-0.0597,0.0017,0.3033],
    ["plant","Data centers & equipment","sink",0,0.5556,0.0017,0.2968],
    ["anthropic","Anthropic","models",0,0.254,-0.4744,0.2517],
