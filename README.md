@@ -16,6 +16,8 @@ Every line on the map is a sourced row in `ledger.json`. Each row carries its so
 
 ### How to read it
 
+- **Four views of the same circles:** Map (sized by money, capital on the left to energy on the right), Layers (each layer as a ranked row), Circular financing (the same map with every chain of money that comes back as orders lit up; pick one to follow it deal by deal) and Tower (pull a player and see who is exposed). A circle keeps its identity between views.
+- **The tower:** the ledger decides which blocks slide and how far (orders lost over contracted backlog, passed on round by round, the linear form of DebtRank); a rigid-body engine ([Rapier](https://rapier.rs), in `ai/vendor/`) decides what falls. `node ai/tools/check_tower.mjs` checks both.
 - **Layers:** applications, models, infrastructure, chips and energy, with capital (investors, lenders, bonds, governments) outside the stack.
 - **Colour is the type of money:** equity, purchase commitment, capital spending, debt.
 - **The line's pattern is the status:** solid means cash moved, long dashes mean signed, short dashes mean announced, dots mean press reports only.
