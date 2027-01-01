@@ -2167,7 +2167,8 @@ function towerText(){
 }
 function hookTower(){
   const cvs = $('#tw'); if (!cvs) return; TW.cw = 0; let d = null; const box = $('#tw-out');
-  box.addEventListener('pointerover', e => { const b = e.target.closest('[data-entlink]'); TW.hot = b ? b.dataset.entlink : null; }); box.addEventListener('pointerleave', () => TW.hot = null);      // a name lights its block const at = e => { const r = cvs.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  box.addEventListener('pointerover', e => { const b = e.target.closest('[data-entlink]'); TW.hot = b ? b.dataset.entlink : null; }); box.addEventListener('pointerleave', () => TW.hot = null);
+  const at = e => { const r = cvs.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
   cvs.addEventListener('pointerdown', e => { const id = towerPick(...at(e)); d = {x: e.clientX, y: e.clientY, yaw: TW.yaw, moved: 0, id, mode: null}; });
   cvs.addEventListener('pointermove', e => {
     if (!d){ if (e.pointerType !== 'touch'){ const id = towerPick(...at(e)); TW.hot = id; cvs.style.cursor = id ? 'pointer' : 'grab'; cvs.title = id ? ents[id].name + (TW.res.h[id] >= 0.02 && !TW.pulled.has(id) ? ', ' + Math.round(TW.res.h[id] * 100) + '% hit' : '') : ''; } return; }
