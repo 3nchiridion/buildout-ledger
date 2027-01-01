@@ -398,9 +398,9 @@ body:not(.phone):not(.land) #drawer[data-kind="tower"] .twr .def{max-width:none}
 const $ = s => document.querySelector(s);
 const CSSV = {}, css = n => CSSV[n] ??= getComputedStyle(document.documentElement).getPropertyValue(n).trim();      // asked for many times a frame, and never changes
 const SANS = css('--sans'), MONO = css('--mono');
-const COL = {equity:css('--equity'), purchase_commitment:css('--commit'), capex:css('--capex'), debt:css('--debt'), product:css('--link'), uses:css('--link'), owns:css('--link')};
+const COL = {equity:css('--equity'), purchase_commitment:css('--commit'), capex:css('--capex'), debt:css('--debt'), product:css('--link'), uses:css('--link'), owns:css('--link'), control:'#4A4F5C'};
 const REL = css('--release');
-const TYPE = {equity:'Equity investment', purchase_commitment:'Purchase commitment', capex:'Capital spending', debt:'Debt', product:'Makes (product)', uses:'Uses (no money shown)', owns:'Owns'};
+const TYPE = {equity:'Equity investment', purchase_commitment:'Purchase commitment', capex:'Capital spending', debt:'Debt', product:'Makes (product)', uses:'Uses (no money shown)', owns:'Owns', control:'Controls'};
 const STATUS = {cash_moved:'Cash moved', contracted:'Contracted', announced:'Announced', reported:'Reported'};
 const DASH = {cash_moved:[], contracted:[12,6], announced:[4,6], reported:[1.5,5]};
 const KIND = {company:'Company', product:'Product', sink:'Spending sink', instrument:'Financial instrument', investor:'Investor', government:'Government buyer'};
@@ -414,7 +414,7 @@ const day = s => { const [y,m,d] = s.split('-').map(Number); return d + ' ' + MO
 const toN = s => Date.parse(s + 'T00:00:00Z') / 864e5;
 const fromN = n => new Date(n * 864e5).toISOString().slice(0,10);
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const isMoney = f => f.type !== 'product' && f.type !== 'uses' && f.type !== 'owns';
+const isMoney = f => f.type !== 'product' && f.type !== 'uses' && f.type !== 'owns' && f.type !== 'control';
 const ease = t => t * t * (3 - 2 * t);
 
 
@@ -645,28 +645,35 @@ let RINGS = [], ringKey = null, ringsFor = '';
 function buildRings(){
   const k = iso() + showMode; if (k === ringsFor) return RINGS; ringsFor = k;
   const adj = {}; for (const f of V.flows){ if (!ents[f.payer] || !ents[f.payee] || f.payer === f.payee || ents[f.payee].kind === 'sink' || !(INVEST.has(f.type) || ORDER_.has(f.type))) continue; ((adj[f.payer] ||= {})[f.payee] ||= []).push(f); }
-  const ids = Object.keys(adj).sort(), ix = Object.fromEntries(ids.map((a, i) => [a, i])), out = [];
-  const walk = (s, u, p) => { for (const v in adj[u] || {}){ if (v === s && p.length > 1) out.push(p.slice()); else if (ix[v] > ix[s] && !p.includes(v) && p.length < 4) walk(s, v, [...p, v]); } };
+  const up = {}; for (const f of V.ctrl) if (ents[f.payer] && ents[f.payee]) (up[f.payer] ||= {})[f.payee] = f;      // who controls whom, by a majority of the votes; a minority stake is never enough
+  const kin = (a, b) => a === b || !!(up[a] && up[a][b]) || !!(up[b] && up[b][a]), orders = (a, b) => ((adj[a] || {})[b] || []).filter(f => ORDER_.has(f.type)), next = {};
+  for (const m of [adj, up]) for (const a in m) for (const b in m[a]) (next[a] ||= new Set()).add(b);
+  const ids = Object.keys(next).sort(), ix = Object.fromEntries(ids.map((a, i) => [a, i])), out = [];
+  const walk = (s, u, p) => { for (const v of next[u] || []){ if (v === s && p.length > 1) out.push(p.slice()); else if (ix[v] > ix[s] && !p.includes(v) && p.length < 4) walk(s, v, [...p, v]); } };
   ids.forEach(s => walk(s, s, [s]));
   RINGS = out.map(p => {
-    let legs = p.map((a, i) => { const b = p[(i + 1) % p.length], fs = adj[a][b]; return {a, b, fs, main: mainOf(fs)}; });
+    let legs = p.map((a, i) => { const b = p[(i + 1) % p.length], fs = (adj[a] || {})[b]; return fs ? {a, b, fs, main: mainOf(fs)} : {a, b, fs: [up[a][b]], main: up[a][b], control: true}; });
+    // ownership closes a circle only behind an order, and only an order from outside the group: a parent renting from its own subsidiary goes nowhere
+    for (let i = 0; i < legs.length; i++) if (legs[i].control){ const q = legs[(i + legs.length - 1) % legs.length], os = q.control ? [] : orders(q.a, q.b); if (!os.length || kin(q.a, legs[i].b)) return null; q.fs = os; q.main = mainOf(os); }
     if (!legs.some(l => l.fs.some(f => INVEST.has(f.type))) || !legs.some(l => l.fs.some(f => ORDER_.has(f.type)))) return null;
+    if (!legs.some(l => ORDER_.has(l.main.type))){ const q = legs.find(l => l.fs.some(f => ORDER_.has(f.type))); q.main = mainOf(q.fs.filter(f => ORDER_.has(f.type))); }      // show the order that closes it, even where a stake beside it is larger
     // start where somebody puts money in, so the ring reads as: invests, buys, and it comes back
     const start = legs.map((l, i) => [i, INVEST.has(l.main.type) ? 1 + (l.main.amount_usd || 0) : 0]).sort((x, y) => y[1] - x[1])[0][0];
     legs = [...legs.slice(start), ...legs.slice(0, start)];
-    const priced = legs.filter(l => l.main.amount_usd).length;
-    return {key: legs.map(l => l.a).join('-'), ids: legs.map(l => l.a), legs, n: legs.length, priced, paid: legs.filter(l => l.fs.some(f => f.status === 'cash_moved')).length,
-      press: legs.filter(l => l.main.grade === 'reported').length, sum: legs.reduce((t, l) => t + (l.main.amount_usd || 0), 0)};
-  }).filter(Boolean).sort((a, b) => a.n - b.n || b.priced - a.priced || b.sum - a.sum);
+    const cash = legs.filter(l => !l.control), priced = cash.filter(l => l.main.amount_usd).length;
+    return {key: legs.map(l => l.a).join('-'), ids: legs.map(l => l.a), legs, n: legs.length, deals: cash.length, priced, paid: cash.filter(l => l.fs.some(f => f.status === 'cash_moved')).length,
+      press: cash.filter(l => l.main.grade === 'reported').length, sum: cash.reduce((t, l) => t + (l.main.amount_usd || 0), 0)};
+  }).filter(Boolean).sort((a, b) => a.n - b.n || b.priced / b.deals - a.priced / a.deals || b.sum - a.sum);
   return RINGS;
 }
 // the ring to open on: three or more companies, every leg with an amount, the most money
-const headRing = () => { const r = buildRings(); return r.filter(x => x.n > 2 && x.priced === x.n).sort((a, b) => a.n - b.n || b.sum - a.sum)[0] || r.filter(x => x.n > 2)[0] || r[0]; };
+const headRing = () => { const r = buildRings(); return r.filter(x => x.n > 2 && x.priced === x.deals && x.deals === x.n).sort((a, b) => a.n - b.n || b.sum - a.sum)[0] || r.filter(x => x.n > 2)[0] || r[0]; };
 const ringNow = () => buildRings().find(r => r.key === ringKey);
 const upTo = f => { const q = (f.amount_qualifier || '').toLowerCase(); return !f.amount_usd ? '' : /^up to/.test(q) ? 'up to ' : /^at least/.test(q) ? 'at least ' : /^more than/.test(q) ? 'over ' : /^about|^roughly/.test(q) ? 'about ' : ''; };
-const amtOf = f => f.amount_usd ? upTo(f) + money(f.amount_usd) : f.type === 'owns' ? 'a stake' : 'not disclosed';
+const stakeOf = f => { const m = `${f.label || ''} ${f.amount_qualifier || ''}`.match(/[\d.]+%|wholly/); return (m ? m[0] : 'majority') + ' owned'; };
+const amtOf = f => f.type === 'control' ? stakeOf(f) : f.amount_usd ? upTo(f) + money(f.amount_usd) : f.type === 'owns' ? 'a stake' : 'not disclosed';
 const SAID = {cash_moved: 'money moved', contracted: 'signed, not paid', announced: 'announced, not signed', reported: 'not confirmed'};
-const saidOf = f => f.type === 'owns' ? 'already owned' : f.grade === 'reported' ? (f.status === 'cash_moved' ? 'money moved, per press' : f.status === 'contracted' ? 'signed, per press reports' : 'press reports only') : SAID[f.status];
+const saidOf = f => f.type === 'control' ? `by ${ents[f.payee].name}, not a payment` : f.type === 'owns' ? 'already owned' : f.grade === 'reported' ? (f.status === 'cash_moved' ? 'money moved, per press' : f.status === 'contracted' ? 'signed, per press reports' : 'press reports only') : SAID[f.status];
 
 /* ---------- the stage: who stands where, how large, how strongly, and which lines are drawn ---------- */
 let mode = 'map', quiet = false, TOTAL1 = {}, FA = {}, FOCUS = null, LBANDS = null, bandA = 0, colA = 0, introDone = false, clock = 0, BACK = {};
@@ -708,7 +715,7 @@ function compose(o = {}){
     if (!n.goal || (n.a < 0.02 && g.a > 0 && o.from === undefined && mode !== 'tower')){ const s = o.intro ? 0.72 : 1, c = mid(stageRect()); if (!n.goal || g.emerge || o.quiet){ n.x = c.x + (g.x - c.x) * s; n.y = c.y + (g.y - c.y) * s; if (g.emerge){ n.x = g.emerge.x; n.y = g.emerge.y; } n.w = n.h = 4; } }
     n.next = {goal: g, at: t0 + (lag[id] || 0), T: o.quiet ? MOTION.grow : T}; if (!lag[id] && !o.lead) { n.goal = g; n.T = n.next.T; n.next = null; }
   }
-  for (const f of V.flows){ const s = FA[f.id] ||= {p: 0, a: 0, va: 0}, g = line[f.id];
+  for (const f of V.lines){ const s = FA[f.id] ||= {p: 0, a: 0, va: 0}, g = line[f.id];
     if (!g){ s.to = 0; continue; }
     const fresh = s.a < 0.03 || (g.redraw && !o.quiet); s.to = g.a; s.w = g.w || 1; s.quiet = !!g.quiet; s.T = g.T || MOTION.line;
     if (fresh){ s.p = 0; s.a = 0; s.va = 0; s.k = null; s.at = o.quiet ? clock : g.at; } if (reduce || o.instant){ s.p = 1; s.a = g.a; } }
@@ -779,7 +786,7 @@ function traceSteps(id){
 // circular financing, on the map as it stands: nobody moves unless you move them. Every leg of every circle is lit once, and all the other money stays in view behind it, thin and grey
 let CHAIN = null, ROUTE = {};
 const ringsOf = id => buildRings().filter(r => r.ids.includes(id));
-const ringsThrough = s => !s ? [] : s.kind === 'entity' ? ringsOf(s.id) : buildRings().filter(r => r.legs.some(l => l.main.id === s.id));
+const ringsThrough = s => !s ? [] : s.kind === 'entity' ? ringsOf(s.id) : buildRings().filter(r => r.legs.some(l => (l.main.base || l.main.id) === s.id));
 const ringScope = () => { const q = ringsThrough(sel); return q.length ? q : buildRings(); };      // next and previous walk the circles of whoever is picked, or all of them
 // which players a view of the same map draws: on a phone only the largest and those in a circle, and never a product
 const drawnIn = s => { const P = wide ? mapLayout(stageRect()) : pocketLayout(stageRect()), f = s.kind === 'flow' && V.flows.find(x => x.id === s.id); return (f ? [f.payer, f.payee] : [s.id]).every(id => P.pos[id] && !isPill(id) && V.live.has(id)); };
@@ -788,12 +795,12 @@ function chainGoals(live, goal, line, at, o){
   const R = stageRect(), P = wide ? mapLayout(R) : pocketLayout(R), rings = buildRings(), r = ringNow(), part = !r && keyIds(ringKey), who = !r && !part && sel, mine = who ? ringsThrough(who) : [], f0 = who && who.kind === 'flow' && V.flows.find(f => f.id === who.id), ends = !who ? [] : f0 ? [f0.payer, f0.payee] : [who.id];
   const legs = {}; for (const q of rings) for (const l of q.legs) (legs[l.main.id] ||= {...l, rings: []}).rings.push(q);
   let order = [];
-  if (r) order = r.legs; else if (part) order = part.map((a, i) => { const b = part[(i + 1) % part.length], fs = V.flows.filter(f => f.payer === a && f.payee === b && (INVEST.has(f.type) || ORDER_.has(f.type))); return fs.length ? {a, b, fs, main: mainOf(fs)} : {a, b, fs: []}; });
-  const pickd = r || part, lit = new Set(pickd ? order.filter(l => l.main).map(l => l.main.id) : Object.keys(legs).filter(id => !who || legs[id].rings.some(q => mine.includes(q)))); if (f0) lit.add(f0.id);
+  if (r) order = r.legs; else if (part) order = part.map((a, i) => { const b = part[(i + 1) % part.length], fs = V.flows.filter(f => f.payer === a && f.payee === b && (INVEST.has(f.type) || ORDER_.has(f.type))); if (!fs.length) fs.push(...V.ctrl.filter(f => f.payer === a && f.payee === b)); return fs.length ? {a, b, fs, main: mainOf(fs)} : {a, b, fs: []}; });
+  const pickd = r || part, lit = new Set(pickd ? order.filter(l => l.main).map(l => l.main.id) : Object.keys(legs).filter(id => !who || legs[id].rings.some(q => mine.includes(q)))); if (f0 && !(f0.control && mine.length)) lit.add(f0.id);
   const inn = new Set(pickd ? (r ? r.ids : part) : Object.keys(legs).flatMap(id => lit.has(id) ? [legs[id].a, legs[id].b] : [])); ends.forEach(id => inn.add(id));
   for (const id of live) if (P.pos[id] && !isPill(id)) goal[id] = {...P.pos[id], ...bodyAt(id, P.rMax, P.fs), a: inn.has(id) ? 1 : pickd || who ? 0.5 : 0.62, member: inn.has(id)};
   const shown = f => goal[f.payer] && goal[f.payee] && f.payer !== f.payee;
-  const litF = V.flows.filter(f => lit.has(f.id) && shown(f)), rest = V.flows.filter(f => isMoney(f) && !lit.has(f.id) && shown(f));
+  const litF = V.lines.filter(f => lit.has(f.id) && shown(f)), rest = V.lines.filter(f => (isMoney(f) || f.type === 'control' && f.id in legs) && !lit.has(f.id) && shown(f));
   litF.sort((a, b) => (b.amount_usd || 0) - (a.amount_usd || 0));
   // lines and amounts go round the circles where they stand now, so this runs again each time one is put down somewhere else
   const lay = () => { makeRoom(goal, {...R, top: R.top + 18}); const at_ = standing(goal);
@@ -836,7 +843,7 @@ function placeTags(order, goal, R){
     for (const t of open_) for (const d of stub ? [40, -40, 54, -54, 70, -70, 90, -90, 112, -112, 136, -136, 164, -164, 192, -192] : [0, 24, -24, 42, -42, 62, -62, 86, -86, 112, -112]){ const p = pts[t], q = pts[t + 1], n = Math.hypot(q.x - p.x, q.y - p.y) || 1, x = Math.max(R.left + w / 2, Math.min(R.right - w / 2, p.x - (q.y - p.y) / n * d)), y = Math.max(R.top + h / 2 + 14, Math.min(R.bottom - h / 2, p.y + (q.x - p.x) / n * d));
       let cost = Math.abs(d) * 0.02 + Math.abs(t - mid) * 0.03; const a = {x0: x - w / 2 - 3, x1: x + w / 2 + 3, y0: y - h / 2 - 3, y1: y + h / 2 + 3}, hit = b => Math.max(0, Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0)) * Math.max(0, Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0));
       for (const b of boxes) cost += hit(b) / 120 * b.k; for (const b of rims) cost += hit(b) / 120 * b.k; for (const o of out) cost += hit({x0: o.x - o.w / 2, x1: o.x + o.w / 2, y0: o.y - o.h / 2, y1: o.y + o.h / 2}) / 40 * 5;
-      if (!best || cost < best.cost) best = {cost, x, y, w, h, px: p.x, py: p.y, t, a: l.a, b: l.b, far: Math.abs(d) > 26, id: f.id, top, sub, col: f.amount_usd ? COL[f.type] : css('--muted'), dashed: f.grade === 'reported'}; }
+      if (!best || cost < best.cost) best = {cost, x, y, w, h, px: p.x, py: p.y, t, a: l.a, b: l.b, far: Math.abs(d) > 26, id: f.id, top, sub, col: f.type === 'control' ? COL.control : f.amount_usd ? COL[f.type] : css('--muted'), dashed: f.grade === 'reported'}; }
     out.push(best); });
   return out;
 }
@@ -1025,6 +1032,8 @@ function refresh(quiet_){
   const t = iso();
   V.all = L.flows.map(flowAt).filter(Boolean);
   V.flows = V.all.filter(f => showMode === 'all' || (showMode === 'nopress' ? f.grade !== 'reported' : !isMoney(f) || f.status === 'cash_moved'));
+  // an order paid to a company that somebody controls lands in the owner's own accounts. That step is ownership and not a payment, so it is a line of its own, from the company to its owner
+  V.ctrl = V.flows.filter(f => f.control && (f.control === true || f.control <= t)).map(f => ({...f, id: f.id + '~', base: f.id, type: 'control', payer: f.payee, payee: f.payer})); V.lines = V.flows.concat(V.ctrl);
   V.events = L.events.filter(e => e.date <= t);
   V.obs = L.observations.filter(o => o.available <= t);
   V.rel = (L.releases || []).filter(r => r.date <= t);
@@ -1147,7 +1156,7 @@ function step(dt){
     if (reduce){ n.w = g.w; n.h = g.h; n.a = g.a; n.hm = rel && !rel.ents.has(id) ? 0.25 : 1; }
     else { spring(n, 'w', g.w, Ts, dt); spring(n, 'h', g.h, Ts, dt); spring(n, 'a', g.a, g.a < n.a ? MOTION.fade : MOTION.fade * 1.6, dt); n.hm += ((rel && !rel.ents.has(id) ? 0.22 : 1) - n.hm) * Math.min(1, dt * 12); }
   }
-  for (const f of V.flows){
+  for (const f of V.lines){
     const s = FA[f.id] ||= {p: 0, a: 0, va: 0, to: 0}, inR = rel && rel.flows.has(f.id), goal = rel ? (inR ? 0.95 : (s.to || 0) * 0.12) : s.to || 0;
     if (inR && !(s.to > 0)) s.p = Math.min(1, s.p + dt / 0.35);
     else if (s.to > 0) s.p = reduce ? 1 : clock < s.at ? 0 : Math.min(1, Math.max(s.p, (clock - s.at) / (s.T || MOTION.line)));
@@ -1173,7 +1182,7 @@ function inside(id, p, pad){
 function geometry(v){
   const seen = {};
   const out = [];
-  for (const f of V.flows){
+  for (const f of V.lines){
     const s = FA[f.id]; if (!s || s.a < 0.01 || !V.live.has(f.payer) || !V.live.has(f.payee)) continue;
     const A = nodes[f.payer], B = nodes[f.payee]; let world = [];
     if (f.id in ROUTE) world = curve(A, B, s.k != null ? s.k : ROUTE[f.id], 56);
@@ -1224,9 +1233,9 @@ function draw(c, forExport){
   N.sort((a, b) => (a.n.goal && a.n.goal.mute ? 0 : 1) - (b.n.goal && b.n.goal.mute ? 0 : 1) || a.n.h - b.n.h);
   const back = N.filter(x => x.n.goal && x.n.goal.mute), front = N.filter(x => !(x.n.goal && x.n.goal.mute));
   for (const n of back) drawBody(c, n, v);
-  for (const g of G) if (!isMoney(g.f)) drawFlow(c, g);
+  for (const g of G) if (!isMoney(g.f) && g.f.type !== 'control') drawFlow(c, g);
   for (const g of G) if (isMoney(g.f) && g.s.quiet) drawFlow(c, g);
-  for (const g of G) if (isMoney(g.f) && !g.s.quiet) drawFlow(c, g);
+  for (const g of G) if ((isMoney(g.f) || g.f.type === 'control') && !g.s.quiet) drawFlow(c, g);
   for (const n of front) stacked() || n.n.w > n.n.h * 1.2 && !wide ? drawChip(c, n, v) : drawBody(c, n, v);
   for (const n of front) if (n.n.goal && n.n.goal.sub) drawSubs(c, n, v);
   if (CHAIN) drawChainTags(c, v); drawFlowLabels(c);
@@ -1284,6 +1293,10 @@ function drawSubs(c, q, v){        // under a partner: what this one deal is wor
 function drawFlow(c, g){
   const {f, pts, s} = g, hot = hover && hover.kind === 'flow' && hover.id === f.id, money_ = isMoney(f), quiet_ = s.quiet && !hot, w = quiet_ ? 0.9 : g.w, col = quiet_ ? '#7D838F' : COL[f.type], last = pts.length - 1;
   c.globalAlpha = Math.min(1, s.a);
+  if (f.type === 'control'){      // ownership: a thin line with ticks across it and no arrowhead, so nobody reads it as a payment
+    c.strokeStyle = COL.control; c.setLineDash([]); c.lineCap = 'butt'; c.lineWidth = hot ? 2.4 : 1.6; c.beginPath(); for (let i = 0; i <= last; i++) i ? c.lineTo(pts[i].x, pts[i].y) : c.moveTo(pts[i].x, pts[i].y); c.stroke();
+    c.lineWidth = 1.5; c.beginPath(); let run = 6; for (let i = 1; i <= last; i++){ const a = pts[i - 1], b = pts[i], d = Math.hypot(b.x - a.x, b.y - a.y) || 1, nx = -(b.y - a.y) / d * 4.5, ny = (b.x - a.x) / d * 4.5; for (; run <= d; run += 10){ const x = a.x + (b.x - a.x) * run / d, y = a.y + (b.y - a.y) * run / d; c.moveTo(x - nx, y - ny); c.lineTo(x + nx, y + ny); } run -= d; } c.stroke(); c.globalAlpha = 1; return;
+  }
   const hl = quiet_ ? 5.5 : money_ ? Math.max(9, w * 2.1) : 7; let end = last; while (end > 1 && Math.hypot(pts[end].x - pts[last].x, pts[end].y - pts[last].y) < hl * 0.75) end--;
   c.strokeStyle = col; c.lineCap = f.status === 'reported' ? 'round' : 'butt'; c.lineJoin = 'round'; c.lineWidth = quiet_ ? 1 : Math.max(money_ ? 1.5 : 1.2, w + (hot ? 1.5 : 0));
   c.setLineDash(money_ ? DASH[f.status].map(x => x * Math.min(2, Math.max(1, w * 0.45))) : f.type === 'uses' ? [3, 4] : []);
@@ -1455,7 +1468,7 @@ function pick(x, y){
   const v = view(), w = toWorld(x, y, v);
   for (const n of [...N].reverse()) if (n.n.a > (mode === 'layers' ? 0.12 : CHAIN ? 0.3 : 0.5) && !(n.n.goal && n.n.goal.mute) && inside(n.e.id, w, 3 / v.s)) return {kind:'entity', id:n.e.id};
   let best = null, bd = 8;
-  for (const g of G) if (g.s.a > 0.12) for (const p of g.pts){ const d = Math.hypot(x - p.x, y - p.y) - g.w / 2; if (d < bd){ bd = d; best = {kind:'flow', id:g.f.id}; } }
+  for (const g of G) if (g.s.a > 0.12) for (const p of g.pts){ const d = Math.hypot(x - p.x, y - p.y) - g.w / 2; if (d < bd){ bd = d; best = {kind:'flow', id:g.f.base || g.f.id}; } }
   return best;
 }
 // one pick, one meaning, in every view: a company or a deal opens its panel, and the view shows what belongs to it. Nothing picked puts everything back
@@ -1464,7 +1477,7 @@ function select(s, keep){
   if (mode === 'rings'){
     if (s && !drawnIn(s)){ ringKey = null; sel = s; setMode('map', {keep: true}); return select(s); }      // a product, or someone too small for a phone's map
     if (same && !ringKey){ if (!s){ if (phone) setSheet('peek'); return landPanel(!!keep); } if (!phone || sheetState !== 'peek') return; }
-    if (!s || !(s.kind === 'flow' && ringNow() && ringNow().legs.some(l => l.main.id === s.id))) ringKey = null;      // a deal on the circle in view keeps that circle lit
+    if (!s || !(s.kind === 'flow' && ringNow() && ringNow().legs.some(l => (l.main.base || l.main.id) === s.id))) ringKey = null;      // a deal on the circle in view keeps that circle lit
   }
   if (wide && drawer && s && mode !== 'tower') closeDrawer();
   if (!wide && !drawer && mode === 'map' && s && s.kind === 'entity' && !pocketIds().includes(s.id)){ sel = s; setMode('stack', {keep: true}); }      // not among the twenty: show it where everyone is
@@ -1661,7 +1674,7 @@ const chip = g => `<span class="chip ${esc(g)}">${esc(g)}</span>`;
 const src = r => `<a href="${esc(r.source_url)}" target="_blank" rel="noopener">${esc(r.source_title || 'Source')}</a>`;
 function flowRow(f, from){
   const other = ents[from === f.payer ? f.payee : f.payer].name;
-  const verb = f.type === 'product' ? (from === f.payer ? 'makes' : 'made by') : f.type === 'uses' ? (from === f.payer ? 'uses' : 'used by') : (from === f.payer ? 'pays' : 'is paid by');
+  const verb = f.type === 'product' ? (from === f.payer ? 'makes' : 'made by') : f.type === 'uses' ? (from === f.payer ? 'uses' : 'used by') : f.type === 'owns' ? (from === f.payer ? (f.control ? 'controls' : 'owns part of') : f.control ? 'is controlled by' : 'is part owned by') : (from === f.payer ? 'pays' : 'is paid by');
   const head = from ? `${verb} <b>${esc(other)}</b>` : `<b>${esc(ents[f.payer].name)}</b> → <b>${esc(ents[f.payee].name)}</b>`;
   const amt = isMoney(f) ? f.amount_usd ? money(f.amount_usd) : '<i class="nd">not disclosed</i>' : '';
   return `<button class="row" data-flow="${esc(f.id)}"><div class="t"><span><span class="sw" style="border-color:${COL[f.type]}"></span>${head}</span><span class="amt">${amt}</span></div>
@@ -1820,16 +1833,16 @@ function changesHTML(){
     ${latestTable()}
     <h3>Every player (${V.live.size})</h3>${entityButtons()}`;
 }
-const legVerb = f => f.type === 'owns' ? 'owns part of' : f.type === 'debt' ? 'lends to' : f.type === 'equity' ? 'invests in' : 'buys from';
+const legVerb = f => f.type === 'control' ? 'is controlled by' : f.type === 'owns' ? 'owns part of' : f.type === 'debt' ? 'lends to' : f.type === 'equity' ? 'invests in' : 'buys from';
 function ringHTML(){
-  const all = buildRings(), r = ringNow(), nm = id => esc(ents[id].name), paid = all.filter(x => x.paid === x.n).length, full = all.filter(x => x.priced === x.n).length;
-  const row = x => `<button class="ring" data-ring="${esc(x.key)}" aria-pressed="${r && x.key === r.key}"><span>${x.ids.map(nm).join(' <i>→</i> ')}</span><small>${x.priced === x.n ? money(x.sum) + ' on paper' : x.priced ? `${x.priced} of ${x.n} amounts known` : 'no amounts disclosed'}</small></button>`;
+  const all = buildRings(), r = ringNow(), nm = id => esc(ents[id].name), paid = all.filter(x => x.paid === x.deals).length, full = all.filter(x => x.priced === x.deals).length, own = all.filter(x => x.deals < x.n).length;
+  const row = x => `<button class="ring" data-ring="${esc(x.key)}" aria-pressed="${r && x.key === r.key}"><span>${x.ids.map(nm).join(' <i>→</i> ')}</span><small>${x.priced === x.deals ? money(x.sum) + ' on paper' : x.priced ? `${x.priced} of ${x.deals} amounts known` : 'no amounts disclosed'}</small></button>`;
   const grp = (t, xs, open) => xs.length ? open ? `<h3>${t} (${xs.length})</h3>${xs.map(row).join('')}` : `<details class="more"${r && xs.includes(r) ? ' open' : ''}><summary>${t} (${xs.length})</summary>${xs.map(row).join('')}</details>` : '';
-  return `${phone ? '' : ''}<h2>Circular financing</h2><p class="note">A company puts money into a customer, and that customer's orders come back to it, straight or through others. These are ${all.length} such circles as of ${day(iso())}. ${paid ? `Money has moved on every leg of ${paid}.` : 'None has been paid on every leg.'}</p>
-    ${r ? `<h3>This circle</h3>${r.legs.map((l, i) => `<button class="leg" data-flow="${esc(l.main.id)}"><b>${i + 1}</b><span><strong>${nm(l.a)}</strong> ${legVerb(l.main)} <strong>${nm(l.b)}</strong><small><em style="color:${l.main.amount_usd ? COL[l.main.type] : css('--muted')}">${amtOf(l.main)}</em> · ${saidOf(l.main)} · ${day(l.main.date)}${l.fs.length > 1 ? ` · ${l.fs.length - 1} more` : ''}</small></span></button>`).join('')}
+  return `${phone ? '' : ''}<h2>Circular financing</h2><p class="note">A company puts money into a customer, and that customer's orders come back to it, straight, through others or through a company it controls. These are ${all.length} such circles as of ${day(iso())}. ${paid ? `Money has moved on every leg of ${paid}.` : 'None has been paid on every leg.'}</p>
+    ${r ? `<h3>This circle</h3>${r.legs.map((l, i) => `<button class="leg" data-flow="${esc(l.main.base || l.main.id)}"><b>${i + 1}</b><span><strong>${nm(l.a)}</strong> ${legVerb(l.main)} <strong>${nm(l.b)}</strong><small><em style="color:${l.main.amount_usd ? COL[l.main.type] : css('--muted')}">${amtOf(l.main)}</em> · ${l.control ? 'ownership, not a payment' : saidOf(l.main)} · ${day(l.main.date)}${l.fs.length > 1 ? ` · ${l.fs.length - 1} more` : ''}</small></span></button>`).join('')}
       <div class="rnav"><button class="btn" data-rstep="-1">Previous</button><button class="btn" data-rstep="1">Next circle</button><button class="btn" data-rplay>Draw it again</button></div>` : ringKey ? `<p class="note"><b>${ringKey.split('-').filter(i => ents[i]).map(nm).join(' → ')}</b> had not closed by ${day(iso())}.</p>` : ''}
     ${grp('Two companies', all.filter(x => x.n === 2), true)}${grp('Three companies', all.filter(x => x.n === 3), true)}${grp('Four companies', all.filter(x => x.n === 4), false)}
-    <h3>How to read it</h3><p class="def">Blue is money invested, purple is lent, grey is a stake already owned, orange is orders. A dashed line means the money has not moved. Amounts are gross, and some run for years, so they don't show the same dollar going round. An amount nobody has disclosed is left blank, never counted as zero. ${full} of the ${all.length} circles have an amount on every leg.</p>
+    <h3>How to read it</h3><p class="def">Blue is money invested, purple is lent, grey is a stake already owned, orange is orders. A dashed line means the money has not moved. ${own ? `A dark line with ticks is ownership, not money. An order paid to a company that somebody controls lands in the owner's accounts, so the circle closes there. Only a majority of the votes counts, never a minority stake, and never a parent's order from its own company. ${own} of the circles close this way.` : ''} Amounts are gross, and some run for years, so they don't show the same dollar going round. An amount nobody has disclosed is left blank, never counted as zero. ${full} of the ${all.length} circles have an amount on every leg.</p>
     <h3>It has happened before</h3><p class="def">At the end of its 2000 fiscal year, Lucent had committed to lend up to about $6.7B to its own customers and to guarantee up to about $1.4B more of their debt, against $33.8B of revenue that year. <a href="https://www.sec.gov/Archives/edgar/data/1006240/000095012300011855/y43690e10-k405.txt" target="_blank" rel="noopener">Lucent 10-K, fiscal 2000</a>. That was credit to buy Lucent's own gear. Most of today's circles are equity set against long computing contracts, so the two are not measured the same way.</p>`;
 }
 let ringList = false;
@@ -1838,13 +1851,13 @@ function setRing(key, o){      // the panel stays on whoever is picked as long a
   panelOpen = wide && (!!sel || ringList); if (!wide) cam.goal = {x: 0, y: 0, k: 1}; syncUI(); renderPanel(); compose({T: MOTION.gather, ...o}); pushHash(); }
 function ringStep(d){ const all = ringScope(); if (!all.length) return; const i = all.findIndex(r => r.key === ringKey), start = d > 0 ? Math.max(0, all.indexOf(headRing())) : all.length - 1; setRing(all[i < 0 ? start : (i + d + all.length) % all.length].key); }
 // the sentence at the top says what the view in front of you shows
-const legCount = () => new Set(buildRings().flatMap(r => r.legs.map(l => l.main.id))).size;
+const legCount = () => new Set(buildRings().flatMap(r => r.legs.filter(l => !l.control).map(l => l.main.id))).size;
 function chainLine(){
   const all = buildRings(), r = ringNow(), part = !r && keyIds(ringKey), nm = id => ents[id].name;
-  if (r) return `${[...r.ids, r.ids[0]].map(nm).join(' → ')}: ${r.paid || 'none'} of ${r.n} deals paid`;
+  if (r) return `${[...r.ids, r.ids[0]].map(nm).join(' → ')}: ${r.paid || 'none'} of ${r.deals} deals paid`;
   if (part) return `${part.map(nm).join(' → ')}: not a circle yet`;
   if (sel){ const f = sel.kind === 'flow' && V.flows.find(x => x.id === sel.id), n = ringsThrough(sel).length; return `${f ? `${nm(f.payer)} → ${nm(f.payee)}` : nm(sel.id)} is ${n ? 'part of ' + n : 'in none'} of the ${all.length} circles`; }
-  const paid = all.filter(x => x.paid === x.n).length; return all.length ? `${all.length} circles of AI money, ${paid ? paid : 'none'} paid all the way round` : 'No circles of AI money yet';
+  const paid = all.filter(x => x.paid === x.deals).length; return all.length ? `${all.length} circles of AI money, ${paid ? paid : 'none'} paid all the way round` : 'No circles of AI money yet';
 }
 function headline(){
   const h = $('#head'); if (!HEAD || !h) return; const m = mode === 'rings'; h.textContent = m ? chainLine() : HEAD.line; h.classList.toggle('long', h.textContent.length > 62);
@@ -1870,7 +1883,7 @@ function buildLegend(){
   ];
   LEGEND = Object.keys(TYPE).filter(k => isMoney({type:k}) && L.flows.some(f => f.type === k)).map(k => `<span>${line(COL[k], '')}${TYPE[k]}</span>`).join('') +
     `<span class="sep"></span>` + Object.keys(STATUS).map(k => `<span>${line(css('--ink-2'), DASH[k].join(' '), 2.5)}${STATUS[k]}</span>`).join('') +
-    `<span class="sep"></span>` + shapes.map(([n, s]) => `<span>${s}${n}</span>`).join('') + `<span class="sep"></span><span>${line(COL.product, '', 1.4)}Makes / owns</span>` +
+    `<span class="sep"></span>` + shapes.map(([n, s]) => `<span>${s}${n}</span>`).join('') + `<span class="sep"></span><span>${line(COL.product, '', 1.4)}Makes / owns</span>` + (L.flows.some(f => f.control) ? `<span><svg width="28" height="10"><path d="M1 5H27M4 1V9M9 1V9M14 1V9M19 1V9M24 1V9" stroke="${COL.control}" stroke-width="1.5"/></svg>Controls, no money moves</span>` : '') +
     `<span class="sep"></span><span><svg width="34" height="14"><rect x="1" y="1.5" width="32" height="11" rx="5.5" fill="#fff" stroke="${REL}"/><circle cx="6.5" cy="7" r="1.8" fill="${REL}"/></svg>Latest model (ringed if new)</span><span><svg width="6" height="14"><rect x="1.5" y="1" width="3" height="12" rx="1" fill="${REL}"/></svg>Frontier release on the timeline</span>` +
     (PENDING.size ? `<span class="sep"></span><span><svg width="28" height="8"><line x1="1" y1="4" x2="27" y2="4" stroke="${ink}" stroke-width="4.5"/><line x1="1" y1="4" x2="27" y2="4" stroke="${PAPER}" stroke-width="1.8"/></svg>Hollow: not yet independently checked</span>` : '');
   $('#legend').innerHTML = LEGEND;
