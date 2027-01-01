@@ -8,16 +8,16 @@
   if ((location.hash && location.hash.length > 1) || (location.search && location.search.length > 1)) location.replace('/ai/' + location.search + location.hash);
 </script>
 <title>The Buildout Ledger</title>
-<meta name="description" content="Two maps of where the money goes: who pays whom to build AI, and the dollars issued on blockchains. Every figure has a source and a date.">
+<meta name="description" content="One earth, three maps: who pays whom to build AI, who issues dollars on blockchains, and which governments can cut others off. Every figure has a source and a date.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Buildout Ledger">
 <meta property="og:title" content="The Buildout Ledger">
-<meta property="og:description" content="Two maps of where the money goes: who pays whom to build AI, and the dollars issued on blockchains. Every figure has a source and a date.">
+<meta property="og:description" content="One earth, three maps: who pays whom to build AI, who issues dollars on blockchains, and which governments can cut others off. Every figure has a source and a date.">
 <meta property="og:url" content="https://buildoutledger.com/">
 <meta property="og:image" content="https://buildoutledger.com/og-home.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Two round pictures: circles for the companies in the AI buildout, and dots for the dollars issued on blockchains.">
+<meta property="og:image:alt" content="A globe with a circle for each company in the AI buildout, set down where it has its head office.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F6F5F1">
 <link rel="canonical" href="https://buildoutledger.com/">
@@ -117,6 +117,42 @@
      "contentUrl": "https://buildoutledger.com/tokenization/raw/readings.csv"
     }
    ]
+  },
+  {
+   "@type": "Dataset",
+   "name": "Geopolitics of the AI buildout",
+   "url": "https://buildoutledger.com/geopolitics/",
+   "sameAs": "https://github.com/3nchiridion/buildout-ledger/tree/main/geopolitics",
+   "description": "Seventeen things AI can’t do without, which governments hold each one, and the rules by which one government can stop another from getting it: export licences, bans, pauses and their end dates. Every row carries its source, a grade, a status and a date.",
+   "keywords": [
+    "export controls",
+    "AI chips",
+    "rare earths",
+    "semiconductor supply chain",
+    "stablecoin regulation"
+   ],
+   "creator": {
+    "@type": "Person",
+    "name": "Derek"
+   },
+   "isAccessibleForFree": true,
+   "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "name": "The Buildout Ledger",
+    "url": "https://buildoutledger.com/"
+   },
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://buildoutledger.com/geopolitics/geopolitics.json"
+    },
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://buildoutledger.com/geopolitics/points.json"
+    }
+   ]
   }
  ]
 }
@@ -145,35 +181,34 @@ header,main,footer{position:relative}
 header{padding:22px 24px 0;text-align:center}
 .brand{font:650 15px/1.45 var(--sans);letter-spacing:-.01em;margin:0;text-align:left}
 h1{font:700 clamp(28px,3.1vw,60px)/1.06 var(--sans);letter-spacing:-.03em;margin:clamp(8px,2.2vh,30px) 0 0;text-wrap:balance}
-main{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);padding:clamp(14px,3vh,40px) 24px 0;max-width:2200px;width:100%;margin:0 auto}
-.door{container-type:inline-size;display:flex;flex-direction:column;justify-content:center;text-align:center;text-decoration:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-.pic{flex:1 1 0;min-height:170px;max-height:95cqw}      /* as tall as there is room for, never taller than the door is wide, so the name stays with its picture */
-.cap{padding-top:clamp(8px,2vh,22px);transition:opacity .3s}
-.cap b{display:block;font:700 clamp(21px,1.75vw,32px)/1.15 var(--sans);letter-spacing:-.02em}
-.cap i{display:inline-block;font-style:normal;transition:transform .25s cubic-bezier(.2,.7,.2,1)}
-.door:hover i,.door:focus-visible i{transform:translateX(5px)}
-.cap span{display:block;min-height:1.45em;margin-top:3px;color:var(--muted);font-size:clamp(14px,1vw,18px)}
-.cap span em{font:600 .95em var(--mono);color:var(--ink);letter-spacing:-.02em}
-footer{display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:space-between;align-items:center;padding:clamp(12px,2.8vh,30px) 24px 18px;font-size:13px;color:var(--muted);transition:opacity .3s}
+main{display:grid;grid-template-rows:minmax(0,1fr) auto;padding:clamp(12px,2.4vh,30px) 24px 0;min-height:0}
+#earth{min-height:260px;justify-self:center;width:min(100%,88vh);cursor:grab;touch-action:pan-y} #earth:active{cursor:grabbing}
+nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;max-width:1180px;margin:0 auto;padding-top:clamp(14px,2.8vh,34px);transition:opacity .3s}
+.door{display:block;text-align:center;text-decoration:none;color:var(--muted);transition:color .3s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.door b{display:block;font:700 clamp(20px,1.7vw,30px)/1.15 var(--sans);letter-spacing:-.02em}
+.door i{display:inline-block;font-style:normal;transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+.door.on,.door:hover,.door:focus-visible{color:var(--ink)} .door:hover i,.door:focus-visible i{transform:translateX(5px)}
+.door span{display:block;min-height:1.45em;margin-top:3px;color:var(--muted);font-size:clamp(14px,1vw,18px)}
+.door span em{font:600 .95em var(--mono);letter-spacing:-.02em} .door.on span em{color:var(--ink)}
+footer{display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:space-between;align-items:center;padding:clamp(12px,2.6vh,28px) 24px 18px;font-size:13px;color:var(--muted);transition:opacity .3s}
 footer span{display:flex;flex-wrap:wrap;gap:0 18px}
 footer a{padding:4px 0;text-decoration-color:var(--line-2)}
 footer a:hover{color:var(--ink);text-decoration-color:currentColor}
 header h1{transition:opacity .3s}
-.off .cap,.off footer,.off h1{opacity:0}
+.off nav,.off footer,.off h1{opacity:0}
 @media (max-aspect-ratio:9/10){
   header{padding:16px 18px 0;text-align:left}
   h1{font-size:clamp(25px,7.6vw,48px);margin-top:10px}
-  main{grid-auto-flow:row;grid-auto-rows:minmax(0,1fr);padding:16px 18px 0;gap:12px}
-  .pic{min-height:112px}
-  .cap{padding-top:6px}
-  .cap b{font-size:20px}
-  .cap span{margin-top:0;font-size:14px}
-  footer{padding:10px 18px calc(10px + env(safe-area-inset-bottom));font-size:clamp(11.8px,3.3vw,13px);gap:0 18px}
+  main{padding:14px 18px 0} #earth{width:100%;min-height:240px}
+  nav{grid-template-columns:minmax(0,1fr);padding-top:12px;max-width:560px}
+  .door{display:flex;justify-content:space-between;align-items:baseline;gap:12px;text-align:left;padding:11px 0;border-top:1px solid var(--line-2)}
+  .door b{font-size:clamp(17px,4.9vw,24px);white-space:nowrap} .door span{margin:0;font-size:clamp(12px,3.4vw,16px);text-align:right;min-height:0}
+  footer{padding:10px 18px calc(10px + env(safe-area-inset-bottom));font-size:clamp(11.8px,3.3vw,13px);gap:0 18px;border-top:1px solid var(--line-2);margin:0}
   footer span{gap:0 clamp(9px,3vw,18px)}
 }
 @media (max-height:480px) and (orientation:landscape){
-  header{display:flex;gap:20px;align-items:baseline;padding-top:12px}
-  h1{margin:0;font-size:20px} .pic{min-height:120px} .cap{padding-top:4px} .cap b{font-size:18px} footer{padding:6px 24px 8px}
+  header{padding-top:12px} h1{font-size:20px;margin:0;text-align:left} .brand{display:none}
+  main{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:20px;align-items:center;padding-top:6px} #earth{height:100%;min-height:200px;width:100%} nav{grid-template-columns:1fr;gap:8px;padding:0} .door{text-align:left} .door b{font-size:18px} footer{padding:4px 24px 6px}
 }
 @media (prefers-reduced-motion:reduce){ *{transition:none !important} }
 </style>
@@ -182,94 +217,104 @@ header h1{transition:opacity .3s}
 <canvas id="stage" aria-hidden="true"></canvas>
 <header>
   <p class="brand">The Buildout Ledger</p>
-  <h1>Follow the money into AI and onto blockchains</h1>
+  <h1>Who pays, who issues, and who can say no</h1>
 </header>
 <main>
-  <a class="door" id="ai" href="/ai/"><span class="pic"></span><span class="cap"><b>AI map <i>→</i></b><span></span></span></a>
-  <a class="door" id="tokenization" href="/tokenization/"><span class="pic"></span><span class="cap"><b>Tokenization map <i>→</i></b><span></span></span></a>
-  <a class="door" id="stack" href="/stack/"><span class="pic"></span><span class="cap"><b>AI stack <i>→</i></b><span></span></span></a>
+  <div id="earth" aria-hidden="true"></div>
+  <nav aria-label="Maps">
+    <a class="door" id="ai" href="/ai/"><b>AI map <i>→</i></b><span></span></a>
+    <a class="door" id="tokenization" href="/tokenization/"><b>Tokenization map <i>→</i></b><span></span></a>
+    <a class="door" id="geopolitics" href="/geopolitics/"><b>Geopolitics <i>→</i></b><span></span></a>
+  </nav>
 </main>
 <footer>
   <span><span>By Derek</span><span>Every figure has a source</span><span id="asof"></span></span>
   <span><a href="/edition/2026-11-14/">14 Nov 2026 edition</a><a href="https://github.com/3nchiridion/buildout-ledger">Data and code</a></span>
 </footer>
+<script src="/home/earth.js"></script>
 <script>
 (() => {
 "use strict";
 const $ = s => document.querySelector(s), css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-const INK = css('--ink'), SANS = css('--sans'), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const INK = css('--ink'), PAPER = css('--paper'), SANS = css('--sans'), MONO = css('--mono'), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const TINT = {sink: INK}; for (const k of ['capital', 'applications', 'models', 'infrastructure', 'chips', 'energy']) TINT[k] = css('--t-' + k);
-// the two maps' timings, in seconds, so that all three pages move alike
-const MOTION = {glide: 1.1, spread: 0.18, fade: 0.3, leave: 0.28};
+// the two maps' timings, in seconds, so that all the pages move alike. turn: the earth coming round; stay: how long each picture is shown on the one round it makes by itself
+const MOTION = {turn: 1.5, fade: 0.35, leave: 0.28, stay: 3.6};
 const money = v => v >= 1e12 ? '$' + (v / 1e12).toFixed(2) + 'T' : v >= 1e11 ? '$' + Math.round(v / 1e9) + 'B' : '$' + (v / 1e9).toFixed(1) + 'B';
 const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], day = d => { const [y, m, n] = d.split('-').map(Number); return n + ' ' + MON[m - 1] + ' ' + y; };
-const cv = $('#stage'), ctx = cv.getContext('2d');
+const cv = $('#stage'), ctx = cv.getContext('2d'), GOLD = 2.399963229728653, RAD = Math.PI / 180;
 
-/* ---------- one door per page: what it says, and the picture it draws ---------- */
+/* ---------- places on a sphere ---------- */
+const vec = (lat, lon) => [Math.cos(lat * RAD) * Math.cos(lon * RAD), Math.cos(lat * RAD) * Math.sin(lon * RAD), Math.sin(lat * RAD)];
+const unit = v => { const l = Math.hypot(...v) || 1; return [v[0] / l, v[1] / l, v[2] / l]; }, dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+function beside(v, d, a){ const n = unit(Math.abs(v[2]) > 0.95 ? [1, 0, 0] : [-v[1], v[0], 0]), m = [v[1] * n[2] - v[2] * n[1], v[2] * n[0] - v[0] * n[2], v[0] * n[1] - v[1] * n[0]], c = Math.cos(d), s = Math.sin(d), x = Math.cos(a) * s, y = Math.sin(a) * s; return [v[0] * c + n[0] * x + m[0] * y, v[1] * c + n[1] * x + m[1] * y, v[2] * c + n[2] * x + m[2] * y]; }
+function settle(items, gap, pull = 0.02){       // everyone as near home as there is room for: circles that share a city move apart along the ground, largest least
+  items.forEach((q, i) => { q.home = vec(q.lat, q.lon); q.v = beside(q.home, 0.002 * (i % 40 + 1), i * GOLD); });
+  for (let k = 0; k < 420; k++){
+    for (const q of items) q.v = unit([0, 1, 2].map(i => q.v[i] + (q.home[i] - q.v[i]) * pull));
+    for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++){ const a = items[i], b = items[j], m = (a.r + b.r) * gap, dx = b.v[0] - a.v[0], dy = b.v[1] - a.v[1], dz = b.v[2] - a.v[2], d2 = dx * dx + dy * dy + dz * dz; if (d2 >= m * m) continue;
+      const d = Math.sqrt(d2) || 1e-6, f = (m - d) / d / (a.r * a.r + b.r * b.r), fa = f * b.r * b.r, fb = f * a.r * a.r; a.v = unit([a.v[0] - dx * fa, a.v[1] - dy * fa, a.v[2] - dz * fa]); b.v = unit([b.v[0] + dx * fb, b.v[1] + dy * fb, b.v[2] + dz * fb]); }
+  }
+  return items;
+}
+
+/* ---------- three pictures on one earth: what each says, where the earth turns to, and what it sets down ---------- */
 const DOORS = {
   ai: {
-    line: d => [money(d.deals_usd), ' in deals between companies'],
-    items: d => d.circles.map(([id, name, band, kind, x, y, r]) => ({id, name, kind, x0: x, y0: y, r, fill: TINT[band], dark: band === 'sink'})),
-    draw: drawCircles, hand: (D, top) => D.items.map(q => ({id: q.id, x: q.x, y: q.y - top, r: q.r * D.R * D.k.v * q.s, fill: q.kind === 2 ? '#fff' : q.fill, kind: q.kind, ink: q.dark ? '#fff' : INK, fs: q.fs || 0, lines: q.fs ? fitName(q.name).lines : []})),
+    at: [37, -93], line: d => [money(d.maps.ai.deals_usd), ' in deals between companies'],
+    items: d => settle(d.maps.ai.circles.filter(c => d.places.companies[c[0]]).map(([id, name, band, kind, , , r]) => ({id, name, kind, r: r * 0.4, lat: d.places.companies[id].lat, lon: d.places.companies[id].lon, fill: TINT[band]})), 1.06),
+    draw: drawCircles, hand: (D, top) => D.items.filter(q => q.z > 0.05).map(q => ({id: q.id, x: q.x, y: q.y - top, r: q.r * E.R, fill: q.kind === 2 ? '#fff' : q.fill, kind: q.kind, ink: INK, fs: q.fs || 0, lines: q.fs ? fitName(q.name).lines : []})),
   },
   tokenization: {
-    line: d => [money(d.dollars_usd), ' in tokenized dollars'],
-    // a sunflower: every dot has the same room, so each token's area is its share of the dollars. The largest token is in the middle
-    items: d => { const n = d.tokens.reduce((t, x) => t + x[2], 0), out = []; let i = 0;
-      for (const [id, , k] of d.tokens) for (let j = 0; j < k; j++, i++){ const r = Math.sqrt((i + 0.5) / n) * 0.985, t = i * 2.399963229728653 - Math.PI / 2; out.push({id, th: (i * 2.399963229728653) % (2 * Math.PI), x0: r * Math.cos(t), y0: r * Math.sin(t), r: 0.8 / Math.sqrt(n), fill: css(id === 'usdt' ? '--usdt' : id === 'usdc' ? '--usdc' : '--other')}); } return out; },
-    draw: drawDots, hand: (D, top) => { const by = {}; for (const q of D.items.slice().sort((a, b) => a.th - b.th)) (by[q.id] ||= {fill: q.fill, xy: []}).xy.push(Math.round(q.x * 10) / 10, Math.round((q.y - top) * 10) / 10); return by; },      // in the map's own order, clockwise, so each dot keeps its place in its token
+    at: [25, -84], line: d => [money(d.maps.tokenization.dollars_usd), ' in tokenized dollars'],
+    // one dot is $100 million, set down in a round patch where its issuer is licensed
+    items: d => { const K = 0.0098, caps = settle(d.maps.tokenization.tokens.filter(t => d.places.issuers[t[0]]).map(([id, , n]) => ({id, n, r: K * Math.sqrt(n), lat: d.places.issuers[id].lat, lon: d.places.issuers[id].lon})), 1.04, 0.05);
+      return caps.flatMap(c => Array.from({length: c.n}, (_, i) => ({id: c.id, cap: c, th: (i * GOLD) % (2 * Math.PI), v: beside(c.v, K * Math.sqrt(i + 0.5), i * GOLD), r: 0.8 * K, fill: css(c.id === 'usdt' ? '--usdt' : c.id === 'usdc' ? '--usdc' : '--other')}))); },
+    draw: drawDots, hand: (D, top) => { const by = {}; for (const q of D.items.slice().sort((a, b) => a.th - b.th)) if (dot(q.cap.v, E.c) > 0.1) (by[q.id] ||= {fill: q.fill, xy: []}).xy.push(Math.round(q.x * 10) / 10, Math.round((q.y - top) * 10) / 10); return by; },      // in the map's own order, clockwise, so each dot keeps its place in its token
   },
-  stack: {
-    file: 'stack.json',
-    line: d => [String(d.points), ' points that few can supply'],
-    // one slab per point, top of the stack first, as wide as the number that can supply it: where it is thin, everyone waits on one
-    items: d => { const n = d.slabs.length, h = 1.9 / n, top = Math.max(...d.slabs.map(s => s[2])); return d.slabs.map(([id, band, k, permit], i) => ({id, permit, x0: 0, y0: -0.95 + h * (i + 0.5), r: h * 0.41, w: 0.8 * k / top, fill: TINT[band] || TINT.capital})); },
-    draw: drawSlabs,
+  geopolitics: {
+    file: 'geopolitics.json', at: [90, 6], flat: 1,      // the globe opens into a flat disc seen from above the North Pole, as on the page itself, so that every government is in view
+    line: d => [String(d.geo.in_force), ' limits on who can buy what'],
+    items: d => { const L = settle(d.geo.governments.map(([id, name, lat, lon, n]) => ({id, name, lat, lon, n, r: 0.036 * Math.sqrt(n) + 0.016})), 2.05, 0.03); L.arcs = d.geo.arcs.map(([a, b, n]) => [L.find(q => q.id === a), L.find(q => q.id === b), n]); return L; },
+    draw: drawGovernments,
   },
 };
 
 /* ---------- motion ---------- */
 function spring(n, k, to, T, dt){ const w = 6.6 / T, x = n[k] - to, v = 'v' + k, c = ((n[v] || 0) + w * x) * dt, e = Math.exp(-w * dt); n[k] = to + (x + c) * e; n[v] = ((n[v] || 0) - w * c) * e; }
-const doors = [], P = {x: -1, y: -1, door: null, focus: null};
-let clock = 0, last = 0, busy = 0, running = false, leaving = null;
-const wake = s => { busy = Math.max(busy, clock + s); if (!running && !reduce){ running = true; last = performance.now(); requestAnimationFrame(frame); } else if (reduce) still(); };
+const EDGE = 100, doors = [], E = {flat: 0, lim: 1, rim: 0, lat: 12, lon: -150, to: [37, -93], R: 100, cx: 0, cy: 0, c: [1, 0, 0]};
+let land = null, now = null, clock = 0, last = 0, busy = 0, running = false, leaving = null, round = reduce ? null : 0, turnAt = 0;
+const wake = s => { busy = Math.max(busy, clock + s); if (reduce) return still(); if (!running){ running = true; last = performance.now(); requestAnimationFrame(frame); } };
+function turnTo(D, own){       // the earth turns to a picture. Anything the reader does ends the round it makes by itself
+  if (!own) round = null; if (!D || leaving) return; now = D; let lon = D.at[1]; while (lon - E.lon > 180) lon -= 360; while (lon - E.lon < -180) lon += 360; E.to = [D.at[0], lon];
+  for (const x of doors) x.a.classList.toggle('on', x === D); wake(MOTION.turn * 2.2);
+}
 function measure(){
   const dpr = Math.min(2, devicePixelRatio || 1), W = document.documentElement.clientWidth, H = Math.max(document.body.offsetHeight, innerHeight);
   cv.style.height = H + 'px'; if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)){ cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); }
-  cv.dpr = dpr; cv.W = W; cv.H = H;
-  for (const D of doors){ const b = D.pic.getBoundingClientRect(); D.cx = b.left + b.width / 2; D.cy = b.top + scrollY + b.height / 2; D.R = Math.max(40, Math.min(b.width * 0.47, b.height * 0.485)); }
+  cv.dpr = dpr; cv.W = W; cv.H = H; const b = $('#earth').getBoundingClientRect(); E.cx = b.left + b.width / 2; E.cy = b.top + scrollY + b.height / 2; E.R = Math.max(60, Math.min(b.width, b.height) / 2 - 2);
 }
-function goal(D, q){          // where it belongs, and how it gives way to the pointer
-  const R = D.R * D.k.v; let x = D.cx + q.x0 * R, y = D.cy + q.y0 * R;
-  if (D.p > 0.01){ const dx = x - P.x, dy = y - P.y, d = Math.hypot(dx, dy) || 1, f = D.p * (D.draw === drawDots ? (Math.sqrt(d * d + (R * 0.1) ** 2) - d) : R * 0.045 * Math.min(1, d / (R * 0.2)) * Math.max(0, 1 - d / (R * 2.2))); x += dx / d * f; y += dy / d * f; }
-  return [x, y];
+function frame(t){
+  const dt = Math.min(0.05, (t - last) / 1000); last = t; clock += dt;
+  if (round !== null && clock > turnAt){ round++; turnAt = clock + MOTION.stay; if (round > doors.length) round = null; else turnTo(doors[round % doors.length], true); if (round !== null) busy = Math.max(busy, turnAt + 0.1); }
+  spring(E, 'lat', E.to[0], MOTION.turn, dt); spring(E, 'lon', E.to[1], MOTION.turn, dt); spring(E, 'flat', now && now.flat ? 1 : 0, MOTION.turn, dt);
+  for (const D of doors) spring(D.al, 'v', D === now ? 1 : 0, MOTION.fade, dt);
+  paint(); if (clock < busy || drag) requestAnimationFrame(frame); else running = false;
 }
-function frame(now){
-  const dt = Math.min(0.05, (now - last) / 1000); last = now; clock += dt; let moving = false;
-  for (const D of doors){
-    const on = P.door === D || P.focus === D, other = !on && doors.some(x => P.door === x || P.focus === x);
-    spring(D.k, 'v', leaving === D ? 1.05 : on ? 1.02 : 1, 0.5, dt); spring(D.al, 'v', leaving && leaving !== D ? 0 : other ? 0.5 : 1, MOTION.fade, dt);
-    D.p += ((P.door === D && P.x >= 0 && !leaving ? 1 : 0) - D.p) * Math.min(1, dt * 7);
-    const T = clock - D.t0 > MOTION.glide * 1.7 ? 0.35 : MOTION.glide;
-    for (const q of D.items){ if (clock < q.at) continue; const [x, y] = goal(D, q); spring(q, 'x', x, T, dt); spring(q, 'y', y, T, dt); if (q.s < 0.999) spring(q, 's', 1, 0.7, dt); }
-  }
-  paint();
-  if (clock < busy) requestAnimationFrame(frame); else running = false;
-}
-function still(){ for (const D of doors){ const on = P.door === D || P.focus === D; D.k.v = 1; D.p = 0; D.al.v = !on && doors.some(x => P.door === x || P.focus === x) ? 0.5 : 1; for (const q of D.items){ [q.x, q.y] = goal(D, q); q.s = 1; } } paint(); }
-function paint(){ ctx.setTransform(cv.dpr, 0, 0, cv.dpr, 0, 0); ctx.clearRect(0, 0, cv.W, cv.H); for (const D of doors) if (D.al.v > 0.01) D.draw(D); ctx.globalAlpha = 1; }
-function begin(){             // both pictures come together as the maps do: from a little nearer the middle, largest first
-  clock = last ? clock : 0;
-  for (const D of doors){ D.t0 = clock; const n = D.items.length; D.items.forEach((q, i) => { q.at = clock + i / n * MOTION.spread * 4; q.x = D.cx + q.x0 * D.R * 0.72; q.y = D.cy + q.y0 * D.R * 0.72; q.vx = q.vy = q.vs = 0; q.s = 0; }); }
-  wake(MOTION.glide * 2 + MOTION.spread * 4);
+function still(){ [E.lat, E.lon] = E.to; E.flat = now && now.flat ? 1 : 0; for (const D of doors) D.al.v = D === now ? 1 : 0; paint(); }
+function paint(){
+  ctx.setTransform(cv.dpr, 0, 0, cv.dpr, 0, 0); ctx.clearRect(0, 0, cv.W, cv.H); ctx.globalAlpha = 1; const {cx, cy, R} = E; E.c = vec(E.lat, E.lon);
+  ctx.beginPath(); ctx.arc(cx, cy, R, 0, 6.2832); ctx.fillStyle = '#FBFAF7'; ctx.fill();
+  if (land){ const V = Earth.view(Math.max(0, Math.min(1, E.flat)), EDGE).set(Math.max(-90, Math.min(90, E.lat)), E.lon, cx, cy, R); E.lim = V.lim; E.rim = Math.cos(V.edge * RAD); ctx.beginPath(); Earth.path(V.p, ctx)(land); ctx.fillStyle = '#E2DED3'; ctx.fill(); }
+  ctx.beginPath(); ctx.arc(cx, cy, R, 0, 6.2832); ctx.strokeStyle = INK; ctx.lineWidth = R > 140 ? 1.3 : 1; ctx.stroke();
+  const a = E.lat * RAD, o = E.lon * RAD, ex = [-Math.sin(o), Math.cos(o), 0], ny = [-Math.sin(a) * Math.cos(o), -Math.sin(a) * Math.sin(o), Math.cos(a)];
+  for (const D of doors){ if (D.al.v < 0.01) continue; for (const q of D.items){ let x = dot(q.v, ex), y = dot(q.v, ny); q.z = dot(q.v, E.c); const f = Math.max(0, Math.min(1, E.flat)), k = (1 - f + f * Math.sqrt(2 / (1 + Math.max(q.z, -0.9)))) / E.lim; x *= k; y *= k; if (q.z < E.rim){ const l = Math.hypot(x, y) || 1; x /= l; y /= l; } q.up = q.z - E.rim; q.z = q.z + (1 - q.z) * f; if (q.up < 0) q.z = -1; q.x = cx + x * R; q.y = cy - y * R; } D.draw(D); }
+  ctx.globalAlpha = 1;
 }
 
-/* ---------- drawing, as the maps draw ---------- */
-function drawDots(D){
-  const R = D.R * D.k.v; ctx.globalAlpha = D.al.v; let fill = null; ctx.beginPath();
-  for (const q of D.items){ if (q.s < 0.02) continue; if (q.fill !== fill){ if (fill){ ctx.fillStyle = fill; ctx.fill(); } fill = q.fill; ctx.beginPath(); } const r = q.r * R * q.s; ctx.moveTo(q.x + r, q.y); ctx.arc(q.x, q.y, r, 0, 6.2832); }
-  if (fill){ ctx.fillStyle = fill; ctx.fill(); }
-}
+/* ---------- drawing, as the maps draw. A circle lies on the ground, so it narrows as it nears the edge ---------- */
+function lying(q, r){ const a = Math.atan2(q.y - E.cy, q.x - E.cx), z = leaving ? 1 : Math.max(0.02, q.z); ctx.beginPath(); ctx.ellipse(q.x, q.y, r * z, r, a, 0, 6.2832); return [a, z]; }
+function drawDots(D){ const r = D.items[0].r * E.R; ctx.globalAlpha = D.al.v; let fill = null; ctx.beginPath(); for (const q of D.items){ if (q.z < 0.02) continue; if (q.fill !== fill){ if (fill){ ctx.fillStyle = fill; ctx.fill(); } fill = q.fill; ctx.beginPath(); } ctx.moveTo(q.x + r, q.y); ctx.arc(q.x, q.y, r, 0, 6.2832); } if (fill){ ctx.fillStyle = fill; ctx.fill(); } }
 const FIT = {};
 function fitName(name){       // the best way to break a name into lines, and the radius it needs for each pixel of type
   if (FIT[name]) return FIT[name]; const words = name.split(' '), tries = []; ctx.font = `600 100px ${SANS}`;
@@ -278,56 +323,59 @@ function fitName(name){       // the best way to break a name into lines, and th
   return FIT[name] = best;
 }
 function drawCircles(D){
-  const R = D.R * D.k.v, pen = R > 140 ? 1.3 : 1; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  for (const q of D.items){
-    const r = q.r * R * q.s; if (r < 0.5) continue; ctx.globalAlpha = D.al.v;
-    ctx.beginPath(); ctx.arc(q.x, q.y, r, 0, 6.2832); ctx.fillStyle = q.kind === 2 ? '#fff' : q.fill; ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = pen; if (q.kind === 2) ctx.setLineDash([4, 3]); ctx.stroke(); ctx.setLineDash([]);
-    if (q.kind === 1 && r > 9){ ctx.lineWidth = 0.9; ctx.beginPath(); ctx.arc(q.x, q.y, r - 3, 0, 6.2832); ctx.stroke(); }
-    const full = q.r * D.R, F = fitName(q.name), fs = Math.floor(2 * Math.min(full * 0.3, (full - 5) / F.k, 30)) / 2; q.fs = fs < 10 ? 0 : fs; if (!q.fs) continue;      // a name is written only where it can be read
-    ctx.globalAlpha = D.al.v * Math.max(0, q.s * 2.5 - 1.5); ctx.fillStyle = q.dark ? '#fff' : INK; ctx.font = `600 ${fs}px ${SANS}`; F.lines.forEach((t, i) => ctx.fillText(t, q.x, q.y + (i - (F.lines.length - 1) / 2) * fs * 1.1));
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  for (const q of D.items.slice().sort((a, b) => a.z - b.z)){
+    if (q.z < 0.02) continue; const r = q.r * E.R; ctx.globalAlpha = D.al.v; const [a, z] = lying(q, r);
+    ctx.fillStyle = q.fill; ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = r > 14 ? 1.3 : 0.9; ctx.stroke(); if (q.kind === 1 && r > 9){ ctx.lineWidth = 0.9; lying(q, r - 3); ctx.stroke(); }
+    const F = fitName(q.name), fs = Math.floor(2 * Math.min(r * 0.42, (r - 3) / F.k, 30)) / 2; q.fs = fs < 9.5 ? 0 : fs; if (!q.fs || z < 0.5) continue;      // a name is written only where it can be read
+    ctx.save(); ctx.translate(q.x, q.y); ctx.rotate(a); ctx.scale(z, 1); ctx.rotate(-a); ctx.fillStyle = INK; ctx.font = `600 ${fs}px ${SANS}`; F.lines.forEach((t, i) => ctx.fillText(t, 0, (i - (F.lines.length - 1) / 2) * fs * 1.1)); ctx.restore();
   }
 }
-
-function drawSlabs(D){
-  const R = D.R * D.k.v, pen = R > 140 ? 1.3 : 1; ctx.strokeStyle = INK; ctx.lineWidth = pen;
-  for (const q of D.items){
-    const w = q.w * R * q.s, r = q.r * R; if (w < 0.5) continue; ctx.globalAlpha = D.al.v;
-    ctx.beginPath(); ctx.roundRect(q.x - w, q.y - r, 2 * w, 2 * r, Math.min(w, r) * 0.45); ctx.fillStyle = q.fill; ctx.fill(); if (q.permit) ctx.setLineDash([4, 3]); ctx.stroke(); ctx.setLineDash([]);
-  }
+function drawGovernments(D){       // who can cut off whom: a circle for each government, as large as the number of things it holds, and an arrow for the limits one has written against another
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  for (const [A, B, n] of D.items.arcs){ if (A.z < 0.05 || B.z < 0.05) continue; const dx = B.x - A.x, dy = B.y - A.y, d = Math.hypot(dx, dy) || 1, bow = Math.min(0.2, 40 / d + 0.08) * d, mx = (A.x + B.x) / 2 + dy / d * bow, my = (A.y + B.y) / 2 - dx / d * bow;
+    const edge = (p, r) => { const ex = mx - p.x, ey = my - p.y, l = Math.hypot(ex, ey) || 1; return [p.x + ex / l * r, p.y + ey / l * r]; }, s = edge(A, A.r * E.R + 3), t = edge(B, B.r * E.R + 5);
+    ctx.globalAlpha = D.al.v; ctx.strokeStyle = ctx.fillStyle = INK; ctx.lineWidth = Math.min(3, 1 + n * 0.3); ctx.beginPath(); ctx.moveTo(...s); ctx.quadraticCurveTo(mx, my, ...t); ctx.stroke(); const an = Math.atan2(t[1] - my, t[0] - mx), h = 7 + Math.min(3, n * 0.5); ctx.beginPath(); ctx.moveTo(t[0] + 2 * Math.cos(an), t[1] + 2 * Math.sin(an)); ctx.lineTo(t[0] - h * Math.cos(an - 0.42), t[1] - h * Math.sin(an - 0.42)); ctx.lineTo(t[0] - h * Math.cos(an + 0.42), t[1] - h * Math.sin(an + 0.42)); ctx.fill(); }
+  ctx.globalAlpha = D.al.v;
+  for (const q of D.items){ if (q.z < 0.02) continue; const r = q.r * E.R; lying(q, r); ctx.fillStyle = '#fff'; ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = 1.3; ctx.stroke(); if (r > 9){ ctx.fillStyle = INK; ctx.font = `600 ${Math.min(22, Math.max(10, r * 0.72))}px ${MONO}`; ctx.fillText(q.n, q.x, q.y + 0.5); } }
+  ctx.globalAlpha = D.al.v * Math.max(0, E.flat * 2 - 1); ctx.fillStyle = INK; ctx.strokeStyle = 'rgba(251,250,247,.92)'; ctx.lineWidth = 4; ctx.font = `600 ${E.R > 200 ? 13 : 11}px ${SANS}`;
+  for (const q of D.items) if (q.z > 0 && (E.R > 200 ? q.n > 1 || q.id === 'NL' : q.n > 2 || q.id === 'CN')){ const y = q.y + q.r * E.R + 11; ctx.strokeText(q.name, q.x, y); ctx.fillText(q.name, q.x, y); }
 }
 
-/* ---------- opening a map: the other picture steps back, and this one is handed over exactly as it stands, so the map can go on from there ---------- */
+/* ---------- opening a page: its picture is handed over exactly as it stands, so the map can go on from there ---------- */
 function open(D, e){
   if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || leaving) return;
-  if (reduce || !D.items.length) return; e.preventDefault(); leaving = D; P.door = D; document.body.classList.add('off'); wake(1);
+  if (reduce || !D.items.length) return; e.preventDefault(); const there = now === D && Math.hypot(E.lat - E.to[0], E.lon - E.to[1]) < 2 && D.al.v > 0.95; turnTo(D); leaving = D; document.body.classList.add('off'); wake(1);
   setTimeout(() => {
-    if (DOORS[D.id].hand) try { sessionStorage.setItem('handoff', JSON.stringify({map: D.id, at: Date.now(), w: innerWidth, h: innerHeight, r: D.items[0].r * D.R * D.k.v, items: DOORS[D.id].hand(D, scrollY)})); } catch (_) {}
+    if (D.hand && there) try { sessionStorage.setItem('handoff', JSON.stringify({map: D.id, at: Date.now(), w: innerWidth, h: innerHeight, r: D.items[0].r * E.R, items: D.hand(D, scrollY)})); } catch (_) {}
     location.href = D.a.href;
   }, MOTION.leave * 1000);
 }
-// the map's own files are asked for once somebody reaches for its door, never before
-function ready(D){ if (D.asked || (navigator.connection && navigator.connection.saveData)) return; D.asked = true; for (const u of [D.a.href, D.a.href + (DOORS[D.id].file || 'ledger.json')]) fetch(u, {priority: 'low'}).catch(() => {}); }
+// a page's own files are asked for once somebody reaches for its name, never before
+function ready(D){ if (D.asked || (navigator.connection && navigator.connection.saveData)) return; D.asked = true; for (const u of [D.a.href, D.a.href + (D.file || 'ledger.json')]) fetch(u, {priority: 'low'}).catch(() => {}); }
 
+let drag = null;
+function bindEarth(){         // the earth can be turned by hand, and a tap shows the next picture
+  const el = $('#earth'); el.addEventListener('pointerdown', e => { if (leaving) return; drag = {x: e.clientX, y: e.clientY, at: [E.lat, E.lon], far: 0}; el.setPointerCapture(e.pointerId); });
+  el.addEventListener('pointermove', e => { if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.far = Math.max(drag.far, Math.hypot(dx, dy)); if (drag.far < 5) return; round = null; E.to = [Math.max(-88, Math.min(88, drag.at[0] + dy / E.R / RAD)), drag.at[1] - dx / E.R / RAD / Math.max(0.35, Math.cos(drag.at[0] * RAD))]; if (!reduce){ [E.lat, E.lon] = E.to; E.vlat = E.vlon = 0; } wake(0.5); });
+  const up = e => { if (!drag) return; const tap = drag.far < 5 && e.type === 'pointerup'; drag = null; if (tap) turnTo(doors[(doors.indexOf(now) + 1) % doors.length]); }; el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
+}
 function start(data){
-  for (const id in DOORS){ const a = document.getElementById(id), d = data[id]; if (!a || !d) continue;
-    const D = {id, a, pic: a.querySelector('.pic'), draw: DOORS[id].draw, items: DOORS[id].items(d), k: {v: 1}, al: {v: 1}, p: 0}; doors.push(D);
-    const [n, t] = DOORS[id].line(d), s = a.querySelector('.cap > span'), em = document.createElement('em'); em.textContent = n; s.replaceChildren(em, t);
-    a.addEventListener('pointerenter', e => { ready(D); if (e.pointerType === 'mouse'){ P.door = D; P.x = e.pageX; P.y = e.pageY; wake(1.2); } });
-    a.addEventListener('pointermove', e => { if (e.pointerType === 'mouse'){ P.x = e.pageX; P.y = e.pageY; wake(1); } });
-    a.addEventListener('pointerleave', () => { if (!leaving){ P.door = null; wake(1.2); } });
-    a.addEventListener('pointerdown', () => ready(D));
-    a.addEventListener('focus', () => { if (a.matches(':focus-visible')){ ready(D); P.focus = D; wake(1.2); } }); a.addEventListener('blur', () => { P.focus = null; wake(1.2); });
-    a.addEventListener('click', e => open(D, e));
+  for (const id in DOORS){ const a = document.getElementById(id), S = DOORS[id]; if (!a || (id === 'geopolitics' && !data.geo)) continue;
+    const D = {id, a, ...S, items: S.items(data), al: {v: 0}}; doors.push(D);
+    const [n, t] = S.line(data), s = a.querySelector('span'), em = document.createElement('em'); em.textContent = n; s.replaceChildren(em, t);
+    a.addEventListener('pointerenter', e => { ready(D); if (e.pointerType === 'mouse') turnTo(D); }); a.addEventListener('pointerdown', () => ready(D));
+    a.addEventListener('focus', () => { if (a.matches(':focus-visible')){ ready(D); turnTo(D); } }); a.addEventListener('click', e => open(D, e));
   }
-  $('#asof').textContent = 'Data to ' + day([data.ai.as_of, data.tokenization.as_of].sort()[0]);      // the older of the two, so it never claims more than both maps hold
-  measure(); reduce ? still() : begin();
-  new ResizeObserver(() => { measure(); for (const D of doors) D.t0 = -9; wake(1.4); }).observe(document.body);
+  $('#asof').textContent = 'Data to ' + day([data.maps.ai.as_of, data.maps.tokenization.as_of].sort()[0]);      // the older of the two, so it never claims more than both maps hold
+  land = Earth.unpack(data.land.land); measure(); bindEarth(); turnAt = MOTION.stay + 1; turnTo(doors[0], true); if (round !== null) busy = turnAt + 0.1;
+  new ResizeObserver(() => { measure(); wake(0.2); }).observe(document.body);
   if (document.fonts) document.fonts.load(`600 16px "Hanken Grotesk"`).then(() => { for (const k in FIT) delete FIT[k]; measure(); wake(0.3); }).catch(() => {});
 }
 // coming back with the browser's back button finds the page as it was left, so it is set out again
-addEventListener('pageshow', e => { if (e.persisted){ leaving = null; P.door = P.focus = null; document.body.classList.remove('off'); for (const D of doors){ D.al.v = 1; D.k.v = 1; } measure(); wake(1.4); } });
+addEventListener('pageshow', e => { if (e.persisted){ leaving = null; document.body.classList.remove('off'); measure(); wake(1); } });
 const get = u => fetch(u).then(r => { if (!r.ok) throw r.status; return r.json(); });
-Promise.all([get('/home/figures.json'), get('/stack/door.json').catch(() => null)]).then(([maps, stack]) => start({...maps, stack})).catch(() => {});      // without it the two links still work
+Promise.all([get('/home/figures.json'), get('/home/places.json'), get('/home/land.json'), get('/geopolitics/door.json').catch(() => null)]).then(([maps, places, land, geo]) => start({maps, places, land, geo})).catch(() => {});      // without them the three links still work
 })();
 </script>
 </body>

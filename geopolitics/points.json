@@ -73,7 +73,63 @@
     "holder": "Sell the default to one model maker at a time, and keep the right to switch.",
     "dependents": "Bid for the default, and build a direct habit in case the bid is lost."
    },
-   "weak": "The count of two leaves out China. The $20 billion is for 2022, and no newer court figure was found."
+   "weak": "The count of two leaves out China. The $20 billion is for 2022, and no newer court figure was found.",
+   "places": [
+    {
+     "cc": "US",
+     "role": "holds",
+     "claim": "Apple is run from Cupertino, California, under US law.",
+     "grade": "filed",
+     "publisher": "Apple",
+     "source_url": "https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf",
+     "source_date": "2026"
+    },
+    {
+     "cc": "US",
+     "role": "holds",
+     "claim": "A US court decides which distribution deals Google may sign.",
+     "grade": "government",
+     "publisher": "US Department of Justice",
+     "source_url": "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google",
+     "source_date": "2025-09-02"
+    },
+    {
+     "cc": "CN",
+     "role": "makes",
+     "claim": "Apple says partners do most of its manufacturing, mainly in mainland China, India, Japan, South Korea, Taiwan and Vietnam.",
+     "grade": "filed",
+     "publisher": "Apple",
+     "source_url": "https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf",
+     "source_date": "2026"
+    },
+    {
+     "cc": "IN",
+     "role": "makes",
+     "claim": "India now assembles about one iPhone in four, as Apple moves work out of China.",
+     "grade": "reported",
+     "publisher": "TechCrunch, citing Bloomberg",
+     "source_url": "https://techcrunch.com/2026/03/09/apple-now-makes-one-in-four-iphones-in-india-report",
+     "source_date": "2026-03-09"
+    },
+    {
+     "cc": "CN",
+     "role": "gate",
+     "claim": "China must approve any public AI service. Apple launched its AI there on 15 December 2026 with Alibaba’s Qwen built in.",
+     "grade": "reported",
+     "publisher": "TechNode",
+     "source_url": "https://technode.com/2026/12/15/apple-intelligence-launches-in-china-with-alibaba-qwen-integration",
+     "source_date": "2026-12-15"
+    },
+    {
+     "cc": "EU",
+     "role": "gate",
+     "claim": "European Union regulators ordered Google in July 2026 to open Android voice activation to rival assistants. Google is challenging the order in court.",
+     "grade": "government",
+     "publisher": "EUR-Lex",
+     "source_url": "https://eur-lex.europa.eu/eli/C/2026/5907/oj/eng",
+     "source_date": "2026-09-28"
+    }
+   ]
   },
   {
    "id": "models",
@@ -137,7 +193,36 @@
     "holder": "Release faster than the followers can copy, and move into the products above.",
     "dependents": "Keep two or three models wired in, so that no one of them can set the price."
    },
-   "weak": "There is no agreed measure of the frontier. Arena records which answers people prefer, and the count of four changes with the cut-off."
+   "weak": "There is no agreed measure of the frontier. Arena records which answers people prefer, and the count of four changes with the cut-off.",
+   "places": [
+    {
+     "cc": "US",
+     "role": "holds",
+     "claim": "All four holders are American, and the US released the most notable models in 2025.",
+     "grade": "reported",
+     "publisher": "Stanford HAI",
+     "source_url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf",
+     "source_date": "2026-04"
+    },
+    {
+     "cc": "CN",
+     "role": "rival",
+     "claim": "China is the clear second. A US government test put DeepSeek V4 about eight months behind the frontier.",
+     "grade": "government",
+     "publisher": "US National Institute of Standards and Technology",
+     "source_url": "https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro?sfnsn=mo",
+     "source_date": "2026-05-01"
+    },
+    {
+     "cc": "FR",
+     "role": "rival",
+     "claim": "Mistral is based in Paris. Stanford counted one notable French model in 2025.",
+     "grade": "reported",
+     "publisher": "TechCrunch",
+     "source_url": "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/",
+     "source_date": "2026-07-04"
+    }
+   ]
   },
   {
    "id": "compute",
@@ -209,7 +294,54 @@
     "holder": "Lock tenants in with long contracts and stakes in the labs before more capacity opens.",
     "dependents": "Split the work over several clouds, and make each one bid."
    },
-   "weak": "The count of six is ours, from filings. Nobody publishes shares for rented AI computing on its own."
+   "weak": "The count of six is ours, from filings. Nobody publishes shares for rented AI computing on its own.",
+   "places": [
+    {
+     "cc": "US",
+     "role": "holds",
+     "claim": "Four of these sellers, plus Meta, own most of the world’s AI computing.",
+     "grade": "reported",
+     "publisher": "Epoch AI",
+     "source_url": "https://epoch.ai/data-insights/hyperscalers-control-most-compute",
+     "source_date": "2026-04-14"
+    },
+    {
+     "cc": "US",
+     "role": "sits",
+     "claim": "Nearly three quarters of AI computing shipped since 2022 went to the US.",
+     "grade": "reported",
+     "publisher": "Epoch AI",
+     "source_url": "https://epoch.ai/latest/introducing-the-ai-chip-imports-explorer",
+     "source_date": "2026-10-27"
+    },
+    {
+     "cc": "CN",
+     "role": "sits",
+     "claim": "China comes second even after counting the chips it makes itself.",
+     "grade": "reported",
+     "publisher": "Epoch AI",
+     "source_url": "https://epoch.ai/latest/introducing-the-ai-chip-imports-explorer",
+     "source_date": "2026-10-27"
+    },
+    {
+     "cc": "EU",
+     "role": "sits",
+     "claim": "The whole European Union took about a twentieth of AI computing.",
+     "grade": "reported",
+     "publisher": "Epoch AI",
+     "source_url": "https://epoch.ai/latest/introducing-the-ai-chip-imports-explorer",
+     "source_date": "2026-10-27"
+    },
+    {
+     "cc": "MY",
+     "role": "sits",
+     "claim": "Malaysia is the largest single country after the US and China in this count.",
+     "grade": "reported",
+     "publisher": "Epoch AI",
+     "source_url": "https://epoch.ai/latest/introducing-the-ai-chip-imports-explorer",
+     "source_date": "2026-10-27"
+    }
+   ]
   },
   {
    "id": "export",
@@ -232,7 +364,7 @@
     "high": 0.25,
     "basis": "sourced",
     "label": "Weeks to months for an order",
-    "note": "An order can’t be out-built, only lifted. Two past cut-offs lasted 40 days and about three months. The limit that Congress passed in December 2026 is a law, so an agency can’t lift it alone."
+    "note": "An order can’t be out-built, only lifted. Two past cut-offs lasted 40 days and about three months. The bill that Congress passed in December 2026 would put the limit in law, where an agency can’t lift it alone."
    },
    "direction": "tightening",
    "facts": {
@@ -257,7 +389,18 @@
     "holder": "Threaten more than it uses, because every cut-off pays a rival to build around it.",
     "dependents": "Stockpile, reroute through third countries, and fund home-grown chips."
    },
-   "weak": "The December law is known here from press reports, and its text wasn’t read. China holds a matching lever on gallium, germanium and rare earths. See the dates below."
+   "weak": "Whether the December bill had become law could not be confirmed on 1 January 2027. China holds a matching lever on gallium, germanium and rare earths.",
+   "places": [
+    {
+     "cc": "US",
+     "role": "holds",
+     "claim": "The US agency claims control over chips made abroad with American technology, wherever they ship.",
+     "grade": "government",
+     "publisher": "US Bureau of Industry and Security",
+     "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+     "source_date": "2026-11-19"
+    }
+   ]
   },
   {
    "id": "accelerators",
@@ -311,7 +454,54 @@
     "holder": "Fund customers and keep the software one step ahead, so that switching never quite pays.",
     "dependents": "Port the few models that matter most to a second chip, and use it to bargain."
    },
-   "weak": "The 63% is an estimate weighted by chip performance. It is not a share of units or revenue."
+   "weak": "The 63% is an estimate weighted by chip performance. It is not a share of units or revenue.",
+   "places": [
+    {
+     "cc": "US",
+     "role": "holds",
+     "claim": "Nvidia designs the chips from California and needs US licences to sell the best ones abroad.",
+     "grade": "filed",
+     "publisher": "Nvidia",
+     "source_url": "https://sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "source_date": "2026-01-25"
+    },
+    {
+     "cc": "TW",
+     "role": "makes",
+     "claim": "Nvidia warns of tensions in China, Hong Kong, Israel, Korea and Taiwan, where its parts and final assembly are concentrated.",
+     "grade": "filed",
+     "publisher": "Nvidia, US SEC",
+     "source_url": "https://sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "source_date": "2026-01-25"
+    },
+    {
+     "cc": "KR",
+     "role": "leans",
+     "claim": "Nvidia buys its memory from two Korean makers and Micron.",
+     "grade": "filed",
+     "publisher": "Nvidia",
+     "source_url": "https://sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "source_date": "2026-01-25"
+    },
+    {
+     "cc": "MX",
+     "role": "makes",
+     "claim": "Mexico assembles finished servers. It passed Taiwan in May 2026 as the top supplier of US server imports.",
+     "grade": "reported",
+     "publisher": "FourWeekMBA, from UN Comtrade",
+     "source_url": "https://fourweekmba.com/ai-mexico-took-58-of-us-server-imports-in-q3-taiwan-27/",
+     "source_date": "2026-12"
+    },
+    {
+     "cc": "US",
+     "role": "makes",
+     "claim": "Blackwell wafers are made in Phoenix and boards in Fort Worth. In July 2026 every Arizona chip still went to Taiwan for packaging.",
+     "grade": "reported",
+     "publisher": "Tom’s Hardware",
+     "source_url": "https://www.tomshardware.com/tech-industry/nvidia-and-intel-tout-chips-built-in-america-but-every-arizona-made-blackwell-die-is-still-packaged-in-taiwan",
+     "source_date": "2026-07-06"
+    }
+   ]
   },
   {
    "id": "memory",
@@ -375,7 +565,90 @@
     "holder": "Sell years ahead at agreed prices, and add capacity slowly enough that nobody has to discount.",
     "dependents": "Prepay for supply, and help the third maker qualify."
    },
-   "weak": "The shares come from one tracker. The margins are for whole companies or chip divisions, not for this memory alone."
+   "weak": "The shares come from one tracker. The margins are for whole companies or chip divisions, not for this memory alone.",
+   "places": [
+    {
+     "cc": "KR",
+     "role": "holds",
+     "claim": "Two of the three makers are Korean. They took about 79% of revenue in the third quarter of 2026.",
+     "grade": "reported",
+     "publisher": "Counterpoint Research",
+     "source_url": "https://counterpointresearch.com/insights/global-dram-and-hbm-market-share",
+     "source_date": null
+    },
+    {
+     "cc": "KR",
+     "role": "makes",
+     "claim": "SK hynix makes the memory wafers in Korea, and will still do so when Indiana opens.",
+     "grade": "reported",
+     "publisher": "The Korea Herald",
+     "source_url": "https://www.koreaherald.com/article/10861726",
+     "source_date": "2026-09-03"
+    },
+    {
+     "cc": "KR",
+     "role": "makes",
+     "claim": "Samsung’s main memory plants are at Hwaseong and Pyeongtaek in Korea.",
+     "grade": "filed",
+     "publisher": "Samsung Electronics",
+     "source_url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf",
+     "source_date": "2026-06-30"
+    },
+    {
+     "cc": "US",
+     "role": "holds",
+     "claim": "Micron is the only American maker of the three, based in Boise, Idaho. It took 21% of revenue.",
+     "grade": "reported",
+     "publisher": "Counterpoint Research",
+     "source_url": "https://counterpointresearch.com/insights/global-dram-and-hbm-market-share",
+     "source_date": null
+    },
+    {
+     "cc": "TW",
+     "role": "makes",
+     "claim": "Most of Micron’s DRAM, the base of this memory, comes out of Taiwan, not the US.",
+     "grade": "filed",
+     "publisher": "Micron, US SEC",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000023/mu-20260903.htm",
+     "source_date": "2026-09-03"
+    },
+    {
+     "cc": "TW",
+     "role": "makes",
+     "claim": "Micron stacks and tests its high-bandwidth memory in Taichung, where a second plant opened in October 2026.",
+     "grade": "reported",
+     "publisher": "Tech Times",
+     "source_url": "https://www.techtimes.com/articles/329105/20261016/micron-opens-hbm-plant-2027-output-fully-contracted-strike-vote-looms.htm",
+     "source_date": "2026-10-16"
+    },
+    {
+     "cc": "TW",
+     "role": "part",
+     "claim": "TSMC makes the base chip at the bottom of SK hynix’s newest memory stacks.",
+     "grade": "reported",
+     "publisher": "TrendForce",
+     "source_url": "https://www.trendforce.com/news/2026/10/09/news-nvidias-nvhbm-reshapes-memory-makers-base-die-strategies-as-micron-samsung-turn-to-external-foundries/",
+     "source_date": "2026-10-09"
+    },
+    {
+     "cc": "JP",
+     "role": "makes",
+     "claim": "Micron made its first high-bandwidth memory wafer in Hiroshima and is building more there for 2028.",
+     "grade": "reported",
+     "publisher": "The Next Web",
+     "source_url": "https://thenextweb.com/news/micron-breaks-ground-9-billion-hiroshima-expansion?type=AI",
+     "source_date": "2026-07-04"
+    },
+    {
+     "cc": "SG",
+     "role": "planned",
+     "claim": "Micron moved the first tools into its Singapore packaging plant for this memory in November 2026. Real added capacity is planned from 2027.",
+     "grade": "government",
+     "publisher": "Singapore Economic Development Board",
+     "source_url": "https://www.edb.gov.sg/en/news-and-insights/micron-marks-first-tool-move-in-at-singapore-hbm-advanced-packaging-facility",
+     "source_date": "2026-11-19"
+    }
+   ]
   },
   {
    "id": "design",
@@ -433,7 +706,45 @@
     "holder": "Stay cheap next to the cost of a failed chip, so that nobody is tempted to replace it.",
     "dependents": "Accept it, except in China, where a second supply is now policy."
    },
-   "weak": "The share is one research firm’s estimate. No chip designer’s filing was found that names losing these tools as a risk."
+   "weak": "The share is one research firm’s estimate. No chip designer’s filing was found that names losing these tools as a risk.",
+   "places": [
+    {
+     "cc": "US",
+     "role": "holds",
+     "claim": "Synopsys is run from Sunnyvale, California.",
+     "grade": "filed",
+     "publisher": "Synopsys, US SEC",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
+     "source_date": "2026-10-31"
+    },
+    {
+     "cc": "US",
+     "role": "holds",
+     "claim": "Cadence is run from San Jose, California.",
+     "grade": "filed",
+     "publisher": "Cadence, US SEC",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/813672/000119312526124276/d934634dars.pdf",
+     "source_date": "2025-12-31"
+    },
+    {
+     "cc": "US",
+     "role": "holds",
+     "claim": "The German owned unit is run from Oregon, so US rules reach it too.",
+     "grade": "announced",
+     "publisher": "Siemens",
+     "source_url": "https://www.siemens.com/en-us/company/about/siemens-usa/oregon/",
+     "source_date": null
+    },
+    {
+     "cc": "DE",
+     "role": "holds",
+     "claim": "Its parent, Siemens, is based in Berlin and Munich.",
+     "grade": "announced",
+     "publisher": "Siemens",
+     "source_url": "https://press.siemens.com/global/en/pressrelease/siemens-closes-mentor-graphics-acquisition",
+     "source_date": "2017-03-30"
+    }
+   ]
   },
   {
    "id": "foundry",
@@ -487,7 +798,54 @@
     "holder": "Raise prices gently and build where customers’ governments ask, so that none of them funds a rival in earnest.",
     "dependents": "Give Samsung or Intel one real order each, to keep a second source alive."
    },
-   "weak": "The count of one is our reading. No open source gives TSMC’s share of the newest chips or of advanced packaging alone."
+   "weak": "The count of one is our reading. No open source gives TSMC’s share of the newest chips or of advanced packaging alone.",
+   "places": [
+    {
+     "cc": "TW",
+     "role": "holds",
+     "claim": "TSMC is led from Taiwan, where most of its executives and main plants are.",
+     "grade": "filed",
+     "publisher": "TSMC",
+     "source_url": "https://investor.tsmc.com/sites/ir/sec-filings/2025_20F%20Report.pdf",
+     "source_date": "2026-04-17"
+    },
+    {
+     "cc": "TW",
+     "role": "makes",
+     "claim": "Every TSMC fab making 3 or 2 nanometer chips in volume today, its two newest generations, is in Taiwan.",
+     "grade": "filed",
+     "publisher": "TSMC",
+     "source_url": "https://investor.tsmc.com/sites/ir/sec-filings/2025_20F%20Report.pdf",
+     "source_date": "2026-04-17"
+    },
+    {
+     "cc": "US",
+     "role": "makes",
+     "claim": "One Arizona fab makes 4 nanometer chips now. A second is due to start 3 nanometer volume production in the third quarter of 2027.",
+     "grade": "reported",
+     "publisher": "Focus Taiwan (CNA)",
+     "source_url": "https://focustaiwan.tw/business/202612160010",
+     "source_date": "2026-12-16"
+    },
+    {
+     "cc": "JP",
+     "role": "planned",
+     "claim": "Kumamoto makes older chips now. A second fab is due to make 3 nanometer chips in 2028.",
+     "grade": "filed",
+     "publisher": "TSMC",
+     "source_url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+     "source_date": "2026-10"
+    },
+    {
+     "cc": "NL",
+     "role": "leans",
+     "claim": "TSMC’s newest processes need machines that only ASML makes.",
+     "grade": "reported",
+     "publisher": "IO+",
+     "source_url": "https://ioplus.nl/en/posts/without-trumpfs-lasers-there-would-be-no-asml-euv-machines",
+     "source_date": "2026-12-15"
+    }
+   ]
   },
   {
    "id": "euv",
@@ -539,7 +897,54 @@
     "holder": "Expand on its own schedule. There is nobody to lose the order to.",
     "dependents": "Buy early, share the development cost, and stretch older machines."
    },
-   "weak": "No source gives a date for a rival machine on sale. The current wording on Zeiss was only found second-hand, so the older filing is cited."
+   "weak": "No source gives a date for a rival machine on sale. The current wording on Zeiss was only found second-hand, so the older filing is cited.",
+   "places": [
+    {
+     "cc": "NL",
+     "role": "holds",
+     "claim": "ASML is governed from Veldhoven, and the Dutch government licenses its exports.",
+     "grade": "filed",
+     "publisher": "ASML, US SEC",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026011378/asml-20251231.htm",
+     "source_date": "2025-12-31"
+    },
+    {
+     "cc": "NL",
+     "role": "makes",
+     "claim": "The machines are built in a cleanroom in Veldhoven.",
+     "grade": "announced",
+     "publisher": "ASML",
+     "source_url": "https://www.asml.com/company/about-asml/locations/veldhoven",
+     "source_date": null
+    },
+    {
+     "cc": "DE",
+     "role": "part",
+     "claim": "Zeiss is ASML’s only supplier of the mirrors and other optics. They are built at Oberkochen and Wetzlar in Germany.",
+     "grade": "announced",
+     "publisher": "Zeiss",
+     "source_url": "https://www.zeiss.com/semiconductor-manufacturing-technology/about-us.html",
+     "source_date": null
+    },
+    {
+     "cc": "DE",
+     "role": "part",
+     "claim": "Trumpf, a family firm near Stuttgart, supplies the powerful laser that makes the light.",
+     "grade": "government",
+     "publisher": "German Federal Ministry of Research, Technology and Space",
+     "source_url": "https://www.bmftr.bund.de/SharedDocs/Kurzmeldungen/DE/2026/10/271026-trumpf.html",
+     "source_date": "2026-10-27"
+    },
+    {
+     "cc": "US",
+     "role": "part",
+     "claim": "The light source is designed in San Diego, and its tin droplet generator is made there.",
+     "grade": "announced",
+     "publisher": "ASML",
+     "source_url": "https://asml.com/en/company/about-asml/locations/san-diego",
+     "source_date": null
+    }
+   ]
   },
   {
    "id": "resist",
@@ -603,7 +1008,45 @@
     "holder": "Follow customers abroad with new plants before a government pays someone else to.",
     "dependents": "Qualify a second maker on layers where a failure is cheap."
    },
-   "weak": "The four names are the ones usually given, not an official count. No official figure for Japan’s share of EUV resist was found."
+   "weak": "The four names are the ones usually given, not an official count. No official figure for Japan’s share of EUV resist was found.",
+   "places": [
+    {
+     "cc": "JP",
+     "role": "holds",
+     "claim": "The leading makers are Japanese, and a state backed fund owns JSR.",
+     "grade": "reported",
+     "publisher": "Tom’s Hardware",
+     "source_url": "https://www.tomshardware.com/tech-industry/jsr-builds-first-taiwan-photoresist-plant-as-japanese-materials-makers-race-to-embed-next-to-tsmc",
+     "source_date": "2026-05-13"
+    },
+    {
+     "cc": "JP",
+     "role": "makes",
+     "claim": "Tokyo Ohka Kogyo makes its EUV resist at Koriyama, Japan. A large new building there was finished in October 2026.",
+     "grade": "reported",
+     "publisher": "EE Times Japan",
+     "source_url": "https://eetimes.itmedia.co.jp/ee/articles/2610/13/news027.html",
+     "source_date": "2026-10-13"
+    },
+    {
+     "cc": "KR",
+     "role": "planned",
+     "claim": "JSR’s first mass production plant for metal based resist is in Korea, with volume due in early 2027.",
+     "grade": "reported",
+     "publisher": "Mynavi TECH+",
+     "source_url": "https://news.mynavi.jp/techplus/article/20261120-5361555/",
+     "source_date": "2026-11-20"
+    },
+    {
+     "cc": "US",
+     "role": "makes",
+     "claim": "JSR’s metal resist comes from Inpria, an Oregon company it bought in 2021 and kept there.",
+     "grade": "announced",
+     "publisher": "JSR, Business Wire",
+     "source_url": "https://www.businesswire.com/news/home/20211111005734/en/JSR-Closes-Deal-to-Acquire-EUV-Pioneer-Inpria-Corporation",
+     "source_date": "2021-11-11"
+    }
+   ]
   },
   {
    "id": "film",
@@ -656,7 +1099,27 @@
     "holder": "Hold the price low enough that nobody bothers. The film is a tiny part of what a chip costs.",
     "dependents": "Pay for the second maker’s testing before the shortage."
    },
-   "weak": "The 95% has no independent count. No customer filing was found that names the film."
+   "weak": "The 95% has no independent count. No customer filing was found that names the film.",
+   "places": [
+    {
+     "cc": "JP",
+     "role": "holds",
+     "claim": "The company that makes nearly all of it is Japanese.",
+     "grade": "announced",
+     "publisher": "Ajinomoto",
+     "source_url": "https://www.ajinomoto.co.jp/company/en/ir/event/business_briefing/main/011117/teaserItems1/01/linkList/03/link/20260630_presentation_E.pdf",
+     "source_date": "2026-06-30"
+    },
+    {
+     "cc": "JP",
+     "role": "makes",
+     "claim": "Ajinomoto makes the varnish for this film at two Japanese plants, Gunma and Kawasaki. Outside firms, not named, coat it onto film.",
+     "grade": "announced",
+     "publisher": "Ajinomoto",
+     "source_url": "https://www.ajinomoto.co.jp/company/en/ir/event/business_briefing/main/011117/teaserItems1/01/linkList/03/link/20260630_presentation_E.pdf",
+     "source_date": "2026-06-30"
+    }
+   ]
   },
   {
    "id": "glass",
@@ -704,7 +1167,36 @@
     "holder": "Triple output now, while customers will sign for it and before rivals pass testing.",
     "dependents": "Pay for a rival’s testing, and redesign boards to need less of it."
    },
-   "weak": "The share rests on press reports. Another report gives Nittobo and PPG over 80% together. No earlier shortage of this glass was found with a source."
+   "weak": "The share rests on press reports. Another report gives Nittobo and PPG over 80% together. No earlier shortage of this glass was found with a source.",
+   "places": [
+    {
+     "cc": "JP",
+     "role": "holds",
+     "claim": "The dominant maker is Japanese, and Japan’s government helps pay for its expansion.",
+     "grade": "government",
+     "publisher": "Japan Ministry of Economy, Trade and Industry",
+     "source_url": "https://www.meti.go.jp/policy/economy/economic_security/semicon/nintei_anpohandoutai_keikaku_27.pdf",
+     "source_date": "2025-08-07"
+    },
+    {
+     "cc": "JP",
+     "role": "makes",
+     "claim": "A new glass cloth plant in Fukushima is due to ship from July 2027.",
+     "grade": "reported",
+     "publisher": "TechNews",
+     "source_url": "https://cdnfinance.technews.tw/2026/11/06/fiberglass-cloth-boom-nitto-boseki-raises-forecast-boosts-t-glass-expansion",
+     "source_date": "2026-11-06"
+    },
+    {
+     "cc": "TW",
+     "role": "makes",
+     "claim": "Nittobo’s subsidiary in Chiayi began making this glass in Taiwan by February 2026.",
+     "grade": "reported",
+     "publisher": "Liberty Times",
+     "source_url": "https://ec.ltn.com.tw/article/breakingnews/5340179",
+     "source_date": "2026-02-11"
+    }
+   ]
   },
   {
    "id": "quartz",
@@ -758,7 +1250,54 @@
     "holder": "Keep stock and stay dull. The worst outcome is becoming a government’s project.",
     "dependents": "Hold months of stock. It is cheap, and it worked in 2024."
    },
-   "weak": "The plant closure points to slack today, not a shortage. No current world share was found, and the popular 70% to 90% figures could not be traced to an origin."
+   "weak": "The plant closure points to slack today, not a shortage. No current world share was found, and the popular 70% to 90% figures could not be traced to an origin.",
+   "places": [
+    {
+     "cc": "US",
+     "role": "makes",
+     "claim": "Both companies dig it around Spruce Pine, North Carolina, so the US can stop either.",
+     "grade": "government",
+     "publisher": "US Geological Survey",
+     "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-quartz.pdf",
+     "source_date": "2026"
+    },
+    {
+     "cc": "BE",
+     "role": "holds",
+     "claim": "Sibelco is run from Antwerp, Belgium.",
+     "grade": "announced",
+     "publisher": "Sibelco",
+     "source_url": "https://www.sibelco.com/en/sites/sibelco-corporate-headquarters",
+     "source_date": null
+    },
+    {
+     "cc": "FR",
+     "role": "holds",
+     "claim": "The French minerals group Imerys owns half of The Quartz Corp.",
+     "grade": "filed",
+     "publisher": "Imerys, French financial regulator archive",
+     "source_url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/07/FCECO082795_20260729.pdf",
+     "source_date": "2026-07-29"
+    },
+    {
+     "cc": "NO",
+     "role": "holds",
+     "claim": "The company’s registered office is in Drag, Norway. Norway’s Norsk Mineral was its founding partner.",
+     "grade": "announced",
+     "publisher": "The Quartz Corp",
+     "source_url": "https://thequartzcorp.com/who-we-are",
+     "source_date": null
+    },
+    {
+     "cc": "NO",
+     "role": "makes",
+     "claim": "Quartz dug at Spruce Pine is shipped to a plant in Drag, Norway, and processed into high purity grades.",
+     "grade": "announced",
+     "publisher": "Imerys",
+     "source_url": "https://imerys.com/minerals/quartz",
+     "source_date": null
+    }
+   ]
   },
   {
    "id": "grid",
@@ -812,7 +1351,36 @@
     "holder": "Ration by rule, and push the cost of new lines onto whoever asked for them.",
     "dependents": "Bring your own power, which moves the queue to the turbine makers."
    },
-   "weak": "The 61 months covers power plants and storage, not data centers. The November proposals were read in a law firm’s summary."
+   "weak": "The 61 months covers power plants and storage, not data centers. The November proposals were read in a law firm’s summary.",
+   "places": [
+    {
+     "cc": "US",
+     "role": "holds",
+     "claim": "A US federal regulator sets the terms on interstate lines. States keep retail sales and siting.",
+     "grade": "government",
+     "publisher": "US Federal Energy Regulatory Commission",
+     "source_url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260618-el26-67-000.pdf",
+     "source_date": "2026-06-18"
+    },
+    {
+     "cc": "MX",
+     "role": "part",
+     "claim": "Mexico is the largest foreign supplier of the biggest US power transformers.",
+     "grade": "reported",
+     "publisher": "FourWeekMBA, from UN Comtrade",
+     "source_url": "https://fourweekmba.com/ai-americas-big-transformer-import-bill-hit-4-1b-in-2025/",
+     "source_date": "2026-12"
+    },
+    {
+     "cc": "KR",
+     "role": "part",
+     "claim": "South Korea is close behind Mexico, with 18% of US imports of the biggest transformers in 2025.",
+     "grade": "reported",
+     "publisher": "FourWeekMBA, from UN Comtrade",
+     "source_url": "https://fourweekmba.com/ai-americas-big-transformer-import-bill-hit-4-1b-in-2025/",
+     "source_date": "2026-12"
+    }
+   ]
   },
   {
    "id": "turbines",
@@ -871,7 +1439,72 @@
     "holder": "Expand inside existing plants only. They remember 2003.",
     "dependents": "Pay to reserve a slot early, and sell it on if plans change."
    },
-   "weak": "No current market share with an open source was found. The backlogs count different machine sizes, so they are not shares."
+   "weak": "No current market share with an open source was found. The backlogs count different machine sizes, so they are not shares.",
+   "places": [
+    {
+     "cc": "US",
+     "role": "holds",
+     "claim": "GE Vernova is run from Cambridge, Massachusetts.",
+     "grade": "filed",
+     "publisher": "GE Vernova",
+     "source_url": "https://www.gevernova.com/sites/default/files/gevernova_2025_form10-k.pdf",
+     "source_date": "2025-12-31"
+    },
+    {
+     "cc": "US",
+     "role": "makes",
+     "claim": "GE Vernova builds its gas turbines in Greenville, South Carolina.",
+     "grade": "reported",
+     "publisher": "South Carolina Daily Gazette",
+     "source_url": "https://www.newsfromthestates.com/article/how-greenville-turbine-factory-earned-white-house-shoutout",
+     "source_date": "2025-12-11"
+    },
+    {
+     "cc": "US",
+     "role": "makes",
+     "claim": "Mitsubishi makes advanced gas turbines in Savannah, Georgia, and is more than doubling the site.",
+     "grade": "reported",
+     "publisher": "Power Engineering",
+     "source_url": "https://www.power-eng.com/gas/turbines/mitsubishi-power-gas-turbine-savannah-georgia/",
+     "source_date": "2026-10"
+    },
+    {
+     "cc": "DE",
+     "role": "holds",
+     "claim": "Siemens Energy is a German company, listed in Frankfurt. Since 1 December 2026 it has used the brand name Omterra.",
+     "grade": "reported",
+     "publisher": "Turbomachinery Magazine",
+     "source_url": "https://www.turbomachinerymag.com/view/siemens-energy-becomes-omterra-sgt-gas-turbines-renamed-ogt",
+     "source_date": "2026-12-03"
+    },
+    {
+     "cc": "DE",
+     "role": "makes",
+     "claim": "Its large turbines are mainly built in Berlin. Charlotte, North Carolina, restarts on a smaller scale.",
+     "grade": "reported",
+     "publisher": "Bayern Innovativ",
+     "source_url": "https://www.bayern-innovativ.de/en/emagazine/detail/siemens-energy-wants-to-profit-from-the-usas-hunger-for-energy",
+     "source_date": "2026-02-04"
+    },
+    {
+     "cc": "JP",
+     "role": "holds",
+     "claim": "Mitsubishi Heavy is Japanese and runs parts and repair bases worldwide.",
+     "grade": "filed",
+     "publisher": "Mitsubishi Heavy Industries",
+     "source_url": "https://www.mhi.com/finance/library/business/pdf/2025_gtcc.pdf",
+     "source_date": "2025"
+    },
+    {
+     "cc": "JP",
+     "role": "makes",
+     "claim": "Its large turbines are built at Takasago, Japan.",
+     "grade": "filed",
+     "publisher": "Mitsubishi Heavy Industries",
+     "source_url": "https://www.mhi.com/finance/library/business/pdf/2025_gtcc.pdf",
+     "source_date": "2025"
+    }
+   ]
   },
   {
    "id": "magnets",
@@ -922,7 +1555,36 @@
     "holder": "Pause and resume the controls. A cut-off that lasts pays for its own replacement.",
     "dependents": "Accept a guaranteed price floor for home supply, as the US did."
    },
-   "weak": "The count is by country, not by company. The two dates measure different things: one plant, and a whole country’s supply."
+   "weak": "The count is by country, not by company. The two dates measure different things: one plant, and a whole country’s supply.",
+   "places": [
+    {
+     "cc": "CN",
+     "role": "holds",
+     "claim": "Chinese plants make nearly all of these magnets, so Beijing has the strongest say.",
+     "grade": "government",
+     "publisher": "International Energy Agency",
+     "source_url": "https://iea.org/reports/rare-earth-elements/executive-summary",
+     "source_date": "2026-04"
+    },
+    {
+     "cc": "CN",
+     "role": "makes",
+     "claim": "China also refines most rare earths. The top country’s share was 85% in 2025, down from over 90% in 2023.",
+     "grade": "government",
+     "publisher": "International Energy Agency",
+     "source_url": "https://www.iea.org/news/supply-concentration-export-restrictions-and-declining-investment-put-critical-mineral-security-at-risk",
+     "source_date": "2026-07-16"
+    },
+    {
+     "cc": "JP",
+     "role": "rival",
+     "claim": "Japan is second. It made nearly half of the world’s magnets in 2005.",
+     "grade": "government",
+     "publisher": "International Energy Agency",
+     "source_url": "https://api.sprott.com/media/1c4duaig/rareearthelementspathwaystosecureanddiversifiedsupplychains.pdf",
+     "source_date": "2026-04"
+    }
+   ]
   },
   {
    "id": "batteries",
@@ -973,7 +1635,54 @@
     "holder": "Keep cells cheap, and keep the cathode step at home.",
     "dependents": "Build cell plants behind tariffs, and treat the cathode as the real gap."
    },
-   "weak": "The link to AI is indirect. No filing from an AI lab or cloud naming battery cells as a risk was found."
+   "weak": "The link to AI is indirect. No filing from an AI lab or cloud naming battery cells as a risk was found.",
+   "places": [
+    {
+     "cc": "CN",
+     "role": "holds",
+     "claim": "Chinese companies lead, and the cheap cell material is made almost only there.",
+     "grade": "government",
+     "publisher": "International Energy Agency",
+     "source_url": "https://iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+     "source_date": "2026-05"
+    },
+    {
+     "cc": "CN",
+     "role": "makes",
+     "claim": "China makes more than four of every five battery cells.",
+     "grade": "government",
+     "publisher": "International Energy Agency",
+     "source_url": "https://iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+     "source_date": "2026-05"
+    },
+    {
+     "cc": "US",
+     "role": "rival",
+     "claim": "The US ties with the European Union for second by factory capacity, far behind.",
+     "grade": "government",
+     "publisher": "International Energy Agency",
+     "source_url": "https://iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+     "source_date": "2026-05"
+    },
+    {
+     "cc": "EU",
+     "role": "rival",
+     "claim": "The European Union holds about the same share of factory capacity as the US.",
+     "grade": "government",
+     "publisher": "International Energy Agency",
+     "source_url": "https://iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+     "source_date": "2026-05"
+    },
+    {
+     "cc": "KR",
+     "role": "rival",
+     "claim": "Korea’s two largest cell makers held 10.5% of the electric car battery market from January to October 2026, behind China’s.",
+     "grade": "reported",
+     "publisher": "CnEVPost, citing SNE Research",
+     "source_url": "https://cnevpost.com/2026/12/02/global-ev-battery-market-share-jan-oct-2026/",
+     "source_date": "2026-12-02"
+    }
+   ]
   }
  ],
  "facts": {
@@ -2212,7 +2921,7 @@
   },
   "law-1": {
    "id": "law-1",
-   "claim": "Congress passed a bill in December 2026 that bars sales of Nvidia’s more advanced Blackwell chips to China. It was due to become law on 1 January 2027 without the president’s signature.",
+   "claim": "Congress passed a bill in December 2026 that would bar sales of the most powerful AI chips to China by law. On 1 January 2027 no official page showed it as law yet.",
    "grade": "reported",
    "as_of": "2026-12-27",
    "source_title": "Trump says he won’t sign chips export control bill but it can become law without him",
@@ -2565,6 +3274,6 @@
  ],
  "rechecked": {
   "date": "2027-01-01",
-  "what": "The facts behind the four January 2027 dates, and news on export licences"
+  "what": "Where each point sits, and every rule on this page"
  }
 }

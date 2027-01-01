@@ -1,0 +1,834 @@
+{
+ "schema_version": 1,
+ "as_of": "2027-01-01",
+ "note": "Where each company on the AI map has its head office, and where the issuer of each dollar token is licensed. City level. The home page sets its circles and dots by it. A company with no row here is left off the earth.",
+ "companies": {
+  "openai": {
+   "city": "San Francisco",
+   "cc": "US",
+   "lat": 37.77,
+   "lon": -122.42,
+   "grade": "filed",
+   "publisher": "California Secretary of State, statement by OpenAI OpCo, LLC",
+   "source_url": "https://prd.cdn.sos.ca.gov/pdf/409/OpenAIOpCo-20260122-Initial.pdf",
+   "note": "Address given by the operating company, OpenAI OpCo, LLC. No public registration statement was found."
+  },
+  "anthropic": {
+   "city": "San Francisco",
+   "cc": "US",
+   "lat": 37.77,
+   "lon": -122.42,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0002130357.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "microsoft": {
+   "city": "Redmond",
+   "cc": "US",
+   "lat": 47.67,
+   "lon": -122.12,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0000789019.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "oracle": {
+   "city": "Austin",
+   "cc": "US",
+   "lat": 30.27,
+   "lon": -97.74,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001341439.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "amazon": {
+   "city": "Seattle",
+   "cc": "US",
+   "lat": 47.61,
+   "lon": -122.33,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001018724.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "google": {
+   "city": "Mountain View",
+   "cc": "US",
+   "lat": 37.39,
+   "lon": -122.08,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001652044.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it. Filed by Alphabet Inc."
+  },
+  "spacex": {
+   "city": "Starbase",
+   "cc": "US",
+   "lat": 25.99,
+   "lon": -97.16,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001181412.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "nvidia": {
+   "city": "Santa Clara",
+   "cc": "US",
+   "lat": 37.35,
+   "lon": -121.95,
+   "grade": "filed",
+   "publisher": "Nvidia, Form 10-K",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+   "note": "Principal executive offices on the cover of the 10-K for the year ended 25 January 2026. The SEC profile read on 1 January 2027 shows the same address."
+  },
+  "meta": {
+   "city": "Menlo Park",
+   "cc": "US",
+   "lat": 37.45,
+   "lon": -122.18,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001326801.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "coreweave": {
+   "city": "Livingston",
+   "cc": "US",
+   "lat": 40.8,
+   "lon": -74.31,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001769628.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "nscale": {
+   "city": "London",
+   "cc": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0002110365.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it. Files as Nscale plc."
+  },
+  "softbank": {
+   "city": "Tokyo (Minato)",
+   "cc": "JP",
+   "lat": 35.66,
+   "lon": 139.76,
+   "grade": "reported",
+   "publisher": "Yahoo Finance",
+   "source_url": "https://ca.finance.yahoo.com/quote/SFTBY/profile",
+   "note": "Page reads 1-7-1, Kaigan Minato-ku Tokyo. SoftBank’s own profile page opened without showing the address. Coordinates are approximate and not from the page."
+  },
+  "cursor": {
+   "city": "San Francisco",
+   "cc": "US",
+   "lat": 37.77,
+   "lon": -122.42,
+   "grade": "reported",
+   "publisher": "CBS News",
+   "source_url": "https://www.cbsnews.com/news/spacex-cursor-60-billion-ai-acquisition/",
+   "note": "Page reads San Francisco-based startup Anysphere. SpaceX has owned it since 14 August 2026 (thenextweb.com/news/spacex-cursor-acquisition-completed-gpu-fleet). Coordinates are city level and not from the page."
+  },
+  "nebius": {
+   "city": "Amsterdam",
+   "cc": "NL",
+   "lat": 52.37,
+   "lon": 4.9,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001513845.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it. Files as Nebius Group N.V."
+  },
+  "apollo": {
+   "city": "New York",
+   "cc": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001858681.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "aip": {
+   "city": "New York",
+   "cc": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "grade": "announced",
+   "publisher": "BlackRock",
+   "source_url": "https://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-nabtu-aip-launch-infrastructure-workforce-collaboration",
+   "note": "INFERRED. The page says AIP’s chief executive also heads digital infrastructure at Global Infrastructure Partners, part of BlackRock. New York is BlackRock’s filed office; no AIP address was found."
+  },
+  "aligned": {
+   "city": "Plano",
+   "cc": "US",
+   "lat": 33.02,
+   "lon": -96.7,
+   "grade": "announced",
+   "publisher": "Aligned Data Centers",
+   "source_url": "https://aligneddc.com/?p=6806",
+   "note": "Its own page: \"headquartered in a major suburb of Dallas, TX called Plano.\" Date is when the page was last changed, before its sale."
+  },
+  "broadcom": {
+   "city": "Palo Alto",
+   "cc": "US",
+   "lat": 37.44,
+   "lon": -122.14,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001730168.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "aep": {
+   "city": "Columbus",
+   "cc": "US",
+   "lat": 39.96,
+   "lon": -83.0,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0000004904.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "alibaba": {
+   "city": "Hong Kong",
+   "cc": "HK",
+   "lat": 22.28,
+   "lon": 114.18,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001577552.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it. This is Alibaba Group’s office. The Qwen team’s own base was not checked, so do not read this pin as where Qwen is built."
+  },
+  "amd": {
+   "city": "Santa Clara",
+   "cc": "US",
+   "lat": 37.35,
+   "lon": -121.95,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0000002488.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "anduril": {
+   "city": "Costa Mesa",
+   "cc": "US",
+   "lat": 33.64,
+   "lon": -117.92,
+   "grade": "reported",
+   "publisher": "Bloomberg Law",
+   "source_url": "https://news.bloomberglaw.com/private-equity/anduril-headquarters-for-sale-as-california-defense-tech-booms",
+   "note": "The article is about the headquarters building being put up for sale."
+  },
+  "apple": {
+   "city": "Cupertino",
+   "cc": "US",
+   "lat": 37.32,
+   "lon": -122.03,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0000320193.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "arm": {
+   "city": "Cambridge",
+   "cc": "GB",
+   "lat": 52.21,
+   "lon": 0.12,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001973239.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "asml": {
+   "city": "Veldhoven",
+   "cc": "NL",
+   "lat": 51.42,
+   "lon": 5.4,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0000937966.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "blackrock": {
+   "city": "New York",
+   "cc": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0002012383.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "blackstone": {
+   "city": "New York",
+   "cc": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001393818.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "bloom": {
+   "city": "San Jose",
+   "cc": "US",
+   "lat": 37.34,
+   "lon": -121.89,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001664703.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "blueowl": {
+   "city": "New York",
+   "cc": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001823945.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "brookfield": {
+   "city": "Toronto",
+   "cc": "CA",
+   "lat": 43.65,
+   "lon": -79.38,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001001085.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it. Profile of Brookfield Corporation. Brookfield Asset Management and Brookfield Renewable file separately and were not checked."
+  },
+  "cerebras": {
+   "city": "Sunnyvale",
+   "cc": "US",
+   "lat": 37.37,
+   "lon": -122.04,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0002021728.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "cfs": {
+   "city": "Devens",
+   "cc": "US",
+   "lat": 42.54,
+   "lon": -71.61,
+   "grade": "government",
+   "publisher": "Commonwealth of Massachusetts",
+   "source_url": "https://www.mass.gov/doc/fact-sheet-commonwealth-fusion-systems-english/download",
+   "note": "State fact sheet gives its campus at 117 Hospital Road. It does not use the word headquarters. Undated."
+  },
+  "cipher": {
+   "city": "New York",
+   "cc": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001819989.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it. Now files as Cipher Digital Inc., formerly Cipher Mining Inc."
+  },
+  "constellation": {
+   "city": "Baltimore",
+   "cc": "US",
+   "lat": 39.29,
+   "lon": -76.61,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001868275.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "deepseek": {
+   "city": "Hangzhou",
+   "cc": "CN",
+   "lat": 30.27,
+   "lon": 120.16,
+   "grade": "announced",
+   "publisher": "DeepSeek privacy policy",
+   "source_url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy-2025-02-14.html",
+   "note": "City taken from the legal name, Hangzhou DeepSeek Artificial Intelligence Co., Ltd. The policy says only that the registered address is in China."
+  },
+  "dte": {
+   "city": "Detroit",
+   "cc": "US",
+   "lat": 42.33,
+   "lon": -83.05,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0000936340.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "entergy": {
+   "city": "New Orleans",
+   "cc": "US",
+   "lat": 29.95,
+   "lon": -90.07,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0000065984.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "figure": {
+   "city": "San Jose",
+   "cc": "US",
+   "lat": 37.34,
+   "lon": -121.89,
+   "grade": "announced",
+   "publisher": "Figure careers page",
+   "source_url": "https://figure.ai/careers",
+   "note": "\"our headquarters in San Jose, CA.\" Page undated."
+  },
+  "fluidstack": {
+   "city": "New York",
+   "cc": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "grade": "announced",
+   "publisher": "Fluidstack via PR Newswire",
+   "source_url": "https://www.prnewswire.com/news-releases/fluidstack-expands-us-investment-by-relocating-global-headquarters-to-new-york-city-302633160.html",
+   "note": "Moved its global headquarters to Midtown Manhattan."
+  },
+  "g42": {
+   "city": "Abu Dhabi",
+   "cc": "AE",
+   "lat": 24.45,
+   "lon": 54.38,
+   "grade": "announced",
+   "publisher": "G42",
+   "source_url": "https://www.g42.ai/resources/news/abu-dhabi-launches-comprehensive-global-investment-strategy-artificial-intelligence",
+   "note": "Its own site’s page title reads Abu Dhabi, UAE. No street address found."
+  },
+  "groq": {
+   "city": "Mountain View, California",
+   "cc": "US",
+   "lat": 37.39,
+   "lon": -122.08,
+   "grade": "reported",
+   "publisher": "Groq",
+   "source_url": "https://console.groq.com/docs/legal/services-agreement",
+   "note": "Registered address is a Mountain View post box (agreement of 22 June 2026). Sources disagree: its 2026 press releases are datelined San Francisco and Built In lists Palo Alto. Its chairman said in October 2026 it plans to move its headquarters to Dallas, no date given (dmagazine.com/micropost/groq-is-moving-its-hq-to-dallas-investor-alex-davis-says/). Recheck. Coordinates are city level and not from the page."
+  },
+  "huggingface": {
+   "city": "Brooklyn",
+   "cc": "US",
+   "lat": 40.69,
+   "lon": -73.99,
+   "grade": "government",
+   "publisher": "US Congress Joint Economic Committee, letter to Hugging Face",
+   "source_url": "https://www.jec.senate.gov/public/_cache/files/05c01013-192f-40c9-819d-a9a99a8385fb/2026-07-30-mwh-to-hugging-face-final-redacted.pdf",
+   "note": "Letter addressed to 20 Jay Street, Brooklyn. It is a mailing address; no page read calls it the headquarters."
+  },
+  "humain": {
+   "city": "Riyadh",
+   "cc": "SA",
+   "lat": 24.71,
+   "lon": 46.67,
+   "grade": "reported",
+   "publisher": "Eye of Riyadh business directory",
+   "source_url": "https://www.eyeofriyadh.com/directory/details/14108_humain",
+   "note": "Weak source. Wikipedia also says Riyadh, without a citation. The owner’s page (PIF) gives only the country. No company page with an address could be opened. Coordinates are city level and not from the page."
+  },
+  "intel": {
+   "city": "Santa Clara",
+   "cc": "US",
+   "lat": 37.35,
+   "lon": -121.95,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0000050863.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "intersect": {
+   "city": "San Francisco",
+   "cc": "US",
+   "lat": 37.77,
+   "lon": -122.42,
+   "grade": "announced",
+   "publisher": "Intersect",
+   "source_url": "https://www.intersect.com/news/mayor-lurie-intersect-power-announce-new-headquarters-in-historic-downtown-san-francisco-building",
+   "note": "New headquarters at 140 New Montgomery. Announced before Alphabet agreed to buy it."
+  },
+  "iren": {
+   "city": "Sydney",
+   "cc": "AU",
+   "lat": -33.87,
+   "lon": 151.21,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001878848.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "kairos": {
+   "city": "Alameda",
+   "cc": "US",
+   "lat": 37.77,
+   "lon": -122.24,
+   "grade": "announced",
+   "publisher": "Kairos Power locations page",
+   "source_url": "https://www.kairospower.com/locations",
+   "note": "Headquarters at the former Alameda Naval Air Station. Page undated."
+  },
+  "lambda": {
+   "city": "San Jose",
+   "cc": "US",
+   "lat": 37.34,
+   "lon": -121.89,
+   "grade": "reported",
+   "publisher": "Contrary Research",
+   "source_url": "https://research.contrary.com/company/lambda",
+   "note": "Third party profile, over a year old. No company page or filing was found to confirm it for late 2026."
+  },
+  "lancium": {
+   "city": "The Woodlands",
+   "cc": "US",
+   "lat": 30.17,
+   "lon": -95.46,
+   "grade": "announced",
+   "publisher": "Crusoe and Lancium joint release",
+   "source_url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-lancium-announce-1-gigawatt-ai-data-center-campus-in-childress-texas",
+   "note": "Stated in the About Lancium section."
+  },
+  "marvell": {
+   "city": "Wilmington",
+   "cc": "US",
+   "lat": 39.74,
+   "lon": -75.55,
+   "grade": "filed",
+   "publisher": "Marvell, Form 10-Q",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+   "note": "Principal executive offices on the cover of the 10-Q for the quarter ended 31 October 2026. This is the filed office; where its engineers work was not checked."
+  },
+  "mgx": {
+   "city": "Abu Dhabi",
+   "cc": "AE",
+   "lat": 24.45,
+   "lon": 54.38,
+   "grade": "government",
+   "publisher": "Abu Dhabi Media Office",
+   "source_url": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-launches-comprehensive-global-investment-strategy-on-artificial-intelligence/",
+   "note": "Government notice of Abu Dhabi setting up MGX. It calls MGX a UAE national champion but does not state an office address, so the city is read from context."
+  },
+  "micron": {
+   "city": "Boise",
+   "cc": "US",
+   "lat": 43.62,
+   "lon": -116.2,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0000723125.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "mistral": {
+   "city": "Paris",
+   "cc": "FR",
+   "lat": 48.86,
+   "lon": 2.35,
+   "grade": "government",
+   "publisher": "BODACC, the French official company gazette",
+   "source_url": "https://www.bodacc.fr/telechargements/COMMERCIALES/PDF/A/2026/20260024/0/BODACC_A_PDF_Unitaire_20260024_01957.pdf",
+   "note": "Entry is for Mistral Compute 9, whose president is Arthur Mensch, at 15 rue des Halles, Paris. Mistral AI’s own registered office was not read."
+  },
+  "nextera": {
+   "city": "Juno Beach",
+   "cc": "US",
+   "lat": 26.88,
+   "lon": -80.05,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0000753308.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "oklo": {
+   "city": "Santa Clara",
+   "cc": "US",
+   "lat": 37.35,
+   "lon": -121.95,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001849056.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "palantir": {
+   "city": "Aventura",
+   "cc": "US",
+   "lat": 25.96,
+   "lon": -80.14,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001321655.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "perplexity": {
+   "city": "San Francisco",
+   "cc": "US",
+   "lat": 37.77,
+   "lon": -122.42,
+   "grade": "reported",
+   "publisher": "Court complaint against Perplexity, hosted by Courthouse News",
+   "source_url": "https://www.courthousenews.com/wp-content/uploads/2026/09/systemllabs-vs-perplexity-complaint.pdf",
+   "note": "A plaintiff’s statement of its principal place of business: 115 Sansome Street."
+  },
+  "samsung": {
+   "city": "Suwon",
+   "cc": "KR",
+   "lat": 37.26,
+   "lon": 127.03,
+   "grade": "filed",
+   "publisher": "Samsung Electronics, 2026 Half Interim Report",
+   "source_url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf",
+   "note": "Headquarters address in the 2026 half year report."
+  },
+  "sbenergy": {
+   "city": "Redwood City",
+   "cc": "US",
+   "lat": 37.49,
+   "lon": -122.24,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0002133037.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it. Files as SB Energy, Inc."
+  },
+  "skhynix": {
+   "city": "Icheon",
+   "cc": "KR",
+   "lat": 37.27,
+   "lon": 127.44,
+   "grade": "filed",
+   "publisher": "SK hynix, Form F-1/A",
+   "source_url": "https://sec.gov/Archives/edgar/data/2120882/000119312526295501/d32785df1a.htm",
+   "note": "Principal executive offices on the filing cover. Page copy dated July 2026."
+  },
+  "skild": {
+   "city": "Pittsburgh",
+   "cc": "US",
+   "lat": 40.44,
+   "lon": -80.0,
+   "grade": "reported",
+   "publisher": "Technical.ly",
+   "source_url": "https://technical.ly/entrepreneurship/skild-brain-unveiled-ai-human-robot/",
+   "note": "Quotes a spokesperson: \"Pittsburgh will still be our HQ.\" Article is from 2025."
+  },
+  "terawulf": {
+   "city": "Easton",
+   "cc": "US",
+   "lat": 38.77,
+   "lon": -76.08,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001083301.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "terrapower": {
+   "city": "Bellevue",
+   "cc": "US",
+   "lat": 47.61,
+   "lon": -122.2,
+   "grade": "announced",
+   "publisher": "TerraPower contact page",
+   "source_url": "https://www.terrapower.com/contact/",
+   "note": "Page copy dated 31 December 2026."
+  },
+  "tesla": {
+   "city": "Austin",
+   "cc": "US",
+   "lat": 30.27,
+   "lon": -97.74,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001318605.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "thinking": {
+   "city": "San Francisco",
+   "cc": "US",
+   "lat": 37.77,
+   "lon": -122.42,
+   "grade": "reported",
+   "publisher": "Wikipedia, citing San Francisco Business Times",
+   "source_url": "https://en.wikipedia.org/wiki/Thinking_Machines_Lab",
+   "note": "2300 Harrison Street. The newspaper article itself was not read. Weak source; replace before publishing."
+  },
+  "tsmc": {
+   "city": "Hsinchu",
+   "cc": "TW",
+   "lat": 24.8,
+   "lon": 120.97,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001046179.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "usarmy": {
+   "city": "Arlington, Virginia (the Pentagon)",
+   "cc": "US",
+   "lat": 38.87,
+   "lon": -77.06,
+   "grade": "reported",
+   "publisher": "US Department of Defense",
+   "source_url": "https://pclt.defense.gov/DIRECTORATES/Privacy-and-Civil-Liberties-Directorate/Privacy/Army-Address-Directory",
+   "note": "Lists the Army’s secretary and chief of staff at the Army Pentagon; its postal address says Washington, DC 20310, but the building is in Arlington (encyclopediavirginia.org/entries/pentagon-the/). Coordinates from Wikipedia’s Pentagon page."
+  },
+  "vistra": {
+   "city": "Irving",
+   "cc": "US",
+   "lat": 32.81,
+   "lon": -96.95,
+   "grade": "filed",
+   "publisher": "US Securities and Exchange Commission, EDGAR filer profile",
+   "source_url": "https://data.sec.gov/submissions/CIK0001692819.json",
+   "note": "Business address on the SEC filer profile; the date is the newest filing seen on it."
+  },
+  "voltagrid": {
+   "city": "Houston",
+   "cc": "US",
+   "lat": 29.76,
+   "lon": -95.37,
+   "grade": "government",
+   "publisher": "Texas Department of Licensing and Regulation",
+   "source_url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2026022942",
+   "note": "Owner address on a building filing for its new floors at CityCentre Six, Houston. The filing does not say headquarters. Older listings put it in nearby Bellaire."
+  },
+  "waymo": {
+   "city": "Mountain View",
+   "cc": "US",
+   "lat": 37.39,
+   "lon": -122.08,
+   "grade": "government",
+   "publisher": "German Bundestag lobby register",
+   "source_url": "https://www.lobbyregister.bundestag.de/media/99/e4/847168/Lobbyregister-Registereintraege-Detailansicht-R004551-2026-09-24_16-41-43.pdf",
+   "note": "1600 Amphitheatre Parkway, Alphabet’s address, as Waymo registered it."
+  },
+  "wayve": {
+   "city": "London",
+   "cc": "GB",
+   "lat": 51.51,
+   "lon": -0.13,
+   "grade": "government",
+   "publisher": "UK Companies House",
+   "source_url": "https://find-and-update.company-information.service.gov.uk/company/10924127",
+   "note": "Registered office: 230 York Way, London."
+  },
+  "xai": {
+   "city": "Palo Alto",
+   "cc": "US",
+   "lat": 37.44,
+   "lon": -122.14,
+   "grade": "reported",
+   "publisher": "CoStar",
+   "source_url": "https://www.costar.com/article/1367721202/inside-the-real-estate-supporting-spacexs-growth-ambitions",
+   "note": "Main office of what is now a SpaceX division. Its parent files from Starbase, Texas."
+  },
+  "xenergy": {
+   "city": "Rockville",
+   "cc": "US",
+   "lat": 39.08,
+   "lon": -77.15,
+   "grade": "filed",
+   "publisher": "X-Energy, Form S-8",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2088896/000110465926049593/tm2612787d1_s8.htm",
+   "note": "Principal executive offices on the filing cover. The SEC filer profile seen in December 2026 shows Wilmington, Delaware instead, so recheck the newest 10-Q."
+  }
+ },
+ "issuers": {
+  "usdt": {
+   "issuer": "Tether International, S.A. de C.V.",
+   "city": "San Salvador",
+   "cc": "SV",
+   "lat": 13.69,
+   "lon": -89.22,
+   "regulator": "National Commission of Digital Assets (CNAD), El Salvador",
+   "grade": "announced",
+   "publisher": "Tether legal terms",
+   "source_url": "https://tether.to/en/legal/"
+  },
+  "usdc": {
+   "issuer": "Circle Internet Financial, LLC; in Europe, Circle Internet Financial Europe SAS",
+   "city": "New York",
+   "cc": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "regulator": "New York State Department of Financial Services and other US states; in France, the banking supervisor (ACPR)",
+   "grade": "announced",
+   "publisher": "Circle USDC terms",
+   "source_url": "https://www.circle.com/legal/usdc-terms"
+  },
+  "usd1": {
+   "issuer": "BitGo Bank & Trust, National Association",
+   "city": "Sioux Falls",
+   "cc": "US",
+   "lat": 43.55,
+   "lon": -96.73,
+   "regulator": "US Office of the Comptroller of the Currency",
+   "grade": "announced",
+   "publisher": "BitGo USD1 terms",
+   "source_url": "https://www.bitgo.com/usd1/terms"
+  },
+  "usdg": {
+   "issuer": "Paxos Digital Singapore Pte. Ltd. and Paxos Issuance Europe Oy",
+   "city": "Singapore",
+   "cc": "SG",
+   "lat": 1.29,
+   "lon": 103.85,
+   "regulator": "Monetary Authority of Singapore; Finnish Financial Supervisory Authority for Europe",
+   "grade": "announced",
+   "publisher": "Paxos stablecoin terms",
+   "source_url": "https://www.paxos.com/terms-and-conditions/stablecoin-terms-conditions"
+  },
+  "rlusd": {
+   "issuer": "Ripple Custody & Trust Co. (Standard Custody & Trust Company, LLC)",
+   "city": "New York",
+   "cc": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "regulator": "New York State Department of Financial Services",
+   "grade": "announced",
+   "publisher": "Ripple RLUSD user terms",
+   "source_url": "https://ripple.com/legal/stablecoin/"
+  },
+  "pyusd": {
+   "issuer": "Paxos Trust Company, National Association",
+   "city": "New York",
+   "cc": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "regulator": "US Office of the Comptroller of the Currency",
+   "grade": "announced",
+   "publisher": "Paxos stablecoin terms",
+   "source_url": "https://www.paxos.com/terms-and-conditions/stablecoin-terms-conditions"
+  },
+  "usdgo": {
+   "issuer": "Anchorage Digital Bank, National Association",
+   "city": "Sioux Falls",
+   "cc": "US",
+   "lat": 43.55,
+   "lon": -96.73,
+   "regulator": "US Office of the Comptroller of the Currency",
+   "grade": "announced",
+   "publisher": "Anchorage Digital Bank stablecoin terms",
+   "source_url": "https://www.anchorage.com/anchorage-digital-bank-n-a-covered-stablecoin-terms"
+  },
+  "usdtb": {
+   "issuer": "Anchorage Digital Bank, National Association",
+   "city": "Sioux Falls",
+   "cc": "US",
+   "lat": 43.55,
+   "lon": -96.73,
+   "regulator": "US Office of the Comptroller of the Currency",
+   "grade": "announced",
+   "publisher": "Anchorage Digital Bank stablecoin terms",
+   "source_url": "https://www.anchorage.com/anchorage-digital-bank-n-a-covered-stablecoin-terms"
+  }
+ },
+ "no_office": {
+  "plant": "A bucket for data center and equipment spending, not a company.",
+  "hyperion-bonds": "A bond issue, not a company.",
+  "oracle-notes": "A debt issue by Oracle, not a company.",
+  "rounds": "A total of funding rounds, not a company.",
+  "terafab": "A planned chip plant, not a company with an office. SpaceX will build and run it in Grimes County, Texas (Governor of Texas, 6 August 2026, https://gov.texas.gov/news/post/governor-abbott-announces-spacex-expansion-in-grimes-county)."
+ }
+}

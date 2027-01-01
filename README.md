@@ -1,19 +1,25 @@
 # The Buildout Ledger
 
-Interactive maps of who is building what, where every line is a sourced row, and a page on where the AI stack gets narrow. Free, no ads.
+Interactive maps of who is building what, where every line is a sourced row, and a page on which governments can cut others off. Free, no ads.
 
 | Page | Address | Folder |
 |---|---|---|
-| Home: a picture of each map, and the way in | [buildoutledger.com](https://buildoutledger.com) | `index.html`, `home/` |
+| Home: one earth, and the way into each map | [buildoutledger.com](https://buildoutledger.com) | `index.html`, `home/` |
 | The AI Buildout Ledger | [buildoutledger.com/ai](https://buildoutledger.com/ai/) | `ai/` (moved from the root on 15 Nov 2026; old links forward) |
 | The Tokenization Buildout Ledger | [buildoutledger.com/tokenization](https://buildoutledger.com/tokenization/) | `tokenization/` |
-| The AI stack: where it gets narrow | [buildoutledger.com/stack](https://buildoutledger.com/stack/) | `stack/` (reads its own facts and the AI ledger) |
+| Geopolitics: who can cut off whom | [buildoutledger.com/geopolitics](https://buildoutledger.com/geopolitics/) | `geopolitics/` |
 
 ## The home page
 
-One line, three pictures, three doors. The circles are the AI map's players, each one's area the money it touches (press reports included, as on the map). The dots are the counted dollar tokens, one for every $100 million. The slabs are the AI stack's control points, each as wide as the number that can supply it. The first two figures are the maps' own headlines. Opening a map's door leaves the picture in the browser's session storage, and the map (`HAND` in each page) goes on from where the circles or dots stand; on any other visit the maps open as usual.
+One line, one earth, three ways in. Pointing at a name turns the earth to its picture; on its own it goes round once and rests. It can be turned by hand, and a tap shows the next picture.
 
-`home/figures.py` writes `home/figures.json` (about 5 KB) from the two ledgers, and the page reads only that. `.github/workflows/home-figures.yml` runs it whenever either ledger changes on main, so the nightly runs don't touch the home page. `stack/door.py` writes `stack/door.json`, which the third picture reads; run it whenever `stack/stack.json` changes. `home/share_card.py` draws `og-home.png`, which carries no figures.
+- **AI map:** a circle for every company, set down at its head office, its area the money it touches (press reports included, as on the map). Companies that share a city are nudged apart. Bonds, funding rounds and the data center bucket have no office, so they are left off.
+- **Tokenization map:** one dot for every $100 million, in a round patch where the token's issuer is licensed. That is a legal address, not where the business or its users are.
+- **Geopolitics:** the globe opens into a flat disc seen from above the North Pole. A circle for each government, its number the things it holds, and an arrow for the limits one has written against another.
+
+The first two figures are the maps' own headlines. Opening a map's door leaves the picture in the browser's session storage, and the map (`HAND` in each page) goes on from where the circles or dots stand; on any other visit the maps open as usual.
+
+`home/figures.py` writes `home/figures.json` (about 5 KB) from the two ledgers; `.github/workflows/home-figures.yml` runs it whenever either ledger changes on main. `home/places.json` holds each head office and issuer's home with its source, and is edited by hand: a new company with no row there is left off the earth, and `python3 home/places.py` lists them. `home/land.json` is Natural Earth's 1:110m land (public domain). `home/earth.js` is the projection, built from [d3-geo](https://github.com/d3/d3-geo) (ISC licence).
 
 ## The AI Buildout Ledger
 
@@ -85,25 +91,24 @@ A scheduled agent run follows `RUNBOOK.md` each day. Every reading comes from a 
 | `tokenization/RUNBOOK.md` | The daily run, step by step |
 | `tokenization/tools/` | The run's helpers: what is due, adding a reading, packing rows for the verifier, merging its results, logging the gate, and the share card |
 
-## The AI stack
+## Geopolitics
 
-The points everyone building AI has to wait for: **[buildoutledger.com/stack](https://buildoutledger.com/stack/)**
+Seventeen things AI can't do without, where each one sits, and the rules by which one government can stop another from getting it: **[buildoutledger.com/geopolitics](https://buildoutledger.com/geopolitics/)**
 
-- **What counts:** everything above the point needs it, a handful or fewer can supply it, and it can be refused. A long wait alone is not enough.
-- **The column:** its width is the number that can supply the point today. A dashed outline means a government or grid operator decides.
-- **Years to replace:** solid where a source states the range, hatched where it is this site's inference, blank where no source gives a time.
-- **Money:** read live from `ai/ledger.json`, with the map's own rule (press-only rows are not counted). A holder's contracts count at one point only, in the holder's own layer.
-- **Layers:** the AI map's five, plus a branch for machines that move (robots and cars).
-- **Grades:** as on the maps, plus `government` for government and intergovernmental statistics.
+- **A thing** is on the page when AI needs it, a handful or fewer can supply it, and it can be refused.
+- **A government has a say** when the seller is based there (filled dot), or when the thing or a part of it is made there (dashed dot).
+- **A limit** is a rule by which one government can stop or condition a sale. Each has a status (in force, paused, not in force yet, policy), its dates, a grade and a source. An arrow needs a named target; limits on every destination are in the list only.
+- **Time to replace** is sourced where a source gives one. Hatched bars are this site's inference.
+- A date that has passed is marked on the page until somebody reads the source again.
 
 | Path | What it is |
 |---|---|
-| `stack/index.html` | The page |
-| `stack/stack.json` | The control points, every fact with its source, grade and date, the margins, the dates to watch and what was left off |
-| `stack/verification.json` | Results of the second read of each source |
-| `og-stack.png` | Share card |
-
-The facts are not on a schedule yet. A fact with an `until` date is marked on the page from the day after, until somebody reads its source again. The dates list shows what goes out of date first.
+| `geopolitics/index.html` | The page |
+| `geopolitics/geopolitics.json` | The governments, every limit, the dates to watch and what was left off |
+| `geopolitics/points.json` | The 17 things: who supplies each, where it sits, years to replace, facts with sources |
+| `geopolitics/verification.json` | Results of the second read of each source |
+| `geopolitics/door.py`, `door.json` | What the home page draws; run it whenever either file above changes |
+| `og-geopolitics.png` | Share card |
 
 ## Corrections
 

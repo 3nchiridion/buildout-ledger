@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Geopolitics of the AI buildout: who can cut off whom</title>
+<meta name="description" content="Seventeen things AI can’t do without, where each one sits, and the rules by which one government can stop another from getting it. Every rule is sourced and dated.">
+<link rel="canonical" href="https://buildoutledger.com/geopolitics/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Buildout Ledger">
+<meta property="og:title" content="Who can cut off whom">
+<meta property="og:description" content="Seventeen things AI can’t do without, where each one sits, and the rules by which one government can stop another from getting it.">
+<meta property="og:url" content="https://buildoutledger.com/geopolitics/">
+<meta property="og:image" content="https://buildoutledger.com/og-geopolitics.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The world seen from above the North Pole, with a circle for each government that holds something AI needs.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F5F1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Same system as the home page and the two maps: ink on paper, layers as pale tints. */
+:root{
+  color-scheme: light;
+  --paper:#F6F5F1; --paper-2:#EFEDE7; --card:#FFFFFF; --line:#DEDBD3; --line-2:#C8C4BA;
+  --ink:#16171B; --ink-2:#3B3E46; --muted:#62676F; --dim:#6C717D;
+  --equity:#1F5BD6; --commit:#CC4E12; --warn:#8F5A0E;
+  --t-applications:#F9DCE6; --t-models:#D9E5FB; --t-infrastructure:#D3EDDE; --t-chips:#FBE2C2; --t-energy:#F4EAB4; --t-physical:#E5E2DA;
+  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:15px/1.5 var(--sans);-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+a{color:inherit;text-underline-offset:3px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+:focus-visible{outline:2px solid var(--equity);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1360px;margin:0 auto;padding:22px 32px 40px}
+.kicker{font:500 11px var(--mono);color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+nav{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;color:var(--muted);padding-bottom:26px}
+nav a{text-decoration:none} nav a:hover{text-decoration:underline} nav b{color:var(--ink);font-weight:600}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px 48px;align-items:end;margin-bottom:14px}
+h1{font:700 clamp(34px,4.6vw,56px)/1.02 var(--sans);letter-spacing:-.03em;margin:8px 0 0;text-wrap:balance}
+.lede{color:var(--ink-2);font-size:16px;max-width:56ch;margin:0;text-wrap:pretty}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:36px;align-items:start}
+.world{position:relative}
+#map{display:block;width:100%;touch-action:pan-y;cursor:default}
+#tip{position:absolute;left:0;top:0;pointer-events:none;background:var(--ink);color:var(--paper);font-size:12.5px;line-height:1.35;padding:5px 9px;border-radius:7px;max-width:230px;opacity:0;transition:opacity .12s;z-index:2}
+.gov{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;justify-content:center}
+.gov button,.tabs button{border:1px solid var(--line-2);border-radius:999px;padding:4px 11px;font-size:13px;line-height:1.4}
+.gov button em,.tabs button em{font:600 11.5px var(--mono);color:var(--muted);margin-left:5px}
+.gov button:hover,.tabs button:hover{border-color:var(--ink)} .gov button[aria-pressed="true"],.tabs button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.gov button[aria-pressed="true"] em,.tabs button[aria-pressed="true"] em{color:inherit}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--ink-2);margin:14px 0 0;align-items:center;justify-content:center}
+.key i{display:inline-block;vertical-align:-2px;margin-right:6px}
+.yr{position:relative;height:14px}
+.yr i{position:absolute;top:-4px;bottom:-4px;width:1px;background:var(--line)}
+.yr .b{position:absolute;top:2px;height:10px;border-radius:2px;background:var(--ink);min-width:4px}
+.yr .b.inference{background:repeating-linear-gradient(135deg,var(--ink) 0 2px,transparent 2px 5px);box-shadow:inset 0 0 0 1.2px var(--ink)}
+.yr .b.open{border-radius:2px 0 0 2px;-webkit-mask:linear-gradient(90deg,#000 35%,transparent);mask:linear-gradient(90deg,#000 35%,transparent)}
+.lb{font-size:12px;color:var(--ink-2);margin-top:3px;line-height:1.3}
+.none{color:var(--muted);font-size:12.5px;line-height:1.3}
+.panel{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px 22px}
+.panel h2{font:700 25px/1.1 var(--sans);letter-spacing:-.02em;margin:6px 0 8px;text-wrap:balance}
+.panel h3{font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:20px 0 4px}
+.panel .what{margin:0;color:var(--ink-2)}
+.panel h3 span{color:var(--ink)}
+.back{font-size:12.5px;color:var(--muted);text-decoration:underline;text-underline-offset:3px;float:right}
+.hold{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.hold button{border:1px solid var(--line-2);border-radius:999px;padding:3px 10px;font-size:12.5px;line-height:1.35} .hold button:hover{border-color:var(--ink)}
+.big{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 14px;padding:12px 0;border-top:1px solid var(--line)} .kicker+.big{border-top:0}
+.big b{font:600 26px/1.15 var(--mono);letter-spacing:-.03em;min-width:30px} .big p{margin:1px 0 0;font-size:14px;line-height:1.42}
+.fact{padding:8px 0;border-top:1px solid var(--paper-2)} .fact:first-of-type{border-top:0}
+.fact p{margin:0;font-size:14px;line-height:1.42}
+.fact .m{display:flex;flex-wrap:wrap;gap:3px 8px;align-items:center;margin-top:4px;font-size:11.5px;color:var(--muted)}
+.fact .m time{font-family:var(--mono);font-size:11px}
+.chip{font:600 10px var(--mono);letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--line-2);border-radius:999px;padding:1px 7px;color:var(--ink-2)}
+.chip.firm{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.chip.press{border-style:dotted;border-color:var(--warn);color:var(--warn)}
+.chip.inf{border-style:dashed;border-color:var(--ink-2)}
+.read{border:1px dashed var(--line-2);border-radius:10px;padding:12px 14px;margin-top:20px;font-size:14px}
+.read p{margin:8px 0 0} .read b{font-weight:600}
+.fact p b{font-weight:600}
+.def{color:var(--ink-2);font-size:13px;margin:4px 0 0}
+.chip.on{background:none;border-color:var(--ink);color:var(--ink)} .chip.off{border-style:dashed;border-color:var(--ink-2)}
+section{margin-top:48px;padding-top:24px;border-top:1px solid var(--line)}
+section h2{font:700 24px/1.15 var(--sans);letter-spacing:-.02em;margin:0 0 6px;text-wrap:balance} section>p{margin:0 0 16px;color:var(--ink-2);max-width:68ch;text-wrap:pretty}
+.sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 56px}
+.sides h3{font-size:15px;font-weight:600;margin:0 0 4px}
+.lev{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:2px 18px;padding:10px 0;border-top:1px solid var(--line);width:100%;align-items:center} .lev:hover b{text-decoration:underline;text-underline-offset:3px}
+.lev b{font-weight:600;line-height:1.25;display:block} .lev small{font-size:12.5px;color:var(--muted)}
+.ax{position:relative;height:14px;font:10px var(--mono);color:var(--dim);margin-left:calc(100% - 150px)} .ax span{white-space:nowrap;position:absolute;transform:translateX(-50%)} .ax span:first-child{transform:none} .ax span:last-child{transform:translateX(-100%)}
+.read{border:1px dashed var(--line-2);border-radius:10px;padding:12px 16px;margin-top:20px;font-size:14.5px;max-width:80ch} .read p{margin:8px 0 0}
+.pt{display:grid;grid-template-columns:12px minmax(180px,1fr) minmax(0,1.5fr) 170px 86px;gap:2px 18px;width:100%;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.pt:hover .nm{text-decoration:underline;text-underline-offset:3px}
+.pt i.d{width:12px;height:12px;border-radius:50%;border:1.2px solid var(--ink)} .nm{font-weight:600;line-height:1.25} .pt .wh{font-size:13.5px;color:var(--ink-2);line-height:1.35} .pt .wh em{font-style:normal;color:var(--muted)} .pt .n{font:600 13px var(--mono);text-align:right}
+.hd{color:var(--muted);font-size:12px;border-top:0;padding:0 0 6px} .hd:hover .nm{text-decoration:none}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
+.by{border-top:1px solid var(--line);padding:12px 0 2px} .by>summary{font-size:16px;font-weight:600;cursor:pointer;padding:2px 0 10px} .by>summary em{font:600 12px var(--mono);color:var(--muted);margin-left:6px}
+.by>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
+.lim{padding:0 0 16px} .lim p{margin:2px 0 0;font-size:14px;line-height:1.42} .lim b{font-weight:600} .lim .m,.item .m{display:flex;flex-wrap:wrap;gap:3px 8px;align-items:center;margin-top:5px;font-size:11.5px;color:var(--muted)} .lim .m time{font:11px var(--mono)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 48px}
+.item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:2px 12px;padding:10px 0;border-top:1px solid var(--line)} .item time{font:500 12px var(--mono);color:var(--muted);padding-top:2px} .item p{margin:0;font-size:14px} .item .m{grid-column:2}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 32px} .how p{margin:6px 0 0;color:var(--ink-2);font-size:13.5px}
+footer{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;margin-top:30px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)} footer a{color:var(--ink-2)}
+.load{color:var(--dim);padding:20px 0}
+@media (max-width:1359px){ .main{grid-template-columns:minmax(0,1fr) 340px;gap:26px} .panel{padding:18px} .pt{grid-template-columns:12px minmax(150px,1fr) minmax(0,1.3fr) 140px 64px;gap:2px 14px} }
+@media (max-width:1020px){ .main{grid-template-columns:minmax(0,1fr)} .panel{position:static;max-height:none} .by>div{grid-template-columns:1fr} .sides{gap:28px 32px} }
+@media (max-width:760px){
+  .wrap{padding:16px 18px 30px} nav{padding-bottom:16px} nav .here{display:none}
+  .hero,.sides,.two,.how{grid-template-columns:minmax(0,1fr)} .hero{gap:10px} .lede{font-size:15px}
+  .world{margin:0 -10px} .main{gap:18px} section{margin-top:36px}
+  .pt{grid-template-columns:12px minmax(0,1fr) auto;gap:3px 12px} .pt .wh,.pt .yc{grid-column:2 / -1} .pt .n{grid-row:1;grid-column:3} .pt .yc .yr{width:120px;display:inline-block;vertical-align:-3px;margin-right:10px} .pt .yc .lb{display:inline} .hd{display:none}
+  .lev{grid-template-columns:minmax(0,1fr) 112px} .ax{margin-left:calc(100% - 112px)}
+  .item{grid-template-columns:82px minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){ *{transition:none !important} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Site"><a href="/"><b>The Buildout Ledger</b></a><a href="/ai/">AI map</a><a href="/tokenization/">Tokenization map</a><span class="here">Geopolitics</span></nav>
+  <div class="hero">
+    <div><div class="kicker">Geopolitics</div><h1>Who can cut off whom.</h1></div>
+    <p class="lede">The AI map shows who pays whom. This one shows which governments can stop the sale: where the 17 things AI can’t do without really sit, and the rules already written against them.</p>
+  </div>
+  <div class="main">
+    <div>
+      <div class="world"><canvas id="map" role="img" aria-label="The world seen from above the North Pole, with a circle for each government that holds something AI needs, and arrows for the limits between them. The buttons below open the same details."></canvas><div id="tip" role="status"></div></div>
+      <div class="gov" id="gov" role="group" aria-label="Governments"></div>
+      <div class="key">
+        <span><i style="width:13px;height:13px;border-radius:50%;background:var(--t-chips);border:1.2px solid var(--ink)"></i>its seller is based there</span>
+        <span><i style="width:13px;height:13px;border-radius:50%;background:#fff;border:1.2px dashed var(--ink)"></i>made there, or a part is</span>
+        <span><i style="width:22px;height:0;border-top:1.8px solid var(--ink);vertical-align:3px"></i>limits in force, and how many</span>
+              </div>
+    </div>
+    <aside class="panel" id="panel" aria-live="polite"><p class="load">Loading…</p></aside>
+  </div>
+
+  <section><h2>If each side stopped selling</h2><p>What the US and its partners could withhold from China, and what China could withhold from them, with the years it would take to replace.</p><div class="sides" id="sides"></div>
+    <div class="read"><span class="chip inf">our reading</span><p>Each side can hurt the other within weeks, and neither can replace what it would lose for years. That is why both keep writing limits and then pausing them. A pause is worth most to the side that is further from its own substitute.</p></div></section>
+
+  <section><h2>The 17 things, and where they sit</h2><p>Home and factory are often different places. The government at home can give the seller orders. The one where it’s made can stop the goods.</p><div id="points"></div></section>
+
+  <section><h2>Every limit on this page</h2><p>Rules by which one government can stop or condition a sale that AI, or tokenized dollars, depend on.</p><div class="tabs" id="tabs" role="group" aria-label="Show"></div><div id="limits"></div></section>
+
+  <section class="two"><div><h2>Dates that could change the map</h2><div id="dates"></div></div><div><h2>Looked at, and left off</h2><div id="left"></div></div></section>
+
+  <section class="how">
+    <div><div class="kicker">What counts</div><p>A thing is on the page when AI needs it, a handful or fewer can supply it, and it can be refused. A limit is on the page when it is written down by a government, or reported by a named agency and labelled as press.</p></div>
+    <div><div class="kicker">What the map leaves out</div><p>An arrow needs a named target. Limits that cover every destination have no arrow, and are in the list. Arrows are counted, not weighed: one rule can matter more than five. Land shapes are Natural Earth’s, and say nothing about who owns what.</p></div>
+    <div><div class="kicker">Sources and credit</div><p>Registers, regulators and filings come first. Press and estimates are labelled. The question of where the stack gets narrow was prompted by <a href="https://research.socialcapital.com/p/the-ai-stack" rel="noopener" target="_blank">Chamath Palihapitiya’s piece for Social Capital</a> (May 2026). The facts and readings here are this site’s own.</p></div>
+  </section>
+  <footer><span>The Buildout Ledger, by Derek. <span id="asof"></span></span><span><a href="https://github.com/3nchiridion/buildout-ledger/issues/new?template=correction.yml">Send a correction</a> · <a href="/geopolitics/geopolitics.json">Limits</a> · <a href="/geopolitics/points.json">Points</a> · <a href="https://github.com/3nchiridion/buildout-ledger">Code on GitHub</a></span></footer>
+</div>
+<script src="/home/earth.js"></script>
+<script>
+(() => {
+"use strict";
+const $ = (s, el = document) => el.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim(), INK = css('--ink'), PAPER = css('--paper'), SANS = css('--sans'), MONO = css('--mono'), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const day = d => { const [y, m, dd] = String(d).slice(0, 10).split('-'); return `${dd ? +dd + ' ' : ''}${m ? MON[+m - 1] + ' ' : ''}${y}`; };
+const TODAY = new Date().toLocaleDateString('en-CA'), late = d => d && d < TODAY;       // past its day: said on the page until somebody reads the source again
+const OLD = '<span class="chip press">date passed, not re-read</span>';
+const FIRM = new Set(['filed', 'government']), chip = g => `<span class="chip ${FIRM.has(g) ? 'firm' : g === 'reported' ? 'press' : ''}">${esc(g === 'reported' ? 'press' : g)}</span>`;
+const TINT = {}; for (const k of ['applications', 'models', 'infrastructure', 'chips', 'energy', 'physical']) TINT[k] = css('--t-' + k);
+const HAS = new Set(['holds', 'makes', 'part']), ROLE = {holds: 'based here', makes: 'made here', part: 'a part is made here', rival: 'its own makers', sits: 'the goods end up here', planned: 'a plant is coming', gate: 'decides who may sell here', leans: 'makes something it depends on'};
+const STATE = {'in force': 'in force', paused: 'paused', 'not yet': 'not in force yet', policy: 'policy, not law'};
+let G, P, gov = {}, sel = null, show = 'all';
+const name = c => c === '*' ? 'everyone' : c === 'US' ? 'the US' : c === 'NL' ? 'the Netherlands' : c === 'AE' ? 'the UAE' : c === 'EU' ? 'the EU' : (G.governments[c] || {name: c}).name;
+const join = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
+const pt = id => P.points.find(p => p.id === id);
+
+/* ---------- the map: a globe that opens into a flat disc, seen from above the North Pole, so every government here is in view at once ---------- */
+const cv = $('#map'), ctx = cv.getContext('2d'), tip = $('#tip');
+let W = 0, H = 0, dpr = 1, flat = reduce ? 1 : 0, nodes = [], arcs = [], V, land, t0 = 0, raf = 0, hover = null;
+const LON = 6, EDGE = 100;
+function size(){
+  W = cv.parentNode.clientWidth; const top = W < 760 ? W * 1.0 : Math.min(W * 0.98, Math.max(520, Math.min(innerHeight - 250, 820))); H = Math.round(top); dpr = Math.min(2, devicePixelRatio || 1);
+  cv.style.height = H + 'px'; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); layout();
+}
+const radius = () => Math.min(W, H) / 2 - 6;
+function layout(){           // each government is a circle of the things it holds, set down where it is and nudged clear of its neighbours
+  const R = radius(), r = Math.max(6, R * 0.034), v = Earth.view(1, EDGE).set(90, LON, 0, 0, R), c = r * 1.24;
+  for (const n of nodes){
+    const q = v.at(n.lon, n.lat) || [0, 0]; n.ax = q[0]; n.ay = q[1]; n.r = r;
+    n.p.forEach((p, i) => { const d = n.p.length === 1 ? 0 : c * Math.sqrt(i + 0.5), a = i * 2.39996 - 1.2; p.x = d * Math.cos(a); p.y = d * Math.sin(a); });
+    if (n.p.length){ const mx = n.p.reduce((t, p) => t + p.x, 0) / n.p.length, my = n.p.reduce((t, p) => t + p.y, 0) / n.p.length; n.p.forEach(p => { p.x -= mx; p.y -= my; }); }
+    n.R = n.p.length ? Math.max(...n.p.map(p => Math.hypot(p.x, p.y))) + r * 1.55 : 3.5; n.x = n.ax; n.y = n.ay;
+  }
+  const room = n => n.p.length ? 7 : 5;
+  for (let k = 0; k < 400; k++){
+    for (const n of nodes){ n.x += (n.ax - n.x) * 0.04; n.y += (n.ay - n.y) * 0.04; }
+    for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++){ const a = nodes[i], b = nodes[j], dx = b.x - a.x || 0.01, dy = (b.y - a.y || 0.01), lab = a.p.length || b.p.length ? 15 : 0, hy = Math.abs(dy) > Math.abs(dx) * 0.6 ? lab : 0, d = Math.hypot(dx, dy), m = a.R + b.R + room(a) + hy; if (d < m){ const f = (m - d) / d / 2, wa = b.R / (a.R + b.R) * 2, wb = a.R / (a.R + b.R) * 2; a.x -= dx * f * wa; a.y -= dy * f * wa; b.x += dx * f * wb; b.y += dy * f * wb; } }
+    for (const n of nodes){ const d = Math.hypot(n.x, n.y), m = R - n.R - 4; if (d > m && n.p.length){ n.x *= m / d; n.y *= m / d; } }
+  }
+  for (const n of nodes){ n.ox = n.x - n.ax; n.oy = n.y - n.ay; }
+}
+const lit = () => hover || sel;       // what the map is explaining right now
+function on(n, L){ if (!L) return true; if (L.g) return n.id === L.g || arcs.some(a => (a.a.id === L.g && a.b === n) || (a.b.id === L.g && a.a === n)); return n.p.some(p => p.id === L.p); }
+function arcOn(a, L){ if (!L) return true; if (L.g) return a.a.id === L.g || a.b.id === L.g; return a.l.some(l => l.points.includes(L.p)); }
+function paint(){
+  const R = radius(), cx = W / 2, cy = H / 2, e = flat, grow = Math.max(0, Math.min(1, (flat - 0.25) / 0.6)), L = lit();
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+  V = Earth.view(e, EDGE).set(90 - 50 * (1 - e), LON - 60 * (1 - e), cx, cy, R * (0.86 + 0.14 * e));
+  const path = Earth.path(V.p, ctx), rim = R * (0.86 + 0.14 * e);
+  ctx.beginPath(); ctx.arc(cx, cy, rim, 0, 7); ctx.fillStyle = '#FBFAF7'; ctx.fill();
+  ctx.beginPath(); path(land); ctx.fillStyle = '#E8E5DC'; ctx.fill();
+  for (const n of nodes) if (n.shape && n.p.length){ ctx.beginPath(); path(n.shape); ctx.fillStyle = L && on(n, L) && (L.g ? n.id === L.g : true) ? '#BDB8AB' : '#D6D2C6'; ctx.fill(); }
+  ctx.beginPath(); ctx.arc(cx, cy, rim, 0, 7); ctx.strokeStyle = INK; ctx.lineWidth = 1.3; ctx.stroke();
+  for (const n of nodes){ const q = V.at(n.lon, n.lat); n.vis = !!q; if (q){ n.sx = q[0] + n.ox * grow; n.sy = q[1] + n.oy * grow; } }
+  if (grow <= 0) return;
+  for (const a of arcs) if (a.a.vis && a.b.vis && (a.b.p.length || (L && L.g && arcOn(a, L)))) arrow(a, arcOn(a, L), L, grow);
+  for (const n of nodes){
+    if (!n.vis || (!n.p.length && !(L && L.g && on(n, L)))) continue; const k = on(n, L) ? 1 : 0.22, s = grow; ctx.globalAlpha = k * grow;
+    if (!n.p.length){ ctx.beginPath(); ctx.arc(n.sx, n.sy, 3.5, 0, 7); ctx.fillStyle = INK; ctx.fill(); label(n, n.sy + 15, 500, 11.5); continue; }
+    ctx.beginPath(); ctx.arc(n.sx, n.sy, n.R * s, 0, 7); ctx.fillStyle = '#fff'; ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = sel && sel.g === n.id ? 2.4 : 1.3; ctx.stroke();
+    for (const p of n.p){ const hit = L && L.p ? L.p === p.id : true; ctx.globalAlpha = k * grow * (hit ? 1 : 0.18); ctx.beginPath(); ctx.arc(n.sx + p.x * s, n.sy + p.y * s, n.r * 0.92 * s, 0, 7); ctx.fillStyle = p.holds ? TINT[p.layer] : '#fff'; ctx.fill(); ctx.lineWidth = L && L.p === p.id ? 2.2 : 1.1; if (!p.holds) ctx.setLineDash([2.5, 2]); ctx.stroke(); ctx.setLineDash([]); }
+    
+  }
+  for (const n of nodes) if (n.vis && n.p.length && (W >= 620 || n.p.length > 1 || n.id === 'NL' || (L && on(n, L)))){ ctx.globalAlpha = (on(n, L) ? 1 : 0.22) * grow; label(n, n.sy + n.R * grow + 12, 600, W < 620 ? 11 : 13); }      // names last, so no circle covers one
+  ctx.globalAlpha = 1;
+}
+function label(n, y, w, px){ ctx.font = `${w} ${px}px ${SANS}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.strokeStyle = 'rgba(251,250,247,.92)'; ctx.lineWidth = 4; ctx.strokeText(n.name, n.sx, y); ctx.fillStyle = INK; ctx.fillText(n.name, n.sx, y); }
+function arrow(a, hit, L, grow){        // a limit runs from the government that wrote it to the one it is aimed at; two that face each other bow apart
+  const A = a.a, B = a.b, dx = B.sx - A.sx, dy = B.sy - A.sy, d = Math.hypot(dx, dy) || 1, bow = Math.min(0.2, 40 / d + 0.08) * d, mx = (A.sx + B.sx) / 2 + dy / d * bow, my = (A.sy + B.sy) / 2 - dx / d * bow;
+  const edge = (p, q, r) => { const ex = q[0] - p[0], ey = q[1] - p[1], l = Math.hypot(ex, ey) || 1; return [p[0] + ex / l * r, p[1] + ey / l * r]; };
+  const s = edge([A.sx, A.sy], [mx, my], A.R * grow + 3), t = edge([B.sx, B.sy], [mx, my], B.R * grow + 5), live = a.n > 0;
+  ctx.globalAlpha = grow * (hit ? (a.opens ? 0.55 : 1) : 0.08); ctx.strokeStyle = ctx.fillStyle = INK; ctx.lineWidth = a.opens ? 1 : Math.min(3.4, 1.1 + a.n * 0.3); if (!live) ctx.setLineDash([5, 4]);
+  ctx.beginPath(); ctx.moveTo(...s); ctx.quadraticCurveTo(mx, my, ...t); ctx.stroke(); ctx.setLineDash([]);
+  const an = Math.atan2(t[1] - my, t[0] - mx), h = a.opens ? 6 : 7 + Math.min(4, a.n * 0.5); ctx.beginPath(); ctx.moveTo(t[0] + 2 * Math.cos(an), t[1] + 2 * Math.sin(an)); ctx.lineTo(t[0] - h * Math.cos(an - 0.42), t[1] - h * Math.sin(an - 0.42)); ctx.lineTo(t[0] - h * Math.cos(an + 0.42), t[1] - h * Math.sin(an + 0.42)); ctx.closePath(); ctx.fill();
+  a.mx = (s[0] + 2 * mx + t[0]) / 4; a.my = (s[1] + 2 * my + t[1]) / 4;
+  if (a.n > 1 || a.l.length > 1){ const txt = String(a.n || a.l.length), r = 9.5; ctx.beginPath(); ctx.arc(a.mx, a.my, r, 0, 7); ctx.fillStyle = INK; ctx.fill(); ctx.fillStyle = PAPER; ctx.font = `600 11px ${MONO}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, a.mx, a.my + 0.5); }
+}
+const ease = t => t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;
+function open(now){ if (!t0) t0 = now; const t = Math.min(1, (now - t0) / 1900); flat = ease(t); paint(); if (t < 1) raf = requestAnimationFrame(open); }
+const redraw = () => { if (flat >= 1) requestAnimationFrame(paint); };
+function find(x, y){
+  for (const n of nodes) if (n.vis && n.p.length && Math.hypot(x - n.sx, y - n.sy) < n.R + 2){ const p = n.p.find(p => Math.hypot(x - n.sx - p.x, y - n.sy - p.y) < n.r * 1.05); return p ? {p: p.id, at: n} : {g: n.id, at: n}; }
+  for (const a of arcs) if (a.mx && (a.n > 1 || a.l.length > 1) && Math.hypot(x - a.mx, y - a.my) < 13) return {a, g: a.a.id};
+  if (sel && sel.g) for (const n of nodes) if (n.vis && !n.p.length && on(n, sel) && Math.hypot(x - n.sx, y - n.sy) < 14) return {g: n.id, at: n};
+  return null;
+}
+const same = (a, b) => (a && a.g) === (b && b.g) && (a && a.p) === (b && b.p);
+function bind(){
+  cv.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse' || flat < 1) return; const x = e.offsetX, y = e.offsetY, h = find(x, y); cv.style.cursor = h ? 'pointer' : 'default';
+    tip.style.opacity = h ? 1 : 0; if (h){ tip.textContent = h.a ? `${h.a.a.name} to ${h.a.b.name}: ${[...new Set(h.a.l.map(l => l.name))].slice(0, 4).join(', ')}${h.a.l.length > 4 ? ` and ${h.a.l.length - 4} more` : ''}` : h.p ? `${pt(h.p).name}: ${h.at.p.find(p => p.id === h.p).holds ? 'its seller is based here' : 'made here, or a part is'}` : h.at.name; tip.style.transform = `translate(${Math.min(x + 14, W - 236)}px,${y + 16}px)`; }
+    if (!same(h, hover)){ hover = h && !h.a ? h : null; redraw(); } });
+  cv.addEventListener('pointerleave', () => { tip.style.opacity = 0; if (hover){ hover = null; redraw(); } });
+  cv.addEventListener('click', e => { const h = find(e.offsetX, e.offsetY); hover = null; pick(h ? (h.p ? {p: h.p} : {g: h.g}) : null); });
+  let w = innerWidth; addEventListener('resize', () => { size(); paint(); w = innerWidth; });
+}
+
+/* ---------- words ---------- */
+const src = (f, when) => `<div class="m">${chip(f.grade)}<a href="${esc(f.source_url)}" rel="noopener" target="_blank">${esc(f.publisher)}</a>${when || ''}</div>`;
+const span = l => `${l.since ? `<time>since ${day(l.since)}</time>` : ''}${l.until ? `<time>${l.status === 'paused' ? 'paused' : 'runs'} to ${day(l.until)}</time>${late(l.until) ? OLD : ''}` : ''}`;
+const when = l => l.status === 'not yet' ? (l.since ? `<time>from ${day(l.since)}</time>${late(l.since) ? OLD : ''}` : '<time>no start date yet</time>') : span(l);
+const limit = (l, who) => `<div class="lim fact" id="l-${l.id}"><p><b>${esc(l.name)}</b>${who ? ` <span class="def">${esc(who(l))}</span>` : ''}</p><p>${esc(l.claim)}${l.effect ? ' ' + esc(l.effect) : ''}</p><div class="m"><span class="chip ${l.status === 'in force' ? 'on' : 'off'}">${STATE[l.status]}</span>${when(l)}${chip(l.grade)}<a href="${esc(l.source_url)}" rel="noopener" target="_blank">${esc(l.publisher)}</a>${l.effect_url ? `<a href="${esc(l.effect_url)}" rel="noopener" target="_blank">what it did</a>` : ''}</div></div>`;
+const tos = l => 'to ' + join(l.to.map(name)), froms = l => 'by ' + name(l.from);
+const yearsBar = y => { if (y.basis === 'none') return ''; const lo = y.low * 10, hi = y.high == null ? 100 : Math.min(100, y.high * 10); return `<span class="yr" style="display:block"><i style="left:0"></i><i style="left:20%"></i><i style="left:50%"></i><i style="left:100%"></i><span class="b ${y.basis} ${y.high == null ? 'open' : ''}" style="left:${lo}%;width:${Math.max(hi - lo, 2)}%"></span></span>`; };
+const back = '<button class="back" data-clear>Close</button>';
+function intro(){
+  const has = c => P.points.filter(p => p.places.some(x => x.cc === c && x.role === 'holds')), us = has('US'), cn = has('CN'), pau = G.limits.filter(l => l.status === 'paused' && l.group === 'supply' && !late(l.until)), last = [...new Set(pau.map(l => l.until))].sort();
+  const apart = P.points.filter(p => { const h = new Set(p.places.filter(x => x.role === 'holds').map(x => x.cc)); return p.places.some(x => (x.role === 'makes' || x.role === 'part') && !h.has(x.cc)); });
+  return `<div class="kicker">The short version</div>
+    <div class="big"><b>${us.length}</b><p>of the ${P.points.length} things have a seller or a gatekeeper based in the United States, so Washington can give the order.</p></div>
+    <div class="big"><b>${cn.length}</b><p>are based in China: ${join(cn.map(p => p.name.toLowerCase()))}. Both take years to replace.</p></div>
+    <div class="big"><b>${apart.length}</b><p>are also made, or need a part, somewhere other than the seller’s home. That second government has a say too.</p></div>
+    ${pau.length ? `<div class="big"><b>${pau.length}</b><p>${pau.length > 1 ? 'limits are written and paused. The pauses end' : 'limit is written and paused. The pause ends'} on ${join(last.map(day))} unless ${pau.length > 1 ? 'they are' : 'it is'} extended.</p></div>` : ''}
+    <p class="def" style="margin-top:12px">Pick a circle for a government, or one of the small dots inside it for a thing. An arrow is a limit one wrote against the other.</p>`;
+}
+function govPanel(c){
+  const g = G.governments[c], rows = P.points.flatMap(p => p.places.filter(x => x.cc === c).map(x => ({p, x}))), out = G.limits.filter(l => l.from === c), inn = G.limits.filter(l => l.to.includes(c)), ord = ['holds', 'makes', 'part', 'leans', 'planned', 'rival', 'sits', 'gate'];
+  const T = {holds: 'Sellers based here', makes: 'Made here', part: 'A part is made here', leans: 'Something it depends on is made here', planned: 'Coming here', rival: 'Its own makers', sits: 'Where the goods end up', gate: 'Decides who may sell here'};
+  return `${back}<div class="kicker">Government</div><h2>${esc(g.name)}</h2>${ord.map(r => { const a = rows.filter(q => q.x.role === r); return a.length ? `<h3>${T[r]} <span>${new Set(a.map(q => q.p.id)).size}</span></h3>${a.map(({p, x}) => `<div class="fact"><p><button data-p="${p.id}" style="text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px"><b>${esc(p.name)}</b></button>. ${esc(x.claim)}</p>${src(x)}</div>`).join('')}` : ''; }).join('')}
+    ${out.length ? `<h3>Limits it sets <span>${out.length}</span></h3>${out.map(l => limit(l, tos)).join('')}` : ''}${inn.length ? `<h3>Limits aimed at it <span>${inn.length}</span></h3>${inn.map(l => limit(l, froms)).join('')}` : ''}${!out.length && !inn.length ? '<h3>Limits</h3><p class="def">None found that bear on the 17 things.</p>' : ''}`;
+}
+const fact = id => { const f = P.facts[id]; return `<div class="fact"><p>${esc(f.claim)}</p>${src(f, (f.as_of ? `<time>as of ${day(f.as_of)}</time>` : '') + (late(f.until) ? OLD : ''))}</div>`; };
+function ptPanel(p){
+  const ls = G.limits.filter(l => l.points.includes(p.id)), y = p.years;
+  return `${back}<div class="kicker">${esc({applications: 'Applications', models: 'Models', infrastructure: 'Infrastructure', chips: 'Chips', energy: 'Energy', physical: 'Machines that move'}[p.layer])}</div><h2>${esc(p.name)}</h2><p class="what">${esc(p.what)}</p>
+    <h3>Who can supply it</h3><p class="def"><b>${p.count.n} ${esc(p.count.unit)}:</b> ${esc(join(p.holders.map(h => h.name)))}.</p>
+    <h3>Where it sits</h3>${p.places.map(x => `<div class="fact"><p><button data-g="${x.cc}" style="text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px"><b>${esc(G.governments[x.cc].name)}</b></button>, ${ROLE[x.role]}. ${esc(x.claim)}</p>${src(x)}</div>`).join('')}
+    <h3>Limits on it <span>${ls.length}</span></h3>${ls.length ? ls.map(l => limit(l, l => `by ${name(l.from)}, ${tos(l)}`)).join('') : '<p class="def">None found.</p>'}
+    <h3>Time to replace</h3><p class="def"><b>${esc(y.basis === 'none' ? 'No source gives a time.' : y.label + '.')}</b> ${esc(y.note)}${y.basis === 'inference' ? ' <span class="chip inf">inference</span>' : ''}</p>${(p.facts.depends || []).length ? `<h3>Who depends on it</h3>${p.facts.depends.map(fact).join('')}` : ''}${(p.facts.past || []).length ? `<h3>It has happened before</h3>${p.facts.past.map(fact).join('')}` : ''}
+    <h3>Weak spot</h3><p class="def">${esc(p.weak)}</p>`;
+}
+function pick(s, quiet){
+  if (s && sel && same(s, sel)) s = null; sel = s && ((s.g && G.governments[s.g]) || (s.p && pt(s.p))) ? s : null;
+  const pan = $('#panel'); pan.innerHTML = sel ? sel.g ? govPanel(sel.g) : ptPanel(pt(sel.p)) : intro(); pan.scrollTop = 0;
+  $$('#gov button').forEach(b => b.setAttribute('aria-pressed', !!(sel && sel.g === b.dataset.g)));
+  if (!quiet) history.replaceState(null, '', sel ? '#' + (sel.g || sel.p) : location.pathname + location.search); redraw();
+}
+function rest(){
+  const big = nodes.filter(n => n.p.length).sort((a, b) => b.p.length - a.p.length);
+  $('#gov').innerHTML = big.map(n => `<button data-g="${n.id}" aria-pressed="false">${esc(n.name)}<em>${n.p.length}</em></button>`).join('');
+  const lev = id => { const p = pt(id), n = G.limits.filter(l => l.points.includes(id) && l.status === 'in force' && !l.opens).length, h = [...new Set(p.places.filter(x => x.role === 'holds').map(x => G.governments[x.cc].name))]; return `<button class="lev" data-p="${id}"><span><b>${esc(p.name)}</b><small>${esc(join(h))}${n ? `, ${n} limit${n > 1 ? 's' : ''} in force` : ''}</small></span><span>${p.years.basis === 'none' ? '<span class="none">No source gives a time</span>' : yearsBar(p.years) + `<span class="lb" style="display:block">${esc(p.years.label)}</span>`}</span></button>`; };
+  const ax = '<div class="ax" aria-hidden="true"><span style="left:0">0</span><span style="left:20%">2</span><span style="left:50%">5</span><span style="left:100%">10</span></div>';
+  $('#sides').innerHTML = `<div><h3>The US and its partners</h3>${ax}${['foundry', 'euv', 'memory', 'resist', 'design'].map(lev).join('')}</div><div><h3>China</h3>${ax}${['magnets', 'batteries'].map(lev).join('')}<div class="lev" style="cursor:default"><span><b style="text-decoration:none">Gallium, germanium and antimony</b><small>China’s ban on the US is paused to ${day(G.limits.find(l => l.id === 'cn-gallium-us').until)}</small></span><span class="none">No source gives a time</span></div></div>`;
+  $('#points').innerHTML = `<div class="pt hd" aria-hidden="true"><span></span><span>Thing</span><span>Seller’s home, then where else it’s made</span><span>Years to replace</span><span style="text-align:right">Limits in force</span></div>` + P.points.map(p => { const u = r => [...new Set(p.places.filter(x => r.includes(x.role)).map(x => x.cc))], h = u(['holds']), m = u(['makes', 'part']).filter(c => !h.includes(c)), n = G.limits.filter(l => l.points.includes(p.id) && l.status === 'in force' && !l.opens).length, nm = c => esc(G.governments[c].name);
+    return `<button class="pt" data-p="${p.id}"><i class="d" style="background:${TINT[p.layer]}"></i><span class="nm">${esc(p.name)}</span><span class="wh">${h.map(nm).join(', ')}${m.length ? ` <em>also ${m.map(nm).join(', ')}</em>` : ''}</span><span class="yc">${p.years.basis === 'none' ? '<span class="none">No source</span>' : yearsBar(p.years) + `<span class="lb">${esc(p.years.label)}</span>`}</span><span class="n">${n || '–'}</span></button>`; }).join('');
+  tabs();
+  const lim = id => G.limits.find(l => l.id === id);
+  $('#dates').innerHTML = G.dates.map(d => { const l = lim(d.limit); return `<div class="item"><time datetime="${d.date}">${day(d.date)}</time><p>${esc(d.text)}</p><div class="m">${chip(l.grade)}<a href="${esc(l.source_url)}" rel="noopener" target="_blank">${esc(l.publisher)}</a>${late(d.date) ? OLD : ''}</div></div>`; }).join('');
+  $('#left').innerHTML = G.left_off.map(l => `<div class="item" style="grid-template-columns:minmax(0,1fr)"><p><b>${esc(l.name)}.</b> ${esc(l.why)}</p></div>`).join('');
+  $('#asof').textContent = `Rules and places as of ${day(G.as_of)}.`;
+}
+function tabs(){
+  const A = [['all', 'All', () => true], ['on', 'In force', l => l.status === 'in force' && !l.opens], ['paused', 'Paused', l => l.status === 'paused'], ['next', 'Not in force yet', l => l.status === 'not yet'], ['money', 'Tokenized dollars', l => l.group === 'money']], f = A.find(a => a[0] === show)[2];
+  $('#tabs').innerHTML = A.map(([k, t, g]) => `<button data-show="${k}" aria-pressed="${k === show}">${t}<em>${G.limits.filter(g).length}</em></button>`).join('');
+  const L = G.limits.filter(f), who = [...new Set(G.limits.map(l => l.from))].filter(c => L.some(l => l.from === c)).sort((a, b) => L.filter(l => l.from === b).length - L.filter(l => l.from === a).length);
+  $('#limits').innerHTML = who.map(c => `<details class="by"${innerWidth > 760 || show !== 'all' ? ' open' : ''}><summary>${esc(G.governments[c].name)}<em>${L.filter(l => l.from === c).length}</em></summary><div>${L.filter(l => l.from === c).map(l => limit(l, tos).replace('lim fact', 'lim')).join('')}</div></details>`).join('');
+}
+
+/* ---------- start ---------- */
+const get = u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+Promise.all([get('/geopolitics/geopolitics.json'), get('/geopolitics/points.json'), get('/home/land.json'), document.fonts ? Promise.race([document.fonts.load('600 13px "Hanken Grotesk"').catch(() => 0), new Promise(r => setTimeout(r, 900))]) : 0]).then(([g, p, l]) => {
+  G = g; P = p; land = Earth.unpack(l.land); const aimed = new Set(G.limits.filter(x => x.group === 'supply').flatMap(x => x.to)), lay = Object.keys(TINT);
+  for (const id in G.governments){ const q = G.governments[id], ps = P.points.filter(x => x.places.some(y => y.cc === id && HAS.has(y.role))).map(x => ({id: x.id, layer: x.layer, holds: x.places.some(y => y.cc === id && y.role === 'holds')})); if (!ps.length && !aimed.has(id)) continue; ps.sort((a, b) => b.holds - a.holds || lay.indexOf(a.layer) - lay.indexOf(b.layer)); nodes.push({id, name: q.name, lat: q.lat, lon: q.lon, p: ps, shape: q.shape && Earth.unpack(q.shape)}); }
+  for (const x of G.limits) if (x.group === 'supply') for (const c of x.to){ const a = nodes.find(n => n.id === x.from), b = nodes.find(n => n.id === c); if (!a || !b) continue; let e = arcs.find(r => r.a === a && r.b === b); if (!e) arcs.push(e = {a, b, l: [], n: 0, opens: true}); e.l.push(x); if (x.status === 'in force') e.n++; if (!x.opens) e.opens = false; }
+  rest(); size(); bind(); const h = location.hash.slice(1); pick(G.governments[h] ? {g: h} : pt(h) ? {p: h} : null, true);
+  if (reduce){ paint(); } else { paint(); raf = requestAnimationFrame(open); }
+  document.addEventListener('click', e => { const b = e.target.closest('[data-g],[data-p],[data-clear],[data-show]'); if (!b) return; if (b.dataset.show){ show = b.dataset.show; tabs(); return; } const far = !b.closest('.main'); pick(b.dataset.g ? {g: b.dataset.g} : b.dataset.p ? {p: b.dataset.p} : null); if (far && sel) $('.main').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); });
+  addEventListener('hashchange', () => { const h = location.hash.slice(1); sel = null; pick(G.governments[h] ? {g: h} : pt(h) ? {p: h} : null, true); });
+}).catch(e => { $('#panel').innerHTML = '<p class="load">The data could not be loaded. Please reload the page.</p>'; console.error(e); });
+})();
+</script>
+</body>
+</html>
