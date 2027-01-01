@@ -341,7 +341,7 @@ body.phone[data-mode="rings"] #m-fit{display:none}
 @media (max-width:1180px){.sum{display:none}.brand{display:none}}
 @media (prefers-reduced-motion:reduce){header,#sheet,body.popen #sheet,#time,#drawer{transition:none !important}}
 .chnav{display:none;align-items:center;gap:6px;font:500 13px var(--sans);color:var(--ink-2)}.chnav #ch-n{margin-right:6px;font-variant-numeric:tabular-nums}body[data-mode="rings"] .chnav{display:flex}body[data-mode="rings"] .sum{display:none}
-.say{min-height:41px}.say h1.long{font-size:clamp(18px,1.55vw,26px)}body.popen[data-mode="rings"] #ch-n{display:none}
+.say{min-height:41px}.say h1.long{font-size:clamp(18px,1.55vw,26px)}body.popen[data-mode="rings"] #ch-n{display:none}body.popen[data-mode="rings"] .chnav{flex-basis:100%}
 body.popen[data-mode="tower"]:not(.phone):not(.land) #drawer{right:24px}body.popen[data-mode="tower"]:not(.phone):not(.land) .twr{visibility:hidden}body.popen[data-mode="tower"] #sheet{z-index:2}
 #drawer .hb{height:3px;border-radius:2px;background:var(--line);margin:5px 0 4px;overflow:hidden}#drawer .hb i{display:block;height:100%;background:var(--ink)}
 body:not(.phone):not(.land) #drawer[data-kind="tower"] .twr .def{max-width:none}
@@ -1098,11 +1098,12 @@ function step(dt){
   if (stacked()){ softClamp(); if (SB){ for (const b of SB.bands){ b.dt += (b.top - b.dt) * 0.12; b.dh += (b.h - b.dh) * 0.12; if (b.dx != null){ b.dx += (b.x0 - b.dx) * 0.12; b.dw += (b.w - b.dw) * 0.12; } } if (SB.ew != null){ SB.ew += (SB.BW - SB.ew) * 0.12; SB.eh += (SB.height - SB.eh) * 0.12; } } }
   const to = (v, g) => reduce ? g : v + (g - v) * Math.min(1, dt * 5);
   bandA = to(bandA, wide && mode === 'layers' ? 1 : 0); colA = to(colA, wide && (mode === 'map' && !sel || mode === 'rings') ? 1 : 0);
-  const grab = drag && drag.id && nodes[drag.id], rel = hoverRel();
+  const grab = drag && drag.id && nodes[drag.id], rel = hoverRel(), put = Object.values(nodes).filter(n => n.held && n !== grab);
   for (const id in nodes){
     const n = nodes[id]; if (n.next && clock >= n.next.at){ n.goal = n.next.goal; n.T = n.next.T; n.next = null; }
     const g = n.goal; if (!g) continue;
     let gx = n.held ? n.held.x : g.x, gy = n.held ? n.held.y : g.y;
+    if (!n.held && n !== grab && !g.mute) for (const h of put){ const dx = gx - h.x, dy = gy - h.y, d = Math.hypot(dx, dy) || 1, min = (g.h + h.h) / 2 + 6; if (g.w < g.h * 1.2 && d < min){ gx = h.x + dx / d * min; gy = h.y + dy / d * min; } }      // the ones you put down keep their room
     if (grab && n !== grab && g.a > (CHAIN ? 0.3 : 0.5) && !n.held){     // what you hold pushes its neighbours aside, and those it deals with lean after it
       const dx = n.x - grab.x, dy = n.y - grab.y, d = Math.hypot(dx, dy) || 1, min = (n.h + grab.h) / 2 + 12;
       if (d < min){ gx = grab.x + dx / d * min; gy = grab.y + dy / d * min; }
