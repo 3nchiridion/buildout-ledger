@@ -1,19 +1,19 @@
 {
- "verified_at": "2027-01-01",
+ "verified_at": "2027-01-02",
  "method": "Each of the 30 cited sources was fetched with WebFetch on 14 Nov 2026 (long filings and Federal Register documents in several offset windows) and every number, date, name and definition sentence in the 104 rows was compared with what the source prints; the five explorer supplies and the two Ondo pages were compared with the live values, which matched the rows to the unit. Where a row states a fact that is not in its own cited source it is a finding even if another source on this ledger supports it, unless the row itself names that other source and I verified it there. Not checked: the full text of the Federal Reserve and FDIC proposals beyond their headers, the on-chain data behind any attestation, and the Business Wire release date, which appears only in the URL id (20260805) and not in the fetched text. Second pass, 14 Nov 2026 (60 new rows: reserve components, legal wrappers and five new players): Each of the 15 cited sources was fetched with WebFetch and every figure, name, date and held-at statement in the 60 rows was compared with the text as printed; PDF tables were re-added to their printed totals, and reports were fetched a second time to search for named custodians, banks and fund managers. Live sources matched the rows exactly on the day (Blockscout total_supply 533063044200 at 4 decimals = 53,306,304.42 MONY; Ondo OUSG as of 13 Nov 2026 and USDY as of 11 Nov 2026). Limits: PDFs were read as extracted text through a summarising fetcher, not as page images; the Business Wire copy of the ICE/OKX release carries its date only in the URL (20260305), which ICE's own copy on ir.theice.com confirms as 'Mar 05, 2026'; the BDO report covers one pooled reserve for all fiat-denominated Tether tokens with no per-token split, so the USDT rows are that pool; and status labels inside claims could be checked only against what the release says. Third pass, 14 Nov 2026 (14 rows from two SEC Form N-MFP3 filings): Fetched both cited N-MFP3 XML documents from sec.gov with WebFetch (the Franklin document in two parts, characters 0-100000 and 100000-167751, through its closing tag; the WisdomTree document whole) and compared every number, date and name in each row with the printed element values, then re-summed the four components of each fund. Filing dates and the presence of later N-MFP3 filings were checked against the two data.sec.gov submissions indexes. Values were read out by the fetch tool's extraction model over two differently worded passes per document, not from a raw byte copy. Fourth pass, 14 Nov 2026 (52 rows: RLUSD, USDe, USDS, PAXG, XAUT, USYC, JLTXX, USTB, SWEEP, DTCC, Mastercard and the FCA): Each of the 19 cited sources was fetched with WebFetch (plus the J.P. Morgan AM CUSIP snapshot cited inside h-usdgo-jltxx and the EDGAR filing index), and every figure, date, name and definition sentence in the 52 rows was compared with the text as printed; the 1,068,017-character N-CSRS was read in eleven 100,000-character windows plus targeted passes on the OnChain fund's statements and notes. Gold values (ounces x US$4,157.41) and the USTB value (on-chain shares x $676,987,663 / 60,015,423.56 = $11.2802280) were recomputed and match to the dollar, and live sources read on 14 Nov 2026 matched exactly (Blockscout XAUT 827,417.63, RLUSD 2,019,899,967.19, USDe 4,909,359,615.97, USDS 5,318,034,118.92, USTB 39,660,945.507784; XRPScan RLUSD 762,824,103.291486; Ripple $2,689.9M and $2,826.5M as of 11/12/2026; Circle $312,976,695.16; Superstate $676,987,663). Limits: text was read through a summarising fetcher, not page images; the Business Wire page prints no date (URL 20251210, matched by a MarketScreener/S&P Capital IQ copy dated 12/10/2025); Circle lists 'BNB', read as BNB Smart Chain; o-ustb-ethereum matches only with the unrounded NAV (at exactly $11.2802 it would be $447,383,398); two 'missing' findings name rows that do not exist and are not counted in rows_with_findings. Passes 5 to 9 (14 Nov 2026) checked batch three, tokenized equities, plus four rows left unchecked after pass 4: 33 rows, then the 14 rows changed after pass 5, the 4 changed after pass 6 and the Nasdaq order row after passes 7 and 8, each by a fresh agent that had not seen the work, against the cited page or its mirror of the company's own release. Two pass-5 findings (Ondo and bStocks amounts shown as None) came from the check file leaving out amounts; the pages state the counted figures. Passes 10 and 11 rechecked the Ondo Stocks and bStocks readings with their amounts included; one clause in the Ondo note that rested on another page was moved to a gap note. Passes 19 and 20 (20 Dec 2026) checked the rows added since 14 Nov by fresh agents: 26 rows from 11 SEC fund filings (Form N-MFP3 net assets, net-asset metrics and reserve components for BENJI, WTGXX, JLTXX and FYOXX; WebFetch summaries cross-checked by arithmetic), 7 regulatory rows (OCC decision PDFs were read as text extracted from the fetched bytes), and 47 on-chain readings, which were recomputed from the collector's saved raw explorer or RPC responses because explorer hosts cannot be reached from the checking environment. The two Robinhood stock-token readings were recomputed from the saved price tail only; the Cboe response bodies are not kept in the snapshot. Eight readings and one flow had findings (clauses from other documents, and a settlement tie the prospectus does not support); they were cut or removed, and the eight readings were confirmed again in pass 20. Not checked: the text past the first 100,000 characters of the long Federal Register and SEC pages that the checkers read in part.",
- "rows_checked": 684,
+ "rows_checked": 714,
  "counts": {
   "flows": 70,
   "observations": 55,
   "metrics": 17,
   "events": 12,
   "confirmed": 427,
-  "rows_with_findings": 173,
-  "findings": 248,
+  "rows_with_findings": 185,
+  "findings": 278,
   "backing": 52,
   "wrappers": 17,
   "chains_listed": 7,
-  "passes": 33
+  "passes": 34
  },
  "confirmed": [
   "b-benji-1",
@@ -2387,6 +2387,246 @@
    "run": "run-2027-01-01",
    "source_url": "https://eth.blockscout.com/api/v2/tokens/0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
    "note": "Snapshot recomputes the supply: total_supply 39770123805585, 6 decimals = 39,770,123.805585; 448616065/39770123.805585 = 11.28023 per share. The NAV is derived from Superstate's 12 Nov page, which is not the cited source and was not checkable; the snapshot shows only exchange_rate '11.28'. The snapshot's explorer name is 'Invesco Short Duration US Government Securities Fund', not a Superstate name; unexplained. WebFetch of the cited source was refused (permission request unanswered; PROVENANCE_REQUIRED), so the live explorer figure, the 1% check and whether the URL is this token's explorer page could not be read. Address part unreadable: registry address_source is the ledger's own page (buildoutledger.com/tokenization), not an issuer page, and it could not be fetched either. Also: the cited URL is the Blockscout API, not the explorer page."
+  },
+  {
+   "row": "d-circle-variational",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc",
+   "note": "Source not read: WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read. No clause checked; nothing guessed."
+  },
+  {
+   "row": "h-ousg-fyoxx",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://ondo.finance/ousg",
+   "note": "Source not read: WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read. No clause checked; nothing guessed."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-22",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-buidl-aptos-2026-12-31",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-buidl-aptos-2027-01-02",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://explorer.aptoslabs.com/fungible_asset/0x4de5876d8a8e2be7af6af9f3ca94d9e4fafb24b5f4a5848078d8eb08f08e808a?network=mainnet",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-buidl-arbitrum-2026-12-31",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-buidl-arbitrum-2027-01-02",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://arbiscan.io/token/0xA6525Ae43eDCd03dC08E775774dCAbd3bb925872",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-buidl-avalanche-2026-12-31",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-buidl-avalanche-2027-01-02",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://snowtrace.io/token/0x53FC82f14F009009b440a706e31c9021E1196A2F",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-buidl-ethereum-2026-12-31",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-buidl-ethereum-2027-01-02",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://eth.blockscout.com/token/0x7712c34205737192402172409a8F7ccef8aA2AEc",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-buidl-optimism-2026-12-31",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-buidl-optimism-2027-01-02",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://optimistic.etherscan.io/token/0xa1CDAb15bBA75a80dF4089CaFbA013e376957cF5",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-buidl-polygon-2026-12-31",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-buidl-polygon-2027-01-02",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://polygonscan.com/token/0x2893Ef551B6dD69F661Ac00F11D93E5Dc5Dc0e99",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-buidl-solana-2026-12-31",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-buidl-solana-2027-01-02",
+   "severity": "unreadable",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://solscan.io/token/GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done."
+  },
+  {
+   "row": "o-jltxx-ethereum-2026-12-31",
+   "severity": "finding",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done. Also: amount_usd holds the token count, not dollars; the row's own definition says 'A token count; the value per token was not read', so no dollar value is supported."
+  },
+  {
+   "row": "o-jltxx-ethereum-2027-01-02",
+   "severity": "finding",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://eth.blockscout.com/token/0x09864f52B035AE22eE739dFa5c748fA080D07bD8",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done. Also: amount_usd holds the token count, not dollars; the row's own definition says 'A token count; the value per token was not read', so no dollar value is supported."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-22",
+   "severity": "finding",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done. Also: amount_usd holds the token count, not dollars; the row's own definition says 'A token count; the value per token was not read', so no dollar value is supported."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-23",
+   "severity": "finding",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done. Also: amount_usd holds the token count, not dollars; the row's own definition says 'A token count; the value per token was not read', so no dollar value is supported."
+  },
+  {
+   "row": "o-jltxx-solana-2026-12-31",
+   "severity": "finding",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done. Also: amount_usd holds the token count, not dollars; the row's own definition says 'A token count; the value per token was not read', so no dollar value is supported."
+  },
+  {
+   "row": "o-jltxx-solana-2027-01-02",
+   "severity": "finding",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://solscan.io/token/J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done. Also: amount_usd holds the token count, not dollars; the row's own definition says 'A token count; the value per token was not read', so no dollar value is supported."
+  },
+  {
+   "row": "o-mony-solana-2026-12-31",
+   "severity": "finding",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done. Also: amount_usd holds the token count, not dollars; the row's own definition says 'A token count; the value per token was not read', so no dollar value is supported."
+  },
+  {
+   "row": "o-mony-solana-2027-01-02",
+   "severity": "finding",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://solscan.io/token/EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done; the address_source issuer release (PR Newswire / J.P. Morgan AM) was also refused by WebFetch, so the address check could not be done. Also: amount_usd holds the token count, not dollars; the row's own definition says 'A token count; the value per token was not read', so no dollar value is supported."
+  },
+  {
+   "row": "o-rlusd-xrpl-2026-12-31",
+   "severity": "finding",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done. Address check fails: registry address_source is 'Address already on the ledger ...; checked by the verifier' (buildoutledger.com), which is the ledger itself, not an issuer page."
+  },
+  {
+   "row": "o-rlusd-xrpl-2027-01-02",
+   "severity": "finding",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://api.xrpscan.com/api/v1/account/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/obligations",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done. Address check fails: registry address_source is 'Address already on the ledger ...; checked by the verifier' (buildoutledger.com), which is the ledger itself, not an issuer page."
+  },
+  {
+   "row": "o-usdt-tron-2026-12-31",
+   "severity": "finding",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done. Address check fails: registry address_source is 'Address already on the ledger ...; checked by the verifier' (buildoutledger.com), which is the ledger itself, not an issuer page. Note: both USDT rows carry the identical supply 91178109622.661687 on 31 Dec and 2 Jan (snapshots agree), which should be re-checked against the explorer."
+  },
+  {
+   "row": "o-usdt-tron-2027-01-02",
+   "severity": "finding",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://apilist.tronscanapi.com/api/token_trc20?contract=TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t&showAll=1",
+   "note": "Arithmetic passes: raw snapshot on origin/collect (identical at the cited commit) gives the stated supply, block/slot/version and fetch time, and amount_usd is it rounded. Cited URL matches the registry explorer_url/API url for this address. Not confirmed: explorer page not read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read), so the current value and the 1% check were not done. Address check fails: registry address_source is 'Address already on the ledger ...; checked by the verifier' (buildoutledger.com), which is the ledger itself, not an issuer page. Note: both USDT rows carry the identical supply 91178109622.661687 on 31 Dec and 2 Jan (snapshots agree), which should be re-checked against the explorer."
+  },
+  {
+   "row": "o-ustb-ethereum-2026-11-15",
+   "severity": "finding",
+   "pass": 34,
+   "run": "run-2027-01-02",
+   "source_url": "https://eth.blockscout.com/api/v2/tokens/0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
+   "note": "Arithmetic: raw snapshot gives 39,770,123.805585 tokens (raw 39770123805585, 6 decimals) as stated; 448,616,065 / that = 11.2802, matching the stated NAV. Problems: (1) the Blockscout response in the snapshot names the contract 'Invesco Short Duration US Government Securities Fund', not Superstate's USTB, so the token/issuer attribution and the Superstate NAV are not supported by the cited source; (2) the NAV is a 12 Nov derivation reused on 15 Nov, not read from the cited source; (3) address_source is the ledger itself ('Address already on the ledger ...'), not an issuer page, so the address check fails; (4) cited page not re-read (WebFetch refused the URL (PROVENANCE_REQUIRED: permission request unanswered), so the page was not read)."
   }
  ]
 }
