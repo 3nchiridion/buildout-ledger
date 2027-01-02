@@ -1,0 +1,181 @@
+{
+ "item": {
+  "id": "hf:inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
+  "kind": "model_repo",
+  "entities": [],
+  "lab_on_map": false,
+  "org": "inclusionAI",
+  "grade": "announced",
+  "title": "inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1 (image-text-to-text)",
+  "date": "2026-12-31",
+  "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
+  "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false"
+ },
+ "fetched_at": "2027-01-02T02:43:50+00:00",
+ "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+ "model": {
+  "_id": "6b366335ffc7eac80dc80fe8",
+  "id": "inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
+  "author": "inclusionAI",
+  "gated": false,
+  "lastModified": "2027-01-01T03:47:15.000Z",
+  "likes": 6,
+  "private": false,
+  "sha": "0503bfca9f43710273b894d70b075db6393f03f7",
+  "downloads": 0,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "gguf",
+   "qwen3_5",
+   "image-text-to-text",
+   "arxiv:2612.38977",
+   "merge",
+   "model-merging",
+   "uni-merge",
+   "unimerge",
+   "calibflow",
+   "tr-calibflow",
+   "multimodal",
+   "qwen3_8",
+   "27b",
+   "general-10in1",
+   "llm",
+   "mllm",
+   "vlm",
+   "coding",
+   "math",
+   "reasoning",
+   "agent",
+   "gui",
+   "ocr",
+   "tool-use",
+   "conversational",
+   "en",
+   "zh",
+   "multilingual",
+   "base_model:BAAI/AREX-2",
+   "base_model:merge:BAAI/AREX-2",
+   "base_model:Cloudflare/clairic",
+   "base_model:merge:Cloudflare/clairic",
+   "base_model:Qwen/Qwen3.8-27B",
+   "base_model:merge:Qwen/Qwen3.8-27B",
+   "base_model:RadixArk/DaisyRose-27B",
+   "base_model:merge:RadixArk/DaisyRose-27B",
+   "base_model:agentionai/Signal-3.8-27B",
+   "base_model:merge:agentionai/Signal-3.8-27B",
+   "base_model:autotrust/AutoTrust-Decider-Pro-Vision-27B",
+   "base_model:merge:autotrust/AutoTrust-Decider-Pro-Vision-27B",
+   "base_model:grafanalabs/o11y-1-flash",
+   "base_model:merge:grafanalabs/o11y-1-flash",
+   "base_model:inclusionAI/LBS-27B",
+   "base_model:merge:inclusionAI/LBS-27B",
+   "base_model:inclusionAI/ZwZ2-27B-Qwen3.8",
+   "base_model:merge:inclusionAI/ZwZ2-27B-Qwen3.8",
+   "base_model:nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "base_model:merge:nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+   "base_model:tsinghua-sigs-robot-lab/VeriLoop-E2",
+   "base_model:merge:tsinghua-sigs-robot-lab/VeriLoop-E2",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us",
+   "imatrix"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "createdAt": "2026-12-31T14:14:13.000Z",
+  "modelId": "inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "chat_template.jinja"
+   },
+   {
+    "rfilename": "config.json"
+   },
+   {
+    "rfilename": "generation_config.json"
+   },
+   {
+    "rfilename": "gguf/SHA256SUMS"
+   },
+   {
+    "rfilename": "gguf/Uni-Merge-Qwen3.8-27B-General-10in1-Q4_K_M.gguf"
+   },
+   {
+    "rfilename": "gguf/Uni-Merge-Qwen3.8-27B-General-10in1-Q6_K.gguf"
+   },
+   {
+    "rfilename": "gguf/Uni-Merge-Qwen3.8-27B-General-10in1-Q8_0.gguf"
+   },
+   {
+    "rfilename": "gguf/mmproj-BF16.gguf"
+   },
+   {
+    "rfilename": "merges.txt"
+   },
+   {
+    "rfilename": "model-00001-of-00013.safetensors"
+   },
+   {
+    "rfilename": "model-00002-of-00013.safetensors"
+   },
+   {
+    "rfilename": "model-00003-of-00013.safetensors"
+   },
+   {
+    "rfilename": "model-00004-of-00013.safetensors"
+   },
+   {
+    "rfilename": "model-00005-of-00013.safetensors"
+   },
+   {
+    "rfilename": "model-00006-of-00013.safetensors"
+   },
+   {
+    "rfilename": "model-00007-of-00013.safetensors"
+   },
+   {
+    "rfilename": "model-00008-of-00013.safetensors"
+   },
+   {
+    "rfilename": "model-00009-of-00013.safetensors"
+   },
+   {
+    "rfilename": "model-00010-of-00013.safetensors"
+   },
+   {
+    "rfilename": "model-00011-of-00013.safetensors"
+   },
+   {
+    "rfilename": "model-00012-of-00013.safetensors"
+   },
+   {
+    "rfilename": "model-00013-of-00013.safetensors"
+   },
+   {
+    "rfilename": "model.safetensors.index.json"
+   },
+   {
+    "rfilename": "preprocessor_config.json"
+   },
+   {
+    "rfilename": "tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_config.json"
+   },
+   {
+    "rfilename": "video_preprocessor_config.json"
+   },
+   {
+    "rfilename": "vocab.json"
+   }
+  ]
+ }
+}

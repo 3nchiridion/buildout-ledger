@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0001973239-26-000161",
+  "kind": "sec_filing",
+  "entities": [
+   "arm"
+  ],
+  "grade": "filed",
+  "form": "6-K",
+  "accn": "0001973239-26-000161",
+  "filed": "2026-12-23",
+  "report_date": "2026-12-23",
+  "items_8k": "",
+  "sec_name": "Arm",
+  "description": "6-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/arm-20261223.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/",
+  "title": "Arm 6-K filed 2026-12-23"
+ },
+ "fetched_at": "2027-01-02T02:43:08+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001973239.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/arm-20261223.htm",
+   "text": "000197323903-31ARM HOLDINGS PLC /UK12/23/2026FALSE00019732392026-12-232026-12-23\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nForm 6-K\n\nREPORT OF FOREIGN PRIVATE ISSUER PURSUANT TO RULE 13a-16 OR 15d-16 UNDER THE SECURITIES EXCHANGE ACT OF 1934\n\nFor the month of December, 2026 \n\nCommission File Number 001-41800 \n\nArm Holdings plc\n\n110 Fulbourn Road \n\nCambridge CB1 9NJ\n\nUnited Kingdom\n\n(Address of principal executive office)\n\nIndicate by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F. \n\nForm 20-F \u2612 Form 40-F \u2610 \n\nGeneral Meeting of Arm Holdings plc\n\nOn December 23, 2026, Arm Holdings plc (the \u201cCompany\u201d) distributed to the holders of record of the Company\u2019s ordinary shares, nominal value of \u00a30.001 per share (\u201cOrdinary Shares\u201d), as of December 22, 2026 (A) a notice of a general meeting (the \u201cShareholders Notice\u201d) to be held at 110 Fulbourn Road, Cambridge CB1 9NJ, United Kingdom on January 14, 2027 at 3:00 p.m. (Greenwich Mean Time) (the \u201cGeneral Meeting\u201d), and (B) the attendance card, the poll card and a form of proxy for the General Meeting (the \u201cProxy Materials\u201d). The Shareholders Notice and the Proxy Materials are furnished as Exhibits 99.1 and 99.2, respectively, to this report on Form 6-K.\n\nOn or about December 23, 2026, Citibank, N.A., in its capacity as the depositary bank (the \u201cDepositary\u201d) for the Company\u2019s American depositary shares (\u201cADSs\u201d), each representing one Ordinary Share, commenced mailing notice materials (the \u201cDepositary\u2019s Notice\u201d) and voting instruction cards (the \u201cADS Voting Instruction Card\u201d) to ADS holders to enable ADS holders of record as of December 22, 2026 to instruct the Depositary to vote the Ordinary Shares represented by their ADSs at the General Meeting. Additionally, on December 23, 2026, the Company distributed to the ADS holders of record as of December 22, 2026 a notice of the General Meeting (the \u201cADS Notice\u201d). The Depositary\u2019s Notice, the ADS Voting Instruction Card and the ADS Notice are furnished as Exhibits 99.3, 99.4 and 99.5, respectively, to this report on Form 6-K.\n\nMaterials related to the General Meeting are posted on the investor relations section of the Company\u2019s website at https://investors.arm.com/ir-resources/general-meeting.\n\nThe information contained in this report on Form 6-K, including Exhibits 99.1, 99.2, 99.3, 99.4 and 99.5, is intended to be furnished and shall not be deemed \u201cfiled\u201d for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d), or incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Exchange Act, unless expressly set forth by specific reference in such a filing.\n\nExhibits\n\nReference is made to the Exhibit Index included hereto.\n\nEXHIBIT INDEX\n\nExhibit NumberDescription\n\n99.1\nNotice to Shareholders of Arm Holdings plc of General Meeting\n\n99.2\nAttendance Card, Poll Card and Form of Proxy\n\n99.3\nDepositary\u2019s Notice to ADS Holders of Arm Holdings plc of General Meeting\n\n99.4\nADS Voting Instruction Card for General Meeting\n\n99.5\nArm Holdings plc\u2019s Notice to ADS Holders of General Meeting\n\nSIGNATURES\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized.\n\nARM HOLDINGS PLC\n\nDate: December 23, 2026\n\nBy:\n/s/ Laura Bartels\n\nName:\nLaura Bartels\n\nTitle:\nChief Accounting Officer \n\n(Principal Accounting Officer)"
+  }
+ ]
+}

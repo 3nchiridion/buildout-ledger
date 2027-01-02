@@ -1,0 +1,112 @@
+{
+ "run": "2027-01-02T0243Z",
+ "date": "2027-01-02",
+ "run_at": "2027-01-02T02:45:10+00:00",
+ "since": "2026-12-30",
+ "first_runs_since": "2026-11-14",
+ "sec_user_agent_set": true,
+ "new_items": 5,
+ "failed_reads": [],
+ "log": [
+  "xbrl_watch: amazon does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: broadcom does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: coreweave does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: google does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: meta does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfLongTermDebt",
+  "xbrl_watch: microsoft does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "xbrl_watch: microsoft does not report UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+  "xbrl_watch: nvidia does not report FinanceLeaseLiability",
+  "xbrl_watch: nvidia does not report ProceedsFromIssuanceOfSeniorLongTermDebt",
+  "press: 1 feed read(s) failed; read back to 2026-11-14: https://venturebeat.com/feed/ page 1: HTTP 429"
+ ],
+ "items": [
+  {
+   "id": "sec:0001973239-26-000161",
+   "kind": "sec_filing",
+   "entities": [
+    "arm"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001973239-26-000161",
+   "filed": "2026-12-23",
+   "report_date": "2026-12-23",
+   "items_8k": "",
+   "sec_name": "Arm",
+   "description": "6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/arm-20261223.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/",
+   "title": "Arm 6-K filed 2026-12-23",
+   "snapshot": "snapshots/2027-01-02T0243Z/sec/arm-000197323926000161.json"
+  },
+  {
+   "id": "sec:0001973239-26-000155",
+   "kind": "sec_filing",
+   "entities": [
+    "arm"
+   ],
+   "grade": "filed",
+   "form": "6-K",
+   "accn": "0001973239-26-000155",
+   "filed": "2026-11-23",
+   "report_date": "2026-11-23",
+   "items_8k": "",
+   "sec_name": "Arm",
+   "description": "6-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/arm-20261123.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/",
+   "title": "Arm 6-K filed 2026-11-23",
+   "snapshot": "snapshots/2027-01-02T0243Z/sec/arm-000197323926000155.json"
+  },
+  {
+   "id": "fr:2026-26682",
+   "kind": "federal_register",
+   "entities": [],
+   "grade": "filed",
+   "title": "Combined Notice of Filings #1",
+   "date": "2027-01-04",
+   "doc_type": "Notice",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26682/combined-notice-of-filings-1",
+   "term": "interconnection queue",
+   "snapshot": "snapshots/2027-01-02T0243Z/fr/2026-26682.json"
+  },
+  {
+   "id": "hf:inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
+   "kind": "model_repo",
+   "entities": [],
+   "lab_on_map": false,
+   "org": "inclusionAI",
+   "grade": "announced",
+   "title": "inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1 (image-text-to-text)",
+   "date": "2026-12-31",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
+   "request": "https://huggingface.co/api/models?author=inclusionAI&sort=createdAt&direction=-1&limit=30&full=false",
+   "snapshot": "snapshots/2027-01-02T0243Z/hf/inclusionAI-Uni-Merge-Qwen3.8-27B-General-10in1.json"
+  },
+  {
+   "id": "press:https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "kind": "press_lead",
+   "entities": [
+    "anthropic",
+    "google",
+    "meta",
+    "openai"
+   ],
+   "grade": "reported",
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "date": "2027-01-01",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "publisher": "cnbc.com",
+   "page_ok": true,
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "snapshot": "snapshots/2027-01-02T0243Z/press/cnbc.com-openai-anthropic-google-meta-and-other-ai-companies-will-be.json"
+  }
+ ]
+}

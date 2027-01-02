@@ -1,0 +1,28 @@
+{
+ "item": {
+  "id": "sec:0001973239-26-000155",
+  "kind": "sec_filing",
+  "entities": [
+   "arm"
+  ],
+  "grade": "filed",
+  "form": "6-K",
+  "accn": "0001973239-26-000155",
+  "filed": "2026-11-23",
+  "report_date": "2026-11-23",
+  "items_8k": "",
+  "sec_name": "Arm",
+  "description": "6-K",
+  "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/arm-20261123.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/",
+  "title": "Arm 6-K filed 2026-11-23"
+ },
+ "fetched_at": "2027-01-02T02:43:08+00:00",
+ "request": "https://data.sec.gov/submissions/CIK0001973239.json",
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/ex991pressrelease.htm",
+   "text": "EX-99\n2\nex991pressrelease.htm\nEX-99.1\n\nArm CEO Rene Haas Affirms Long-Term Commitment to Lead Company\u2019s Next Phase of Growth\n\nCAMBRIDGE, England, Nov. 23, 2026 \u2013 Arm CEO Rene Haas today affirmed his long-term commitment to leading the company through its next phase of growth, supported by a new agreement extending through 2033. Haas will also assume the role of Vice Chairman of SoftBank Group, effective December 1, 2026.\n\nUnder Haas\u2019 leadership, Arm has expanded its role in the global computing ecosystem, positioning the company at the center of the AI transformation. As AI drives unprecedented demand for computing, Arm has an extraordinary opportunity to extend its leadership and become an even more integral part of the world\u2019s computing infrastructure, creating long-term value for shareholders. \n\n\u201cI\u2019ve never been more confident about Arm\u2019s future,\u201d said Rene Haas, CEO, Arm. \u201cI believe deeply in our people, our strategy and the opportunity ahead. I\u2019m incredibly proud of what we\u2019re building and wholly committed to realizing Arm\u2019s full potential for many years to come.\u201d \n\nAbout Arm\n\nArm is the foundational platform for AI, delivering power-efficient, high-performance computing that touches 100 percent of the connected global population. To meet the insatiable demand for compute, Arm\u2019s platform spans core IP, advanced compute subsystems and purpose-built silicon, giving the world\u2019s leading technology companies the flexibility to design, build and deploy AI at scale. Arm has the world\u2019s largest computing ecosystem, including over 30 million developers, and together we are building the future of AI on Arm.\n\nAll information is provided \u201cas is\u201d and without warranty or representation. This document may be shared freely, attributed and unmodified. Arm is a registered trademark of Arm Limited (or its subsidiaries or affiliates). All brands or product names are the property of their respective holders. \u00a9 1995-2026 Arm Limited.\n\nMedia Contacts\n\nKristen Ray\n\nHead of Corporate and Executive Communications, Arm\n\nKristen.Ray@arm.com\n\n+1 512 939 9877R"
+  }
+ ]
+}
