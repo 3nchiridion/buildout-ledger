@@ -4005,6 +4005,10 @@
   {
    "topic": "1 Jan 2027 run: no page could be opened",
    "note": "Every page the unattended run of 1 Jan 2027 asked to read was refused while waiting for an approval nobody was there to give: the Ethereum explorer pages and the issuer pages (Ondo, Superstate, Ripple). Web search returned leads but no source page could be opened, so no new flow or event was added and no issuer page, attestation or filing was read; only the collector's own readings changed."
+  },
+  {
+   "topic": "2 Jan 2027 run: no page could be opened",
+   "note": "Every page the unattended run of 2 Jan 2027 asked to read was refused while waiting for an approval nobody was there to give: the issuer pages (Ripple, Ondo, Superstate, Circle, Figure). The collector's Ethereum explorer reads failed again (no JSON returned), so the Ethereum readings stay at 19 Dec 2026. Web search returned only older leads and no source page could be opened, so no new flow or event was added and no issuer page, attestation or filing was read; only the collector's own readings changed."
   }
  ],
  "chains_listed": [
@@ -4765,6 +4769,24 @@
     "o-usdt-tron-2026-12-30"
    ],
    "note": "These 30 Dec collector readings were replaced by the 31 Dec readings of the same token and chain under the same-month rule in tools/add_reading.py, so they no longer exist; their 31 Dec replacements are in verification_pending instead."
+  },
+  {
+   "date": "2027-01-02",
+   "rows": [
+    "o-buidl-aptos-2027-01-01",
+    "o-buidl-arbitrum-2027-01-01",
+    "o-buidl-avalanche-2027-01-01",
+    "o-buidl-ethereum-2027-01-01",
+    "o-buidl-optimism-2027-01-01",
+    "o-buidl-polygon-2027-01-01",
+    "o-buidl-solana-2027-01-01",
+    "o-jltxx-ethereum-2027-01-01",
+    "o-jltxx-solana-2027-01-01",
+    "o-mony-solana-2027-01-01",
+    "o-rlusd-xrpl-2027-01-01",
+    "o-usdt-tron-2027-01-01"
+   ],
+   "note": "These 1 Jan collector readings were replaced by the 2 Jan readings of the same token and chain under the same-month rule in tools/add_reading.py, so they no longer exist; their 2 Jan replacements are in verification_pending instead."
   }
  ],
  "verification_pending": [
@@ -4772,31 +4794,31 @@
   "h-ousg-fyoxx",
   "o-buidl-aptos-2026-12-22",
   "o-buidl-aptos-2026-12-31",
-  "o-buidl-aptos-2027-01-01",
+  "o-buidl-aptos-2027-01-02",
   "o-buidl-arbitrum-2026-12-31",
-  "o-buidl-arbitrum-2027-01-01",
+  "o-buidl-arbitrum-2027-01-02",
   "o-buidl-avalanche-2026-12-31",
-  "o-buidl-avalanche-2027-01-01",
+  "o-buidl-avalanche-2027-01-02",
   "o-buidl-ethereum-2026-12-31",
-  "o-buidl-ethereum-2027-01-01",
+  "o-buidl-ethereum-2027-01-02",
   "o-buidl-optimism-2026-12-31",
-  "o-buidl-optimism-2027-01-01",
+  "o-buidl-optimism-2027-01-02",
   "o-buidl-polygon-2026-12-31",
-  "o-buidl-polygon-2027-01-01",
+  "o-buidl-polygon-2027-01-02",
   "o-buidl-solana-2026-12-31",
-  "o-buidl-solana-2027-01-01",
+  "o-buidl-solana-2027-01-02",
   "o-jltxx-ethereum-2026-12-31",
-  "o-jltxx-ethereum-2027-01-01",
+  "o-jltxx-ethereum-2027-01-02",
   "o-jltxx-solana-2026-12-22",
   "o-jltxx-solana-2026-12-23",
   "o-jltxx-solana-2026-12-31",
-  "o-jltxx-solana-2027-01-01",
+  "o-jltxx-solana-2027-01-02",
   "o-mony-solana-2026-12-31",
-  "o-mony-solana-2027-01-01",
+  "o-mony-solana-2027-01-02",
   "o-rlusd-xrpl-2026-12-31",
-  "o-rlusd-xrpl-2027-01-01",
+  "o-rlusd-xrpl-2027-01-02",
   "o-usdt-tron-2026-12-31",
-  "o-usdt-tron-2027-01-01",
+  "o-usdt-tron-2027-01-02",
   "o-ustb-ethereum-2026-11-15"
  ],
  "stress": {
