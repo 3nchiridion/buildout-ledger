@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "schema": {
   "grades": {
    "filed": "Regulatory filing (SEC XBRL)",
@@ -16304,8 +16304,8 @@
  ],
  "runs": [
   {
-   "id": "softbank-draft-2026-12-31",
-   "as_of": "2026-12-31",
+   "id": "run-2027-01-01",
+   "as_of": "2027-01-01",
    "rows": 743
   }
  ],
@@ -16669,11 +16669,19 @@
   {
    "topic": "Press-only rows checked against SEC search, 31 Dec 2026",
    "note": "For Amazon's 2026 capex outlook (October 2026), SEC full-text search listed S-1/A filings by Anthropic and Duke Holding and an 8-K/A by Fox, none of them a filing by Amazon. For Anthropic's gas-generator orders it listed Anthropic's own S-1/A filings of 2, 10 and 17 Nov 2026. Their text is not in the snapshots, so neither row was upgraded. The likeliest to confirm the generator orders is S-1/A No. 3 (https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm). No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
+  },
+  {
+   "topic": "Press-only rows checked against SEC search, 1 Jan 2027",
+   "note": "For Microsoft's calendar 2026 capex guide (October 2026), SEC full-text search listed filings by Suncrete, Securitize, Nscale, SB Energy and Anthropic, none of them a filing by Microsoft. For OpenAI's reported raise of about $11 billion at a $1.25 trillion valuation it listed SB Energy's S-1/A of 19 November 2026 with three of its exhibits, and an 8-K/A by NIQ, none of them a filing by OpenAI or a named investor in the round. Their text is not in this run's snapshots, so neither row was upgraded. The likeliest to mention the OpenAI round is SB Energy's S-1/A (https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm). No newer figure for the five stale metrics the audit lists was in this run's snapshots either."
+  },
+  {
+   "topic": "Arm general meeting, 14 Jan 2027",
+   "note": "Arm's 6-K of 23 Dec 2026 (https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/arm-20261223.htm) calls a general meeting for 14 January 2027. The notice that says what shareholders will vote on is Exhibit 99.1, which is not in the snapshot, so the purpose is not recorded."
   }
  ],
  "backtest": {
   "from": "2026-09-01",
-  "to": "2026-12-31",
+  "to": "2027-01-01",
   "rows_at_from": 491,
   "rows_at_to": 689,
   "new_rows": [
